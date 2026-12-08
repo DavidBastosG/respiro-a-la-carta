@@ -1,11 +1,11 @@
-const CACHE_NAME = 'respiro-a-la-carta-v1';
+const CACHE_NAME = 'respiro-a-la-carta-v2';
 const STATIC_ASSETS = [
   './',
   './index.html',
-  './manifest.json',
-  './icons/icon.svg',
-  './icons/icon-192.png',
-  './icons/icon-512.png'
+  './manifest.json?v=2',
+  './icons/apple-touch-icon.png?v=2',
+  './icons/icon-192.png?v=2',
+  './icons/icon-512.png?v=2'
 ];
 
 self.addEventListener('install', (event) => {
