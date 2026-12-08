@@ -20,8 +20,10 @@ HTTP_TIMEOUT = 15
 # Curated RSS feeds per editorial origin (100% free, verified article URLs)
 RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
     "km0": [
+        ("El Mundo Madrid", "https://e00-elmundo.uecdn.es/elmundo/rss/madrid.xml"),
+        ("ABC Madrid", "https://www.abc.es/rss/2.0/espana/madrid/"),
+        ("elDiario.es Madrid", "https://www.eldiario.es/rss/madrid/"),
         ("20minutos Madrid", "https://www.20minutos.es/rss/madrid/"),
-        ("elDiario.es Madrid", "https://www.eldiario.es/rss/section/20030/"),
         ("Europa Press Madrid", "https://www.europapress.es/rss/rss.aspx?ch=00068"),
         ("Madridiario", "https://www.madridiario.es/rss/portada"),
     ],
@@ -41,18 +43,32 @@ RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
     "nacional": [
         ("El País España", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"),
         ("El Mundo España", "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"),
-        ("RTVE España", "https://api2.rtve.es/rss/temas_espana.xml"),
-        ("Europa Press Nacional", "https://www.europapress.es/rss/rss.aspx?ch=00066"),
+        ("ABC España", "https://www.abc.es/rss/2.0/espana/"),
+        ("La Vanguardia", "https://www.lavanguardia.com/rss/politica.xml"),
+        ("El Periódico", "https://www.elperiodico.com/es/rss/politica/rss.xml"),
         ("El Confidencial", "https://rss.elconfidencial.com/espana/"),
+        ("elDiario.es", "https://www.eldiario.es/rss/"),
         ("Cadena SER", "https://cadenaser.com/arc/outboundfeeds/rss/category/espana/?outputType=xml"),
+        ("20minutos Nacional", "https://www.20minutos.es/rss/nacional/"),
+        ("Europa Press Nacional", "https://www.europapress.es/rss/rss.aspx?ch=00066"),
     ],
     "importacion": [
         ("El País Internacional", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"),
+        ("El Mundo Internacional", "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml"),
+        ("ABC Internacional", "https://www.abc.es/rss/2.0/internacional/"),
         ("BBC Mundo", "https://feeds.bbci.co.uk/mundo/rss.xml"),
+        ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+        ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"),
+        ("The Guardian", "https://www.theguardian.com/world/rss"),
+        ("France 24 Español", "https://www.france24.com/es/rss"),
+        ("Euronews Español", "https://es.euronews.com/rss?format=mrss&level=theme&name=news"),
+        ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
         ("El País Ciencia", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada"),
+        ("Muy Interesante", "https://www.muyinteresante.com/feed"),
         ("El País Tecnología", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"),
-        ("El País Economía", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada"),
+        ("The Verge", "https://www.theverge.com/rss/index.xml"),
         ("Xataka", "https://www.xataka.com/feedburner.xml"),
+        ("El País Economía", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada"),
         ("Espinof", "https://www.espinof.com/feedburner.xml"),
         ("20minutos Gente", "https://www.20minutos.es/rss/gente/"),
     ],
@@ -116,10 +132,10 @@ def _is_sports(title: str, summary: str) -> bool:
     return any(kw in hay for kw in SPORTS_BLOCKLIST)
 
 
-def fetch_rss_for_origin(origin: str, max_per_feed: int = 12, max_total: int = 45) -> list[dict[str, str]]:
+def fetch_rss_for_origin(origin: str, max_per_feed: int = 12, max_total: int = 55) -> list[dict[str, str]]:
     """Fetch, deduplicate, and pre-filter RSS items for a given origin."""
     feeds = RSS_FEEDS.get(origin, [])
-    per_feed_cap = min(max_per_feed, max(4, (max_total // max(1, len(feeds))) + 1))
+    per_feed_cap = min(max_per_feed, max(3, (max_total // max(1, len(feeds))) + 1))
     items: list[dict[str, str]] = []
     seen_urls: set[str] = set()
     seen_titles: set[str] = set()
