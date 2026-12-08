@@ -1106,20 +1106,20 @@
       contain: layout paint;
     }
 
-    /* Esquinitas dobladas sutiles para pasar página */
+    /* Esquinitas dobladas sutiles al final de cada sección (bajo el último artículo) */
     .page-corner-fold {
-      position: fixed;
-      bottom: env(safe-area-inset-bottom, 0px);
+      position: absolute;
+      bottom: 0;
       width: 44px;
       height: 44px;
-      z-index: 30;
+      z-index: 5;
       border: 0;
       padding: 0;
       background: transparent;
       cursor: pointer;
       -webkit-tap-highlight-color: transparent;
       transition: transform 0.2s ease, opacity 0.2s ease;
-      opacity: 0.78;
+      opacity: 0.82;
     }
     .page-corner-fold:hover,
     .page-corner-fold:active {
@@ -1471,16 +1471,16 @@
       <div id="section-header" class="mb-5"></div>
       <div id="especialidad-filters" class="hidden mb-6 flex flex-wrap gap-2"></div>
       <div id="articles-container" class="space-y-6"></div>
+      <div id="sheet-bottom-corners" class="relative h-12 mt-2 hidden">
+        <button id="corner-turn-prev" type="button" aria-label="Página anterior" title="Página anterior" class="page-corner-fold page-corner-fold-left">
+          <span>‹</span>
+        </button>
+        <button id="corner-turn-next" type="button" aria-label="Página siguiente" title="Página siguiente" class="page-corner-fold page-corner-fold-right">
+          <span>›</span>
+        </button>
+      </div>
     </div>
   </main>
-
-  <!-- ESQUINITAS DOBLADAS SUTILES PARA PASAR PÁGINA -->
-  <button id="corner-turn-prev" type="button" aria-label="Página anterior" title="Página anterior" class="page-corner-fold page-corner-fold-left hidden">
-    <span>‹</span>
-  </button>
-  <button id="corner-turn-next" type="button" aria-label="Página siguiente" title="Página siguiente" class="page-corner-fold page-corner-fold-right hidden">
-    <span>›</span>
-  </button>
 
   <!-- PIE DE PÁGINA -->
   <footer class="max-w-4xl mx-auto px-4 sm:px-6 py-8 border-t text-center text-xs theme-muted" style="border-color: var(--border-soft);">
@@ -3361,6 +3361,7 @@
       const ORIGIN_ORDER = ORIGIN_META.map((o) => o.id);
       const newspaperSheet = document.getElementById('newspaper-sheet');
       const newspaperMain = document.getElementById('newspaper-main');
+      const sheetBottomCorners = document.getElementById('sheet-bottom-corners');
       const cornerPrevBtn = document.getElementById('corner-turn-prev');
       const cornerNextBtn = document.getElementById('corner-turn-next');
       let isTurningPage = false;
@@ -3375,9 +3376,7 @@
       }
 
       function renderPageTurnDock() {
-        const show = Boolean(currentOrigin);
-        if (cornerPrevBtn) cornerPrevBtn.classList.toggle('hidden', !show);
-        if (cornerNextBtn) cornerNextBtn.classList.toggle('hidden', !show);
+        if (sheetBottomCorners) sheetBottomCorners.classList.toggle('hidden', !currentOrigin);
       }
 
       if (cornerPrevBtn) cornerPrevBtn.addEventListener('click', () => stepOriginBySwipe('prev'));
