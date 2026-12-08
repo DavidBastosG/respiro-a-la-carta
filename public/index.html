@@ -1345,7 +1345,7 @@
   </header>
 
   <!-- 3. NAVEGACIÓN STICKY POR 5 PESTAÑAS DE ORIGEN -->
-  <nav aria-label="Secciones de Origen" class="sticky top-1.5 z-40 backdrop-blur-md border-b shadow-sm" style="background-color: color-mix(in srgb, var(--bg-page) 94%, transparent); border-color: var(--border-soft);">
+  <nav id="origin-nav" aria-label="Secciones de Origen" class="sticky top-1.5 z-40 backdrop-blur-md border-b shadow-sm" style="background-color: color-mix(in srgb, var(--bg-page) 94%, transparent); border-color: var(--border-soft);">
     <div class="max-w-4xl mx-auto px-2 sm:px-6 relative">
       <div id="origin-fade-left" class="origin-scroll-fade origin-scroll-fade-left opacity-0" aria-hidden="true"></div>
       <div id="origin-fade-right" class="origin-scroll-fade origin-scroll-fade-right opacity-0" aria-hidden="true"></div>
@@ -1412,6 +1412,7 @@
       <div id="section-header" class="mb-5"></div>
       <div id="especialidad-filters" class="hidden mb-6 flex flex-wrap gap-2"></div>
       <div id="articles-container" class="space-y-6"></div>
+      <div id="page-turn-dock" class="mt-8 hidden"></div>
     </div>
   </main>
 
@@ -3112,6 +3113,7 @@
           articlesContainer.innerHTML = combinedHtml;
           bindDynamicCardEvents();
           initVisibleCharts();
+          renderPageTurnDock();
           return;
         }
 
@@ -3131,6 +3133,7 @@
           especialidadFiltersEl.classList.add('hidden');
           articlesContainer.innerHTML = buildEmptyStateHtml();
           bindEmptyStateEvents();
+          renderPageTurnDock();
           return;
         }
 
@@ -3140,6 +3143,7 @@
           const filteredEsp = items.filter((it) => especialidadSubFilter === 'all' || it.subcat === especialidadSubFilter);
           articlesContainer.innerHTML = `<div class="grid md:grid-cols-2 gap-5">${filteredEsp.map(renderEspecialidadCard).join('')}</div>`;
           bindDynamicCardEvents();
+          renderPageTurnDock();
           return;
         }
 
@@ -3147,6 +3151,7 @@
         articlesContainer.innerHTML = items.map(renderNewsCard).join('');
         bindDynamicCardEvents();
         initVisibleCharts();
+        renderPageTurnDock();
       }
 
       function buildEmptyStateHtml() {
@@ -3288,9 +3293,99 @@
       }
 
       const ORIGIN_ORDER = ORIGIN_META.map((o) => o.id);
+      const ORIGIN_SHORT = {
+        km0: { name: 'Km 0', sub: 'Madrid' },
+        origen: { name: 'De origen', sub: 'Galicia' },
+        nacional: { name: 'Tueste nacional', sub: 'España' },
+        importacion: { name: 'De importación', sub: 'Mundo' },
+        especialidad: { name: 'Especialidad', sub: 'Ocio Madrid' }
+      };
       const newspaperSheet = document.getElementById('newspaper-sheet');
       const newspaperMain = document.getElementById('newspaper-main');
+      const pageTurnDock = document.getElementById('page-turn-dock');
       let isTurningPage = false;
+
+      function scrollToMagazineNav() {
+        const headerEl = document.querySelector('header');
+        if (!headerEl) {
+          window.scrollTo({ top: 0, behavior: 'auto' });
+          return;
+        }
+        const targetY = Math.max(0, headerEl.offsetTop + headerEl.offsetHeight - 6);
+        window.scrollTo({ top: targetY, behavior: 'auto' });
+      }
+
+      function renderPageTurnDock() {
+        if (!pageTurnDock) return;
+        if (!currentOrigin) {
+          pageTurnDock.classList.add('hidden');
+          pageTurnDock.innerHTML = '';
+          return;
+        }
+        const idx = ORIGIN_ORDER.indexOf(currentOrigin);
+        if (idx === -1) return;
+        const prevId = ORIGIN_ORDER[(idx - 1 + ORIGIN_ORDER.length) % ORIGIN_ORDER.length];
+        const nextId = ORIGIN_ORDER[(idx + 1) % ORIGIN_ORDER.length];
+        const prevInfo = ORIGIN_SHORT[prevId];
+        const nextInfo = ORIGIN_SHORT[nextId];
+
+        pageTurnDock.classList.remove('hidden');
+        pageTurnDock.innerHTML = `
+          <div id="page-turn-bar" class="theme-card rounded-2xl border shadow-sm p-2.5 sm:p-3 select-none" style="touch-action: none;">
+            <div class="grid grid-cols-2 gap-2 sm:gap-3 items-stretch">
+              <button type="button" data-turn-dir="prev" class="group flex items-center gap-2.5 px-3.5 py-3 rounded-xl border text-left transition-all hover:opacity-90 active:scale-[0.98] cursor-pointer" style="border-color: var(--border-soft); background-color: var(--bg-page);">
+                <span class="text-lg sm:text-xl leading-none font-bold transition-transform group-hover:-translate-x-0.5" style="color: var(--accent);">←</span>
+                <div class="min-w-0">
+                  <div class="text-[10px] uppercase tracking-wider font-bold theme-muted">Página anterior</div>
+                  <div class="text-xs sm:text-sm font-bold truncate">${prevInfo.name}</div>
+                  <div class="text-[11px] theme-muted truncate">${prevInfo.sub}</div>
+                </div>
+              </button>
+              <button type="button" data-turn-dir="next" class="group flex items-center justify-end gap-2.5 px-3.5 py-3 rounded-xl text-right transition-all hover:opacity-95 active:scale-[0.98] cursor-pointer theme-accent-bg shadow-sm">
+                <div class="min-w-0">
+                  <div class="text-[10px] uppercase tracking-wider font-bold opacity-80">Pasar página</div>
+                  <div class="text-xs sm:text-sm font-bold truncate">${nextInfo.name}</div>
+                  <div class="text-[11px] opacity-85 truncate">${nextInfo.sub}</div>
+                </div>
+                <span class="text-lg sm:text-xl leading-none font-bold transition-transform group-hover:translate-x-0.5">→</span>
+              </button>
+            </div>
+            <div class="mt-2 flex items-center justify-between px-1 text-[10px] sm:text-[11px] theme-muted">
+              <span>↔ Desliza a izquierda o derecha en esta barra</span>
+              <span class="font-bold">Sección ${idx + 1} de ${ORIGIN_ORDER.length}</span>
+            </div>
+          </div>
+        `;
+
+        const bar = document.getElementById('page-turn-bar');
+        if (!bar) return;
+
+        bar.querySelectorAll('[data-turn-dir]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            stepOriginBySwipe(btn.getAttribute('data-turn-dir'));
+          });
+        });
+
+        let startX = 0;
+        let startY = 0;
+        let startTime = 0;
+        bar.addEventListener('touchstart', (e) => {
+          if (e.touches.length !== 1) return;
+          startX = e.touches[0].clientX;
+          startY = e.touches[0].clientY;
+          startTime = Date.now();
+        }, { passive: true });
+
+        bar.addEventListener('touchend', (e) => {
+          if (!e.changedTouches.length) return;
+          const dx = e.changedTouches[0].clientX - startX;
+          const dy = e.changedTouches[0].clientY - startY;
+          const elapsed = Date.now() - startTime;
+          if (elapsed < 800 && Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy)) {
+            stepOriginBySwipe(dx < 0 ? 'next' : 'prev');
+          }
+        }, { passive: true });
+      }
 
       function setOrigin(origin, direction) {
         if (origin === currentOrigin) return;
@@ -3311,16 +3406,13 @@
           currentOrigin = origin;
           updateOriginTabsVisual();
           renderCurrentSection();
-          // Centrar pestaña activa en la barra de orígenes
           if (origin && originScroller) {
             const activeTab = originScroller.querySelector(`[data-origin="${origin}"]`);
             if (activeTab) {
-              activeTab.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+              activeTab.scrollIntoView({ behavior: 'auto', inline: 'center', block: 'nearest' });
             }
           }
-          if (window.scrollY > 120) {
-            window.scrollTo({ top: 0, behavior: 'auto' });
-          }
+          scrollToMagazineNav();
         };
 
         const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -3332,20 +3424,12 @@
         if (isTurningPage) return;
         isTurningPage = true;
 
-        // Calcular la ventana visible exacta del pliego para que la esquina inferior
-        // siempre se enrolle justo donde está leyendo Rebeca
+        // 1. Capturar la franja visible actual ANTES de cambiar de sección ni mover el scroll
         const mainRect = newspaperMain.getBoundingClientRect();
         const W = Math.max(mainRect.width, 300);
         const visibleTop = Math.max(0, -mainRect.top);
-        const H = Math.max(360, Math.min(mainRect.height - visibleTop, window.innerHeight - Math.max(0, mainRect.top)));
+        const H = Math.max(360, Math.min(window.innerHeight - 60, mainRect.height - visibleTop + 80));
 
-        const curlStage = document.createElement('div');
-        curlStage.className = 'paper-curl-stage';
-        curlStage.style.top = `${visibleTop}px`;
-        curlStage.style.height = `${H}px`;
-        curlStage.setAttribute('aria-hidden', 'true');
-
-        // Clonar el contenido impreso actual alineado con la franja visible
         const buildSnapshotClone = () => {
           const wrap = document.createElement('div');
           wrap.className = 'paper-curl-snapshot-inner px-4 sm:px-6 py-6 sm:py-8';
@@ -3359,21 +3443,28 @@
           return wrap;
         };
 
-        // 1. Sombra proyectada sobre la nueva hoja debajo
+        const oldSnapshotA = buildSnapshotClone();
+        const oldSnapshotB = buildSnapshotClone();
+
+        // 2. Posicionar el pliegue en top=0 del contenido (justo bajo la barra de orígenes)
+        const curlStage = document.createElement('div');
+        curlStage.className = 'paper-curl-stage';
+        curlStage.style.top = '0px';
+        curlStage.style.height = `${H}px`;
+        curlStage.setAttribute('aria-hidden', 'true');
+
         const underShadow = document.createElement('div');
         underShadow.className = 'paper-curl-under-shadow';
 
-        // 2. Hoja anterior recortada dinámicamente por el pliegue
         const oldPageEl = document.createElement('div');
         oldPageEl.className = 'paper-curl-old';
-        oldPageEl.appendChild(buildSnapshotClone());
+        oldPageEl.appendChild(oldSnapshotA);
 
-        // 3. Dorso enrollado con reflejo geométrico exacto del contenido impreso + brillo cilíndrico
         const flapEl = document.createElement('div');
         flapEl.className = 'paper-curl-flap';
         const flapPrint = document.createElement('div');
         flapPrint.className = 'paper-curl-flap-print';
-        flapPrint.appendChild(buildSnapshotClone());
+        flapPrint.appendChild(oldSnapshotB);
         const flapSheen = document.createElement('div');
         flapSheen.className = 'paper-curl-flap-sheen';
         flapEl.appendChild(flapPrint);
@@ -3383,7 +3474,6 @@
         curlStage.appendChild(oldPageEl);
         curlStage.appendChild(flapEl);
 
-        // Recortador de polígonos de Sutherland-Hodgman respecto a la mediatriz del pliegue
         const rectPoly = [[0, 0], [W, 0], [W, H], [0, H]];
         const clipHalfPlane = (poly, mx, my, nx, ny, keepSign) => {
           const out = [];
@@ -3412,22 +3502,24 @@
           return `polygon(${poly.map((pt) => `${pt[0].toFixed(1)}px ${pt[1].toFixed(1)}px`).join(', ')})`;
         };
 
-        // Mostrar la nueva hoja debajo inmediatamente (sin scroll brusco durante el volteo)
+        // 3. Renderizar la nueva sección Y situar el scroll en la barra de orígenes ANTES de voltear
+        // Así al levantarse la hoja aparece directamente el inicio de la nueva categoría, sin salto al final
         currentOrigin = origin;
         updateOriginTabsVisual();
         renderCurrentSection();
         if (origin && originScroller) {
           const activeTab = originScroller.querySelector(`[data-origin="${origin}"]`);
           if (activeTab) {
-            activeTab.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+            activeTab.scrollIntoView({ behavior: 'auto', inline: 'center', block: 'nearest' });
           }
         }
+        scrollToMagazineNav();
         newspaperMain.appendChild(curlStage);
 
         const isPrev = dir === 'prev';
         const cx = isPrev ? 0 : W;
         const cy = H;
-        const duration = 700;
+        const duration = 480;
         const startTime = performance.now();
 
         const easeInOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
@@ -3436,12 +3528,10 @@
           const rawT = Math.min(1, (now - startTime) / duration);
           const e = easeInOutCubic(rawT);
 
-          // Trayectoria en arco natural de la esquina inferior levantada (igual que Heyzine/Turn.js)
           const px = isPrev ? (2 * W * e) : (W - 2 * W * e);
-          const lift = Math.sin(Math.PI * e) * Math.min(H * 0.32, 220);
+          const lift = Math.sin(Math.PI * e) * Math.min(H * 0.28, 190);
           const py = H - lift - 0.5;
 
-          // Mediatriz exacta entre la esquina original C y el punto arrastrado P
           const mx = (cx + px) * 0.5;
           const my = (cy + py) * 0.5;
           const vx = cx - px;
@@ -3451,11 +3541,9 @@
           const ny = vy / dist;
           const phi = Math.atan2(ny, nx);
 
-          // 1. Recorte de la hoja antigua (lado opuesto a la esquina levantada)
           const oldPoly = clipHalfPlane(rectPoly, mx, my, nx, ny, -1);
           oldPageEl.style.clipPath = toClipPath(oldPoly);
 
-          // 2. Polígono de la esquina despegada y su reflejo exacto sobre el pliegue
           const peeledPoly = clipHalfPlane(rectPoly, mx, my, nx, ny, 1);
           const k = 2 * (mx * nx + my * ny);
           const a = 1 - 2 * nx * nx;
@@ -3470,13 +3558,11 @@
           ]);
           flapEl.style.clipPath = toClipPath(reflectedPoly);
 
-          // 3. Matriz 2D exacta para reflejar el contenido impreso sin costura en el pliegue
           flapPrint.style.transform = `matrix(${a.toFixed(5)}, ${b.toFixed(5)}, ${b.toFixed(5)}, ${d.toFixed(5)}, ${tx.toFixed(2)}, ${ty.toFixed(2)})`;
 
-          // 4. Posicionar brillo cilíndrico y sombra proyectada exactamente a lo largo del pliegue
           const deg = (phi * 180) / Math.PI;
           const fadeOut = rawT > 0.85 ? (1 - rawT) / 0.15 : 1;
-          underShadow.style.opacity = (Math.sin(Math.PI * e) * 0.95 * fadeOut).toFixed(3);
+          underShadow.style.opacity = (Math.sin(Math.PI * e) * 0.9 * fadeOut).toFixed(3);
           underShadow.style.transform = `translate3d(${mx.toFixed(1)}px, ${my.toFixed(1)}px, 0) rotate(${deg.toFixed(2)}deg) translate3d(0px, -50%, 0)`;
 
           flapSheen.style.transform = `translate3d(${mx.toFixed(1)}px, ${my.toFixed(1)}px, 0) rotate(${deg.toFixed(2)}deg) translate3d(-100%, -50%, 0)`;
@@ -3486,9 +3572,6 @@
           } else {
             curlStage.remove();
             isTurningPage = false;
-            if (window.scrollY > 120) {
-              window.scrollTo({ top: 0, behavior: 'auto' });
-            }
           }
         };
 
@@ -3496,9 +3579,7 @@
       }
 
       function stepOriginBySwipe(direction) {
-        // direction: 'next' (deslizar hacia la izquierda) | 'prev' (deslizar hacia la derecha)
         if (currentOrigin === null) {
-          // Ninguna categoría seleccionada: ir al primero o al último
           const target = direction === 'next' ? ORIGIN_ORDER[0] : ORIGIN_ORDER[ORIGIN_ORDER.length - 1];
           setOrigin(target, direction);
           return;
@@ -3508,40 +3589,6 @@
           ? (idx + 1) % ORIGIN_ORDER.length
           : (idx - 1 + ORIGIN_ORDER.length) % ORIGIN_ORDER.length;
         setOrigin(ORIGIN_ORDER[nextIdx], direction);
-      }
-
-      // Gesto táctil horizontal (móvil) + scroll lateral de trackpad en el contenido principal
-      if (newspaperMain) {
-        let touchStartX = 0;
-        let touchStartY = 0;
-        let touchStartTime = 0;
-
-        newspaperMain.addEventListener('touchstart', (e) => {
-          if (e.touches.length !== 1) return;
-          touchStartX = e.touches[0].clientX;
-          touchStartY = e.touches[0].clientY;
-          touchStartTime = Date.now();
-        }, { passive: true });
-
-        newspaperMain.addEventListener('touchend', (e) => {
-          if (!e.changedTouches.length) return;
-          const dx = e.changedTouches[0].clientX - touchStartX;
-          const dy = e.changedTouches[0].clientY - touchStartY;
-          const elapsed = Date.now() - touchStartTime;
-          if (elapsed < 700 && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-            stepOriginBySwipe(dx < 0 ? 'next' : 'prev');
-          }
-        }, { passive: true });
-
-        let lastWheelTurn = 0;
-        newspaperMain.addEventListener('wheel', (e) => {
-          const now = Date.now();
-          if (now - lastWheelTurn < 650) return;
-          if (Math.abs(e.deltaX) > 40 && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.6) {
-            lastWheelTurn = now;
-            stepOriginBySwipe(e.deltaX > 0 ? 'next' : 'prev');
-          }
-        }, { passive: true });
       }
 
       document.querySelectorAll('.menu-btn').forEach((b) => {
