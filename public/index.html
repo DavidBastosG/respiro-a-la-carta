@@ -1226,13 +1226,21 @@
         </div>
 
         <div class="flex items-center gap-2">
-          <select id="archive-select" aria-label="Hemeroteca de ediciones anteriores" class="hidden px-2.5 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm cursor-pointer focus:outline-none">
-          </select>
+          <button id="archive-open-btn" type="button" aria-label="Abrir hemeroteca de ediciones anteriores" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
+            <span>📅</span>
+            <span>Hemeroteca</span>
+            <span id="archive-count-badge" class="hidden px-1.5 py-0.5 rounded-full text-[10px] font-bold theme-accent-bg"></span>
+          </button>
           <button id="theme-toggle" type="button" aria-label="Cambiar modo oscuro o claro" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
             <span id="theme-icon">🌙</span>
             <span id="theme-label">Oscuro</span>
           </button>
         </div>
+      </div>
+
+      <div id="past-edition-banner" class="hidden mb-3 px-3.5 py-2 rounded-xl border theme-card flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span class="font-medium">📚 Estás leyendo una edición anterior (<strong id="past-edition-label"></strong>).</span>
+        <a id="back-to-today-link" href="./" class="font-bold underline hover:opacity-80" style="color: var(--accent);">Volver a la edición de hoy →</a>
       </div>
 
       <div class="text-center py-4 newspaper-masthead-rule">
@@ -1413,6 +1421,22 @@
     <p class="mt-1">Edición exclusiva para Rebeca · 5 Orígenes · 17 Etiquetas · Cero deportes, cero ruido, a tu ritmo.</p>
   </footer>
 
+  <!-- MODAL HEMEROTECA (ÍNDICE DE EDICIONES ANTERIORES) -->
+  <dialog id="archive-modal" class="p-0 rounded-2xl border shadow-2xl w-[92vw] max-w-md backdrop:bg-black/50 backdrop:backdrop-blur-xs" style="background-color: var(--bg-page); border-color: var(--border-soft); color: inherit;">
+    <div class="p-5">
+      <div class="flex items-start justify-between gap-3 pb-3 border-b" style="border-color: var(--border-soft);">
+        <div>
+          <h2 class="font-display text-xl font-bold flex items-center gap-2"><span>📅</span> Hemeroteca</h2>
+          <p class="text-xs theme-muted mt-0.5">Elige cualquier día para leer su edición completa (hasta 90 días).</p>
+        </div>
+        <button id="archive-close-btn" type="button" aria-label="Cerrar hemeroteca" class="px-2.5 py-1 rounded-full text-xs font-bold theme-card border hover:opacity-80 cursor-pointer">✕</button>
+      </div>
+      <div id="archive-list" class="mt-4 space-y-2 max-h-[60vh] overflow-y-auto pr-1">
+        <p class="text-xs theme-muted py-4 text-center">Cargando ediciones disponibles…</p>
+      </div>
+    </div>
+  </dialog>
+
   <!-- ===================================================================== -->
   <!-- BLOQUE ÚNICO DE DATOS DIARIOS (ÚNICA ZONA QUE SUSTITUYE LA SKILL)     -->
   <!-- ===================================================================== -->
@@ -1424,26 +1448,75 @@
       const isValidDate = requestedDate && /^\d{4}-\d{2}-\d{2}$/.test(requestedDate);
       const dataUrl = isValidDate ? `data/archive/${requestedDate}.json` : 'data/latest.json';
 
-      // Populate archive selector in parallel (non-blocking)
+      const modal = document.getElementById('archive-modal');
+      const openBtn = document.getElementById('archive-open-btn');
+      const closeBtn = document.getElementById('archive-close-btn');
+      const listEl = document.getElementById('archive-list');
+      const badgeEl = document.getElementById('archive-count-badge');
+
+      if (openBtn && modal) {
+        openBtn.addEventListener('click', () => modal.showModal());
+      }
+      if (closeBtn && modal) {
+        closeBtn.addEventListener('click', () => modal.close());
+      }
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          const rect = modal.getBoundingClientRect();
+          if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
+            modal.close();
+          }
+        });
+      }
+
+      // Populate archive modal & banner in parallel (non-blocking)
       fetch('data/index.json', { cache: 'no-store' })
         .then((r) => (r.ok ? r.json() : null))
         .then((idx) => {
-          const sel = document.getElementById('archive-select');
-          if (!sel || !idx || !Array.isArray(idx.editions) || idx.editions.length < 1) return;
-          sel.innerHTML = idx.editions
+          if (!listEl || !idx || !Array.isArray(idx.editions) || idx.editions.length < 1) return;
+          const latestDate = idx.editions[0].date;
+          const activeDate = isValidDate ? requestedDate : latestDate;
+
+          if (badgeEl && idx.editions.length > 1) {
+            badgeEl.textContent = String(idx.editions.length);
+            badgeEl.classList.remove('hidden');
+          }
+
+          if (isValidDate && requestedDate !== latestDate) {
+            const banner = document.getElementById('past-edition-banner');
+            const label = document.getElementById('past-edition-label');
+            const backLink = document.getElementById('back-to-today-link');
+            const match = idx.editions.find((e) => e.date === requestedDate);
+            if (banner && label) {
+              label.textContent = match ? match.dateFull : requestedDate;
+              banner.classList.remove('hidden');
+            }
+            if (backLink) backLink.href = window.location.pathname;
+          }
+
+          listEl.innerHTML = idx.editions
             .map((ed, i) => {
-              const label = i === 0 ? `📅 Hoy (${ed.date})` : `📅 ${ed.date}`;
-              const selected = isValidDate ? ed.date === requestedDate : i === 0;
-              return `<option value="${ed.date}" ${selected ? 'selected' : ''}>${label}</option>`;
+              const isLatest = i === 0;
+              const isActive = ed.date === activeDate;
+              const href = isLatest ? window.location.pathname : `?edition=${encodeURIComponent(ed.date)}`;
+              const pills = [
+                isLatest ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold theme-accent-bg">Hoy</span>' : '',
+                isActive ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold border" style="border-color: var(--accent); color: var(--accent);">Leyendo</span>' : ''
+              ].filter(Boolean).join(' ');
+              return `
+                <a href="${href}" class="flex items-center justify-between gap-3 p-3 rounded-xl border transition-all hover:opacity-90 ${isActive ? 'ring-1' : 'theme-card'}" style="${isActive ? 'border-color: var(--accent); background-color: var(--bg-card); --tw-ring-color: var(--accent);' : ''}">
+                  <div>
+                    <div class="text-sm font-bold">${ed.dateFull || ed.date}</div>
+                    <div class="text-[11px] theme-muted">${ed.date}</div>
+                  </div>
+                  <div class="flex items-center gap-1.5 shrink-0">${pills}</div>
+                </a>`;
             })
             .join('');
-          if (idx.editions.length > 1) sel.classList.remove('hidden');
-          sel.addEventListener('change', (e) => {
-            const val = e.target.value;
-            const latestDate = idx.editions[0] && idx.editions[0].date;
-            const nextUrl = val === latestDate ? window.location.pathname : `?edition=${encodeURIComponent(val)}`;
-            window.location.href = nextUrl;
-          });
+
+          if (idx.editions.length === 1) {
+            listEl.innerHTML += '<p class="text-[11px] theme-muted text-center pt-2">Cada mañana a las 8:00 se añadirá automáticamente una nueva edición aquí.</p>';
+          }
         })
         .catch(() => {});
 
