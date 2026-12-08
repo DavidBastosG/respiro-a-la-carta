@@ -8,85 +8,85 @@
   "threeKeys": [
     {
       "originLabel": "1. Madrid (Km 0)",
-      "text": "La nueva Ley del Suelo (Ley LÍDER) entra en vigor el 4 de enero para recortar a la mitad los plazos urbanísticos; Metro mantiene cortes por obras en la Línea 6 con buses EMT gratuitos."
+      "text": "Los médicos madrileños retoman mañana una huelga de 72 horas tras romperse el diálogo con Sanidad, mientras la capital estrena el bulevar peatonal de la Puerta de Alcalá y proyecta la reforma verde de Atocha por la L11."
     },
     {
       "originLabel": "2. España (Tueste nacional)",
-      "text": "Malestar judicial por la vuelta de Fernando Grande-Marlaska al gabinete técnico del Supremo/CGPJ, mientras el TEAC endurece la acreditación fiscal para no residentes."
+      "text": "El respaldo social a las centrales nucleares marca un máximo histórico del 71 % según el Real Instituto Elcano; en Galicia, Sito Miñanco pasa a disposición judicial en Cambados por la operación Nemiña."
     },
     {
       "originLabel": "3. Mundo (De importación)",
-      "text": "El BCE perfila una subida de tipos de 25 puntos básicos hasta el 2,75 % por la presión energética en Oriente Medio; los Nobel de Medicina debaten en Estocolmo el papel de la IA clínica."
+      "text": "La extrema derecha (AfD) alcanza por primera vez desde 1945 el gobierno de un estado alemán en Sajonia-Anhalt, mientras Pablo Hernández de Cos supera con holgura su examen en la Eurocámara hacia la presidencia del BCE."
     }
   ],
   "charts": {
-    "chartUrbanismoMadrid": {
-      "title": "📊 Plazos de tramitación urbanística en Madrid (años medios)",
+    "chartNuclearElcano": {
+      "title": "📊 Respaldo social a las centrales nucleares en España (% de apoyo)",
       "type": "bar",
       "horizontal": true,
-      "unit": " años",
-      "max": 14,
+      "unit": " %",
+      "max": 100,
       "labels": [
-        "Antiguo PGOU (Ley 2001)",
-        "Nuevo Plan Estratégico (máx.)",
-        "Nuevo Plan Estratégico (mín.)"
+        "Barómetro Elcano 2019",
+        "Barómetro Elcano 2026"
       ],
       "values": [
-        12,
-        6,
-        4
+        24,
+        71
       ],
       "colors": [
-        "#664891",
         "#8f5c38",
         "#3a6b4c"
       ]
     },
-    "chartTiposBCE": {
-      "title": "📊 Evolución de la inflación en la Eurozona vs. facilidad de depósito BCE (%)",
-      "type": "bar",
+    "chartTempMadridSemana": {
+      "title": "📊 Evolución de máximas en Madrid esta semana (°C · Open-Meteo)",
+      "type": "line",
       "horizontal": false,
-      "unit": " %",
-      "max": 5,
+      "unit": "°C",
+      "max": 18,
       "labels": [
-        "Objetivo BCE",
-        "Facilidad depósito actual",
-        "Previsión dic. 2026",
-        "Inflación Eurozona"
+        "Hoy 8",
+        "Mié 9",
+        "Jue 10",
+        "Vie 11",
+        "Sáb 12",
+        "Dom 13",
+        "Lun 14"
       ],
       "values": [
-        2.0,
-        2.5,
-        2.75,
-        3.8
+        12,
+        11,
+        12,
+        12,
+        14,
+        9,
+        7
       ],
       "colors": [
-        "#3a6b4c",
-        "#3e4756",
-        "#664891",
-        "#b91c1c"
+        "#664891"
       ]
     },
-    "chartRefuerzoMetro": {
-      "title": "📊 Capacidad de Metro de Madrid en festivos del puente de diciembre (%)",
+    "chartArsenalHuelva": {
+      "title": "📊 Material bélico intervenido por la Guardia Civil en Huelva (unidades)",
       "type": "bar",
       "horizontal": true,
-      "unit": " %",
-      "max": 220,
+      "unit": " uds",
+      "max": 130,
       "labels": [
-        "Servicio habitual laborable",
-        "Refuerzo medio puente",
-        "Picos en líneas clave"
+        "Granadas de mano/guerra",
+        "Armas de guerra",
+        "Registros practicados"
       ],
       "values": [
-        100,
-        145,
-        200
+        118,
+        18,
+        4
       ],
       "colors": [
-        "#3e4756",
-        "#8f5c38",
-        "#664891"
+        "#b91c1c",
+        "#664891",
+        "#3e4756"
       ]
     }
   },
@@ -94,132 +94,223 @@
     {
       "id": "km0-1",
       "origin": "km0",
-      "tag": "cafe-urbano",
-      "chartId": "chartUrbanismoMadrid",
-      "shortTitle": "La nueva Ley del Suelo de Madrid (Ley LÍDER) entra en vigor el 4 de enero para reducir a la mitad los plazos urbanísticos",
-      "shortSummary": "Tras su publicación en el BOCM, la reforma sustituye a la norma de 2001 y reemplaza los antiguos PGOU de hasta 12 años por Planes Estratégicos Municipales de 4 a 6 años en los 179 municipios.",
-      "longTitle": "Madrid jubila la Ley del Suelo de 2001: así funcionará la Ley LÍDER que entra en vigor el 4 de enero",
-      "longLead": "La Comunidad de Madrid activa su mayor reforma urbanística en un cuarto de siglo con el objetivo de desbloquear suelo y acelerar la construcción de vivienda en los 179 municipios de la región.",
+      "tag": "cafe-espresso",
+      "shortTitle": "Los médicos madrileños retoman este miércoles un paro de 72 horas tras fracasar la reunión con Sanidad",
+      "shortSummary": "Los facultativos de la Comunidad de Madrid están convocados a una nueva huelga desde mañana miércoles a las 8:00 hasta el sábado, después de que el último encuentro con la Consejería de Sanidad terminara sin acuerdo sobre plantillas y condiciones laborales.",
+      "longTitle": "La sanidad madrileña afronta tres días de paros médicos desde mañana tras romperse el diálogo",
+      "longLead": "La falta de acuerdo en la última mesa de negociación aboca a hospitales y centros de salud a 72 horas de servicios mínimos en plena semana del puente de diciembre.",
       "longParagraphs": [
-        "Tras su publicación oficial en el Boletín Oficial de la Comunidad de Madrid (BOCM), la Ley de Impulso y Desarrollo Equilibrado de la Región —bautizada como Ley LÍDER— entrará en vigor el próximo 4 de enero de 2027. La reforma jubila de forma definitiva la normativa autonómica de 2001, un texto que llevaba un cuarto de siglo acumulando parches y que tanto los ayuntamientos como los colegios profesionales de arquitectos y promotores señalaban como uno de los grandes cuellos de botella responsables de la escasez de vivienda nueva en la región.",
-        "<h4 class=\"article-subhead\">Adiós a los PGOU de doce años</h4>El giro estructural más profundo afecta directamente a la burocracia de los 179 municipios madrileños. Hasta ahora, aprobar o revisar un Plan General de Ordenación Urbana (PGOU) exigía encadenar decenas de informes sectoriales, periodos de exposición pública y dictámenes autonómicos que prolongaban el trámite entre diez y doce años. Con la Ley LÍDER, esa figura desaparece para dejar paso a los Planes Estratégicos Municipales, un instrumento más flexible diseñado para resolverse en un horizonte de entre cuatro y seis años.",
-        "La ley también simplifica las modificaciones puntuales de uso del suelo, lo que permitirá a los consistorios transformar parcelas dotacionales infrautilizadas o suelos terciarios obsoletos en vivienda asequible o equipamiento vecinal sin tener que abrir desde cero todo el planeamiento general. Para los municipios pequeños de la sierra y las vegas —muchos de ellos sin estructura técnica propia— se habilitan convenios de asistencia directa desde la Consejería para evitar que queden rezagados.",
-        "<h4 class=\"article-subhead\">El pulso de los desarrollos del sureste y las críticas vecinales</h4>La entrada en vigor coincide con la aceleración de los grandes ámbitos urbanísticos del sureste de la capital, con Valdecarros a la cabeza, donde ya se encamina la fase de edificación para movilizar suelo destinado a miles de viviendas en la próxima década. Mientras el Ejecutivo regional defiende que agilizar la oferta es la única vía duradera para contener los precios del alquiler y la compra, asociaciones vecinales y grupos de la oposición advierten de que recortar plazos no debería traducirse en menos controles ambientales ni en barrios nuevos sin transporte público, centros de salud o colegios desde el primer día."
+        "Los médicos de la Comunidad de Madrid retomarán mañana miércoles a partir de las 8:00 horas una nueva convocatoria de huelga de 72 horas que se prolongará hasta el sábado. La decisión llega tras concluir sin avances la reunión celebrada con los responsables de la Consejería de Sanidad, donde ambas partes mantuvieron posiciones alejadas respecto a la sobrecarga asistencial y la mejora de las condiciones de los facultativos.",
+        "<h4 class=\"article-subhead\">Servicios mínimos y consultas afectadas</h4>Durante las tres jornadas de paro quedarán garantizados los servicios de urgencias, UCI, oncología y tratamientos no demorables, pero se prevén reprogramaciones en consultas externas de atención primaria y pruebas diagnósticas no urgentes. Los convocantes recomiendan a los pacientes confirmar sus citas antes de desplazarse al centro de salud.",
+        "<h4 class=\"article-subhead\">Un conflicto laboral que se enquista en invierno</h4>El repunte estacional de virus respiratorios añade presión a un calendario de movilizaciones que coincide además con la tensión en el sector educativo madrileño. Los sindicatos médicos reclaman un plan estable de fidelización de especialistas para evitar fugas a otras comunidades o al sector privado."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
-      "moreContext": "<p><strong>💡 ¿Qué es un PGOU?</strong> Es el «manual de instrucciones» urbanístico de cada ciudad: decide dónde se pueden levantar viviendas, parques, colegios o carreteras. Como tardaba hasta una década en actualizarse, muchas ciudades quedaban atrapadas con planos diseñados para la población de hace 20 años.</p>",
+      "moreContext": "<p><strong>💡 Qué cubren los servicios mínimos:</strong> En una huelga sanitaria, la ley obliga a mantener el 100 % de la actividad en urgencias hospitalarias, partos, diálisis, oncología y cuidados intensivos. Las consultas ordinarias y revisiones pueden ser aplazadas con nueva fecha sin perder turno.</p>",
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "20minutos Madrid — Los médicos madrileños retoman los paros",
+          "url": "https://www.20minutos.es/madrid/los-medicos-madrilenos-retoman-este-miercoles-huelga-tras-reunion-fallida-con-sanidad_7070796_0.html"
+        }
+      ]
     },
     {
       "id": "km0-2",
       "origin": "km0",
-      "tag": "cafe-espresso",
-      "chartId": "chartRefuerzoMetro",
-      "shortTitle": "Cortes en la Línea 6 de Metro por automatización durante el puente con buses EMT gratuitos y refuerzos de hasta el 200 %",
-      "shortSummary": "Los trabajos de seguridad mantienen cerrado el tramo entre Laguna y Arganzuela/Planetario, cubierto por lanzaderas gratuitas de la EMT, mientras el resto de líneas clave refuerzan trenes por el festivo.",
-      "longTitle": "Guía práctica de movilidad en Madrid hoy: cortes en la Línea 6 y refuerzo masivo de Metro por el festivo",
-      "longLead": "El puente de diciembre coincide con pruebas clave de automatización en la circular de Metro y un refuerzo excepcional de trenes para absorber la afluencia turística en el centro.",
+      "tag": "cafe-urbano",
+      "shortTitle": "La ampliación de la Línea 11 de Metro rediseñará la glorieta de Atocha con menos cruces y más zonas verdes",
+      "shortSummary": "Los técnicos de la Consejería de Transportes han presentado el proyecto para reordenar la superficie de Atocha una vez concluyan las obras subterráneas de la L11, reduciendo el tráfico de paso, ganando espacio peatonal y reforzando el homenaje a las víctimas del 11M.",
+      "longTitle": "Así cambiará la glorieta de Atocha tras las obras de la Línea 11: más verde y memoria del 11M",
+      "longLead": "El rediseño aprovecha la gran intervención subterránea del Metro para coser peatonalmente uno de los nudos viarios más complejos del centro de Madrid.",
       "longParagraphs": [
-        "Quienes se desplacen hoy por el arco suroeste de la capital deben planificar con margen su recorrido en transporte público debido a las afecciones programadas en la Línea 6 de Metro. Aprovechando la menor demanda laboral del puente de diciembre, el suburbano mantiene interrumpido el servicio ferroviario entre las estaciones de Laguna y Arganzuela/Planetario para avanzar en las obras de automatización integral de la línea circular y realizar pruebas técnicas de señalización y seguridad.",
-        "<h4 class=\"article-subhead\">Alternativa gratuita en superficie y tiempos de paso</h4>Para absorber la demanda de los viajeros habituales y de quienes se acercan al centro en jornada festiva, el Consorcio Regional de Transportes mantiene operativo un servicio especial gratuito de autobuses de la EMT que enlaza las estaciones cerradas con frecuencias continuas y carriles reservados en superficie. Desde el suburbano recomiendan calcular entre diez y quince minutos adicionales respecto al trayecto habitual en tren, especialmente en los enlaces hacia Príncipe Pío y Méndez Álvaro.",
-        "<h4 class=\"article-subhead\">Refuerzo histórico de hasta el 200 % en las líneas del centro</h4>En el extremo opuesto de la red, el dispositivo del puente de la Inmaculada ha obligado a Metro de Madrid a activar uno de los mayores refuerzos del año en las líneas 1, 2, 3, 5 y 10, llegando a incrementar la oferta de trenes hasta un 200 % en determinadas franjas punta de tarde. El objetivo es absorber la avalancha de visitantes que acuden al encendido navideño y a las zonas comerciales de Sol, Callao, Ópera y Gran Vía sin que se produzcan cierres prolongados de accesos.",
-        "La automatización de la Línea 6 —la más utilizada de toda la red— permitirá a medio plazo operar trenes sin conductor con intervalos de paso más cortos y mayor eficiencia energética, reduciendo averías y tiempos de espera en hora punta una vez concluyan las fases de obra previstas a lo largo de 2027."
+        "La transformación subterránea que implica la prolongación de la Línea 11 de Metro hacia el norte traerá consigo una remodelación integral en superficie de la glorieta del Emperador Carlos V. Según el diseño elaborado por los técnicos de la Consejería de Transportes, el objetivo es simplificar los cruces viarios, aliviar la congestión alrededor de la estación y recuperar espacio para el peatón.",
+        "<h4 class=\"article-subhead\">Más arbolado y un entorno dignificado para el recuerdo</h4>La propuesta incrementa las zonas verdes y de sombra en un enclave históricamente dominado por el asfalto y las bocas de túneles. Además, el rediseño integra de forma más serena y visible el espacio dedicado a la memoria de las víctimas de los atentados del 11 de marzo, conectándolo mejor con el eje cultural del Paseo del Prado.",
+        "<h4 class=\"article-subhead\">La futura diagonal verde del Metro</h4>La Línea 11 está llamada a convertirse en la gran línea diagonal de Madrid, enlazando el suroeste con el noreste sin obligar a pasar por Sol. Mientras duren los trabajos en el subsuelo, la reordenación definitiva servirá de hoja de ruta para devolver una plaza más amable a vecinos y viajeros."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "20minutos Madrid — La obra de la L11 reordena Atocha",
+          "url": "https://www.20minutos.es/madrid/ampliacion-l11-metro-reordena-glorieta-atocha-menos-cruces-mas-zonas-verdes-recuerdo-las-victimas-11m_7070610_0.html"
+        }
+      ]
     },
     {
       "id": "km0-3",
       "origin": "km0",
       "tag": "cafe-urbano",
-      "shortTitle": "Atocha proyecta una gran remodelación peatonal y más zonas verdes ligada a la ampliación de la Línea 11",
-      "shortSummary": "Comunidad y Ayuntamiento perfilan la transformación de la Plaza de Atocha con la ampliación del parque de Jimena Quirós y un espacio renovado en memoria de las víctimas del 11-M.",
-      "longTitle": "La nueva Plaza de Atocha: más zonas verdes y un memorial integrado junto a la futura Línea 11 de Metro",
-      "longLead": "Las obras de la llamada Línea Diagonal abren la puerta a rediseñar uno de los nodos ferroviarios y de tráfico más congestionados de Madrid.",
+      "shortTitle": "Madrid estrena el bulevar peatonal de la Puerta de Alcalá: vuelve el paseo a sus pies 150 años después",
+      "shortSummary": "La apertura del nuevo bulevar de Alcalá permite a madrileños y visitantes acercarse caminando a la base del monumento diseñado por Francesco Sabatini por encargo de Carlos III, recuperando un vínculo urbano interrumpido desde el siglo XIX.",
+      "longTitle": "La Puerta de Alcalá recupera su bulevar peatonal siglo y medio después",
+      "longLead": "El icono madrileño deja de ser una isla rodeada exclusivamente de tráfico para integrarse de nuevo en el paseo ciudadano hacia El Retiro.",
       "longParagraphs": [
-        "La Comunidad de Madrid y el Ayuntamiento avanzan en la propuesta conjunta para rediseñar por completo la superficie de la Plaza de Atocha aprovechando la intervención subterránea ligada a la ampliación de la Línea 11 de Metro. El proyecto persigue transformar uno de los nudos de tráfico más densos y ruidosos de la capital en un espacio más amable para el peatón, cosiendo la salida de la estación ferroviaria con el Paseo del Prado y el entorno del Museo Reina Sofía.",
-        "<h4 class=\"article-subhead\">Más zonas verdes y ampliación del parque de Jimena Quirós</h4>El borrador urbano plantea reducir el peso del vehículo privado en la glorieta, reordenar las paradas de autobús interurbano y taxis, y ganar una importante bolsa de superficie arbolada mediante la ampliación del parque de Jimena Quirós. Los arquitectos municipales subrayan que el nuevo diseño busca aliviar el efecto isla de calor en verano y crear itinerarios continuos sin barreras para los cientos de miles de viajeros que cruzan a diario el intercambiador.",
-        "<h4 class=\"article-subhead\">Un memorial sereno e integrado para las víctimas del 11-M</h4>Uno de los capítulos más sensibles de la actuación es la creación de un espacio renovado en memoria de las víctimas de los atentados del 11-M, concebido en diálogo con las asociaciones para ofrecer un lugar recogido, digno y plenamente integrado en la vida cotidiana de la plaza. Las obras en superficie se acompasarán al calendario de la futura Línea Diagonal, que conectará el suroeste con el noreste de Madrid pasando por Atocha y Conde de Casal."
+        "Durante más de siglo y medio, la Puerta de Alcalá permaneció aislada en el centro de una rotonda rodeada de carriles de circulación. Con la apertura del nuevo bulevar de Alcalá, los peatones pueden volver a caminar junto a los cinco arcos del monumento encargado por Carlos III, observando de cerca detalles que hasta ahora solo se distinguían desde la acera opuesta.",
+        "<h4 class=\"article-subhead\">De aduana fiscal a monumento visitable</h4>Originalmente concebida por Francesco Sabatini como una puerta real y punto de control fiscal para cobrar impuestos a mercancías y ganados que entraban en la villa, la Puerta de Alcalá conserva todavía en su piedra huellas de su pasado: desde marcas de impactos de bala hasta la memoria de los tranvías y rebaños que cruzaron bajo sus arcos.",
+        "<h4 class=\"article-subhead\">Un nuevo eje cultural hacia El Retiro</h4>La intervención amplía el espacio estancial en uno de los tramos más transitados del Paisaje de la Luz, declarado Patrimonio Mundial por la UNESCO, facilitando el paseo tranquilo entre Cibeles y la entrada de la Plaza de la Independencia."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Francesco Sabatini",
+          "role": "Arquitecto italiano del siglo XVIII al servicio de Carlos III",
+          "desc": "Diseñó la Puerta de Alcalá (inaugurada en 1778), la Real Casa de la Aduana y la ampliación del Palacio Real de Madrid.",
+          "wiki": "https://es.wikipedia.org/wiki/Francesco_Sabatini"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — El paso de la historia por la Puerta de Alcalá",
+          "url": "https://www.20minutos.es/madrid/verjas-hierro-subasta-cinco-arcos-con-privilegio-marcas-bala-historia-pasa-por-puerta-alcala_7069921_1.html"
+        }
+      ]
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La huelga educativa en Madrid entra en una nueva fase con el diálogo encallado entre Mesa Sectorial y Comité",
+      "shortSummary": "El Gobierno regional insiste en canalizar las negociaciones únicamente a través de la nueva Mesa Sectorial y rechaza sentarse con el Comité de Huelga, mientras los sindicatos defienden la legitimidad de sus reivindicaciones sobre horarios lectivos y ratios.",
+      "longTitle": "Pulso institucional en la educación madrileña: la huelga abre una nueva etapa sin mesa común",
+      "longLead": "El desacuerdo sobre quién debe sentarse a negociar bloquea una salida rápida al conflicto docente en la Comunidad de Madrid.",
+      "longParagraphs": [
+        "El conflicto educativo en la Comunidad de Madrid atraviesa un nuevo punto de inflexión. El Ejecutivo autonómico ha apelado al sosiego y sostiene que cualquier acuerdo sobre horarios lectivos, bajada de ratios y retribuciones debe tratarse exclusivamente en la nueva Mesa Sectorial de Educación, descartando reuniones bilaterales con el Comité de Huelga.",
+        "<h4 class=\"article-subhead\">La postura de los sindicatos docentes</h4>Las organizaciones sindicales convocantes consideran que ese veto procedimental impide desbloquear unas demandas que llevan meses sobre la mesa y reiteran que la movilización cuenta con amplio respaldo en institutos y colegios públicos. Entre las prioridades figura la recuperación de las 18 horas lectivas en Secundaria y 23 en Primaria.",
+        "<h4 class=\"article-subhead\">Impacto en el calendario escolar</h4>A las puertas de las vacaciones de Navidad, las familias observan con atención si las partes logran acercar posturas antes del inicio del segundo trimestre para evitar nuevas jornadas de paros en enero."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "20minutos Madrid — La huelga educativa entra en nueva fase",
+          "url": "https://www.20minutos.es/madrid/huelga-profesores-entra-nueva-fase-ayuso-espera-mas-sosiego-tiende-mano-mientras-los-sindicatos-legitiman-exigencias_7070519_0.html"
+        }
+      ]
     },
     {
-      "id": "km0-4",
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Investigación abierta en el distrito de Tetuán tras dos asesinatos en una misma madrugada",
+      "shortSummary": "La Policía Nacional investiga las muertes violentas de un joven de 24 años, agredido con arma blanca junto a una discoteca, y de un hombre de 65 años hallado tiroteado en una vivienda del distrito madrileño de Tetuán.",
+      "longTitle": "Doble investigación por homicidio en Tetuán tras dos muertes violentas en pocas horas",
+      "longLead": "Los agentes de Homicidios analizan cámaras y testimonios para esclarecer ambos crímenes, registrados en puntos distintos del mismo distrito madrileño.",
+      "longParagraphs": [
+        "El distrito madrileño de Tetuán vivió una madrugada trágica marcada por dos homicidios registrados con pocas horas de diferencia. En el primero de los sucesos, un joven de 24 años falleció tras sufrir una agresión mortal con arma blanca en las inmediaciones de una discoteca de la zona.",
+        "<h4 class=\"article-subhead\">Un segundo crimen en el interior de un piso</h4>En el segundo caso, los servicios de emergencia y la Policía Nacional hallaron el cuerpo sin vida de un hombre de 65 años con heridas de arma de fuego en el interior de una vivienda del mismo distrito. Los investigadores trabajan para reconstruir las últimas horas de ambas víctimas y determinar si existe cualquier vínculo o si se trata de hechos completamente independientes.",
+        "<h4 class=\"article-subhead\">Pesquisas en marcha</h4>El Grupo de Homicidios de la Jefatura Superior de Policía de Madrid ha recabado grabaciones de videovigilancia y declaraciones vecinales para identificar y detener a los responsables."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Dos hombres mueren asesinados en Tetuán",
+          "url": "https://www.elmundo.es/madrid/2026/12/07/6b16625de85ece7f7f8b4570.html"
+        }
+      ]
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-espresso",
+      "shortTitle": "Madrid amplía hasta 2027 el reparto de comidas a domicilio para personas vulnerables sin movilidad",
+      "shortSummary": "La Comunidad de Madrid renueva por cuarta vez el convenio de colaboración con Glovo para acercar menús preparados desde los comedores sociales hasta el domicilio de personas mayores o en situación de vulnerabilidad que no pueden desplazarse.",
+      "longTitle": "La Comunidad de Madrid prorroga hasta 2027 el envío de comida de comedores sociales a domicilio",
+      "longLead": "El acuerdo busca garantizar el acceso diario a la alimentación a beneficiarios con problemas de movilidad reducida o aislamiento.",
+      "longParagraphs": [
+        "El Gobierno de la Comunidad de Madrid ha acordado extender por cuarta ocasión su convenio logístico con Glovo hasta 2027 para distribuir comidas a personas en situación de vulnerabilidad social. El programa está orientado específicamente a usuarios de los comedores sociales regionales que, por edad avanzada, enfermedad o discapacidad, no pueden acudir presencialmente a recoger su menú.",
+        "<h4 class=\"article-subhead\">Cobertura en la red asistencial</h4>La colaboración permite que las entregas se coordinen directamente con los trabajadores sociales de la red pública madrileña, asegurando continuidad en los periodos de frío invernal cuando los desplazamientos resultan más complejos para las personas mayores.",
+        "<h4 class=\"article-subhead\">Continuidad de un servicio iniciado tras la pandemia</h4>El sistema, nacido como respuesta de emergencia y consolidado en sucesivas prórrogas, seguirá operando sin coste para los beneficiarios durante los próximos meses."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — Madrid extiende su acuerdo de reparto a vulnerables",
+          "url": "https://www.20minutos.es/madrid/madrid-extiende-por-cuarta-vez-su-acuerdo-con-glovo-para-reparto-comida-personas-vulnerables_7070559_0.html"
+        }
+      ]
+    },
+    {
+      "id": "km0-tiempo",
       "origin": "km0",
       "tag": "cafe-tiempo",
+      "chartId": "chartTempMadridSemana",
       "madridWeather": {
-        "nowTemp": "9°C",
+        "nowTemp": "10°C",
         "nowIcon": "☀️",
-        "nowCondition": "Despejado con brumas matinales (eltiempo.es)",
+        "nowCondition": "Despejado",
         "feelsLike": "8°C",
-        "maxTemp": "11°C",
-        "minTemp": "3°C",
+        "maxTemp": "12°C",
+        "minTemp": "0°C",
         "rain": "0 mm",
-        "wind": "6 km/h",
+        "wind": "3 km/h",
         "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
         "alertLevel": "none",
         "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
         "forecast": [
           {
             "day": "Mié 9",
-            "icon": "☀️",
+            "icon": "🌫️",
             "max": "11°",
-            "min": "2°",
+            "min": "-1°",
             "rain": "0%"
           },
           {
             "day": "Jue 10",
             "icon": "🌤️",
-            "max": "11°",
-            "min": "3°",
+            "max": "12°",
+            "min": "-1°",
             "rain": "0%"
           },
           {
             "day": "Vie 11",
-            "icon": "🌤️",
-            "max": "11°",
-            "min": "3°",
-            "rain": "10%"
+            "icon": "🌫️",
+            "max": "12°",
+            "min": "-1°",
+            "rain": "0%"
           },
           {
             "day": "Sáb 12",
-            "icon": "⛅",
-            "max": "12°",
-            "min": "4°",
-            "rain": "10%"
+            "icon": "🌫️",
+            "max": "14°",
+            "min": "1°",
+            "rain": "0%"
           },
           {
             "day": "Dom 13",
-            "icon": "🌤️",
-            "max": "11°",
+            "icon": "🌫️",
+            "max": "9°",
             "min": "3°",
-            "rain": "10%"
+            "rain": "0%"
           },
           {
             "day": "Lun 14",
-            "icon": "☀️",
-            "max": "10°",
-            "min": "2°",
-            "rain": "0%"
+            "icon": "🌫️",
+            "max": "7°",
+            "min": "5°",
+            "rain": "3%"
           }
         ]
       },
-      "shortTitle": "Martes festivo frío pero soleado en Madrid (3 °C / 11 °C) con estabilidad anticiclónica toda la semana",
-      "shortSummary": "Cielos despejados durante las horas centrales, brumas matinales dispersas en el sur y vegas, viento flojo y sin avisos de la AEMET. Abrigo necesario a primera hora y al caer el sol.",
-      "longTitle": "El tiempo en Madrid hoy: anticiclón seco, sol invernal y mínimas de 3 °C sin lluvias a la vista",
-      "longLead": "Semana de manual invernal en la capital: mañanas heladoras, mediodías luminosos y cero precipitaciones previstas hasta el lunes.",
+      "shortTitle": "El tiempo en Madrid hoy: Despejado con mínimas de 0°C y máximas de 12°C",
+      "shortSummary": "Jornada estable y soleada en la capital tras el alejamiento de la DANA, con 10°C actuales (sensación de 8°C), viento flojo de 3 km/h y sin lluvias. A partir de mañana regresan las nieblas matinales y heladas débiles de -1°C.",
+      "longTitle": "Previsión en Madrid: sol frío hoy y nieblas matinales con heladas débiles el resto de la semana",
+      "longLead": "Abrigo necesario a primera hora y al caer la tarde: el anticiclón deja cielos despejados hoy pero favorecerá noches bajo cero entre el miércoles y el viernes.",
       "longParagraphs": [
-        "Madrid despierta este martes festivo bajo dominio anticiclónico, con cielos mayoritariamente despejados y algunas brumas o nubes bajas matinales en el sur y oeste de la región que irán levantando a lo largo de la mañana. Los termómetros oscilarán entre los 3 °C de mínima al amanecer y los 11 °C en las horas centrales.",
-        "<h4 class=\"article-subhead\">Tendencia para el resto de la semana</h4>No se esperan cambios bruscos: entre el miércoles y el domingo persistirá la estabilidad con máximas clavadas en torno a 10–12 °C y noches frías de 2 a 4 °C. La recomendación práctica es vestir por capas y llevar bufanda para el atardecer."
+        "Madrid disfruta hoy martes de una jornada tranquila y despejada, con temperaturas que oscilan entre 0°C al amanecer y 12°C en las horas centrales, viento muy flojo (3 km/h) y sin avisos activos de AEMET.",
+        "De cara al miércoles, jueves y viernes, la estabilidad anticiclónica traerá nieblas matinales persistentes y heladas débiles de hasta -1 °C al amanecer, manteniendo máximas en torno a 11–12 °C antes de un fin de semana más fresco y nuboso."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
@@ -233,404 +324,572 @@
       ]
     },
     {
-      "id": "km0-5",
-      "origin": "km0",
-      "tag": "cafe-cortado",
-      "shortTitle": "Dispositivo especial de Policía Nacional y Municipal en el centro de Madrid por la afluencia del puente",
-      "shortSummary": "Refuerzo preventivo contra hurtos al descuido y control de aforos en Sol, Preciados y Gran Vía ante el pico de visitantes del festivo.",
-      "longTitle": "Refuerzo policial en el eje Sol–Gran Vía para frenar hurtos y gestionar aglomeraciones en el puente",
-      "longLead": "Agentes de paisano y patrullas fijas vigilan los accesos comerciales y estaciones de intercambio durante la jornada festiva.",
-      "longParagraphs": [
-        "La Policía Nacional y la Policía Municipal de Madrid mantienen activo hoy el dispositivo especial de seguridad del puente de diciembre en los principales ejes comerciales de la capital. El operativo combina controles de aforo en las calles peatonales más saturadas con patrullas de paisano enfocadas en bandas organizadas de carteristas.",
-        "<h4 class=\"article-subhead\">Recomendaciones en horas punta</h4>Las autoridades recuerdan llevar mochilas y bolsos cerrados por delante en los accesos a Sol, Callao y Gran Vía y seguir las señalizaciones de sentido único peatonal en caso de activarse el nivel negro de afluencia por la tarde."
-      ],
-      "beginnerBox": null,
-      "whoIsWho": [],
-      "moreContext": null,
-      "hasBombonPoll": false,
-      "sources": []
-    },
-    {
       "id": "ori-1",
       "origin": "origen",
       "tag": "cafe-cortado",
-      "shortTitle": "Macrooperación en las Rías Baixas: detenido de nuevo Sito Miñanco en un golpe histórico contra la cocaína",
-      "shortSummary": "La Policía Nacional y Vigilancia Aduanera practican registros en Cambados, Ribeira, Ponteareas y un astillero de A Guarda en una causa vinculada a una red logística del este de Europa.",
-      "longTitle": "Quinta detención de Sito Miñanco: golpe de Policía y Vigilancia Aduanera a una macroestructura narco en Pontevedra",
-      "longLead": "El operativo, con una docena de detenidos puestos a disposición judicial en Cambados, desarticula una compleja red marítima conectada con organizaciones del este de Europa.",
+      "shortTitle": "Operación Nemiña: Sito Miñanco y otros doce detenidos pasan a disposición judicial en Cambados",
+      "shortSummary": "El histórico narcotraficante gallego, de 71 años, comparece en los juzgados de Cambados tras ser arrestado cuando esperaba un alijo de cinco toneladas de cocaína. La investigación policial lo mantenía vigilado desde los permisos penitenciarios de su condena anterior.",
+      "longTitle": "Sito Miñanco vuelve ante el juez en Cambados tras caer en la operación Nemiña por cinco toneladas de cocaína",
+      "longLead": "Trece de los catorce arrestados en el gran golpe policial al narcotráfico arousano declaran este martes después de meses de seguimiento discreto.",
       "longParagraphs": [
-        "Las Rías Baixas vuelven a situarse en el epicentro de la lucha contra el narcotráfico internacional tras una macrooperación conjunta desarrollada por la Policía Nacional y el Servicio de Vigilancia Aduanera que ha culminado con la quinta detención desde 1983 del histórico narcotraficante arousano José Ramón Prado Bugallo, conocido como Sito Miñanco. El despliegue, mantenido bajo estricto secreto de sumario durante meses, ha sorprendido por la magnitud de la estructura logística desmantelada en pleno mes de diciembre.",
-        "<h4 class=\"article-subhead\">Registros simultáneos en Cambados, Ribeira y A Guarda</h4>Desde primera hora, decenas de agentes especializados practicaron entradas y registros en viviendas, naves y locales de localidades clave del sur de Pontevedra como Cambados, Ribeira y Ponteareas, además de un astillero en A Guarda sospechoso de dar cobertura técnica a las embarcaciones empleadas en las descargas. La operación se ha saldado con la incautación de un alijo histórico de cocaína, comunicaciones encriptadas y documentación financiera que ahora analizan los peritos.",
-        "<h4 class=\"article-subhead\">Conexión con una red logística del este de Europa</h4>Uno de los aspectos más relevantes de la investigación apunta a la alianza operativa entre veteranos del narcotráfico gallego y una organización criminal procedente del este de Europa encargada de coordinar la logística marítima y la posterior distribución por carretera hacia el resto del continente. Este patrón híbrido confirma la evolución de las mafias que operan en el litoral atlántico, combinando el conocimiento local de las rías con capital y rutas internacionales.",
-        "Junto a Miñanco, alrededor de una docena de detenidos han comenzado a pasar a disposición judicial en el Tribunal de Instancia de Cambados. La Fiscalía Antidroga prevé solicitar medidas cautelares severas mientras continúan abiertas las piezas separadas para rastrear el entramado societario y el blanqueo de capitales vinculado a la organización."
+        "A primera hora de este martes han pasado a disposición judicial en Cambados trece de los catorce detenidos en el marco de la operación Nemiña, encabezados por José Ramón Prado Bugallo, conocido como Sito Miñanco. El capo arousano llegó esposado a los juzgados saludando a sus familiares tras haber sido interceptado por las fuerzas de seguridad cuando presuntamente aguardaba la entrada de un cargamento de cinco toneladas de cocaína.",
+        "<h4 class=\"article-subhead\">Vigilado desde sus permisos penitenciarios</h4>Según los detalles de la investigación, las unidades antidroga seguían de cerca sus movimientos desde que empezó a disfrutar de permisos y beneficios penitenciarios tras recurrir su anterior condena de 17 años de prisión. Los retrasos judiciales y el régimen de semilibertad habrían facilitado que la organización reactivara su infraestructura logística en las rías gallegas.",
+        "<h4 class=\"article-subhead\">Un golpe clave en la ría de Arousa</h4>A sus 71 años, la causa abierta por la operación Nemiña sitúa a Miñanco ante un horizonte penal que, salvo motivos graves de salud, apunta a un ingreso prolongado en prisión y desarticula una de las redes con mayor experiencia marítima del Atlántico europeo."
       ],
       "beginnerBox": null,
       "whoIsWho": [
         {
-          "name": "José Ramón Prado Bugallo («Sito Miñanco»)",
-          "role": "Histórico narcotraficante gallego",
-          "desc": "Uno de los principales capos de la cocaína en Europa desde los años 80, detenido por quinta vez en esta macrooperación en Pontevedra.",
+          "name": "Sito Miñanco (José Ramón Prado Bugallo)",
+          "role": "Histórico narcotraficante gallego natural de Cambados",
+          "desc": "Figura central del contrabando de tabaco en los años 80 y del tráfico de cocaína desde Colombia a Galicia durante cuatro décadas.",
           "wiki": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
         }
       ],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Trece detenidos de la operación contra Sito Miñanco pasan a disposición judicial",
+          "url": "https://www.lavozdegalicia.es/noticia/arousa/cambados/2026/12/08/trece-catorce-detenidos-operacion-contra-sito-minanco-pasan-disposiciom-judicial/0003_202612202612081796737145127.htm"
+        },
+        {
+          "name": "El Mundo — Sito Miñanco, de vuelta al narco tras recurrir su sentencia",
+          "url": "https://www.elmundo.es/espana/2026/12/07/6b16f152fc6c8382248b4578.html"
+        }
+      ]
     },
     {
       "id": "ori-2",
       "origin": "origen",
-      "tag": "cafe-cortado",
-      "shortTitle": "La Guardia Civil intercepta en A Guarda un vehículo con cocaína y heroína listas para distribución local",
-      "shortSummary": "En un control preventivo en el sur de Pontevedra fue detenido un hombre de 56 años con más de 80 gramos de droga fraccionada y dinero en efectivo.",
-      "longTitle": "Control rutinario en A Guarda: la Guardia Civil frena un punto móvil de distribución de droga",
-      "longLead": "La actuación paralela al gran despliegue antidroga de la provincia refuerza la vigilancia sobre el menudeo en el Baixo Miño.",
+      "tag": "te-verde",
+      "shortTitle": "La astrofísica gallega Begoña Vila guía las primeras imágenes del telescopio Nancy Grace Roman de la NASA",
+      "shortSummary": "La ingeniera viguesa, pieza clave en la NASA, celebra que las primeras capturas del nuevo observatorio espacial han superado todas las expectativas y abrirán una etapa inédita para cartografiar más de mil millones de galaxias y estudiar la materia oscura.",
+      "longTitle": "Begoña Vila, la gallega que guía al telescopio Nancy Grace Roman: «Observamos un universo nunca visto»",
+      "longLead": "Tras su papel decisivo en el James Webb, la científica viguesa lidera la puesta a punto de un observatorio capaz de barrer regiones inmensas del cosmos.",
       "longParagraphs": [
-        "Al margen de la macrooperación en las rías, patrullas de la Guardia Civil detuvieron en A Guarda a un varón de 56 años durante un punto de verificación de seguridad ciudadana. En el registro del turismo los agentes localizaron más de 80 gramos entre cocaína y heroína preparados en dosis para su venta directa, además de dinero fraccionado.",
-        "<h4 class=\"article-subhead\">Vigilancia reforzada en la frontera con Portugal</h4>El instituto armado mantiene intensificados los controles en los corredores del Baixo Miño ante el repunte de movimientos sospechosos en la zona fronteriza."
+        "La astrofísica e ingeniera gallega Begoña Vila vuelve a situar el talento científico de Galicia en la primera línea de la exploración espacial. Como una de las responsables técnicas del nuevo telescopio espacial Nancy Grace Roman de la NASA, Vila ha confirmado que las primeras imágenes obtenidas por el instrumento «han superado nuestras expectativas» y constituyen apenas el aperitivo de una misión que transformará la cosmología moderna.",
+        "<h4 class=\"article-subhead\">Un gran angular cósmico para la materia oscura</h4>Mientras el James Webb destaca por observar con lupa objetos muy concretos, el Nancy Grace Roman cuenta con un campo de visión cien veces más amplio que el Hubble. Esto le permitirá cartografiar más de mil millones de galaxias, rastrear cómo la materia oscura moldea la estructura del universo y medir por qué la energía oscura acelera su expansión.",
+        "<h4 class=\"article-subhead\">Talento gallego en la NASA</h4>Formada en la Universidade de Santiago de Compostela antes de dar el salto al Centro de Vuelo Espacial Goddard de la NASA, Vila subraya que las próximas campañas de observación permitirán además detectar miles de nuevos exoplanetas mediante microlentes gravitacionales."
       ],
-      "beginnerBox": null,
-      "whoIsWho": [],
+      "beginnerBox": {
+        "title": "¿Por qué es tan especial el telescopio Nancy Grace Roman?",
+        "text": "Si el telescopio Hubble es como un teleobjetivo que hace fotos muy detalladas de un punto pequeño del cielo, el Nancy Grace Roman tiene la misma nitidez pero con un objetivo panorámico 100 veces más ancho. Así puede hacer mapas gigantes del universo y detectar la huella invisible de la materia oscura."
+      },
+      "whoIsWho": [
+        {
+          "name": "Begoña Vila",
+          "role": "Astrofísica e ingeniera de sistemas en la NASA (Vigo)",
+          "desc": "Responsable de instrumentos en los telescopios espaciales James Webb y Nancy Grace Roman en el Centro Goddard de la NASA.",
+          "wiki": "https://es.wikipedia.org/wiki/Bego%C3%B1a_Vila"
+        }
+      ],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Begoña Vila, la gallega que guía al telescopio Nancy Grace Roman",
+          "url": "https://www.lavozdegalicia.es/noticia/sociedad/2026/12/08/begona-vila-gallega-guia-telescopio-nancy-grace-roman-observando-universo-nunca-habiamos-visto/00031796741612845127709.htm"
+        }
+      ]
     },
     {
       "id": "ori-3",
       "origin": "origen",
-      "tag": "cafe-amargo",
-      "shortTitle": "Operativo marítimo de búsqueda frente a la costa de Oia tras el hundimiento de una avioneta portuguesa",
-      "shortSummary": "Guardia Civil y Salvamento Marítimo peinan el litoral pontevedrés tras caer al mar una aeronave ligera procedente de Portugal, investigándose también posibles rutas ilícitas.",
-      "longTitle": "Alerta en la costa de Oia: rastreo por mar y aire tras precipitarse al Atlántico una avioneta portuguesa",
-      "longLead": "Los servicios de emergencia y la Guardia Civil mantienen abierto el dispositivo de búsqueda en una franja costera de fuerte oleaje.",
+      "tag": "cafe-espresso",
+      "shortTitle": "La Xunta destinará 22,8 millones de euros en 2027 a impulsar 121 concentraciones parcelarias en Galicia",
+      "shortSummary": "La conselleira do Medio Rural entregó los títulos de reestructuración en San Bartolomeu de Berrande (Vilardevós), donde el proceso redujo en un 85 % el número de parcelas y multiplicó por seis su tamaño medio para hacer viable el trabajo agrícola.",
+      "longTitle": "Galicia invertirá 22,8 millones en 121 concentraciones parcelarias para combatir el minifundismo",
+      "longLead": "El modelo aplicado en Vilardevós multiplica por seis la superficie media de las fincas y facilita la rentabilidad de las explotaciones rurales.",
       "longParagraphs": [
-        "Un amplio dispositivo de la Guardia Civil y equipos de emergencia marítima trabaja frente a la costa de Oia (Pontevedra) tras el hundimiento de una avioneta de matrícula portuguesa. El aviso activó de inmediato las alertas de rescate y la inspección de restos en superficie.",
-        "<h4 class=\"article-subhead\">Investigación abierta sobre el vuelo</h4>Además de las labores de auxilio y recuperación de piezas del fuselaje, los investigadores analizan el plan de vuelo y la procedencia exacta de la aeronave, sin descartar hipótesis vinculadas a rutas clandestinas en la frontera atlántica."
+        "La Xunta de Galicia reservará 22,8 millones de euros en los presupuestos del próximo ejercicio para avanzar en 121 procesos de concentración parcelaria repartidos por toda la comunidad. El anuncio se produjo durante la entrega de títulos de propiedad de la reestructuración de San Bartolomeu de Berrande, en el municipio ourensano de Vilardevós.",
+        "<h4 class=\"article-subhead\">Un 85 % menos de fincas dispersas</h4>El caso de Berrande ilustra el impacto real de estas reorganizaciones frente al histórico minifundismo gallego: el proceso ha permitido reducir en un 85 % el número total de parcelas y multiplicar por seis su tamaño medio, reduciendo costes de desplazamiento, facilitando el acceso de maquinaria y favoreciendo la prevención de incendios.",
+        "<h4 class=\"article-subhead\">Relevo generacional y fijación de población</h4>Desde la Consellería do Medio Rural destacan que dotar de seguridad jurídica y dimensión rentable a la tierra agraria resulta imprescindible para atraer jóvenes al campo y evitar el abandono de superficies productivas."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "La Voz de Galicia — La Xunta destinará 22,8 millones a 121 concentraciones parcelarias",
+          "url": "https://www.lavozdegalicia.es/noticia/somosagro/ganaderia/2026/12/08/xunta-destinara-228-millones-euros-proximo-ano-avanzar-121-concentraciones-parcelarias/00031796740274092363891.htm"
+        }
+      ]
     },
     {
       "id": "ori-4",
       "origin": "origen",
-      "tag": "te-verde",
-      "shortTitle": "La sanidad gallega activa el plan invernal de refuerzo en Atención Primaria y urgencias hospitalarias",
-      "shortSummary": "El Sergas despliega protocolos de seguimiento respiratorio y reorganización de agendas en los centros de salud ante el descenso térmico de diciembre.",
-      "longTitle": "El Sergas pone en marcha el dispositivo de invierno para blindar la Atención Primaria en Galicia",
-      "longLead": "La Xunta coordina circuitos rápidos para infecciones respiratorias y vacunación de grupos vulnerables antes del pico navideño.",
+      "tag": "te-economico",
+      "shortTitle": "Inditex mantiene el segundo puesto mundial entre las compañías de moda mejor preparadas para el futuro",
+      "shortSummary": "El grupo gallego con sede en Arteixo solo aparece por detrás de la firma francesa Hermès en el índice global de preparación futura elaborado por la escuela de negocios IMD, superando a gigantes como LVMH, Richemont y Fast Retailing.",
+      "longTitle": "Inditex revalida el podio mundial de solidez empresarial en el ranking IMD, solo tras Hermès",
+      "longLead": "La multinacional de Arteixo aventaja a LVMH y Fast Retailing gracias a su agilidad logística, integración digital y disciplina financiera.",
       "longParagraphs": [
-        "Con la llegada del frío seco de diciembre, el Servicio Galego de Saúde (Sergas) ha activado las medidas de contingencia invernal en las siete áreas sanitarias. El objetivo es absorber el incremento estacional de cuadros respiratorios sin saturar las puertas de urgencias hospitalarias.",
-        "<h4 class=\"article-subhead\">Seguimiento a mayores y crónicos</h4>El plan prioriza la atención domiciliaria a pacientes pluripatológicos y agiliza la gestión de pruebas rápidas en Atención Primaria para diferenciar gripe, VRS y otros virus estacionales."
+        "Inditex vuelve a situarse en lo más alto de la industria textil internacional al revalidar la segunda posición mundial en el índice de preparación para el futuro elaborado por la prestigiosa escuela de negocios suiza IMD. La compañía con sede en Arteixo únicamente es superada por la firma de lujo Hermès.",
+        "<h4 class=\"article-subhead\">Por delante de LVMH y Uniqlo</h4>El informe sitúa al grupo gallego por encima de conglomerados de referencia como LVMH, Richemont o la japonesa Fast Retailing (matriz de Uniqlo). Los analistas valoran especialmente la capacidad de respuesta de su cadena de suministro en proximidad, su solidez de caja y la integración entre tiendas físicas y canal online.",
+        "<h4 class=\"article-subhead\">Motor económico de Galicia</h4>El reconocimiento refuerza el peso de Inditex como tractor industrial y logístico en el área de A Coruña, donde concentra sus servicios centrales y buena parte de su inversión tecnológica."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Inditex mantiene el segundo puesto según IMD",
+          "url": "https://www.lavozdegalicia.es/noticia/economia/2026/12/09/inditex-mantiene-segundo-puesto-companias-moda-mejor-preparadas-cara-futuro-segun-imd/0003_202612G9P24992.htm"
+        }
+      ]
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Más de 160 concellos gallegos habilitarán puntos municipales confidenciales contra el acoso escolar",
+      "shortSummary": "Los ayuntamientos adheridos ofrecerán espacios seguros en dependencias municipales para que menores y familias puedan comunicar casos de acoso escolar de forma confidencial y activar protocolos de acompañamiento fuera del entorno del centro.",
+      "longTitle": "Red local contra el acoso escolar: más de 160 concellos gallegos abrirán puntos de atención segura",
+      "longLead": "La iniciativa busca ofrecer una vía alternativa y cercana para detectar situaciones de bullying que a veces no llegan a denunciarse dentro del colegio.",
+      "longParagraphs": [
+        "Más de 160 ayuntamientos de toda Galicia dispondrán de puntos de atención municipal dedicados a recoger denuncias y comunicaciones relacionadas con el acoso escolar. El objetivo es ofrecer un canal confidencial, accesible y ajeno a la dinámica diaria del centro educativo para que víctimas, testigos o familias puedan pedir ayuda sin temor a represalias.",
+        "<h4 class=\"article-subhead\">Coordinación con servicios sociales y centros</h4>Cuando se registre una alerta en estas dependencias municipales, los técnicos activarán un protocolo coordinado con los orientadores escolares, la inspección educativa y los servicios sociales locales para intervenir con rapidez y proteger al menor.",
+        "<h4 class=\"article-subhead\">Capilaridad en el rural gallego</h4>La adhesión de más de la mitad de los concellos de la comunidad resulta especialmente relevante en municipios pequeños, donde la cercanía de los servicios municipales facilita una detección temprana."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Más de 160 concellos contarán con puntos contra el acoso escolar",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/07/160-concellos-contaran-puntos-comunicar-casos-acoso-escolar/00031796664740566892149.htm"
+        }
+      ]
     },
     {
       "id": "nac-1",
       "origin": "nacional",
       "tag": "cafe-mezcla",
-      "shortTitle": "Malestar en la carrera judicial por el regreso de Fernando Grande-Marlaska al gabinete técnico del Supremo y el CGPJ",
-      "shortSummary": "Tras dejar la primera línea política y renunciar al acta de diputado, su adscripción temporal al entorno del Supremo reabre el debate sobre las puertas giratorias en la Justicia.",
-      "longTitle": "El regreso de Grande-Marlaska a la Justicia enciende el debate sobre la independencia judicial",
-      "longLead": "Aunque la ley le impide dictar sentencias en la Audiencia Nacional durante dos años, su destino provisional en el gabinete técnico del Supremo y el CGPJ ha provocado críticas de asociaciones de jueces.",
+      "shortTitle": "El traspaso de poderes tras el 29-N y el dilema de coalición que afrontan PP y Vox para formar Gobierno",
+      "shortSummary": "Tras las elecciones generales del 29 de noviembre, el Gobierno en funciones prepara un dossier de expedientes para un relevo que promete «ejemplar», mientras el PP y Vox negocian el encaje de una coalición en la que el socio minoritario teme el desgaste de gestionar ministerios.",
+      "longTitle": "Negociación al límite tras el 29-N: el traspaso de poderes y el vértigo de la coalición PP-Vox",
+      "longLead": "El cambio de ciclo político abre una doble partida: el relevo ordenado en los ministerios y la renovación de altos cargos de la Justicia, y la fórmula de gobierno entre populares y Vox.",
       "longParagraphs": [
-        "La decisión de Fernando Grande-Marlaska de abandonar la primera línea política y renunciar a recoger su acta de diputado tras su larga etapa al frente del Ministerio del Interior ha desencadenado una inmediata tormenta en el seno de la carrera judicial. Su reincorporación al servicio activo se ha encauzado mediante su adscripción al gabinete técnico de la presidencia del Tribunal Supremo y del Consejo General del Poder Judicial (CGPJ), una fórmula legalmente prevista pero que ha levantado fuertes ampollas entre jueces y asociaciones profesionales.",
-        "<h4 class=\"article-subhead\">Qué dice exactamente la ley de «enfriamiento»</h4>La Ley Orgánica del Poder Judicial establece un periodo obligatorio de dos años durante el cual cualquier magistrado que haya desempeñado un alto cargo político en el Gobierno no puede regresar directamente a dictar sentencias en su plaza de origen —en este caso, la Audiencia Nacional— ni resolver asuntos en los que haya intervenido el Ejecutivo. Sin embargo, la norma deja abierta la puerta a destinos de carácter técnico o gubernativo, un resquicio que críticos de distinto signo consideran insuficiente para salvaguardar la apariencia de imparcialidad.",
-        "<h4 class=\"article-subhead\">Malestar en las asociaciones y pulso institucional</h4>Portavoces de varias asociaciones judiciales subrayan que, aunque el gabinete técnico no dicta sentencias, sí desempeña un papel delicado en la admisión y preparación de recursos ante el Alto Tribunal y en el asesoramiento directo a la cúpula judicial. El debate trasciende el nombre propio y reaviva la exigencia de reforzar las incompatibilidades entre el Consejo de Ministros y la judicatura para evitar que los saltos de ida y vuelta entre la política y los tribunales erosionen la confianza ciudadana en la Justicia.",
-        "En el ámbito parlamentario, varios grupos ya han anunciado iniciativas para revisar el estatuto de los jueces en servicios especiales, abriendo una nueva discusión sobre si quienes acceden a carteras ministeriales deberían permanecer desvinculados de la carrera judicial de forma más prolongada o definitiva."
+        "Una semana después de las elecciones generales del 29 de noviembre, la política nacional se concentra en dos frentes simultáneos. Por un lado, el Ejecutivo en funciones asegura llevar días elaborando con discreción un dossier completo de expedientes para garantizar un traspaso de poderes «ejemplar», aunque advierte al Partido Popular de que no aceptará exigencias «ilegales o insidiosas» durante la transición.",
+        "<h4 class=\"article-subhead\">El dilema del socio minoritario</h4>Por otro lado, los análisis sobre el futuro pacto entre PP y Vox ponen el foco en una regla histórica de las coaliciones en España y Europa: el socio júnior suele sufrir un fuerte desgaste electoral cuando asume carteras ministeriales y pierde el perfil antisistema. La dirección de Vox sopesa hasta qué punto entrar en el Consejo de Ministros o condicionar la legislatura desde fuera.",
+        "<h4 class=\"article-subhead\">Efecto dominó en la Fiscalía y la Justicia</h4>El relevo en La Moncloa precipitará además movimientos inmediatos en órganos clave del Estado, empezando por el nombramiento de un nuevo fiscal general del Estado y el regreso a la carrera judicial de magistrados que ocuparon puestos en el Ejecutivo saliente."
       ],
       "beginnerBox": {
-        "title": "¿Qué hace el CGPJ y por qué importa este debate?",
-        "text": "El Consejo General del Poder Judicial (CGPJ) es el órgano que gobierna a los jueces en España: decide ascensos, destinos y disciplina, pero no dicta sentencias. Cuando un exministro vuelve a la carrera judicial, existe una «cuarentena» de 2 años para proteger la separación entre política y tribunales."
+        "title": "¿Qué puede y qué no puede hacer un Gobierno en funciones?",
+        "text": "Hasta que el Congreso inviste a un nuevo presidente, el Gobierno saliente solo puede despachar asuntos ordinarios y urgentes: no puede aprobar presupuestos ni presentar proyectos de ley nuevos, pero sí garantiza el funcionamiento diario del Estado y prepara la entrega de carteras."
       },
-      "whoIsWho": [
-        {
-          "name": "Fernando Grande-Marlaska",
-          "role": "Magistrado y exministro del Interior",
-          "desc": "Juez de carrera que presidió la Sala de lo Penal de la Audiencia Nacional antes de ocupar la cartera de Interior; ahora regresa al ámbito judicial.",
-          "wiki": "https://es.wikipedia.org/wiki/Fernando_Grande-Marlaska"
-        }
-      ],
-      "moreContext": "<p><strong>💡 ¿Qué es un gabinete técnico?</strong> Es el equipo de letrados y magistrados que ayuda al Tribunal Supremo a estudiar recursos, filtrar documentación y redactar informes jurídicos previos, aunque no firman las sentencias finales.</p>",
+      "whoIsWho": [],
+      "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "El País — La regla de los Gobiernos de coalición que ahora amenaza a Vox",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html"
+        },
+        {
+          "name": "El Mundo — El Gobierno en funciones promete un traspaso de poderes ejemplar",
+          "url": "https://www.elmundo.es/espana/2026/12/07/6b169801fc6c83ea768b456d.html"
+        }
+      ]
     },
     {
       "id": "nac-2",
       "origin": "nacional",
-      "tag": "cafe-espresso",
-      "shortTitle": "Hacienda exigirá a los no residentes acreditar impuestos en su país para aplicar rebajas en Patrimonio",
-      "shortSummary": "Una resolución del TEAC, alineada con el Tribunal Supremo, fija pruebas estrictas para beneficiarse del límite conjunto entre IRPF e Impuesto sobre el Patrimonio.",
-      "longTitle": "El TEAC cierra el grifo fiscal a los no residentes sin acreditación tributaria de origen",
-      "longLead": "Los contribuyentes con bienes en España pero residencia fiscal en el extranjero deberán demostrar documentalmente qué pagan en su país si quieren acogerse al escudo fiscal conjunto.",
+      "tag": "cafe-cortado",
+      "chartId": "chartArsenalHuelva",
+      "shortTitle": "La Guardia Civil incauta en Huelva 18 armas de guerra y 118 granadas destinadas a 'vuelcos' entre narcos",
+      "shortSummary": "Cuatro registros practicados en la provincia onubense han permitido detener a una persona y desmantelar un arsenal de material bélico que incluía chalecos antibalas y uniformes oficiales preparados para cometer asaltos violentos entre bandas de narcotraficantes.",
+      "longTitle": "Golpe al arsenal del narco en Huelva: 18 armas de guerra, 118 granadas y uniformes falsos",
+      "longLead": "La operación de la Guardia Civil evidencia la creciente militarización de las redes dedicadas a robar cargamentos de droga a clanes rivales.",
       "longParagraphs": [
-        "El Tribunal Económico-Administrativo Central (TEAC), órgano dependiente del Ministerio de Hacienda, ha dictado una resolución de gran calado para inversores y propietarios extranjeros con patrimonio en España. Para poder aplicarse la reducción derivada del límite conjunto entre el IRPF y el Impuesto sobre el Patrimonio, deberán acreditar de forma fehaciente los tributos efectivamente satisfechos en su país de residencia.",
-        "<h4 class=\"article-subhead\">Alineación con el Tribunal Supremo</h4>La medida sigue la senda marcada recientemente por el Tribunal Supremo para evitar situaciones de doble no imposición o ventajas fiscales sin respaldo documental, obligando a despachos y asesores a reforzar los certificados emitidos por haciendas extranjeras."
+        "Agentes de la Guardia Civil han intervenido un importante arsenal bélico en la provincia de Huelva compuesto por 18 armas de guerra y 118 granadas, además de chalecos antibalas y uniformes de cuerpos oficiales. La operación, que incluyó cuatro registros simultáneos, se saldó con la detención de una persona vinculada presuntamente a la custodia y distribución del material.",
+        "<h4 class=\"article-subhead\">Equipamiento diseñado para 'vuelcos'</h4>Los investigadores apuntan a que el armamento y los uniformes policiales simulados estaban destinados a ejecutar «vuelcos», el término con el que se conoce en el argot del narcotráfico el robo violento de alijos entre organizaciones criminales rivales. Este tipo de asaltos ha disparado la peligrosidad en el sur peninsular en los últimos años.",
+        "<h4 class=\"article-subhead\">Investigación sobre el origen del armamento</h4>Las unidades especializadas analizan ahora la trazabilidad de las armas de guerra y las granadas para averiguar la ruta internacional por la que entraron en España y si otras células delictivas tenían acceso al depósito."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
-      "moreContext": "<p><strong>💡 ¿Qué es el «límite conjunto» IRPF–Patrimonio?</strong> Es una regla que evita que una persona pague en impuestos sobre su renta y su patrimonio más del 60 % de lo que gana en un año. Si vives fuera de España, Hacienda quiere comprobar primero cuánto declaras y pagas en tu país para no darte una rebaja injusta.</p>",
+      "moreContext": "<p><strong>💡 Qué es un «vuelco» en el narcotráfico:</strong> Consiste en que una banda asalta a otra —a menudo haciéndose pasar por policías con uniformes falsos y armas largas— para robarle un cargamento de droga recién alijado sin tener que asumir el coste de traerlo desde origen.</p>",
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "El Confidencial — Intervenidas 18 armas de guerra y 118 granadas en Huelva",
+          "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-08/guardia-civil-incauta-armas-guerra-1tna-1tps_4480130/"
+        }
+      ]
     },
     {
       "id": "nac-3",
       "origin": "nacional",
-      "tag": "cafe-mezcla",
-      "shortTitle": "Tensión parlamentaria por la comisión de investigación sobre el voto en Melilla",
-      "shortSummary": "PP y Vox acuerdan impulsar una comisión sobre el sistema electoral en la ciudad autónoma tras el atípico resultado electoral, elevando la fricción con el Gobierno.",
-      "longTitle": "La resaca electoral en Melilla tensa el Congreso con una nueva comisión de investigación",
-      "longLead": "El cruce de acusaciones entre Gobierno y oposición sobre la limpieza del proceso electoral marca el arranque de la semana política nacional.",
+      "tag": "te-verde",
+      "chartId": "chartNuclearElcano",
+      "shortTitle": "El respaldo social a las centrales nucleares en España alcanza un récord del 71 % en 2026",
+      "shortSummary": "El último Barómetro del Real Instituto Elcano refleja un giro histórico en la opinión pública española: el apoyo al mantenimiento de la energía nuclear casi se ha triplicado desde el 24 % registrado en 2019 en pleno debate sobre seguridad energética y precios eléctricos.",
+      "longTitle": "Giro histórico en la opinión pública: el 71 % de los españoles respalda mantener las nucleares",
+      "longLead": "El Barómetro del Real Instituto Elcano constata siete años de ascenso ininterrumpido desde el 24 % de 2019, coincidiendo con el calendario de cierres previsto.",
       "longParagraphs": [
-        "El tablero político nacional continúa sacudido por la polémica en torno al recuento y el inusual incremento de voto registrado en Melilla tras los comicios generales anticipados. El acuerdo alcanzado entre PP y Vox para impulsar una comisión de investigación sobre el sistema electoral y explorar impugnaciones ha desatado un duro intercambio de reproches en la Cámara Baja.",
-        "<h4 class=\"article-subhead\">Impacto en el calendario institucional</h4>Mientras la oposición exige máxima transparencia sobre el voto por correo y el censo, el Ejecutivo acusa a los grupos proponentes de sembrar dudas interesadas sobre el sistema electoral español en pleno traspaso y reajuste ministerial."
+        "El apoyo ciudadano al mantenimiento de las centrales nucleares en España ha alcanzado en 2026 un máximo histórico del 71 %, según los datos del último Barómetro del Real Instituto Elcano. La cifra supone un vuelco notable respecto a 2019, cuando apenas el 24 % de los encuestados respaldaba esta fuente de generación eléctrica.",
+        "<h4 class=\"article-subhead\">Seguridad de suministro y facturas más estables</h4>Los analistas atribuyen esta tendencia ascendente a la combinación de factores geopolíticos y económicos vividos en la última década: la volatilidad del gas natural, la búsqueda de autonomía energética europea y la necesidad de contar con generación firme y libre de emisiones de CO2 que complemente la intermitencia de la solar y la eólica.",
+        "<h4 class=\"article-subhead\">Debate abierto ante la nueva legislatura</h4>El dato llega en un momento decisivo para el parque nuclear español, cuyo calendario de clausura escalonada vuelve a situarse en el centro de las negociaciones energéticas e industriales del nuevo Gobierno."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "Europa Press — El respaldo social a las centrales nucleares alcanza el 71 %",
+          "url": "https://www.europapress.es/sociedad/noticia-respaldo-social-centrales-nucleares-espana-alcanza-maximo-71-2026-real-instituto-elcano-20261208114450.html"
+        }
+      ]
     },
     {
       "id": "nac-4",
       "origin": "nacional",
-      "tag": "cafe-espresso",
-      "shortTitle": "El Supremo aclara los criterios de compatibilidad entre pensión de jubilación y prestaciones de viudedad u orfandad",
-      "shortSummary": "La doctrina reciente consolida el marco de protección social para miles de pensionistas con carreras de cotización mixtas o situaciones familiares sobrevenidas.",
-      "longTitle": "Pensiones compatibles: lo que cambia y lo que consolida la última doctrina del Tribunal Supremo",
-      "longLead": "Las resoluciones del Alto Tribunal despejan dudas habituales sobre topes máximos y acumulación de prestaciones contributivas.",
+      "tag": "te-economico",
+      "shortTitle": "Hacienda endurece el control a los no residentes para aplicarse rebajas en el Impuesto sobre el Patrimonio",
+      "shortSummary": "El Tribunal Económico-Administrativo Central (TEAC) fija que los contribuyentes no residentes deben acreditar documentalmente la liquidación del impuesto equivalente al IRPF y la tributación efectivamente pagada en su país de origen para reducir su factura en España.",
+      "longTitle": "El TEAC exige a los no residentes probar los impuestos pagados fuera para rebajar Patrimonio en España",
+      "longLead": "La resolución cierra la puerta a aplicar automáticamente el límite conjunto renta-patrimonio sin demostrar una tributación efectiva en el extranjero.",
       "longParagraphs": [
-        "Miles de pensionistas y familias siguen de cerca el impacto práctico de las últimas sentencias del Tribunal Supremo en materia de Seguridad Social, que precisan cuándo y bajo qué requisitos pueden compatibilizarse la pensión de jubilación con las prestaciones de viudedad u orfandad.",
-        "<h4 class=\"article-subhead\">Seguridad jurídica para el contribuyente</h4>La doctrina unificada recuerda que, si bien la pensión de viudedad es compatible con la de jubilación, la suma total queda sujeta al límite máximo legal vigente cada año, salvo excepciones tasadas vinculadas a complementos específicos."
+        "Hacienda ha estrechado el cerco sobre las rebajas fiscales aplicadas por contribuyentes no residentes en el Impuesto sobre el Patrimonio. En una resolución reciente, el Tribunal Económico-Administrativo Central (TEAC) establece que, para acogerse al límite conjunto que impide que la suma de renta y patrimonio supere un determinado porcentaje de los ingresos, es obligatorio acreditar la liquidación del impuesto equivalente al IRPF soportado en el extranjero.",
+        "<h4 class=\"article-subhead\">Qué documentación exige ahora la Agencia Tributaria</h4>No bastará con presentar certificados genéricos de residencia fiscal: el contribuyente deberá aportar pruebas verificables de la cuota efectivamente pagada en su país de residencia, evitando así situaciones de doble no imposición o ventajas frente a los residentes en territorio español.",
+        "<h4 class=\"article-subhead\">Impacto en grandes patrimonios internacionales</h4>El criterio tiene repercusión directa en propietarios extranjeros de inmuebles y activos en España —especialmente en Madrid, Baleares, Cataluña y la Costa del Sol— que venían reclamando la equiparación del escudo fiscal de los residentes."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
-      "moreContext": null,
+      "moreContext": "<p><strong>💡 Qué es el límite conjunto renta-patrimonio:</strong> En España, la suma del IRPF y el Impuesto sobre el Patrimonio no puede superar el 60 % de la base imponible del IRPF del contribuyente, con una reducción máxima del 80 % en la cuota de Patrimonio. El TEAC exige ahora a los no residentes probar exactamente cuánto IRPF pagan fuera para poder calcular ese tope.</p>",
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "El País Economía — Hacienda exige a los no residentes acreditar sus impuestos en el extranjero",
+          "url": "https://elpais.com/economia/2026-12-08/hacienda-exige-a-los-no-residentes-acreditar-sus-impuestos-en-el-extranjero-para-poder-reducirse-en-espana-el-de-patrimonio.html"
+        }
+      ]
     },
     {
       "id": "nac-5",
       "origin": "nacional",
-      "tag": "te-economico",
-      "shortTitle": "La Agencia Tributaria intensifica el cruce de datos sobre inversiones extranjeras y rentas de capital",
-      "shortSummary": "El foco inspector de final de año apunta a patrimonios deslocalizados y cumplimiento tributario en operaciones inmobiliarias y financieras.",
-      "longTitle": "Hacienda refuerza el control sobre patrimonios internacionales antes del cierre fiscal de 2026",
-      "longLead": "El intercambio automático de información financiera con la OCDE permite detectar discrepancias en rentas del exterior con mayor rapidez.",
+      "tag": "cafe-espresso",
+      "shortTitle": "La nueva fiscal de Menores propone sacar todas las pantallas de los colegios, incluso para estudiar",
+      "shortSummary": "La fiscal de Sala Coordinadora de Menores, María Teresa Vicente Calvo, defiende que ningún dispositivo digital entre en las aulas con el fin de proteger a niños y adolescentes frente a la adicción y los riesgos de internet y las redes sociales.",
+      "longTitle": "La Fiscalía de Menores aboga por aulas 100 % libres de pantallas para proteger a la infancia",
+      "longLead": "María Teresa Vicente Calvo plantea ir más allá de la prohibición del móvil y retirar también tabletas y ordenadores como herramienta habitual en los colegios.",
       "longParagraphs": [
-        "En la recta final del ejercicio fiscal, la Agencia Tributaria ha intensificado las campañas de verificación sobre patrimonios con presencia en varios países y flujos de inversión extranjera en activos españoles. El cruce automatizado de cuentas bancarias y registros inmobiliarios reduce el margen para errores o declaraciones incompletas.",
-        "<h4 class=\"article-subhead\">Qué deben revisar los contribuyentes</h4>Los asesores fiscales recomiendan revisar antes del 31 de diciembre las plusvalías latentes, las retenciones practicadas en origen y la documentación de residencia fiscal efectiva para evitar recargos en la campaña de la renta de 2027."
+        "El debate sobre la digitalización escolar ha dado un paso más tras la intervención de la nueva fiscal de Sala Coordinadora de Menores, María Teresa Vicente Calvo, quien ha defendido abiertamente «no dejar entrar una pantalla en ningún colegio», ni siquiera con fines estrictamente académicos.",
+        "<h4 class=\"article-subhead\">Riesgos de exposición temprana en red</h4>La representante del Ministerio Público argumenta que la presencia constante de dispositivos conectados multiplica la exposición de los menores a contenidos inapropiados, ciberacoso y dinámicas adictivas en redes sociales, al tiempo que diversos estudios pedagógicos cuestionan la mejora real de la comprensión lectora frente al papel.",
+        "<h4 class=\"article-subhead\">Un debate creciente en comunidades y familias</h4>La postura de la Fiscalía refuerza la línea ya iniciada por varias comunidades autónomas que restringieron el uso de teléfonos móviles en recreos y clases, y abre la discusión sobre el modelo de libros digitales en Primaria y Secundaria."
       ],
       "beginnerBox": null,
-      "whoIsWho": [],
+      "whoIsWho": [
+        {
+          "name": "María Teresa Vicente Calvo",
+          "role": "Fiscal de Sala Coordinadora de Menores",
+          "desc": "Máxima responsable de la unidad especializada de la Fiscalía General del Estado en protección jurídica y penal de menores.",
+          "wiki": "https://www.fiscal.es/"
+        }
+      ],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "Europa Press — La nueva fiscal de menores aboga por no dejar entrar pantallas en colegios",
+          "url": "https://www.europapress.es/epsocial/infancia/noticia-nueva-fiscal-menores-aboga-no-dejar-entrar-pantalla-ningun-colegio-estudiar-20261208123253.html"
+        }
+      ]
     },
     {
       "id": "nac-6",
       "origin": "nacional",
-      "tag": "cafe-espresso",
-      "shortTitle": "Precio de la luz hoy: franjas valle al mediodía por el sol invernal y repunte en el tramo vespertino",
-      "shortSummary": "El festivo deja horas más asequibles entre las 12:00 y las 16:00 gracias a la generación solar, mientras el pico de mayor coste se concentra de 19:00 a 22:00.",
-      "longTitle": "Cuándo poner los electrodomésticos hoy: las horas más baratas y más caras del mercado eléctrico",
-      "longLead": "El patrón anticiclónico soleado alivia la factura a mediodía, aunque la tensión internacional del gas mantiene caro el tramo nocturno.",
+      "tag": "cafe-amargo",
+      "shortTitle": "Prisión para el hombre acusado de asesinar a su pareja en L'Hospitalet; son ya 52 víctimas en 2026",
+      "shortSummary": "El juzgado ha decretado prisión provisional para el detenido por el crimen machista en L'Hospitalet de Llobregat (Barcelona), que eleva a 52 el número de mujeres asesinadas por violencia de género en España en lo que va de año.",
+      "longTitle": "Prisión provisional por el crimen machista de L'Hospitalet, que eleva a 52 las víctimas en 2026",
+      "longLead": "Desde el inicio de la estadística oficial en 2003, la violencia machista se ha cobrado la vida de 1.393 mujeres en España.",
       "longParagraphs": [
-        "En este martes festivo de cielo despejado en buena parte de la Península, el mercado eléctrico vuelve a dibujar una curva muy marcada: la generación fotovoltaica hunde los precios en las horas centrales (entre las 12:00 y las 16:00), momento ideal para lavadoras, lavavajillas o carga de vehículos.",
-        "<h4 class=\"article-subhead\">Cuidado al anochecer</h4>A partir de las 19:00, cuando desaparece la aportación solar y sube la demanda doméstica de calefacción, los ciclos combinados de gas marcan el precio marginal y disparan la tarifa hasta las 22:00."
+        "La autoridad judicial ha ordenado el ingreso en prisión provisional del hombre detenido como presunto autor del asesinato de su pareja en L'Hospitalet de Llobregat (Barcelona). El caso ha sido confirmado oficialmente como un nuevo crimen de violencia de género.",
+        "<h4 class=\"article-subhead\">Un balance trágico al cierre del año</h4>Con esta muerte, ascienden a 52 las mujeres asesinadas por sus parejas o exparejas en España a lo largo de 2026 —siete de ellas en Cataluña— y a 1.393 desde que en 2003 comenzaron a contabilizarse los registros oficiales.",
+        "<h4 class=\"article-subhead\">Recursos de atención disponibles 24 horas</h4>Las instituciones recuerdan que el teléfono 016, el correo electrónico 016-online@igualdad.gob.es y el canal de WhatsApp 600 000 016 funcionan las 24 horas del día, no dejan rastro en la factura telefónica y ofrecen asesoramiento jurídico y psicosocial gratuito."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "El Confidencial — Prisión para el acusado de asesinar a su pareja en L'Hospitalet",
+          "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-08/prision-asesinato-violencia-machista-1tna-1tps_4480222/"
+        }
+      ]
     },
     {
       "id": "imp-1",
       "origin": "importacion",
-      "tag": "te-economico",
-      "chartId": "chartTiposBCE",
-      "shortTitle": "El BCE perfila una subida de tipos de 25 puntos básicos hasta el 2,75 % por el rebote inflacionario",
-      "shortSummary": "Con la inflación de la eurozona rondando el 3,7 %–4 % por el encarecimiento energético, gobernadores clave como Philip Lane respaldan actuar con cautela en la reunión de diciembre.",
-      "longTitle": "El Banco Central Europeo prepara un giro restrictivo: los tipos apuntan al 2,75 % este diciembre",
-      "longLead": "El repunte de los costes energéticos por la tensión en Oriente Medio obliga a Fráncfort a frenar cualquier tentación de relajación monetaria para anclar los precios.",
+      "tag": "bubble-tea",
+      "shortTitle": "Histórico en Alemania: la extrema derecha (AfD) logra su primer Gobierno regional desde 1945 en Sajonia-Anhalt",
+      "shortSummary": "El candidato de Alternativa para Alemania, Ulrich Siegmund, ha sido elegido presidente de Sajonia-Anhalt tras quebrarse el cordón sanitario de los partidos tradicionales. El canciller Friedrich Merz lo califica de «profundo punto de inflexión» para el país.",
+      "longTitle": "Cae el muro de contención en Alemania: AfD conquista en Sajonia-Anhalt su primer Ejecutivo regional",
+      "longLead": "Por primera vez desde el final de la Segunda Guerra Mundial, un partido de extrema derecha gobernará un 'land' alemán, desatando una conmoción política en toda Europa.",
       "longParagraphs": [
-        "El Consejo de Gobierno del Banco Central Europeo (BCE) llega a su última gran cita monetaria del año con un mensaje cada vez más nítido para los mercados financieros: la institución perfila una nueva subida de los tipos de interés de 25 puntos básicos en su reunión de diciembre, lo que situaría la facilidad de depósito en el 2,75 %. El movimiento responde a la persistencia de una inflación en la eurozona que se ha resistido a bajar y se mueve en una horquilla del 3,7 % al 4 % interanual, prácticamente el doble del objetivo oficial del 2 %.",
-        "<h4 class=\"article-subhead\">El factor energético y el mensaje de Philip Lane</h4>Detrás de este repunte de precios aparece un elemento difícil de controlar desde Fráncfort: el encarecimiento del petróleo y del gas derivado de la inestabilidad geopolítica en Oriente Medio y en rutas marítimas críticas. El economista jefe del BCE, Philip Lane, junto a varios gobernadores nacionales, ha insistido en que el banco central no compromete una senda rígida de subidas encadenadas, pero sí necesita actuar con decisión «reunión a reunión» para evitar que el shock energético se contagie de forma permanente a los salarios, la cesta de la compra y los servicios.",
-        "<h4 class=\"article-subhead\">Qué consecuencias tiene para hipotecas, ahorro y empresas</h4>Para las familias europeas y españolas, un tipo de depósito más alto tiene una doble cara muy concreta. Por un lado, presiona al alza el euríbor y encarece las revisiones de las hipotecas a tipo variable, además de endurecer las condiciones de los préstamos al consumo y de la financiación empresarial de cara a 2027. Por otro, ofrece un respiro temporal a los ahorradores conservadores, que podrían ver repuntar ligeramente la remuneración de depósitos bancarios y letras del Tesoro.",
-        "Los analistas advierten de que el equilibrio es extremadamente delicado: apretar demasiado los tipos en un momento en que la industria europea ya sufre por los costes energéticos podría enfriar en exceso el crecimiento económico y tensar las primas de riesgo de los países más endeudados de la eurozona."
+        "Alemania ha cruzado este martes una línea roja histórica. Alternativa para Alemania (AfD) ha conseguido formar su primer Gobierno regional desde 1945 tras resultar elegido su candidato, Ulrich Siegmund, como ministro-presidente del estado federado oriental de Sajonia-Anhalt. Aunque el resto de formaciones había intentado bloquear su investidura en una primera votación, la fractura del cordón sanitario acabó abriéndole las puertas del poder.",
+        "<h4 class=\"article-subhead\">Estupor en Berlín y Bruselas</h4>La reacción en los partidos democráticos tradicionales ha sido de máxima alarma. El canciller federal, Friedrich Merz, ha descrito la jornada como un «profundo punto de inflexión para Alemania», mientras dirigentes socialdemócratas y verdes han hablado abiertamente del «momento de la catástrofe» por la normalización institucional de la ultraderecha.",
+        "<h4 class=\"article-subhead\">Qué implica gobernar un 'land' alemán</h4>En el sistema federal alemán, los gobiernos regionales disponen de amplias competencias en policía regional, educación, cultura y medios públicos, además de representación en el Bundesrat (la cámara alta), lo que otorga a AfD una palanca directa para influir en la legislación nacional."
       ],
       "beginnerBox": {
-        "title": "¿Por qué sube los tipos el BCE cuando sube la gasolina o la luz?",
-        "text": "Los tipos de interés son el «precio del dinero». Cuando la inflación sube demasiado, el BCE encarece los préstamos para enfriar el consumo y evitar que todos los precios (alquileres, comida, servicios) entren en una espiral alcista difícil de parar."
+        "title": "¿Qué es el «cordón sanitario» en la política alemana?",
+        "text": "Es el pacto no escrito que todos los partidos democráticos de Alemania (conservadores, socialdemócratas, verdes y liberales) mantenían desde 1945 para no pactar nunca ni facilitar con sus votos o abstenciones que la extrema derecha llegara al poder."
       },
       "whoIsWho": [
         {
-          "name": "Philip Lane",
-          "role": "Economista jefe del Banco Central Europeo",
-          "desc": "Miembro del Comité Ejecutivo del BCE encargado de elaborar las previsiones económicas y proponer las decisiones de tipos de interés.",
-          "wiki": "https://es.wikipedia.org/wiki/Philip_R._Lane"
+          "name": "Ulrich Siegmund",
+          "role": "Líder de AfD en Sajonia-Anhalt",
+          "desc": "Primer político de Alternativa para Alemania en alcanzar la presidencia de un gobierno regional ('land') alemán.",
+          "wiki": "https://es.wikipedia.org/wiki/Alternativa_para_Alemania"
+        },
+        {
+          "name": "Friedrich Merz",
+          "role": "Canciller de Alemania (CDU)",
+          "desc": "Líder democristiano y jefe del Gobierno federal alemán, presionado ahora por la ruptura del cordón sanitario en el este del país.",
+          "wiki": "https://es.wikipedia.org/wiki/Friedrich_Merz"
         }
       ],
-      "moreContext": "<p><strong>💡 ¿Qué son 25 puntos básicos?</strong> En finanzas, 100 puntos básicos equivalen a un 1 %. Así que una subida de 25 puntos básicos significa subir los tipos un 0,25 % (por ejemplo, del 2,50 % al 2,75 %).</p>",
+      "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "El País — La extrema derecha llega al poder en Alemania por primera vez desde 1945",
+          "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html"
+        },
+        {
+          "name": "BBC Mundo — AfD llega al poder en un estado de Alemania",
+          "url": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
       "id": "imp-2",
       "origin": "importacion",
-      "tag": "cafe-amargo",
-      "shortTitle": "La tensión en Oriente Medio mantiene en vilo las rutas energéticas del Estrecho de Ormuz y el Mar Rojo",
-      "shortSummary": "La volatilidad en el transporte marítimo de crudo y mercancías prolonga el sobrecoste logístico global y dicta el pulso de los mercados al cierre de 2026.",
-      "longTitle": "Ormuz y el Mar Rojo: los dos cuellos de botella que marcan la economía y la seguridad mundial",
-      "longLead": "Pese a intentos intermitentes de normalizar el tráfico marítimo, la prima de riesgo geopolítico sigue encareciendo fletes, seguros y materias primas.",
+      "tag": "te-economico",
+      "shortTitle": "Pablo Hernández de Cos supera con holgura su examen en la Eurocámara rumbo a la presidencia del BCE",
+      "shortSummary": "El exgobernador del Banco de España ha recibido el respaldo transversal de todos los grupos del Parlamento Europeo en su comparecencia previa para convertirse en el próximo presidente del Banco Central Europeo.",
+      "longTitle": "Hernández de Cos aprueba con nota en la Eurocámara y allana su llegada a la presidencia del BCE",
+      "longLead": "El economista español convenció a conservadores, socialdemócratas y liberales con un perfil técnico, independiente y europeísta.",
       "longParagraphs": [
-        "La inestabilidad persistente en Oriente Medio continúa proyectando su sombra sobre el comercio internacional. Los buques petroleros y portacontenedores que transitan por el Estrecho de Ormuz y el Mar Rojo operan bajo alertas constantes, encareciendo los seguros marítimos y forzando desvíos más largos alrededor de África.",
-        "<h4 class=\"article-subhead\">Un impacto directo en Europa</h4>Europa, altamente dependiente de las importaciones energéticas por vía marítima, nota con mayor intensidad cada repunte del crudo. Los analistas coinciden en que 2026 se cierra como un año donde la geopolítica dicta el rumbo de la inflación."
+        "Pablo Hernández de Cos ha superado con comodidad su primer gran examen institucional en el Parlamento Europeo como candidato a presidir el Banco Central Europeo (BCE). En una comparecencia distendida en la que todos los grupos políticos optaron por un tono constructivo, el exgobernador del Banco de España incluso bromeó al término de la sesión preguntando: «¿He sobrevivido?».",
+        "<h4 class=\"article-subhead\">Un perfil técnico de consenso en Fráncfort</h4>Su reputación como economista riguroso —avalada por su etapa al frente del Banco de España y posteriormente en el Banco de Pagos Internacionales (BIS)— le ha permitido granjearse apoyos más allá de las divisiones partidistas europeas, algo clave para dirigir la política monetaria de la eurozona.",
+        "<h4 class=\"article-subhead\">Los retos que heredará</h4>De confirmarse su nombramiento definitivo por los líderes de la UE, Hernández de Cos deberá gestionar la senda de los tipos de interés en un contexto de tensiones comerciales globales, el despliegue del euro digital y la estabilidad financiera ante el auge de la inteligencia artificial."
       ],
       "beginnerBox": {
-        "title": "¿Por qué el Estrecho de Ormuz es tan importante?",
-        "text": "Es un paso marítimo estrecho entre Irán y Omán por el que circula aproximadamente una quinta parte del petróleo mundial. Cualquier incidente o amenaza en ese corredor hace subir el precio de la energía en todo el planeta en cuestión de horas."
+        "title": "¿Qué decide el presidente del Banco Central Europeo?",
+        "text": "El BCE fija los tipos de interés del euro, lo que influye directamente en cuánto pagamos por las hipotecas variables, cuánto rentan los ahorros y cómo evoluciona la inflación (el precio de la cesta de la compra) en toda la zona euro."
       },
-      "whoIsWho": [],
-      "moreContext": null,
-      "hasBombonPoll": false,
-      "sources": []
-    },
-    {
-      "id": "imp-3",
-      "origin": "importacion",
-      "tag": "cafe-americano",
-      "shortTitle": "La Reserva Federal evalúa sus próximos pasos ante un mercado laboral estadounidense que muestra pausas puntuales",
-      "shortSummary": "Washington combina una postura firme en política comercial y exterior con la cautela monetaria de la Fed frente a los riesgos inflacionarios globales.",
-      "longTitle": "Dilema en Estados Unidos: mercado laboral más templado frente a tensiones comerciales y precios",
-      "longLead": "La Reserva Federal observa con lupa el enfriamiento selectivo del empleo mientras la Casa Blanca mantiene alta presión arancelaria y geopolítica.",
-      "longParagraphs": [
-        "Al otro lado del Atlántico, la economía estadounidense ofrece señales mixtas al cierre del ejercicio. Mientras algunos indicadores de contratación muestran pausas o moderaciones puntuales, la persistencia de tensiones comerciales con China y el encarecimiento global de la energía impiden a la Reserva Federal cantar victoria sobre la inflación.",
-        "<h4 class=\"article-subhead\">Cautela en los inversores</h4>Los gestores de Wall Street optan por carteras más defensivas ante la posibilidad de que los tipos estadounidenses permanezcan altos más tiempo del previsto a comienzos de año."
-      ],
-      "beginnerBox": null,
-      "whoIsWho": [],
-      "moreContext": null,
-      "hasBombonPoll": false,
-      "sources": []
-    },
-    {
-      "id": "imp-4",
-      "origin": "importacion",
-      "tag": "te-verde",
-      "shortTitle": "Premios Nobel de Medicina en Estocolmo: la IA acelera la ciencia, pero exige validación humana rigurosa",
-      "shortSummary": "Galardonados como Karl Deisseroth y Georg Nagel destacan el salto de la IA en investigación biomédica y detección temprana del cáncer, advirtiendo contra la confianza ciega.",
-      "longTitle": "Los Nobel de Medicina trazan la línea roja de la IA: «Un nuevo comienzo científico que siempre debe validar el ser humano»",
-      "longLead": "Desde la visión por computadora en colonoscopías hasta la oncología de precisión pediátrica, la medicina vive su mayor transformación tecnológica con un llamamiento firme al rigor clínico.",
-      "longParagraphs": [
-        "En los actos previos a la ceremonia de los Premios Nobel en Estocolmo, varios referentes internacionales de la biomedicina —entre ellos el neurocientífico estadounidense Karl Deisseroth y el biofísico alemán Georg Nagel— situaron la inteligencia artificial en el centro del debate científico. Frente a los discursos apocalípticos, los galardonados defendieron que los nuevos modelos avanzados representan un «nuevo comienzo» para la investigación, capaces de acelerar descubrimientos biológicos, químicos y matemáticos que hace una década habrían requerido años de ensayo y error.",
-        "<h4 class=\"article-subhead\">Del laboratorio a la consulta clínica real</h4>Esa transformación ya ha salido de las revistas académicas para instalarse en hospitales de referencia. En gastroenterología preventiva, sistemas de visión por computadora analizan en tiempo real las imágenes de colonoscopías para señalar pólipos y adenomas milimétricos difíciles de detectar a simple vista. En paralelo, consorcios como la Cancer AI Alliance desarrollan plataformas seguras de aprendizaje automático que permiten predecir cómo responderá un paciente a terapias oncológicas complejas sin comprometer la privacidad de su historial.",
-        "<h4 class=\"article-subhead\">Avances esperanzadores en oncología pediátrica</h4>Otro de los hitos destacados de la semana llega desde la oncología infantil, donde agencias regulatorias internacionales han otorgado vía prioritaria a sistemas de medicina de precisión funcional. Esta técnica combina el perfil genómico del tumor con pruebas directas sobre células cancerosas vivas en laboratorio para identificar, en cuestión de días, qué fármacos resultan eficaces en niños con cánceres resistentes o recurrentes.",
-        "Pese al entusiasmo, los premiados en Estocolmo cerraron filas en torno a una advertencia esencial: la máquina puede proponer hipótesis brillantes y detectar patrones invisibles, pero la interpretación clínica, la validación experimental y la responsabilidad ética deben permanecer siempre en manos humanas."
-      ],
-      "beginnerBox": null,
       "whoIsWho": [
         {
-          "name": "Karl Deisseroth",
-          "role": "Neurocientífico y bioingeniero (Universidad de Stanford)",
-          "desc": "Pionero de la optogenética y referente internacional en el estudio de circuitos cerebrales y nuevas herramientas biomédicas.",
-          "wiki": "https://es.wikipedia.org/wiki/Karl_Deisseroth"
+          "name": "Pablo Hernández de Cos",
+          "role": "Candidato a presidente del Banco Central Europeo",
+          "desc": "Economista español, gobernador del Banco de España entre 2018 y 2024 y director general del Banco de Pagos Internacionales.",
+          "wiki": "https://es.wikipedia.org/wiki/Pablo_Hern%C3%A1ndez_de_Cos"
         }
       ],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "El País Economía — Cos supera con holgura su primer examen en la Eurocámara",
+          "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html"
+        }
+      ]
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Europa acelera el salto a la criptografía postcuántica y Microsoft pide leyes para frenar la IA «sin reglas»",
+      "shortSummary": "Tras la alerta de EE. UU. y el hallazgo de una vulnerabilidad criptográfica detectada con ayuda de IA, España y la UE aceleran la actualización del cifrado de internet mientras el presidente de Microsoft, Brad Smith, urge al Congreso estadounidense a regular la carrera de la IA.",
+      "longTitle": "Alarma criptográfica en internet: Europa acelera el nuevo cifrado y Microsoft pide regular la IA",
+      "longLead": "El descubrimiento de fallos críticos en sistemas de encriptación utilizados en banca y comercio online desata una carrera contrarreloj para blindar la red.",
+      "longParagraphs": [
+        "La ciberseguridad global vive una semana de máxima alerta. Después de que agencias estadounidenses y grandes tecnológicas advirtieran de que los últimos avances en inteligencia artificial amenazan con debilitar el cifrado clásico que protege las compras con tarjeta y la banca online, España y la Unión Europea han puesto en marcha planes de choque para acelerar la migración hacia la criptografía postcuántica.",
+        "<h4 class=\"article-subhead\">Microsoft reclama reglas claras al Congreso de EE. UU.</h4>En paralelo, el presidente de Microsoft, Brad Smith, ha pedido formalmente al Congreso estadounidense una ley que establezca límites vinculantes al desarrollo de la IA: «Esta carrera se está disputando sin reglas». Sus declaraciones llegan justo después de que OpenAI notificara una vulnerabilidad en uno de los estándares criptográficos más extendidos de internet.",
+        "<h4 class=\"article-subhead\">Qué significa para el usuario de a pie</h4>Los expertos llaman a la calma: no existe un colapso inmediato de las contraseñas cotidianas, pero bancos, administraciones y proveedores de nube deberán actualizar sus protocolos de seguridad en los próximos meses para evitar que datos cifrados hoy puedan ser descifrados mañana."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la criptografía postcuántica?",
+        "text": "Todo lo que enviamos por internet (pagos, mensajes, claves) viaja encerrado en candados matemáticos. La criptografía postcuántica son candados matemáticos nuevos, diseñados para resistir tanto a futuros ordenadores cuánticos como a inteligencias artificiales capaces de encontrar atajos en los candados antiguos."
+      },
+      "whoIsWho": [
+        {
+          "name": "Brad Smith",
+          "role": "Presidente y vicepresidente del consejo de Microsoft",
+          "desc": "Principal portavoz legal e institucional de Microsoft en materia de ciberseguridad, privacidad y regulación de la inteligencia artificial.",
+          "wiki": "https://es.wikipedia.org/wiki/Brad_Smith_(abogado)"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Tecnología — España y Europa aceleran su paso a la criptografía postcuántica",
+          "url": "https://elpais.com/tecnologia/2026-12-07/espana-y-europa-tratan-de-acelerar-su-paso-a-la-criptografia-postcuantica-tras-la-alerta-de-ee-uu.html"
+        },
+        {
+          "name": "La Voz de Galicia — El presidente de Microsoft pide al Congreso una ley para restringir la IA",
+          "url": "https://www.lavozdegalicia.es/noticia/sociedad/2026/12/08/presidente-microsoft-pide-congreso-estados-unidos-ley-restringir-ia-carrera-disputando-reglasbr-/00031796745993601955699.htm"
+        }
+      ]
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "El escándalo Nvidia divide al Partido Republicano y alcanza a la Casa Blanca de Donald Trump",
+      "shortSummary": "Las presiones desde el entorno presidencial para influir en la restitución de Jensen Huang al frente de Nvidia han abierto una crisis de seguridad nacional que fractura a los republicanos y amenaza con derivar en una gran investigación parlamentaria.",
+      "longTitle": "Tormenta política en Washington: el caso Nvidia abre una grieta en el Partido Republicano",
+      "longLead": "Las acusaciones de injerencia de la Casa Blanca en el gigante de los microchips de IA tensionan la relación entre Trump y el nuevo Congreso.",
+      "longParagraphs": [
+        "La Casa Blanca de Donald Trump afronta uno de los episodios políticos más delicados de su mandato a raíz del denominado escándalo Nvidia. Las informaciones sobre presuntas presiones del Ejecutivo para influir en la restitución del consejero delegado Jensen Huang han trascendido el ámbito empresarial para convertirse en un asunto de seguridad nacional.",
+        "<h4 class=\"article-subhead\">Fractura dentro de las filas republicanas</h4>El control de los chips avanzados de inteligencia artificial es el activo estratégico más sensible en la rivalidad tecnológica entre Estados Unidos y China. Varios legisladores republicanos han expresado su malestar por la mezcla de intereses políticos y decisiones corporativas en una empresa clave para la defensa estadounidense.",
+        "<h4 class=\"article-subhead\">Un Congreso dispuesto a fiscalizar</h4>Con una oposición reforzada tras las últimas elecciones legislativas y comités dispuestos a citar a altos cargos, analistas en Washington ya comparan el potencial desgaste institucional del caso con las grandes crisis de transparencia de décadas pasadas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Jensen Huang",
+          "role": "Cofundador y figura clave de Nvidia",
+          "desc": "Ingeniero taiwanés-estadounidense que convirtió a Nvidia en el principal fabricante mundial de procesadores para inteligencia artificial.",
+          "wiki": "https://es.wikipedia.org/wiki/Jensen_Huang"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Internacional — El 'Watergate' en ciernes de Donald Trump",
+          "url": "https://elpais.com/internacional/2026-12-06/el-watergate-en-ciernes-de-donald-trump.html"
+        }
+      ]
     },
     {
       "id": "imp-5",
       "origin": "importacion",
-      "tag": "cafe-maquina",
-      "shortTitle": "Asistentes de IA clínica conquistan la burocracia hospitalaria para devolver tiempo al médico con el paciente",
-      "shortSummary": "Hospitales internacionales despliegan automatización documental y transcripción estructurada para reducir la carga administrativa en consulta.",
-      "longTitle": "La revolución silenciosa de la IA en hospitales: menos teclado y más tiempo mirando al paciente",
-      "longLead": "Más allá del diagnóstico, el mayor retorno inmediato de la inteligencia artificial sanitaria está en eliminar horas de informes repetitivos.",
+      "tag": "cafe-amargo",
+      "shortTitle": "Exgenerales israelíes se despliegan como voluntarios en Cisjordania mientras Eisenkot negocia su investidura",
+      "shortSummary": "Un grupo de excomandantes militares israelíes acompaña a agricultores palestinos para frenar los ataques de colonos durante la cosecha de aceitunas, al tiempo que Gadi Eisenkot afronta un pulso parlamentario incierto para formar Gobierno en Israel.",
+      "longTitle": "Tensión en Cisjordania e incertidumbre política en Israel ante la difícil investidura de Eisenkot",
+      "longLead": "Mientras antiguos mandos del Ejército denuncian la impunidad de los ataques de colonos, el bloque opositor busca los votos justos en la Knéset.",
       "longParagraphs": [
-        "Mientras los titulares suelen centrarse en algoritmos diagnósticos, el despliegue más rápido de la IA en el sector sanitario global ocurre en el terreno operativo. Nuevos asistentes virtuales integrados en los historiales clínicos transcriben, resumen y estructuran automáticamente las notas de consulta bajo supervisión del facultativo.",
-        "<h4 class=\"article-subhead\">Menos agotamiento profesional</h4>Los primeros estudios internos en centros piloto apuntan a una reducción notable del desgaste administrativo tras la jornada, permitiendo que el médico dedique más minutos reales a escuchar al paciente en lugar de mirar la pantalla."
+        "Sobre el terreno en Cisjordania, un grupo de exgenerales y excomandantes del Ejército israelí ha decidido intervenir como voluntarios para acompañar y proteger a familias palestinas durante la recolección de la aceituna. Los militares retirados denuncian un repunte sostenido de agresiones por parte de colonos radicales y acusan al Ejecutivo saliente de amparar la impunidad.",
+        "<h4 class=\"article-subhead\">Una investidura en el alambre</h4>La tensión sobre el terreno coincide con el arranque de las negociaciones lideradas por Gadi Eisenkot para intentar armar una mayoría de investidura en el Parlamento israelí. El proceso se antoja especialmente complejo, ya que varios diputados de su propio bloque sopesan votar en contra o dimitir por su rechazo a pactar tanto con partidos ultraortodoxos como con formaciones árabes.",
+        "<h4 class=\"article-subhead\">Impacto regional</h4>El desenlace de estas conversaciones marcará no solo la gobernabilidad interna de Israel, sino también la evolución de la seguridad en Cisjordania y las negociaciones internacionales sobre la reconstrucción de Gaza."
       ],
       "beginnerBox": null,
-      "whoIsWho": [],
+      "whoIsWho": [
+        {
+          "name": "Gadi Eisenkot",
+          "role": "Político israelí y exjefe del Estado Mayor de las FDI",
+          "desc": "Militar retirado de perfil centrista que intenta articular una mayoría alternativa de gobierno en la Knéset israelí.",
+          "wiki": "https://es.wikipedia.org/wiki/Gadi_Eisenkot"
+        }
+      ],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "BBC Mundo — Los exgenerales israelíes que protegen a los palestinos en Cisjordania",
+          "url": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "El País — Eisenkot inicia el tortuoso camino para asegurarse la investidura en Israel",
+          "url": "https://elpais.com/internacional/2026-12-07/eisenkot-inicia-el-tortuoso-camino-para-asegurarse-la-investidura-en-israel.html"
+        }
+      ]
     },
     {
       "id": "imp-6",
       "origin": "importacion",
-      "tag": "bubble-tea",
-      "shortTitle": "La UE abre el pulso presupuestario de 2027 bajo la lupa de la deuda soberana y el apoyo a Ucrania",
-      "shortSummary": "Bruselas busca equilibrios entre las reglas fiscales, la vigilancia sobre la prima de riesgo francesa y la financiación sostenida a Kiev.",
-      "longTitle": "Europa ante su presupuesto más complejo: deuda soberana, defensa común y respaldo a Ucrania",
-      "longLead": "Las capitales comunitarias negocian cómo cuadrar el gasto estratégico sin disparar los costes de financiación en los mercados de deuda.",
+      "tag": "te-economico",
+      "shortTitle": "Bruselas impone reglas más estrictas a la nube de Microsoft y Amazon para frenar abusos de mercado",
+      "shortSummary": "La Comisión Europea estrecha la vigilancia sobre los servicios cloud de ambos gigantes tecnológicos estadounidenses para garantizar la interoperabilidad y evitar que las empresas europeas queden atrapadas en ecosistemas cerrados.",
+      "longTitle": "La UE endurece el control sobre la nube de Microsoft y Amazon para evitar monopolios digitales",
+      "longLead": "Bruselas busca facilitar que bancos, pymes y administraciones puedan cambiar de proveedor de datos sin penalizaciones abusivas.",
       "longParagraphs": [
-        "En los despachos comunitarios, el cierre de año está marcado por las negociaciones sobre el marco financiero europeo a medio plazo. Los Veintisiete deben conciliar el compromiso de respaldo económico y defensivo a Ucrania con el retorno a una disciplina fiscal más estricta exigida por los mercados.",
-        "<h4 class=\"article-subhead\">La mirada puesta en París</h4>La evolución de la prima de riesgo francesa actúa como termómetro para el conjunto de la eurozona, recordando a los gobiernos que cualquier desvío presupuestario se paga hoy mucho más caro que hace cinco años."
+        "La Comisión Europea ha aprobado un marco de obligaciones más estricto para los servicios de computación en la nube de Microsoft (Azure) y Amazon (AWS), las dos infraestructuras dominantes sobre las que descansa buena parte de la economía digital europea.",
+        "<h4 class=\"article-subhead\">Adiós a las barreras de salida</h4>El objetivo de Bruselas es corregir las prácticas que encarecen artificialmente el traslado de datos de un proveedor a otro o que vinculan licencias de software ofimático al uso exclusivo de una nube concreta. Con las nuevas exigencias, las compañías europeas ganarán margen de negociación y alternativas locales.",
+        "<h4 class=\"article-subhead\">Soberanía tecnológica europea</h4>La medida encaja en la estrategia comunitaria para reducir la dependencia estratégica de proveedores extracomunitarios en sectores críticos como la sanidad, la banca y el almacenamiento de datos públicos."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "El País Economía — Bruselas impone reglas más estrictas a Microsoft y Amazon",
+          "url": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html"
+        }
+      ]
     },
     {
       "id": "imp-7",
       "origin": "importacion",
-      "tag": "curiosite",
-      "shortTitle": "El núcleo interno de la Tierra no gira siempre al mismo ritmo: qué descubrió la sismología sobre su «frenazo»",
-      "shortSummary": "En nuestro martes de geología y planeta Tierra: una esfera sólida del tamaño de la Luna a 5.000 km bajo tus pies acelera y desacelera en ciclos de décadas.",
-      "longTitle": "Un planeta dentro del planeta: por qué el corazón sólido de la Tierra cambia de velocidad",
-      "longLead": "Aunque nadie ha podido perforar más allá de 12 kilómetros, las ondas de los terremotos revelan que el núcleo interno metálico oscila suavemente respecto a la superficie.",
+      "tag": "te-verde",
+      "shortTitle": "Descubren que los caballos usan azufre como reserva metabólica cuando se les agota el oxígeno",
+      "shortSummary": "Un estudio científico revela que una duplicación genética ocurrida hace millones de años permite a los caballos aprovechar compuestos de sulfuro —tóxicos para la mayoría de los mamíferos— para sostener el esfuerzo extremo de sus músculos.",
+      "longTitle": "El secreto evolutivo de la resistencia equina: los caballos recurren al azufre al límite del oxígeno",
+      "longLead": "Un hallazgo publicado hoy explica cómo el metabolismo de estos animales convierte un compuesto habitualmente letal en combustible celular de emergencia.",
       "longParagraphs": [
-        "A más de 5.000 kilómetros de profundidad, sometido a presiones millones de veces superiores a la atmosférica, late una esfera sólida de hierro y níquel casi tan grande como la Luna. Flota dentro de un océano de metal líquido y, gracias a décadas de registros sísmicos comparados, los geofísicos han confirmado que su rotación no es fija: a veces gira ligeramente más rápido que la corteza terrestre y otras veces frena.",
-        "<h4 class=\"article-subhead\">¿Se nota en nuestra vida diaria?</h4>El efecto es tan sutil que apenas altera la duración del día en fracciones de milisegundo y puede influir levemente en el campo magnético terrestre a escala de décadas. Un recordatorio fascinante de que el suelo que pisamos descansa sobre una maquinaria dinámica viva."
+        "Los caballos son capaces de mantener galopes intensos a un ritmo metabólico que colapsaría a la mayoría de los mamíferos de tamaño similar. Una investigación científica acaba de desvelar una pieza inesperada de ese rompecabezas: cuando sus células se quedan sin oxígeno suficiente, recurren al azufre para seguir produciendo energía.",
+        "<h4 class=\"article-subhead\">Una mutación ancestral convertida en superpoder</h4>El equipo investigador ha comprobado que un gen duplicado hace millones de años permite a los equinos procesar sulfuros que, en otros mamíferos, desencadenarían toxicidad y muerte celular. Esta adaptación actúa como un mecanismo de respaldo en condiciones de máximo esfuerzo físico.",
+        "<h4 class=\"article-subhead\">Pistas para la medicina humana</h4>Comprender cómo las células equinas toleran y aprovechan el sulfuro sin sufrir daño oxidativo abre líneas de estudio interesantes en cardiología y medicina deportiva humana sobre cómo proteger tejidos sometidos a falta temporal de oxígeno."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "El País Ciencia — Los caballos recurren al azufre cuando se les acaba el oxígeno",
+          "url": "https://elpais.com/ciencia/2026-12-08/los-caballos-recurren-al-azufre-cuando-se-les-acaba-el-oxigeno.html"
+        }
+      ]
     },
     {
       "id": "imp-8",
       "origin": "importacion",
-      "tag": "k-afe",
-      "shortTitle": "K-afé recomendado: «El plan del diablo» y thrillers coreanos de estrategia psicológica para devorar este puente",
-      "shortSummary": "Si disfrutaste de «The 8 Show» o «El juego del calamar», esta competición intelectual de convivencia extrema exprime al máximo las alianzas, traiciones y pruebas lógicas.",
-      "longTitle": "K-afé de estrategia: por qué los realities y thrillers coreanos de ingenio enganchan tanto",
-      "longLead": "Sin acción vacía ni relleno: el formato surcoreano convierte pruebas de deducción y dilemas morales en auténticas partidas de ajedrez humano.",
+      "tag": "curiosite",
+      "shortTitle": "Curiosité (Martes de Astronomía): Kamo'oalewa, el trozo de nuestra Luna que viaja a 20 millones de km",
+      "shortSummary": "La sonda china Tianwen-2 acaba de recoger muestras de Kamo'oalewa, una pequeña «cuasiluna» de apenas 50 metros que baila alrededor del Sol sincronizada con la Tierra y que los astrónomos sospechan que fue arrancada de nuestra propia Luna por un impacto antiguo.",
+      "longTitle": "La segunda «luna» secreta de la Tierra: así es Kamo'oalewa, el asteroide del que China acaba de tomar muestras",
+      "longLead": "Cada martes exploramos un misterio del cosmos o del planeta: hoy miramos a una roca diminuta que nos acompaña en silencio desde hace millones de años.",
       "longParagraphs": [
-        "Para una tarde de manta y sofá en este festivo, rescatamos la fórmula que mejor domina la televisión surcoreana: encerrar a perfiles brillantes —abogados, médicos, jugadores profesionales y creadores— en una casa aislada durante una semana para competir en juegos de estrategia pura, pactos secretos y supervivencia mental como en «El plan del diablo».",
-        "<h4 class=\"article-subhead\">Por qué encaja con tus gustos</h4>Comparte el pulso tenso y la lectura psicológica de «The 8 Show» y «El juego del calamar», pero sustituye la violencia por giros de guion reales que nacen de las decisiones de los concursantes. Ideal para alternar con dramas judiciales coreanos de ritmo quirúrgico como «Tribunal de menores»."
+        "Aunque estamos acostumbrados a mirar al cielo y ver una sola Luna, la Tierra tiene una discreta compañera de viaje llamada Kamo'oalewa (un nombre hawaiano que alude a un fragmento celeste que oscila). No orbita directamente alrededor de nuestro planeta como la Luna, sino alrededor del Sol, pero lo hace con un compás tan parecido al nuestro que desde aquí parece describir un bucle constante a unos 20 millones de kilómetros.",
+        "<h4 class=\"article-subhead\">Un pedazo de la cara oculta lunar</h4>Lo más fascinante de esta roca de entre 40 y 100 metros de diámetro es su composición: la luz que refleja coincide casi exactamente con las muestras lunares traídas por las misiones Apolo. La hipótesis principal es que un asteroide gigante golpeó hace millones de años la Luna —posiblemente creando el cráter Giordano Bruno— y lanzó al espacio este fragmento.",
+        "<h4 class=\"article-subhead\">Muestras rumbo a la Tierra para 2027</h4>La misión china Tianwen-2 acaba de lograr la hazaña técnica de tomar material de su superficie. Si la cápsula regresa con éxito en 2027, China se convertirá en el tercer país tras Japón y Estados Unidos en traer roca de un asteroide y podremos confirmar por fin si Kamo'oalewa es, literalmente, una astilla de nuestra propia Luna."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
+      "sources": [
+        {
+          "name": "El País Ciencia — China consigue tomar muestras de la cuasiluna Kamo'oalewa",
+          "url": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html"
+        }
+      ]
     },
     {
       "id": "imp-9",
       "origin": "importacion",
-      "tag": "te-rojo",
-      "shortTitle": "Té rojo: «El caso Asunta» y el auge del true crime español basado en sumarios judiciales reales",
-      "shortSummary": "Un repaso al documental y la ficción de investigación criminal que analizan, paso a paso, cómo los forenses y la Guardia Civil reconstruyeron uno de los casos más mediáticos de Galicia.",
-      "longTitle": "Té rojo: cuando el true crime disecciona la investigación policial con precisión de sumario",
-      "longLead": "Las mejores docuseries criminales recientes huyen del morbo fácil para centrarse en las pruebas forenses, las contradicciones en los interrogatorios y el trabajo de los investigadores.",
+      "tag": "k-afe",
+      "shortTitle": "K-afé de hoy: «Karma», el thriller coreano de seis episodios donde cada mala decisión encadena un destino",
+      "shortSummary": "Disponible en Netflix, esta miniserie surcoreana cruza las vidas de seis desconocidos atrapados en deudas, chantajes y un accidente encubierto. Ritmo implacable, giros secos y dilemas morales oscuros en la línea de «The 8 Show» y «El juego del calamar».",
+      "longTitle": "Por qué ver «Karma»: un rompecabezas moral surcoreano sin un minuto de relleno",
+      "longLead": "Si buscas tensión psicológica al estilo de «The 8 Show» o «Tribunal de menores», esta miniserie coreana se devora en un fin de semana.",
       "longParagraphs": [
-        "Dentro del género de investigación criminal en plataformas, las producciones basadas en sumarios españoles siguen destacando por su rigor narrativo. Títulos centrados en casos gallegos y nacionales reconstruyen con testimonios de guardias civiles, fiscales y periodistas cómo pequeños detalles —cámaras de tráfico, horarios y análisis toxicológicos— terminan desmontando coartadas aparentemente sólidas.",
-        "<h4 class=\"article-subhead\">Claves para elegir un buen true crime</h4>Si buscas rigor y tensión contenida, los documentales de 3 a 4 episodios con entrevistas directas a los investigadores del caso ofrecen mucho más contexto real que las adaptaciones dramatizadas."
+        "«Karma» arranca con una premisa tan sencilla como adictiva: seis personas que aparentemente no tienen nada en común quedan enlazadas por una cadena de decisiones egoístas, deudas asfixiantes y un secreto criminal que intenta enterrarse a toda costa. A medida que avanzan sus seis episodios, cada pieza encaja con precisión de relojería para mostrar cómo una sola mentira arrastra a todos los implicados.",
+        "<h4 class=\"article-subhead\">Por qué encaja con tus gustos</h4>A diferencia de los K-dramas románticos convencionales, «Karma» apuesta por el thriller seco y psicológico: personajes moralmente grises, dilemas límite bajo presión económica y una tensión creciente muy cercana a la atmósfera de «El juego del calamar» y «The 8 Show», con el pulso judicial y humano de «Tribunal de menores».",
+        "<h4 class=\"article-subhead\">Formato ideal para maratón breve</h4>Con solo seis capítulos cerrados y sin subtramas innecesarias, es una opción perfecta para dos o tres noches de invierno en las que apetece un suspense inteligente que no subestima al espectador."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
@@ -641,308 +900,295 @@
     {
       "id": "imp-10",
       "origin": "importacion",
-      "tag": "cafe-bombon",
-      "shortTitle": "Creadores y música en diciembre: giras de recintos cerrados y especiales navideños en YouTube marcan la semana",
-      "shortSummary": "Los grandes canales en español apuestan por formatos documentales largos y directos benéficos de fin de año, mientras varios artistas confirman fechas de invierno en Madrid.",
-      "longTitle": "Café bombón: los especiales de fin de año de creadores y la agenda musical que viene",
-      "longLead": "YouTube cierra 2026 con producciones cada vez más cercanas al documental televisivo y la música en directo calienta motores para las fechas de invierno.",
+      "tag": "te-rojo",
+      "shortTitle": "Té rojo (True Crime): «Devil in the Family: The Fall of Ruby Franke», la cara oculta del fenómeno '8 Passengers'",
+      "shortSummary": "El caso vuelve hoy a titulares tras las declaraciones de los hijos de la 'influencer' estadounidense Ruby Franke oponiéndose a su libertad condicional. Esta docuserie reconstruye con grabaciones inéditas cómo un canal familiar de millones de seguidores ocultaba un infierno doméstico.",
+      "longTitle": "El caso Ruby Franke en docuserie: cuando la familia perfecta de YouTube escondía el horror",
+      "longLead": "Disponible en plataformas de streaming, el documental analiza con rigor periodístico la deriva sectaria y la investigación policial que destapó el caso en Utah.",
       "longParagraphs": [
-        "En el universo de creadores digitales hispanohablantes, diciembre consolida una tendencia clara: menos vídeos cortos de consumo fugaz y más formatos largos con producción cuidada —viajes extremos, retos solidarios y documentales de detrás de las cámaras— pensados para ver en televisión durante los festivos.",
-        "<h4 class=\"article-subhead\">Agenda de escenarios y rodajes</h4>En paralelo, actores y cantantes aprovechan el puente para anunciar sus proyectos de arranque de 2027, con varias giras acústicas agotando entradas en cuestión de horas en la capital."
+        "Durante años, el canal de YouTube «8 Passengers» acumuló millones de seguidores mostrando la vida aparentemente modélica de Ruby Franke y sus seis hijos en Utah. Sin embargo, detrás de los vídeos cotidianos se gestaba un régimen de control extremo y maltrato que salió a la luz cuando uno de sus hijos logró escapar por una ventana para pedir auxilio a un vecino.",
+        "<h4 class=\"article-subhead\">Actualidad viva del caso</h4>Precisamente hoy han trascendido las nuevas declaraciones de dos de sus hijos oponiéndose rotundamente a que su madre acceda a la libertad condicional, relatando episodios de crueldad que sobrecogieron al jurado. La docuserie recoge entrevistas exclusivas con el entorno familiar, vecinos e investigadores que intervinieron en la detención.",
+        "<h4 class=\"article-subhead\">Por qué atrapa a los fans del true crime</h4>Más allá del impacto criminal, el documental disecciona con sobriedad el papel de la consejera Jodi Hildebrandt, la manipulación psicológica y los vacíos legales en torno a la exposición de menores en redes sociales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-11",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Pink solicita el divorcio a Carey Hart tras 21 años de matrimonio y Rigoberta Bandini da la bienvenida a su segundo hijo",
+      "shortSummary": "La cantante estadounidense ha presentado los papeles de divorcio tras casi dos décadas de relación después de trascender que su marido abrió un perfil en una app de citas. En clave española, Rigoberta Bandini y Esteban Navarro celebran el nacimiento de su segundo bebé.",
+      "longTitle": "Fin de etapa para Pink tras 21 años casada y alegría familiar para Rigoberta Bandini",
+      "longLead": "Dos noticias muy distintas marcan hoy la crónica social musical, entre una ruptura sonada en Hollywood y un nacimiento celebrado en redes.",
+      "longParagraphs": [
+        "La cantante estadounidense Pink ha solicitado formalmente el divorcio del expiloto de motocross Carey Hart tras casi 21 años de matrimonio y dos hijos en común. La decisión llega después de que trascendiera que Hart se había abierto una cuenta en una aplicación para ligar, un episodio que habría precipitado el final definitivo de una pareja que ya había superado varias crisis públicas en el pasado.",
+        "<h4 class=\"article-subhead\">En clave española: doble alegría para Rigoberta Bandini</h4>En el lado amable de la crónica musical, la cantante barcelonesa Rigoberta Bandini ha compartido en Instagram la primera fotografía con su segundo hijo en brazos. El recién nacido se suma a Nico, el primogénito que la artista tiene junto a Esteban Navarro, miembro del dúo cómico Venga Monjas.",
+        "<h4 class=\"article-subhead\">Una jornada intensa también en cultura pop</h4>El día deja además una subasta récord: la icónica chaqueta roja de «Thriller» de Michael Jackson se ha vendido por 13,3 millones de dólares, marcando un nuevo hito en el coleccionismo musical."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
       "moreContext": null,
       "hasBombonPoll": true,
-      "sources": []
+      "sources": [
+        {
+          "name": "20minutos Gente — Pink solicita el divorcio de Carey Hart",
+          "url": "https://www.20minutos.es/gente/pink-solicita-divorcio-carey-hart-tras-casi-21-anos-matrimonio-despues-que-se-abriera-una-cuenta-para-ligar_7070858_0.html"
+        },
+        {
+          "name": "La Voz de Galicia — Rigoberta Bandini ya es madre de su segundo hijo",
+          "url": "https://www.lavozdegalicia.es/noticia/sociedad/2026/12/08/rigoberta-bandini-madre-segundo-hijo/00031796747637593509650.htm"
+        }
+      ]
     }
   ],
   "especialidad": [
     {
-      "id": "esp-c1",
+      "id": "esp-k1",
       "tag": "el-capricho",
       "subcat": "cine",
       "cardType": "cine",
-      "formatLabel": "4DX · VOSE · VIP",
+      "formatLabel": "VOSE · VIP",
       "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
-      "title": "Noche de paz 2 (Violent Night 2)",
-      "synopsis": "David Harbour vuelve a enfundarse el traje del Santa Claus más irreverente y contundente del cine de acción, enfrentándose esta vez a un nuevo y calculador villano interpretado por Jared Harris.",
-      "why": "Puro entretenimiento adulto gamberro para desconectar en el puente; en sala 4DX o Laser Ultra el ritmo de las secuencias de acción luce espectacular.",
-      "cta": "🍿 Ver pases en Kinépolis ↗",
-      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
-    },
-    {
-      "id": "esp-c2",
-      "tag": "el-capricho",
-      "subcat": "cine",
-      "cardType": "cine",
-      "formatLabel": "VOSE · LASER ULTRA",
-      "formatStyle": "background-color:#1b3a4b;color:#8be0ff;",
       "title": "Fatherland",
-      "synopsis": "Drama histórico ambientado en plena Guerra Fría que sigue el regreso del escritor alemán Thomas Mann a Fráncfort para recoger el prestigioso Premio Goethe, entre cicatrices políticas y dilemas personales.",
-      "why": "Cine adulto de guion afilado e interpretaciones sobrias, ideal para disfrutar en VOSE con sonido limpio.",
+      "synopsis": "El nuevo drama íntimo y elegante de Pawel Pawlikowski («Cold War», «Ida»), que retrata con precisión poética el desarraigo, la memoria y las heridas afectivas en la Europa contemporánea.",
+      "why": "Considerada por la crítica una de las grandes películas de 2026; su fotografía y contención emocional brillan especialmente en VOSE en pantalla grande.",
       "cta": "🍿 Ver pases en Kinépolis ↗",
       "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
     },
     {
-      "id": "esp-c3",
+      "id": "esp-k2",
       "tag": "el-capricho",
       "subcat": "cine",
       "cardType": "cine",
-      "formatLabel": "ESTRENO · VIP",
-      "formatStyle": "background-color:#2b3a2e;color:#b7f0c4;",
-      "title": "Desposados",
-      "synopsis": "Comedia española dirigida por Vicente Villanueva con Pablo Chiapella, Patricia Conde y Salva Reina: cuatro matrimonios entran en crisis hilarante al descubrir que el cura que los casó era un impostor.",
-      "why": "Comedia coral ágil y bien engrasada, perfecta para pasar un buen rato sin pretensiones.",
-      "cta": "🍿 Ver pases en Kinépolis ↗",
-      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
-    },
-    {
-      "id": "esp-c4",
-      "tag": "el-capricho",
-      "subcat": "cine",
-      "cardType": "cine",
-      "formatLabel": "ESTRENO · COMEDIA",
-      "formatStyle": "background-color:#3d2c4a;color:#e4c7ff;",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
       "title": "Burundanga",
-      "synopsis": "Adaptación cinematográfica de la célebre comedia teatral de enredos donde el uso de la «droga de la verdad» desata una cascada de secretos inesperados dentro de una pareja.",
-      "why": "Diálogos rápidos y situaciones disparatadas que funcionan de maravilla en pantalla grande.",
+      "synopsis": "Comedia española dirigida por José Corbacho y protagonizada por Adriana Torrebejano y Carol Rovira: una joven recurre al «suero de la verdad» para saber si su pareja la quiere, destapando una cadena de secretos disparatados.",
+      "why": "Adaptación ágil del gran éxito teatral madrileño, ideal para una noche ligera de risas inteligentes sin pretensiones.",
       "cta": "🍿 Ver pases en Kinépolis ↗",
       "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
     },
     {
-      "id": "esp-c5",
+      "id": "esp-k3",
       "tag": "el-capricho",
       "subcat": "cine",
       "cardType": "cine",
-      "formatLabel": "VOSE · THRILLER",
-      "formatStyle": "background-color:#422b1e;color:#ffd0a8;",
-      "title": "Talento para matar",
-      "synopsis": "Thriller psicológico dirigido por Anton Corbijn con Helen Mirren dando vida a la enigmática escritora Patricia Highsmith junto a Alden Ehrenreich en un duelo intelectual cargado de tensión.",
-      "why": "Dirección elegante, atmósfera hipnótica y una Helen Mirren descomunal; imprescindible en versión original.",
+      "formatLabel": "4DX · Laser Ultra",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Trinidad",
+      "synopsis": "Cinta de acción y aventuras de alto voltaje estrenada este diciembre que combina persecuciones físicas, intriga internacional y escenarios monumentales.",
+      "why": "Perfecta para exprimir el sonido envolvente Laser Ultra o los efectos de sala 4DX en Ciudad de la Imagen.",
       "cta": "🍿 Ver pases en Kinépolis ↗",
       "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
     },
     {
-      "id": "esp-c6",
+      "id": "esp-k4",
       "tag": "el-capricho",
       "subcat": "cine",
       "cardType": "cine",
-      "formatLabel": "IMAX · 4DX · VOSE",
-      "formatStyle": "background-color:#1f2f4d;color:#a8caff;",
-      "title": "Spider-Man: Brand New Day (Reestreno especial)",
-      "synopsis": "Regreso especial a las salas con metraje adicional inédito que enlaza directamente con los próximos acontecimientos del universo Marvel.",
-      "why": "Una oportunidad perfecta para verla en sala IMAX o 4DX antes del gran evento navideño.",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Club Kid",
+      "synopsis": "Comedia dramática de pulso generacional que sigue los choques de ambición, identidad y amistad en el circuito creativo nocturno.",
+      "why": "Guion afilado y gran banda sonora que funcionan de maravilla en versión original subtitulada.",
       "cta": "🍿 Ver pases en Kinépolis ↗",
       "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
     },
     {
-      "id": "esp-c7",
+      "id": "esp-k5",
       "tag": "el-capricho",
       "subcat": "cine",
       "cardType": "cine",
-      "formatLabel": "VOSE · SUSPENSE",
-      "formatStyle": "background-color:#3a2334;color:#ffb8e6;",
-      "title": "Gurú (Gourou)",
-      "synopsis": "Thriller francés protagonizado por Pierre Niney que disecciona con pulso inquietante el poder de la manipulación psicológica y el carisma oscuro en el mundo contemporáneo.",
-      "why": "Cine europeo de suspense muy bien construido, ideal para amantes de los thrillers psicológicos.",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida real de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que hicieron posible su obra antes de su olvido final.",
+      "why": "Una joya visual y musical con un diseño sonoro extraordinario para disfrutar sin prisas en sala VIP.",
       "cta": "🍿 Ver pases en Kinépolis ↗",
       "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
     },
     {
-      "id": "esp-c8",
+      "id": "esp-k6",
       "tag": "el-capricho",
       "subcat": "cine",
       "cardType": "cine",
-      "formatLabel": "ESTRENO · ACCIÓN",
-      "formatStyle": "background-color:#26383b;color:#a3f0f5;",
-      "title": "Entrega al límite (Runner)",
-      "synopsis": "Alan Ritchson y Owen Wilson protagonizan una persecución contrarreloj a través de Australia llena de giros, tensión y humor seco.",
-      "why": "Ritmo trepidante de principio a fin y gran química entre sus dos protagonistas.",
+      "formatLabel": "IMAX · VOSE · 4DX",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Los juegos del hambre: Amanecer en la cosecha",
+      "synopsis": "Regreso a Panem veinticuatro años antes de Katniss Everdeen para revivir el quincuagésimo Vasallaje de los Veinticinco y la juventud de Haymitch Abernathy.",
+      "why": "Uno de los grandes espectáculos de la cartelera invernal; merece mucho la pena verla en pantalla grande IMAX o Laser Ultra.",
       "cta": "🍿 Ver pases en Kinépolis ↗",
       "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · VIP",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Ahora los suegros son ellos",
+      "synopsis": "Comedia coral sobre enredos familiares intergeneracionales donde los papeles de padres e hijos se invierten en medio de una celebración llena de malentendidos.",
+      "why": "Entretenimiento ágil y bien interpretado para desconectar en tarde de puente o fin de semana.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Preventa · IMAX · VOSE",
+      "formatStyle": "background-color:#4a351c;color:#fde68a;",
+      "title": "Dune: Parte Tres (Preventa especial diciembre)",
+      "synopsis": "El cierre épico de la trilogía de Denis Villeneuve ambientada en Arrakis abre preventa de pases especiales en Kinépolis antes de su desembarco general de mediados de mes.",
+      "why": "Si quieres las mejores butacas en IMAX o VOSE para el estreno del año, conviene reservar cuanto antes porque los primeros pases vuelan.",
+      "cta": "🍿 Reservar preventa en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "El Teatro Circo Price estrena hoy martes su superproducción navideña junto a la centenaria compañía Raluy Legacy: acrobacias de alta escuela, números aéreos, equilibrios imposibles y estética clásica vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Alpha Circus — El Circo de la Navidad",
+      "synopsis": "Carpa clásica de gran formato con trapecistas de altura, equilibrismo contemporáneo y puesta en escena invernal, en cartel desde el 11 de diciembre.",
+      "why": "Ambiente de carpa auténtica con números técnicos muy cuidados y precios accesibles en venta anticipada.",
+      "place": "Recinto Multiusos de Madrid",
+      "price": "Desde ~9 € – 26 €",
+      "cta": "🎪 Consultar funciones ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical cuidada del clásico victoriano sobre Ebenezer Scrooge, con escenografía envolvente, música en directo y un ritmo elegante pensado para disfrutar en invierno.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida y espíritu navideño sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver entradas ↗",
+      "url": "https://teatromadrid.com/"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Gran temporada de musicales en el Teatro Calderón",
+      "synopsis": "Programación de invierno en uno de los teatros históricos del centro con producciones musicales de gran formato, tributos sinfónicos y espectáculos de flamenco escénico.",
+      "why": "Acústica sobresaliente y patio de butacas recién cuidado a pocos minutos de Sol y Tirso de Molina.",
+      "place": "Teatro Calderón (C/ de Atocha, 18)",
+      "price": "Desde ~25 € – 68 €",
+      "cta": "🎭 Ver cartelera oficial ↗",
+      "url": "https://teatromadrid.com/"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Programación de invierno del Teatro Español",
+      "synopsis": "Montajes de texto contemporáneo y clásicos revisados en la sala principal y el Salón de los Balcones de la Plaza de Santa Ana.",
+      "why": "Garantía de dirección escénica exigente y precios públicos muy razonables para el nivel artístico.",
+      "place": "Teatro Español (C/ del Príncipe, 25)",
+      "price": "Desde ~18 € – 30 €",
+      "cta": "🎭 Consultar programación ↗",
+      "url": "https://www.teatroespanol.es/"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Grandes musicales de la Gran Vía (Edición Invierno)",
+      "synopsis": "El eje de la Gran Vía despliega su cartelera de diciembre con orquesta en directo, grandes escenografías y funciones especiales de puente y Navidad.",
+      "why": "Plan redondo para combinar con un paseo por el nuevo bulevar de la Puerta de Alcalá o las luces navideñas del centro.",
+      "place": "Eje Gran Vía (Callao – Plaza de España)",
+      "price": "Desde ~35 € – 95 €",
+      "cta": "🎭 Explorar musicales en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
     },
     {
       "id": "esp-t1",
-      "tag": "el-capricho",
-      "subcat": "teatro",
-      "cardType": "stage",
-      "pill2": "🎭 Musical",
-      "title": "SIX, el Musical",
-      "synopsis": "Fenómeno internacional en formato concierto pop donde las seis esposas de Enrique VIII toman el micrófono para reescribir su historia con humor mordaz y banda en directo.",
-      "why": "Fresco, eléctrico y de 80 minutos sin descanso: sales con subidón de energía.",
-      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
-      "price": "Desde ~29 € – 75 €",
-      "cta": "🎟️ Consultar funciones en Madrid ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "pill2": "❄️ Exposiciones",
+      "title": "Las 15 exposiciones imprescindibles de diciembre en Madrid",
+      "synopsis": "Recorrido por las grandes muestras abiertas este mes en la capital: desde el prerrafaelismo inglés y grandes retrospectivas pictóricas hasta el diseño español contemporáneo.",
+      "why": "El plan perfecto para una tarde fría de diciembre: cultura pausada, salas tranquilas y cero aglomeraciones de compras.",
+      "place": "Paseo del Arte y centros culturales de Madrid",
+      "price": "Gratis – ~15 € según museo",
+      "cta": "❄️ Ver selección completa ↗",
+      "url": "https://madridsecreto.co/exposiciones-madrid/"
     },
     {
       "id": "esp-t2",
-      "tag": "el-capricho",
-      "subcat": "teatro",
-      "cardType": "stage",
-      "pill2": "🎭 Musical",
-      "title": "Los Miserables",
-      "synopsis": "La gran epopeya musical basada en la novela de Victor Hugo regresa a Madrid con orquesta en vivo, escenografía monumental y partitura inolvidable.",
-      "why": "Una de las producciones más emocionantes y cuidadas de la temporada madrileña.",
-      "place": "Teatro Apolo (Plaza de Tirso de Molina, 1)",
-      "price": "Desde ~35 € – 95 €",
-      "cta": "🎟️ Ver entradas y horarios ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "pill2": "✨ Invierno en Madrid",
+      "title": "Pistas de hielo, mercadillos artesanos y conciertos de diciembre",
+      "synopsis": "Guía actualizada de pistas de patinaje (Matadero, Plaza de España, Colón), mercados de artesanía madrileña y ciclos de música clásica navideña sin ambiente de copas.",
+      "why": "Combina aire libre invernal, artesanía local y propuestas culturales de día ideales para disfrutar el ambiente navideño con calma.",
+      "place": "Matadero, Plaza de España y Paseo de Recoletos",
+      "price": "Acceso libre / Pistas desde ~7 €",
+      "cta": "✨ Ver guía de diciembre ↗",
+      "url": "https://madridsecreto.co/planes-diciembre-madrid/"
     },
     {
       "id": "esp-t3",
-      "tag": "el-capricho",
-      "subcat": "teatro",
-      "cardType": "stage",
-      "pill2": "🎭 Musical",
-      "title": "Querido Evan Hansen",
-      "synopsis": "Aclamado drama musical contemporáneo de los creadores de las canciones de La La Land sobre la soledad, las redes sociales y la necesidad de encajar.",
-      "why": "Emotivo, adulto y con un nivel vocal sobresaliente en pleno corazón de Gran Vía.",
-      "place": "Teatro Rialto (C/ Gran Vía, 54)",
-      "price": "Desde ~28 € – 72 €",
-      "cta": "🎟️ Ver información y pases ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
-    },
-    {
-      "id": "esp-t4",
-      "tag": "el-capricho",
-      "subcat": "teatro",
-      "cardType": "stage",
-      "pill2": "🎭 Musical",
-      "title": "La Familia Addams, el musical",
-      "synopsis": "Comedia musical gótica llena de ironía y humor negro protagonizada por un reparto encabezado por Natalia Millán.",
-      "why": "Estética impecable y carcajadas inteligentes para una noche de teatro diferente.",
-      "place": "Teatro Calderón (C/ de Atocha, 18)",
-      "price": "Desde ~26 € – 68 €",
-      "cta": "🎟️ Ver disponibilidad ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
-    },
-    {
-      "id": "esp-c9",
-      "tag": "el-capricho",
-      "subcat": "circo",
-      "cardType": "stage",
-      "pill2": "🎪 Circo",
-      "title": "Circo Price en Navidad: Circo Raluy Legacy",
-      "synopsis": "Seis generaciones de tradición circense clásica y contemporánea se reúnen en el Price con acrobacias de vértigo, equilibrios imposibles y humor poético.",
-      "why": "Un espectáculo visual precioso que conserva el encanto artesanal del circo histórico.",
-      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
-      "price": "Desde ~18 € – 42 €",
-      "cta": "🎪 Ver entradas en el Price ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
-    },
-    {
-      "id": "esp-c10",
-      "tag": "el-capricho",
-      "subcat": "circo",
-      "cardType": "stage",
-      "pill2": "🎪 Circo",
-      "title": "Circlassica (IFEMA Madrid)",
-      "synopsis": "Gran producción internacional de Productores de Sonrisas con números aéreos de alto nivel, vestuario cuidado y música orquestal.",
-      "why": "Puesta en escena de primer nivel para desconectar en una tarde de invierno.",
-      "place": "Recinto Ferial IFEMA Madrid",
-      "price": "Desde ~24 € – 60 €",
-      "cta": "🎪 Ver sesiones disponibles ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
-    },
-    {
-      "id": "esp-temp-invierno",
-      "tag": "de-temporada",
-      "subcat": "eventos",
-      "cardType": "temporada",
-      "pill2": "❄️ Especial Invierno",
-      "title": "Ruta nocturna de luces y belenes monumentales en el centro de Madrid",
-      "synopsis": "Paseo sin prisas por la iluminación arquitectónica de Alcalá, Gran Vía y Plaza Mayor combinado con las instalaciones navideñas de diseño en Conde Duque y CentroCentro.",
-      "why": "Plan invernal gratuito, tranquilo y perfecto para disfrutar del cielo despejado con un chocolate caliente.",
-      "place": "Eje Cibeles – Alcalá – Plaza Mayor",
-      "price": "Gratuito",
-      "cta": "❄️ Ver mapa de luces de invierno ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
-    },
-    {
-      "id": "esp-temp-otono",
-      "tag": "de-temporada",
-      "subcat": "eventos",
-      "cardType": "temporada",
-      "pill2": "🍂 Especial Otoño",
-      "title": "Festival de Otoño y ruta fotográfica por la Quinta de los Molinos y el Retiro",
-      "synopsis": "Escapada cultural entre bosques de hojas ocres, conciertos de cámara en palacetes históricos y mercados artesanales de cerámica y castañas asadas.",
-      "why": "La luz dorada de octubre y noviembre convierte los parques históricos de Madrid en un espectáculo único.",
-      "place": "Parque del Retiro y Teatros del Canal",
-      "price": "Desde ~12 € (parques gratuitos)",
-      "cta": "🍂 Ver programación de otoño ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
-    },
-    {
-      "id": "esp-temp-verano",
-      "tag": "de-temporada",
-      "subcat": "eventos",
-      "cardType": "temporada",
-      "pill2": "☀️ Especial Verano",
-      "title": "Cine de verano bajo las estrellas en la Galería de Cristal y jardines de Madrid",
-      "synopsis": "Proyecciones al aire libre en versión original con auriculares inalámbricos, ciclos de clásicos mediterráneos y terrazas culturales sin alcohol al caer la tarde.",
-      "why": "El plan veraniego más fresco y mágico de Madrid cuando baja el calor al anochecer.",
-      "place": "CentroCentro Cibeles y Parque de la Bombilla",
-      "price": "Desde ~7 € – 10 €",
-      "cta": "☀️ Ver cartelera de verano ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
-    },
-    {
-      "id": "esp-temp-primavera",
-      "tag": "de-temporada",
-      "subcat": "eventos",
-      "cardType": "temporada",
-      "pill2": "🌸 Especial Primavera",
-      "title": "Floración de los cerezos y talleres botánicos en el Real Jardín Botánico",
-      "synopsis": "Recorridos guiados entre tulipanes, rosas y cerezos en flor acompañados de talleres de prensa botánica y conciertos acústicos al aire libre.",
-      "why": "Un respiro verde y luminoso en pleno Paseo del Prado para estrenar la primavera sin salir de la ciudad.",
-      "place": "Real Jardín Botánico (Plaza de Murillo, 2)",
-      "price": "Desde ~6 € – 18 €",
-      "cta": "🌸 Ver agenda de primavera ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
-    },
-    {
-      "id": "esp-temp2",
       "tag": "de-temporada",
       "subcat": "escape",
       "cardType": "temporada",
       "pill2": "🔒 Escape Room",
-      "title": "Salas de tensión e ingenio en Chamberí y Tetuán (reserva puente)",
-      "synopsis": "Experiencias inmersivas de investigación y enigmas lógicos con ambientación cinematográfica de 75 a 90 minutos para parejas o grupos pequeños.",
-      "why": "Una forma brillante de desconectar del móvil y poner a prueba la mente en una tarde fría.",
-      "place": "Chamberí / Tetuán (Madrid)",
-      "price": "Desde ~22 € – 32 € por persona",
-      "cta": "🔒 Consultar salas en Madrid ↗",
+      "title": "Sesión de Escape Room de misterio e investigación en Madrid",
+      "synopsis": "Salas inmersivas de enigmas narrativos y suspense adulto en los barrios de Chamberí, Tetuán y Retiro, diseñadas para poner a prueba el ingenio en pareja o grupo pequeño.",
+      "why": "Alternativa 100 % inmersiva y sin alcohol para una tarde de invierno distinta y súper entretenida.",
+      "place": "Salas de Chamberí y Retiro (Madrid)",
+      "price": "Desde ~22 € por persona",
+      "cta": "🔒 Ver disponibilidad ↗",
       "url": "https://www.esmadrid.com/agenda-madrid"
     },
     {
-      "id": "esp-temp3",
+      "id": "esp-t4",
       "tag": "de-temporada",
       "subcat": "gastro",
       "cardType": "temporada",
       "pill2": "🍽️ Gastronómico",
-      "title": "Ruta de cafeterías de especialidad y obradores de roscón artesanal",
-      "synopsis": "Empieza la temporada de obradores artesanos en Chamberí, Salamanca y Lavapiés con masas de fermentación lenta, agua de azahar natural y café de tueste ligero.",
-      "why": "Plan de tarde acogedor, 100 % sin alcohol y con aroma a recién horneado.",
-      "place": "Chamberí y Barrio de Salamanca",
-      "price": "Ticket medio ~8 € – 15 €",
-      "cta": "🍽️ Explorar guía gastronómica ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
-    },
-    {
-      "id": "esp-temp4",
-      "tag": "de-temporada",
-      "subcat": "ocio",
-      "cardType": "temporada",
-      "pill2": "❄️ Novedades de invierno",
-      "title": "Exposiciones inmersivas y talleres de cerámica en Madrid",
-      "synopsis": "Sesiones creativas de torno y pintura cerámica junto a las nuevas muestras de arte digital de gran formato abiertas durante diciembre.",
-      "why": "Planes pausados y sensoriales ideales para recargar pilas en un día festivo.",
-      "place": "Matadero Madrid y barrios céntricos",
-      "price": "Desde ~14 € – 35 €",
-      "cta": "❄️ Ver agenda cultural ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
+      "title": "Mendrugo y ruta de cocina pausada de invierno en Alonso Martínez",
+      "synopsis": "Propuesta gastronómica en la calle Campoamor centrada en platos de temporada para compartir, buen pan artesanal y sobremesas tranquilas sin prisas.",
+      "why": "Un rincón cálido y cuidado que reivindica comer bien y conversar despacio en pleno centro de Madrid.",
+      "place": "C/ de Campoamor (Alonso Martínez, Madrid)",
+      "price": "Ticket medio ~28 € – 38 €",
+      "cta": "🍽️ Descubrir el sitio ↗",
+      "url": "https://madridsecreto.co/mendrugo-restaurante-bar-calle-campoamor-alonso-martinez/"
     }
   ]
 }
