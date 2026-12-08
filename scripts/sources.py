@@ -12,7 +12,8 @@ import requests
 from bs4 import BeautifulSoup
 
 USER_AGENT = (
-    "Mozilla/5.0 (compatible; RespiroALaCartaBot/1.0; +https://github.com/DavidBastosG/respiro-a-la-carta)"
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 )
 HTTP_TIMEOUT = 15
 
@@ -25,10 +26,17 @@ RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
         ("Madridiario", "https://www.madridiario.es/rss/portada"),
     ],
     "origen": [
-        ("La Voz de Galicia", "https://www.lavozdegalicia.es/index.xml"),
         ("La Voz de Galicia — Galicia", "https://www.lavozdegalicia.es/galicia/index.xml"),
+        ("Faro de Vigo", "https://www.farodevigo.es/rss/"),
+        ("El Correo Gallego", "https://www.elcorreogallego.es/rss/"),
+        ("La Opinión A Coruña", "https://www.laopinioncoruna.es/rss/"),
+        ("El Progreso", "https://www.elprogreso.es/rss/"),
+        ("Diario de Pontevedra", "https://www.diariodepontevedra.es/rss/"),
+        ("La Región", "https://www.laregion.es/rss/"),
+        ("Atlántico Diario", "https://www.atlantico.net/rss/"),
+        ("elDiario.es Galicia", "https://www.eldiario.es/rss/galicia/"),
+        ("20minutos Galicia", "https://www.20minutos.es/rss/galicia/"),
         ("Europa Press Galicia", "https://www.europapress.es/rss/rss.aspx?ch=00073"),
-        ("elDiario.es Galicia", "https://www.eldiario.es/rss/section/20032/"),
     ],
     "nacional": [
         ("El País España", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada"),
@@ -111,11 +119,12 @@ def _is_sports(title: str, summary: str) -> bool:
 def fetch_rss_for_origin(origin: str, max_per_feed: int = 12, max_total: int = 45) -> list[dict[str, str]]:
     """Fetch, deduplicate, and pre-filter RSS items for a given origin."""
     feeds = RSS_FEEDS.get(origin, [])
+    per_feed_cap = min(max_per_feed, max(4, (max_total // max(1, len(feeds))) + 1))
     items: list[dict[str, str]] = []
     seen_urls: set[str] = set()
     seen_titles: set[str] = set()
 
-    headers = {"User-Agent": USER_AGENT}
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/xml, text/xml, */*"}
     for source_name, feed_url in feeds:
         try:
             resp = requests.get(feed_url, headers=headers, timeout=HTTP_TIMEOUT)
@@ -127,7 +136,7 @@ def fetch_rss_for_origin(origin: str, max_per_feed: int = 12, max_total: int = 4
 
         count = 0
         for entry in parsed.entries:
-            if count >= max_per_feed:
+            if count >= per_feed_cap:
                 break
             title = _clean_text(entry.get("title", ""), max_len=180)
             url = (entry.get("link") or "").strip()

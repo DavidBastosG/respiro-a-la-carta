@@ -79,7 +79,7 @@ IDs: `"km0-1"`, `"km0-2"`, ... y `"km0-tiempo"` para la del tiempo.
     elif origin == "origen":
         spec = f"""
 ORIGEN: `origen` (De origen — Galicia). Fecha: {date_full}.
-CUOTA OBLIGATORIA: Genera entre 5 y 6 noticias reales de Galicia (priorizando La Voz de Galicia, operaciones policiales/antidroga con `cafe-cortado`, política gallega, sanidad/ciencia en Galicia, economía/infraestructuras), ordenadas de mayor a menor relevancia.
+CUOTA OBLIGATORIA: Genera entre 5 y 6 noticias reales de Galicia (combinando fuentes de toda la prensa gallega: La Voz de Galicia, Faro de Vigo, El Correo Gallego, La Opinión A Coruña, El Progreso, Diario de Pontevedra, La Región, Atlántico Diario y Europa Press Galicia; cubriendo operaciones policiales/antidroga con `cafe-cortado`, política gallega, sanidad/ciencia, economía/infraestructuras y actualidad de las cuatro provincias), ordenadas de mayor a menor relevancia.
 Etiquetas permitidas: `cafe-mezcla`, `cafe-cortado`, `cafe-amargo`, `cafe-espresso`, `te-verde`, `te-economico`, `cafe-maquina`. (NO usar `cafe-urbano` ni `cafe-tiempo`).
 IDs: `"ori-1"`, `"ori-2"`, ...
 """
