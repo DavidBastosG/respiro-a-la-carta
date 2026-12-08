@@ -1410,8 +1410,22 @@
       <div id="origin-fade-right" class="origin-scroll-fade origin-scroll-fade-right opacity-0" aria-hidden="true"></div>
       <div id="origin-tabs-scroller" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar py-2.5 pr-4">
 
-        <!-- 1. Km 0 (Bandera Comunidad de Madrid SVG) -->
-        <button data-origin="km0" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-2 theme-accent-bg shadow-sm">
+        <!-- 1. Tueste nacional -->
+        <button data-origin="nacional" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5 theme-accent-bg shadow-sm">
+          <span>🇪🇸</span>
+          <span>Tueste nacional</span>
+          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/15" data-count-for="nacional">0</span>
+        </button>
+
+        <!-- 2. De importación -->
+        <button data-origin="importacion" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5 theme-card border hover:opacity-90">
+          <span>🌍</span>
+          <span>De importación</span>
+          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="importacion">0</span>
+        </button>
+
+        <!-- 3. Km 0 (Bandera Comunidad de Madrid SVG) -->
+        <button data-origin="km0" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-2 theme-card border hover:opacity-90">
           <svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 28 18" aria-hidden="true">
             <rect width="28" height="18" fill="#C8102E"/>
             <g fill="#FFFFFF">
@@ -1425,10 +1439,10 @@
             </g>
           </svg>
           <span>Km 0</span>
-          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/15" data-count-for="km0">0</span>
+          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="km0">0</span>
         </button>
 
-        <!-- 2. De origen (Bandera Galicia SVG) -->
+        <!-- 4. De origen (Bandera Galicia SVG) -->
         <button data-origin="origen" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-2 theme-card border hover:opacity-90">
           <svg class="w-5 h-3.5 rounded-[2px] shadow-sm border border-stone-300/60 shrink-0" viewBox="0 0 28 18" aria-hidden="true">
             <rect width="28" height="18" fill="#FFFFFF"/>
@@ -1438,20 +1452,6 @@
           </svg>
           <span>De origen</span>
           <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="origen">0</span>
-        </button>
-
-        <!-- 3. Tueste nacional -->
-        <button data-origin="nacional" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5 theme-card border hover:opacity-90">
-          <span>🇪🇸</span>
-          <span>Tueste nacional</span>
-          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="nacional">0</span>
-        </button>
-
-        <!-- 4. De importación -->
-        <button data-origin="importacion" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5 theme-card border hover:opacity-90">
-          <span>🌍</span>
-          <span>De importación</span>
-          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="importacion">0</span>
         </button>
 
         <!-- 5. Especialidad de la casa -->
@@ -1768,10 +1768,10 @@
       };
 
       const ORIGIN_META = [
-        { id: 'km0',          label: 'Km 0 · Actualidad de Madrid' },
-        { id: 'origen',       label: 'De origen · Galicia' },
         { id: 'nacional',     label: 'Tueste nacional · Actualidad de España' },
         { id: 'importacion',  label: 'De importación · Mundo, Ciencia, Tecnología y Cultura Global' },
+        { id: 'km0',          label: 'Km 0 · Actualidad de Madrid' },
+        { id: 'origen',       label: 'De origen · Galicia' },
         { id: 'especialidad', label: 'Especialidad de la casa · Agenda Cultural y Ocio en Madrid' }
       ];
 
@@ -1816,7 +1816,7 @@
       const resetTagFilterBtn = document.getElementById('reset-tag-filter');
 
       let currentMenu = 'desayuno';
-      let currentOrigin = 'km0';
+      let currentOrigin = 'nacional';
       let activeTagFilter = null;
       let especialidadSubFilter = 'all';
       let shieldAmargo = false;
