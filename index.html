@@ -3343,6 +3343,10 @@
         panelCafeLeche.classList.toggle('hidden', menu !== 'cafe-con-leche');
         panelDesayuno.classList.toggle('hidden', menu !== 'desayuno');
 
+        currentOrigin = 'nacional';
+        updateOriginTabsVisual();
+        if (originScroller) originScroller.scrollTo({ left: 0, behavior: 'auto' });
+
         renderCartaGuide();
         renderCurrentSection();
       }
