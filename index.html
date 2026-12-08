@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth" data-menu="desayuno">
+<html lang="es" data-menu="desayuno">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -1099,15 +1099,74 @@
       z-index: 1;
     }
     .paper-curl-stage {
-      position: absolute;
-      left: 0;
-      right: 0;
+      position: fixed;
       pointer-events: none;
       z-index: 35;
       overflow: hidden;
-      border-radius: 6px;
       contain: layout paint;
     }
+
+    /* Esquinitas dobladas sutiles para pasar página */
+    .page-corner-fold {
+      position: fixed;
+      bottom: env(safe-area-inset-bottom, 0px);
+      width: 44px;
+      height: 44px;
+      z-index: 30;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+      opacity: 0.78;
+    }
+    .page-corner-fold:hover,
+    .page-corner-fold:active {
+      opacity: 1;
+      transform: scale(1.1);
+    }
+    .page-corner-fold-right {
+      right: 0;
+      transform-origin: bottom right;
+    }
+    .page-corner-fold-left {
+      left: 0;
+      transform-origin: bottom left;
+    }
+    .page-corner-fold-right::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(315deg, transparent 48%, rgba(0, 0, 0, 0.14) 50%, var(--bg-card) 53%, color-mix(in srgb, var(--border-soft) 70%, var(--bg-card)) 100%);
+      clip-path: polygon(100% 0, 0 100%, 100% 100%);
+      filter: drop-shadow(-2px -2px 3px rgba(0, 0, 0, 0.12));
+    }
+    .page-corner-fold-left::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(45deg, transparent 48%, rgba(0, 0, 0, 0.14) 50%, var(--bg-card) 53%, color-mix(in srgb, var(--border-soft) 70%, var(--bg-card)) 100%);
+      clip-path: polygon(0 0, 0 100%, 100% 100%);
+      filter: drop-shadow(2px -2px 3px rgba(0, 0, 0, 0.12));
+    }
+    html.dark .page-corner-fold-right::before {
+      background: linear-gradient(315deg, transparent 48%, rgba(0, 0, 0, 0.45) 50%, var(--bg-card) 53%, rgba(255, 255, 255, 0.14) 100%);
+    }
+    html.dark .page-corner-fold-left::before {
+      background: linear-gradient(45deg, transparent 48%, rgba(0, 0, 0, 0.45) 50%, var(--bg-card) 53%, rgba(255, 255, 255, 0.14) 100%);
+    }
+    .page-corner-fold span {
+      position: absolute;
+      bottom: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      pointer-events: none;
+      line-height: 1;
+    }
+    .page-corner-fold-right span { right: 6px; }
+    .page-corner-fold-left span { left: 6px; }
     /* Hoja anterior recortada en tiempo real por el plano de pliegue */
     .paper-curl-old {
       position: absolute;
@@ -1412,9 +1471,16 @@
       <div id="section-header" class="mb-5"></div>
       <div id="especialidad-filters" class="hidden mb-6 flex flex-wrap gap-2"></div>
       <div id="articles-container" class="space-y-6"></div>
-      <div id="page-turn-dock" class="mt-8 hidden"></div>
     </div>
   </main>
+
+  <!-- ESQUINITAS DOBLADAS SUTILES PARA PASAR PÁGINA -->
+  <button id="corner-turn-prev" type="button" aria-label="Página anterior" title="Página anterior" class="page-corner-fold page-corner-fold-left hidden">
+    <span>‹</span>
+  </button>
+  <button id="corner-turn-next" type="button" aria-label="Página siguiente" title="Página siguiente" class="page-corner-fold page-corner-fold-right hidden">
+    <span>›</span>
+  </button>
 
   <!-- PIE DE PÁGINA -->
   <footer class="max-w-4xl mx-auto px-4 sm:px-6 py-8 border-t text-center text-xs theme-muted" style="border-color: var(--border-soft);">
@@ -3293,99 +3359,29 @@
       }
 
       const ORIGIN_ORDER = ORIGIN_META.map((o) => o.id);
-      const ORIGIN_SHORT = {
-        km0: { name: 'Km 0', sub: 'Madrid' },
-        origen: { name: 'De origen', sub: 'Galicia' },
-        nacional: { name: 'Tueste nacional', sub: 'España' },
-        importacion: { name: 'De importación', sub: 'Mundo' },
-        especialidad: { name: 'Especialidad', sub: 'Ocio Madrid' }
-      };
       const newspaperSheet = document.getElementById('newspaper-sheet');
       const newspaperMain = document.getElementById('newspaper-main');
-      const pageTurnDock = document.getElementById('page-turn-dock');
+      const cornerPrevBtn = document.getElementById('corner-turn-prev');
+      const cornerNextBtn = document.getElementById('corner-turn-next');
       let isTurningPage = false;
 
       function scrollToMagazineNav() {
         const headerEl = document.querySelector('header');
-        if (!headerEl) {
-          window.scrollTo({ top: 0, behavior: 'auto' });
-          return;
-        }
-        const targetY = Math.max(0, headerEl.offsetTop + headerEl.offsetHeight - 6);
-        window.scrollTo({ top: targetY, behavior: 'auto' });
+        const targetY = headerEl ? Math.max(0, Math.round(headerEl.offsetTop + headerEl.offsetHeight - 6)) : 0;
+        htmlEl.style.scrollBehavior = 'auto';
+        document.documentElement.scrollTop = targetY;
+        document.body.scrollTop = targetY;
+        window.scrollTo(0, targetY);
       }
 
       function renderPageTurnDock() {
-        if (!pageTurnDock) return;
-        if (!currentOrigin) {
-          pageTurnDock.classList.add('hidden');
-          pageTurnDock.innerHTML = '';
-          return;
-        }
-        const idx = ORIGIN_ORDER.indexOf(currentOrigin);
-        if (idx === -1) return;
-        const prevId = ORIGIN_ORDER[(idx - 1 + ORIGIN_ORDER.length) % ORIGIN_ORDER.length];
-        const nextId = ORIGIN_ORDER[(idx + 1) % ORIGIN_ORDER.length];
-        const prevInfo = ORIGIN_SHORT[prevId];
-        const nextInfo = ORIGIN_SHORT[nextId];
-
-        pageTurnDock.classList.remove('hidden');
-        pageTurnDock.innerHTML = `
-          <div id="page-turn-bar" class="theme-card rounded-2xl border shadow-sm p-2.5 sm:p-3 select-none" style="touch-action: none;">
-            <div class="grid grid-cols-2 gap-2 sm:gap-3 items-stretch">
-              <button type="button" data-turn-dir="prev" class="group flex items-center gap-2.5 px-3.5 py-3 rounded-xl border text-left transition-all hover:opacity-90 active:scale-[0.98] cursor-pointer" style="border-color: var(--border-soft); background-color: var(--bg-page);">
-                <span class="text-lg sm:text-xl leading-none font-bold transition-transform group-hover:-translate-x-0.5" style="color: var(--accent);">←</span>
-                <div class="min-w-0">
-                  <div class="text-[10px] uppercase tracking-wider font-bold theme-muted">Página anterior</div>
-                  <div class="text-xs sm:text-sm font-bold truncate">${prevInfo.name}</div>
-                  <div class="text-[11px] theme-muted truncate">${prevInfo.sub}</div>
-                </div>
-              </button>
-              <button type="button" data-turn-dir="next" class="group flex items-center justify-end gap-2.5 px-3.5 py-3 rounded-xl text-right transition-all hover:opacity-95 active:scale-[0.98] cursor-pointer theme-accent-bg shadow-sm">
-                <div class="min-w-0">
-                  <div class="text-[10px] uppercase tracking-wider font-bold opacity-80">Pasar página</div>
-                  <div class="text-xs sm:text-sm font-bold truncate">${nextInfo.name}</div>
-                  <div class="text-[11px] opacity-85 truncate">${nextInfo.sub}</div>
-                </div>
-                <span class="text-lg sm:text-xl leading-none font-bold transition-transform group-hover:translate-x-0.5">→</span>
-              </button>
-            </div>
-            <div class="mt-2 flex items-center justify-between px-1 text-[10px] sm:text-[11px] theme-muted">
-              <span>↔ Desliza a izquierda o derecha en esta barra</span>
-              <span class="font-bold">Sección ${idx + 1} de ${ORIGIN_ORDER.length}</span>
-            </div>
-          </div>
-        `;
-
-        const bar = document.getElementById('page-turn-bar');
-        if (!bar) return;
-
-        bar.querySelectorAll('[data-turn-dir]').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            stepOriginBySwipe(btn.getAttribute('data-turn-dir'));
-          });
-        });
-
-        let startX = 0;
-        let startY = 0;
-        let startTime = 0;
-        bar.addEventListener('touchstart', (e) => {
-          if (e.touches.length !== 1) return;
-          startX = e.touches[0].clientX;
-          startY = e.touches[0].clientY;
-          startTime = Date.now();
-        }, { passive: true });
-
-        bar.addEventListener('touchend', (e) => {
-          if (!e.changedTouches.length) return;
-          const dx = e.changedTouches[0].clientX - startX;
-          const dy = e.changedTouches[0].clientY - startY;
-          const elapsed = Date.now() - startTime;
-          if (elapsed < 800 && Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy)) {
-            stepOriginBySwipe(dx < 0 ? 'next' : 'prev');
-          }
-        }, { passive: true });
+        const show = Boolean(currentOrigin);
+        if (cornerPrevBtn) cornerPrevBtn.classList.toggle('hidden', !show);
+        if (cornerNextBtn) cornerNextBtn.classList.toggle('hidden', !show);
       }
+
+      if (cornerPrevBtn) cornerPrevBtn.addEventListener('click', () => stepOriginBySwipe('prev'));
+      if (cornerNextBtn) cornerNextBtn.addEventListener('click', () => stepOriginBySwipe('next'));
 
       function setOrigin(origin, direction) {
         if (origin === currentOrigin) return;
@@ -3424,16 +3420,19 @@
         if (isTurningPage) return;
         isTurningPage = true;
 
-        // 1. Capturar la franja visible actual ANTES de cambiar de sección ni mover el scroll
+        // 1. Capturar la vista exacta actual ANTES de cambiar el DOM ni mover el scroll
         const mainRect = newspaperMain.getBoundingClientRect();
-        const W = Math.max(mainRect.width, 300);
-        const visibleTop = Math.max(0, -mainRect.top);
-        const H = Math.max(360, Math.min(window.innerHeight - 60, mainRect.height - visibleTop + 80));
+        const navEl = document.getElementById('origin-nav');
+        const navRect = navEl ? navEl.getBoundingClientRect() : { bottom: 0 };
+        const stageTop = Math.max(0, Math.round(navRect.bottom));
+        const W = Math.max(Math.round(mainRect.width), 300);
+        const H = Math.max(320, Math.round(window.innerHeight - stageTop));
+        const snapshotOffsetY = Math.round(mainRect.top - stageTop);
 
         const buildSnapshotClone = () => {
           const wrap = document.createElement('div');
           wrap.className = 'paper-curl-snapshot-inner px-4 sm:px-6 py-6 sm:py-8';
-          wrap.style.top = `${-visibleTop}px`;
+          wrap.style.top = `${snapshotOffsetY}px`;
           const clone = newspaperSheet.cloneNode(true);
           clone.removeAttribute('id');
           clone.querySelectorAll('[id]').forEach((el) => el.removeAttribute('id'));
@@ -3446,10 +3445,12 @@
         const oldSnapshotA = buildSnapshotClone();
         const oldSnapshotB = buildSnapshotClone();
 
-        // 2. Posicionar el pliegue en top=0 del contenido (justo bajo la barra de orígenes)
+        // 2. Fijar el pliegue en viewport (position: fixed) justo bajo la barra de orígenes
         const curlStage = document.createElement('div');
         curlStage.className = 'paper-curl-stage';
-        curlStage.style.top = '0px';
+        curlStage.style.top = `${stageTop}px`;
+        curlStage.style.left = `${Math.round(mainRect.left)}px`;
+        curlStage.style.width = `${W}px`;
         curlStage.style.height = `${H}px`;
         curlStage.setAttribute('aria-hidden', 'true');
 
@@ -3502,24 +3503,31 @@
           return `polygon(${poly.map((pt) => `${pt[0].toFixed(1)}px ${pt[1].toFixed(1)}px`).join(', ')})`;
         };
 
-        // 3. Renderizar la nueva sección Y situar el scroll en la barra de orígenes ANTES de voltear
-        // Así al levantarse la hoja aparece directamente el inicio de la nueva categoría, sin salto al final
+        // 3. Montar el telón fijo de la hoja anterior, renderizar la nueva sección
+        //    y teletransportar el scroll instantáneamente (0ms) a la barra de orígenes
+        //    TODO en el mismo frame síncrono antes del primer pintado -> CERO scroll visible
+        document.body.appendChild(curlStage);
         currentOrigin = origin;
         updateOriginTabsVisual();
         renderCurrentSection();
+        scrollToMagazineNav();
         if (origin && originScroller) {
           const activeTab = originScroller.querySelector(`[data-origin="${origin}"]`);
           if (activeTab) {
             activeTab.scrollIntoView({ behavior: 'auto', inline: 'center', block: 'nearest' });
           }
         }
-        scrollToMagazineNav();
-        newspaperMain.appendChild(curlStage);
+        // Recalcular stageTop por si la barra sticky se ajustó al borde superior
+        if (navEl) {
+          const settledTop = Math.max(0, Math.round(navEl.getBoundingClientRect().bottom));
+          curlStage.style.top = `${settledTop}px`;
+          curlStage.style.height = `${Math.max(320, Math.round(window.innerHeight - settledTop))}px`;
+        }
 
         const isPrev = dir === 'prev';
         const cx = isPrev ? 0 : W;
         const cy = H;
-        const duration = 480;
+        const duration = 460;
         const startTime = performance.now();
 
         const easeInOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
@@ -3589,6 +3597,56 @@
           ? (idx + 1) % ORIGIN_ORDER.length
           : (idx - 1 + ORIGIN_ORDER.length) % ORIGIN_ORDER.length;
         setOrigin(ORIGIN_ORDER[nextIdx], direction);
+      }
+
+      // Gesto táctil horizontal con bloqueo de eje en todo el documento de artículos (móvil y tablet)
+      if (newspaperMain) {
+        let touchStartX = 0;
+        let touchStartY = 0;
+        let touchStartTime = 0;
+        let gestureLock = null; // 'h' | 'v' | null
+        let ignoreSwipe = false;
+
+        newspaperMain.addEventListener('touchstart', (e) => {
+          if (e.touches.length !== 1) {
+            ignoreSwipe = true;
+            return;
+          }
+          const t = e.target;
+          ignoreSwipe = Boolean(t && t.closest && t.closest('input, select, textarea, .overflow-x-auto'));
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+          touchStartTime = Date.now();
+          gestureLock = null;
+        }, { passive: true });
+
+        newspaperMain.addEventListener('touchmove', (e) => {
+          if (ignoreSwipe || e.touches.length !== 1) return;
+          const dx = e.touches[0].clientX - touchStartX;
+          const dy = e.touches[0].clientY - touchStartY;
+
+          if (!gestureLock && Math.hypot(dx, dy) > 10) {
+            gestureLock = Math.abs(dx) > Math.abs(dy) * 1.25 ? 'h' : 'v';
+          }
+          if (gestureLock === 'h') {
+            e.preventDefault();
+          }
+        }, { passive: false });
+
+        newspaperMain.addEventListener('touchend', (e) => {
+          if (ignoreSwipe || !e.changedTouches.length) return;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          const elapsed = Date.now() - touchStartTime;
+          const isHorizontalSwipe =
+            (gestureLock === 'h' && Math.abs(dx) > 42) ||
+            (elapsed < 350 && Math.abs(dx) > 35 && Math.abs(dx) > Math.abs(dy) * 1.35);
+
+          if (isHorizontalSwipe) {
+            stepOriginBySwipe(dx < 0 ? 'next' : 'prev');
+          }
+          gestureLock = null;
+        }, { passive: true });
       }
 
       document.querySelectorAll('.menu-btn').forEach((b) => {
