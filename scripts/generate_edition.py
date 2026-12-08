@@ -23,7 +23,7 @@ from qa_validator import sanitize_and_validate
 from sources import fetch_kinepolis_movies, fetch_madrid_weather, fetch_rss_for_origin
 
 MADRID_TZ = ZoneInfo("Europe/Madrid")
-DEFAULT_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash"]
+DEFAULT_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 
 
 def _extract_json(text: str) -> dict[str, Any]:

@@ -19,18 +19,15 @@ HTTP_TIMEOUT = 15
 # Curated RSS feeds per editorial origin (100% free, verified article URLs)
 RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
     "km0": [
-        ("El País Madrid", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/madrid/portada"),
         ("20minutos Madrid", "https://www.20minutos.es/rss/madrid/"),
         ("elDiario.es Madrid", "https://www.eldiario.es/rss/section/20030/"),
         ("Europa Press Madrid", "https://www.europapress.es/rss/rss.aspx?ch=00068"),
         ("Madridiario", "https://www.madridiario.es/rss/portada"),
-        ("Telemadrid", "https://www.telemadrid.es/rss/madrid/"),
     ],
     "origen": [
         ("La Voz de Galicia", "https://www.lavozdegalicia.es/index.xml"),
         ("La Voz de Galicia — Galicia", "https://www.lavozdegalicia.es/galicia/index.xml"),
         ("Europa Press Galicia", "https://www.europapress.es/rss/rss.aspx?ch=00073"),
-        ("Faro de Vigo", "https://www.farodevigo.es/rss/section/12500"),
         ("elDiario.es Galicia", "https://www.eldiario.es/rss/section/20032/"),
     ],
     "nacional": [
@@ -47,14 +44,12 @@ RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
         ("El País Ciencia", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada"),
         ("El País Tecnología", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"),
         ("El País Economía", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada"),
-        ("Agencia SINC", "https://www.agenciasinc.es/rss/noticias"),
         ("Xataka", "https://www.xataka.com/feedburner.xml"),
         ("Espinof", "https://www.espinof.com/feedburner.xml"),
         ("20minutos Gente", "https://www.20minutos.es/rss/gente/"),
     ],
     "especialidad": [
         ("Madrid Secreto", "https://madridsecreto.co/feed/"),
-        ("Time Out Madrid", "https://www.timeout.es/madrid/es/rss.xml"),
         ("Espinof Cine", "https://www.espinof.com/categoria/estrenos/rss2.xml"),
         ("Teatro Madrid", "https://teatromadrid.com/feed/"),
     ],
