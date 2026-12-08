@@ -1417,6 +1417,12 @@
 
   <!-- PIE DE PÁGINA -->
   <footer class="max-w-4xl mx-auto px-4 sm:px-6 py-8 border-t text-center text-xs theme-muted" style="border-color: var(--border-soft);">
+    <div id="mark-read-wrapper" class="mb-5 hidden">
+      <button id="mark-read-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold border shadow-sm transition-all cursor-pointer theme-card hover:opacity-90">
+        <span id="mark-read-icon">○</span>
+        <span id="mark-read-label">Marcar esta edición como leída</span>
+      </button>
+    </div>
     <p id="footer-edition-meta" class="font-bold">RESPIRO A LA CARTA</p>
     <p class="mt-1">Edición exclusiva para Rebeca · 5 Orígenes · 17 Etiquetas · Cero deportes, cero ruido, a tu ritmo.</p>
   </footer>
@@ -1427,7 +1433,7 @@
       <div class="flex items-start justify-between gap-3 pb-3 border-b" style="border-color: var(--border-soft);">
         <div>
           <h2 class="font-display text-xl font-bold flex items-center gap-2"><span>📅</span> Hemeroteca</h2>
-          <p class="text-xs theme-muted mt-0.5">Elige cualquier día para leer su edición completa (hasta 90 días).</p>
+          <p id="archive-summary-text" class="text-xs theme-muted mt-0.5">Elige cualquier día para leer su edición completa (hasta 90 días).</p>
         </div>
         <button id="archive-close-btn" type="button" aria-label="Cerrar hemeroteca" class="px-2.5 py-1 rounded-full text-xs font-bold theme-card border hover:opacity-80 cursor-pointer">✕</button>
       </div>
@@ -1442,6 +1448,24 @@
   <!-- ===================================================================== -->
   <script>
     /* === DYNAMIC_EDITION_LOADER === */
+    const READ_STORAGE_KEY = 'respiro_read_editions_v1';
+
+    function getReadSet() {
+      try {
+        const raw = localStorage.getItem(READ_STORAGE_KEY);
+        const arr = raw ? JSON.parse(raw) : [];
+        return new Set(Array.isArray(arr) ? arr : []);
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveReadSet(set) {
+      try {
+        localStorage.setItem(READ_STORAGE_KEY, JSON.stringify(Array.from(set)));
+      } catch {}
+    }
+
     async function loadRespiroEdition() {
       const params = new URLSearchParams(window.location.search);
       const requestedDate = params.get('edition');
@@ -1453,6 +1477,11 @@
       const closeBtn = document.getElementById('archive-close-btn');
       const listEl = document.getElementById('archive-list');
       const badgeEl = document.getElementById('archive-count-badge');
+      const summaryEl = document.getElementById('archive-summary-text');
+      const markWrap = document.getElementById('mark-read-wrapper');
+      const markBtn = document.getElementById('mark-read-btn');
+      const markIcon = document.getElementById('mark-read-icon');
+      const markLabel = document.getElementById('mark-read-label');
 
       if (openBtn && modal) {
         openBtn.addEventListener('click', () => modal.showModal());
@@ -1469,18 +1498,13 @@
         });
       }
 
-      // Populate archive modal & banner in parallel (non-blocking)
+      // Populate archive modal, read status & banner in parallel (non-blocking)
       fetch('data/index.json', { cache: 'no-store' })
         .then((r) => (r.ok ? r.json() : null))
         .then((idx) => {
           if (!listEl || !idx || !Array.isArray(idx.editions) || idx.editions.length < 1) return;
           const latestDate = idx.editions[0].date;
           const activeDate = isValidDate ? requestedDate : latestDate;
-
-          if (badgeEl && idx.editions.length > 1) {
-            badgeEl.textContent = String(idx.editions.length);
-            badgeEl.classList.remove('hidden');
-          }
 
           if (isValidDate && requestedDate !== latestDate) {
             const banner = document.getElementById('past-edition-banner');
@@ -1494,29 +1518,102 @@
             if (backLink) backLink.href = window.location.pathname;
           }
 
-          listEl.innerHTML = idx.editions
-            .map((ed, i) => {
-              const isLatest = i === 0;
-              const isActive = ed.date === activeDate;
-              const href = isLatest ? window.location.pathname : `?edition=${encodeURIComponent(ed.date)}`;
-              const pills = [
-                isLatest ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold theme-accent-bg">Hoy</span>' : '',
-                isActive ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold border" style="border-color: var(--accent); color: var(--accent);">Leyendo</span>' : ''
-              ].filter(Boolean).join(' ');
-              return `
-                <a href="${href}" class="flex items-center justify-between gap-3 p-3 rounded-xl border transition-all hover:opacity-90 ${isActive ? 'ring-1' : 'theme-card'}" style="${isActive ? 'border-color: var(--accent); background-color: var(--bg-card); --tw-ring-color: var(--accent);' : ''}">
-                  <div>
-                    <div class="text-sm font-bold">${ed.dateFull || ed.date}</div>
-                    <div class="text-[11px] theme-muted">${ed.date}</div>
-                  </div>
-                  <div class="flex items-center gap-1.5 shrink-0">${pills}</div>
-                </a>`;
-            })
-            .join('');
+          function renderArchiveUI() {
+            const readSet = getReadSet();
+            const isCurrentRead = readSet.has(activeDate);
+            const unreadCount = idx.editions.filter((ed) => !readSet.has(ed.date)).length;
+            const readCount = idx.editions.length - unreadCount;
 
-          if (idx.editions.length === 1) {
-            listEl.innerHTML += '<p class="text-[11px] theme-muted text-center pt-2">Cada mañana a las 8:00 se añadirá automáticamente una nueva edición aquí.</p>';
+            if (badgeEl) {
+              if (unreadCount > 0) {
+                badgeEl.textContent = String(unreadCount);
+                badgeEl.title = `${unreadCount} edición(es) sin leer`;
+                badgeEl.classList.remove('hidden');
+              } else {
+                badgeEl.classList.add('hidden');
+              }
+            }
+
+            if (summaryEl) {
+              summaryEl.textContent = unreadCount === 0
+                ? `¡Al día! Has leído las ${readCount} edición(es) disponibles.`
+                : `${unreadCount} sin leer · ${readCount} leída(s) · Pulsa ✓ para marcar o desmarcar.`;
+            }
+
+            if (markWrap && markBtn && markIcon && markLabel) {
+              markWrap.classList.remove('hidden');
+              if (isCurrentRead) {
+                markIcon.textContent = '✅';
+                markLabel.textContent = 'Edición marcada como leída (pulsar para desmarcar)';
+                markBtn.classList.add('theme-accent-bg');
+                markBtn.classList.remove('theme-card');
+              } else {
+                markIcon.textContent = '✓';
+                markLabel.textContent = 'Marcar esta edición como leída';
+                markBtn.classList.remove('theme-accent-bg');
+                markBtn.classList.add('theme-card');
+              }
+            }
+
+            listEl.innerHTML = idx.editions
+              .map((ed, i) => {
+                const isLatest = i === 0;
+                const isActive = ed.date === activeDate;
+                const isRead = readSet.has(ed.date);
+                const href = isLatest ? window.location.pathname : `?edition=${encodeURIComponent(ed.date)}`;
+                const pills = [
+                  isLatest ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold theme-accent-bg">Hoy</span>' : '',
+                  isActive ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold border" style="border-color: var(--accent); color: var(--accent);">Leyendo</span>' : '',
+                  isRead
+                    ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">Leído</span>'
+                    : '<span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-amber-500/15 text-amber-800 dark:text-amber-300">Sin leer</span>'
+                ].filter(Boolean).join(' ');
+
+                return `
+                  <div class="flex items-center gap-2 p-2.5 rounded-xl border transition-all ${isActive ? 'ring-1' : 'theme-card'} ${isRead && !isActive ? 'opacity-75' : ''}" style="${isActive ? 'border-color: var(--accent); background-color: var(--bg-card); --tw-ring-color: var(--accent);' : ''}">
+                    <button type="button" data-toggle-read="${ed.date}" title="${isRead ? 'Marcar como no leída' : 'Marcar como leída'}" aria-label="${isRead ? 'Marcar como no leída' : 'Marcar como leída'}" class="w-8 h-8 rounded-full border flex items-center justify-center shrink-0 text-sm transition-all cursor-pointer ${isRead ? 'bg-emerald-600 text-white border-emerald-600' : 'theme-card hover:opacity-80'}">
+                      ${isRead ? '✓' : '○'}
+                    </button>
+                    <a href="${href}" class="flex-1 min-w-0 flex items-center justify-between gap-2 hover:opacity-85">
+                      <div class="min-w-0">
+                        <div class="text-sm font-bold truncate">${ed.dateFull || ed.date}</div>
+                        <div class="text-[11px] theme-muted">${ed.date}</div>
+                      </div>
+                      <div class="flex items-center gap-1 shrink-0">${pills}</div>
+                    </a>
+                  </div>`;
+              })
+              .join('');
+
+            if (idx.editions.length === 1) {
+              listEl.innerHTML += '<p class="text-[11px] theme-muted text-center pt-2">Cada mañana a las 8:00 se añadirá automáticamente una nueva edición aquí.</p>';
+            }
+
+            listEl.querySelectorAll('[data-toggle-read]').forEach((btn) => {
+              btn.addEventListener('click', (ev) => {
+                ev.preventDefault();
+                ev.stopPropagation();
+                const d = btn.getAttribute('data-toggle-read');
+                const set = getReadSet();
+                if (set.has(d)) set.delete(d);
+                else set.add(d);
+                saveReadSet(set);
+                renderArchiveUI();
+              });
+            });
           }
+
+          if (markBtn) {
+            markBtn.addEventListener('click', () => {
+              const set = getReadSet();
+              if (set.has(activeDate)) set.delete(activeDate);
+              else set.add(activeDate);
+              saveReadSet(set);
+              renderArchiveUI();
+            });
+          }
+
+          renderArchiveUI();
         })
         .catch(() => {});
 
