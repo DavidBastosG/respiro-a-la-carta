@@ -12,6 +12,8 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
+import requests
+
 from prompts import (
     build_especialidad_prompt,
     build_keys_and_charts_prompt,
@@ -24,6 +26,11 @@ from sources import fetch_kinepolis_movies, fetch_madrid_weather, fetch_rss_for_
 
 MADRID_TZ = ZoneInfo("Europe/Madrid")
 DEFAULT_MODELS = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
+DEFAULT_OPENROUTER_FREE_MODELS = [
+    "openrouter/free",
+    "meta-llama/llama-3.3-70b-instruct:free",
+    "google/gemma-3-27b-it:free",
+]
 
 
 def _extract_json(text: str) -> dict[str, Any]:
@@ -31,38 +38,117 @@ def _extract_json(text: str) -> dict[str, Any]:
     if raw.startswith("```"):
         raw = re.sub(r"^```(?:json)?\s*", "", raw)
         raw = re.sub(r"\s*```$", "", raw)
+    # Fallback: extract first {...} object if model added prose around JSON
+    if not raw.startswith("{"):
+        start = raw.find("{")
+        end = raw.rfind("}")
+        if start != -1 and end != -1 and end > start:
+            raw = raw[start : end + 1]
     return json.loads(raw)
 
 
-def call_gemini_json(client: Any, prompt: str, models: list[str], label: str) -> dict[str, Any]:
-    """Call Gemini API expecting strict JSON, with model fallback and polite retry."""
-    from google.genai import types
-
+def call_openrouter_json(
+    api_key: str,
+    prompt: str,
+    models: list[str],
+    label: str,
+) -> dict[str, Any]:
+    """Fallback to OpenRouter 100% free models (:free) expecting JSON."""
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Content-Type": "application/json",
+        "HTTP-Referer": "https://davidbastosg.github.io/respiro-a-la-carta/",
+        "X-Title": "RESPIRO A LA CARTA",
+    }
     last_err: Exception | None = None
     for model_name in models:
-        for attempt in range(1, 4):
+        for attempt in range(1, 3):
             try:
-                print(f"  [Gemini] {label} -> {model_name} (intento {attempt})")
-                resp = client.models.generate_content(
-                    model=model_name,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(
-                        response_mime_type="application/json",
-                        temperature=0.4,
-                    ),
+                print(f"  [OpenRouter] {label} -> {model_name} (intento {attempt})")
+                payload: dict[str, Any] = {
+                    "model": model_name,
+                    "messages": [
+                        {
+                            "role": "system",
+                            "content": "Responde SIEMPRE únicamente con un objeto JSON válido, sin texto adicional ni bloques markdown.",
+                        },
+                        {"role": "user", "content": prompt},
+                    ],
+                    "temperature": 0.4,
+                }
+                if attempt == 1:
+                    payload["response_format"] = {"type": "json_object"}
+                resp = requests.post(
+                    "https://openrouter.ai/api/v1/chat/completions",
+                    headers=headers,
+                    json=payload,
+                    timeout=120,
                 )
-                return _extract_json(resp.text)
+                if resp.status_code == 400 and "response_format" in payload:
+                    payload.pop("response_format", None)
+                    resp = requests.post(
+                        "https://openrouter.ai/api/v1/chat/completions",
+                        headers=headers,
+                        json=payload,
+                        timeout=120,
+                    )
+                resp.raise_for_status()
+                content = resp.json()["choices"][0]["message"]["content"]
+                return _extract_json(content)
             except Exception as exc:
                 last_err = exc
                 err_str = str(exc)
-                print(f"  [Gemini warn] {label} ({model_name}): {err_str[:180]}")
-                # Rate limit or transient error: wait and retry
-                if "429" in err_str or "RESOURCE_EXHAUSTED" in err_str or "503" in err_str:
-                    time.sleep(15 * attempt)
-                elif "404" in err_str or "NOT_FOUND" in err_str:
-                    break  # Try next model
+                print(f"  [OpenRouter warn] {label} ({model_name}): {err_str[:180]}")
+                if "429" in err_str or "503" in err_str:
+                    time.sleep(10 * attempt)
+                elif "404" in err_str or "402" in err_str:
+                    break
                 else:
-                    time.sleep(5 * attempt)
+                    time.sleep(4 * attempt)
+    raise RuntimeError(f"Failed OpenRouter fallback for '{label}': {last_err}")
+
+
+def call_llm_json(
+    gemini_client: Any,
+    gemini_models: list[str],
+    openrouter_key: str,
+    openrouter_models: list[str],
+    prompt: str,
+    label: str,
+) -> dict[str, Any]:
+    """Call Gemini Free Tier first, falling back automatically to OpenRouter :free models."""
+    last_err: Exception | None = None
+    if gemini_client is not None:
+        from google.genai import types
+
+        for model_name in gemini_models:
+            for attempt in range(1, 3):
+                try:
+                    print(f"  [Gemini] {label} -> {model_name} (intento {attempt})")
+                    resp = gemini_client.models.generate_content(
+                        model=model_name,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                            temperature=0.4,
+                        ),
+                    )
+                    return _extract_json(resp.text)
+                except Exception as exc:
+                    last_err = exc
+                    err_str = str(exc)
+                    print(f"  [Gemini warn] {label} ({model_name}): {err_str[:180]}")
+                    if "429" in err_str or "RESOURCE_EXHAUSTED" in err_str or "503" in err_str:
+                        time.sleep(12 * attempt)
+                    elif "404" in err_str or "NOT_FOUND" in err_str:
+                        break
+                    else:
+                        time.sleep(4 * attempt)
+
+    if openrouter_key:
+        print(f"  [Fallback] Activando OpenRouter (:free) para '{label}'...")
+        return call_openrouter_json(openrouter_key, prompt, openrouter_models, label)
+
     raise RuntimeError(f"Failed Gemini call for '{label}': {last_err}")
 
 
@@ -168,17 +254,27 @@ def main() -> int:
         return 0
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        print("ERROR: Falta la variable de entorno GEMINI_API_KEY.", file=sys.stderr)
+    openrouter_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    if not api_key and not openrouter_key:
+        print("ERROR: Falta GEMINI_API_KEY u OPENROUTER_API_KEY.", file=sys.stderr)
         return 1
 
-    from google import genai
+    client = None
+    if api_key:
+        from google import genai
+        client = genai.Client(api_key=api_key)
 
-    client = genai.Client(api_key=api_key)
     env_model = os.environ.get("GEMINI_MODEL", "").strip()
     models = [env_model] + [m for m in DEFAULT_MODELS if m != env_model] if env_model else DEFAULT_MODELS
 
-    # 2. Generate each origin in a focused, small Gemini call (avoids truncation & respects free tier)
+    env_or_model = os.environ.get("OPENROUTER_MODEL", "").strip()
+    openrouter_models = (
+        [env_or_model] + [m for m in DEFAULT_OPENROUTER_FREE_MODELS if m != env_or_model]
+        if env_or_model
+        else DEFAULT_OPENROUTER_FREE_MODELS
+    )
+
+    # 2. Generate each origin in a focused, small call (avoids truncation & respects free tier)
     print("[2/4] Redactando bloques editoriales por origen...")
     all_news: list[dict[str, Any]] = []
     for origin in ("km0", "origen", "nacional", "importacion"):
@@ -189,7 +285,7 @@ def main() -> int:
             rss_items=rss_by_origin[origin],
             madrid_weather=madrid_weather if origin == "km0" else None,
         )
-        res = call_gemini_json(client, prompt, models, label=f"origin:{origin}")
+        res = call_llm_json(client, models, openrouter_key, openrouter_models, prompt, label=f"origin:{origin}")
         block_news = res.get("news", [])
         if origin == "km0":
             # Inject exact Open-Meteo madridWeather object into cafe-tiempo card
@@ -217,7 +313,7 @@ def main() -> int:
                     "sources": [{"name": "eltiempo.es — Madrid por horas", "url": madrid_weather["dayUrl"]}],
                 })
         all_news.extend(block_news)
-        time.sleep(5)  # Polite spacing for Gemini Free Tier RPM
+        time.sleep(5)  # Polite spacing for Free Tier RPM
 
     # 3. Especialidad de la casa
     if need_especialidad:
@@ -228,7 +324,7 @@ def main() -> int:
             kinepolis_movies=kinepolis_movies,
             leisure_items=leisure_items,
         )
-        esp_res = call_gemini_json(client, esp_prompt, models, label="especialidad")
+        esp_res = call_llm_json(client, models, openrouter_key, openrouter_models, esp_prompt, label="especialidad")
         especialidad = esp_res.get("especialidad", [])
         time.sleep(5)
     else:
@@ -237,7 +333,7 @@ def main() -> int:
     # 4. Three keys + real charts
     print("[3/4] Generando Las 3 claves del día y gráficos...")
     kc_prompt = build_keys_and_charts_prompt(date_full, all_news)
-    kc_res = call_gemini_json(client, kc_prompt, models, label="keys_and_charts")
+    kc_res = call_llm_json(client, models, openrouter_key, openrouter_models, kc_prompt, label="keys_and_charts")
     three_keys = kc_res.get("threeKeys", [])
     raw_charts = kc_res.get("charts", {})
 
