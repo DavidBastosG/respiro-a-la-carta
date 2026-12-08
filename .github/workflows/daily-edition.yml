@@ -2,8 +2,9 @@ name: Daily Edition Generator
 
 on:
   schedule:
-    # 05:45 UTC = 06:45 CET (invierno) / 07:45 CEST (verano) en España -> siempre listo antes de las 08:00
-    - cron: '45 5 * * *'
+    # Disparo a las 07:00 hora exacta de España todo el año (06:00 UTC en invierno CET / 05:00 UTC en verano CEST)
+    - cron: '0 5 * * *'
+    - cron: '0 6 * * *'
   workflow_dispatch:
     inputs:
       force_especialidad:
@@ -23,10 +24,25 @@ jobs:
   generate-and-publish:
     runs-on: ubuntu-latest
     steps:
+      - name: Check Madrid local hour (07:00 CET/CEST)
+        id: check_time
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            HOUR_MADRID=$(TZ="Europe/Madrid" date +%H)
+            if [ "$HOUR_MADRID" != "07" ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "Son las ${HOUR_MADRID}:xx en Madrid; esperando al disparo de las 07:00."
+              exit 0
+            fi
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+
       - name: Checkout code (main)
+        if: steps.check_time.outputs.skip != 'true'
         uses: actions/checkout@v4
 
       - name: Preserve existing archive from gh-pages
+        if: steps.check_time.outputs.skip != 'true'
         uses: actions/checkout@v4
         continue-on-error: true
         with:
@@ -34,6 +50,7 @@ jobs:
           path: _published
 
       - name: Restore existing archive into public/data
+        if: steps.check_time.outputs.skip != 'true'
         run: |
           if [ -d "_published/data/archive" ]; then
             mkdir -p public/data/archive
@@ -47,15 +64,18 @@ jobs:
           fi
 
       - name: Setup Python 3.12
+        if: steps.check_time.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: 'pip'
 
       - name: Install dependencies
+        if: steps.check_time.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
       - name: Generate today's edition
+        if: steps.check_time.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
@@ -69,6 +89,7 @@ jobs:
           python scripts/generate_edition.py $ARGS
 
       - name: Publish PWA + archive to gh-pages
+        if: steps.check_time.outputs.skip != 'true'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
