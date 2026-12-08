@@ -1,0 +1,257 @@
+"""Editorial prompts implementing Biblia Editorial — RESPIRO A LA CARTA (v1.0)."""
+from __future__ import annotations
+
+import datetime as dt
+import json
+from typing import Any
+
+EXCLUDED_POLITICIANS = [
+    "Isabel Díaz Ayuso",
+    "Santiago Abascal",
+    "Alberto Núñez Feijóo",
+    "Pedro Sánchez",
+    "Ada Colau",
+    "Irene Montero",
+    "Pablo Iglesias",
+]
+
+CURIOSITE_BY_WEEKDAY = {
+    0: "Biología, comportamiento animal o maravillas de la naturaleza",
+    1: "Astronomía, geología y secretos del planeta Tierra",
+    2: "Neurociencia, psicología humana y percepción",
+    3: "Historia insólita, arqueología y civilizaciones antiguas",
+    4: "Física cotidiana, química sorprendente e inventos curiosos",
+    5: "Grandes misterios científicos, oceanografía o paradojas matemáticas",
+    6: "Grandes misterios científicos, oceanografía o paradojas matemáticas",
+}
+
+COMMON_EDITORIAL_RULES = """
+Eres el redactor jefe de «RESPIRO A LA CARTA», diario digital matinal exclusivo para Rebeca.
+TONO: Periodístico, riguroso, profundo, claro, ameno y pausado. Cero sensacionalismo y cero clickbait.
+PROHIBICIONES ABSOLUTAS:
+1. CERO fútbol y CERO deportes en ninguna sección.
+2. CERO moda, belleza, maquillaje o alfombras rojas en Café bombón.
+3. CERO planes con alcohol, tardeo o fiesta nocturna en De temporada.
+4. CERO espectáculos infantiles en El capricho (todo orientado a adultos).
+5. CERO retos culturales y CERO encuestas (salvo hasBombonPoll: true SOLO en la tarjeta principal de cafe-bombon).
+6. Prohibido apelotonar noticias: cada noticia va en su propia tarjeta individual.
+7. Prohibido inventar URLs: en `sources` usa ÚNICAMENTE las URLs exactas de los artículos que te paso en el contexto. Si no hay URL verificada para un ítem (p. ej. K-afé o Té rojo), deja `sources: []`. Nunca enlaces a Netflix, HBO/Max o Prime Video.
+8. En `whoIsWho`, NUNCA incluyas a estos 7 políticos: Isabel Díaz Ayuso, Santiago Abascal, Alberto Núñez Feijóo, Pedro Sánchez, Ada Colau, Irene Montero, Pablo Iglesias.
+
+ESTÁNDAR DE REDACCIÓN DUAL (OBLIGATORIO en cada noticia):
+- shortTitle: Titular completo y autosuficiente.
+- shortSummary: 1 párrafo concreto y directo (40–60 palabras) con el dato clave.
+- longTitle: Titular largo periodístico.
+- longLead: Entradilla periodística de 1–2 frases potentes.
+- longParagraphs: Array de 3 a 5 párrafos extensos de periódico con ladillos internos usando `<h4 class="article-subhead">Subtítulo</h4>` al inicio de 1–2 párrafos. (EXCEPCIÓN: en `cafe-tiempo`, solo 1–2 párrafos breves y prácticos sin ladillos).
+- beginnerBox: `{ "title": "...", "text": "..." }` obligatorio en geopolítica, conflictos, instituciones complejas o ciencia avanzada; si no aplica, `null`.
+- whoIsWho: Array opcional `[{ "name", "role", "desc", "wiki" }]` (solo figuras relevantes que aporten contexto; si no aplica, `[]`).
+- moreContext: HTML con `<p><strong>...</strong> ...</p>` SOLO si aporta datos ocultos o conceptos técnicos/jurídicos/médicos explicados a nivel sencillo; en noticias sencillas o cerradas poner `null`.
+- hasBombonPoll: `false` (solo `true` en la tarjeta principal de `cafe-bombon`).
+- sources: `[{ "name": "Medio — Titular breve", "url": "https://..." }]`.
+
+DEVUELVE ÚNICAMENTE JSON VÁLIDO (sin bloques markdown ni texto extra).
+""".strip()
+
+
+def build_origin_prompt(
+    origin: str,
+    date_full: str,
+    weekday: int,
+    rss_items: list[dict[str, str]],
+    madrid_weather: dict[str, Any] | None = None,
+) -> str:
+    items_json = json.dumps(rss_items[:40], ensure_ascii=False, indent=1)
+
+    if origin == "km0":
+        weather_json = json.dumps(madrid_weather or {}, ensure_ascii=False)
+        spec = f"""
+ORIGEN: `km0` (Km 0 — Madrid). Fecha: {date_full}.
+CUOTA OBLIGATORIA: Genera entre 6 y 8 noticias en total:
+- 5 a 7 noticias reales de Madrid (Comunidad/Ayuntamiento, Metro/movilidad/DGT, sanidad, Guardia Civil/Policía en Madrid, y si hay urbanismo usa `cafe-urbano`, exclusiva de km0) ordenadas de mayor a menor relevancia.
+- ADEMÁS, incluye OBLIGATORIAMENTE 1 noticia con `tag: "cafe-tiempo"` (la última o destacada de tiempo) redactada como tarjeta meteorológica práctica (1–2 párrafos breves sin `<h4>`, `moreContext: null`) basada en estos datos reales de Madrid:
+{weather_json}
+(No hace falta que rellenes `madridWeather`, el script lo inyectará exacto).
+
+Etiquetas permitidas en `km0`: `cafe-mezcla`, `cafe-urbano`, `cafe-espresso`, `cafe-cortado`, `cafe-amargo`, `te-verde`, `te-economico`, `cafe-maquina`, `cafe-tiempo`.
+IDs: `"km0-1"`, `"km0-2"`, ... y `"km0-tiempo"` para la del tiempo.
+"""
+    elif origin == "origen":
+        spec = f"""
+ORIGEN: `origen` (De origen — Galicia). Fecha: {date_full}.
+CUOTA OBLIGATORIA: Genera entre 5 y 6 noticias reales de Galicia (priorizando La Voz de Galicia, operaciones policiales/antidroga con `cafe-cortado`, política gallega, sanidad/ciencia en Galicia, economía/infraestructuras), ordenadas de mayor a menor relevancia.
+Etiquetas permitidas: `cafe-mezcla`, `cafe-cortado`, `cafe-amargo`, `cafe-espresso`, `te-verde`, `te-economico`, `cafe-maquina`. (NO usar `cafe-urbano` ni `cafe-tiempo`).
+IDs: `"ori-1"`, `"ori-2"`, ...
+"""
+    elif origin == "nacional":
+        spec = f"""
+ORIGEN: `nacional` (Tueste nacional — España). Fecha: {date_full}.
+CUOTA OBLIGATORIA: Genera entre 6 y 8 noticias reales de portada nacional española (gobierno/tribunales, operaciones de Guardia Civil/Policía con `cafe-cortado`, vivienda/impuestos/luz/huelgas con `cafe-espresso`, economía nacional con `te-economico`, ciencia/sanidad con `te-verde`, sucesos graves con `cafe-amargo`), ordenadas de mayor a menor relevancia.
+Etiquetas permitidas: `cafe-mezcla`, `cafe-cortado`, `cafe-amargo`, `cafe-espresso`, `te-verde`, `te-economico`, `cafe-maquina`.
+IDs: `"nac-1"`, `"nac-2"`, ...
+"""
+    elif origin == "importacion":
+        curiosite_topic = CURIOSITE_BY_WEEKDAY.get(weekday, CURIOSITE_BY_WEEKDAY[0])
+        spec = f"""
+ORIGEN: `importacion` (De importación — Mundo + Secciones Especiales). Fecha: {date_full}.
+CUOTA OBLIGATORIA: Genera entre 10 y 12 tarjetas en total, ordenadas por relevancia y cubriendo OBLIGATORIAMENTE:
+- 5 a 6 noticias internacionales/ciencia/tech/economía global (`cafe-amargo` solo conflictos/guerras, `cafe-americano` EE. UU./América, `bubble-tea` cumbres/ONU/tendencias globales, `te-economico`, `te-verde`, `cafe-maquina`).
+- 1 tarjeta de `curiosite` (divulgación fascinante estilo Muy Interesante). TEMA DE HOY (rotación semanal): **{curiosite_topic}**. `moreContext: null`.
+- 1 tarjeta de `k-afe`: recomendación concreta de serie o reality coreano real en Netflix/HBO/Prime afín a El juego del calamar, El plan del diablo, The 8 Show o Tribunal de menores (sinopsis + por qué encaja, `sources: []`, `moreContext: null`).
+- 1 tarjeta de `te-rojo`: recomendación concreta de documental o serie real de true crime / investigación criminal en Netflix/HBO/Prime (`sources: []`, `moreContext: null`).
+- 1 tarjeta de `cafe-bombon`: prensa rosa / creadores / actores / cantantes (CERO moda, belleza o maquillaje). Poner `hasBombonPoll: true` y `moreContext: null`.
+IDs: `"imp-1"`, `"imp-2"`, ...
+"""
+    else:
+        raise ValueError(f"Unsupported origin: {origin}")
+
+    return f"""{COMMON_EDITORIAL_RULES}
+
+{spec}
+
+ARTÍCULOS REALES DE HOY (usa sus datos y URLs exactas en `sources`):
+{items_json}
+
+ESQUEMA DE RESPUESTA JSON:
+{{
+  "news": [
+    {{
+      "id": "...",
+      "origin": "{origin}",
+      "tag": "...",
+      "shortTitle": "...",
+      "shortSummary": "...",
+      "longTitle": "...",
+      "longLead": "...",
+      "longParagraphs": ["...", "<h4 class=\\"article-subhead\\">...</h4>..."],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [{{"name": "Medio — Titular breve", "url": "https://..."}}]
+    }}
+  ]
+}}
+"""
+
+
+def build_especialidad_prompt(
+    date_full: str,
+    season_icon: str,
+    season_label: str,
+    kinepolis_movies: list[dict[str, str]],
+    leisure_items: list[dict[str, str]],
+) -> str:
+    movies_json = json.dumps(kinepolis_movies, ensure_ascii=False, indent=1)
+    leisure_json = json.dumps(leisure_items[:30], ensure_ascii=False, indent=1)
+
+    return f"""{COMMON_EDITORIAL_RULES}
+
+SECCIÓN: `especialidad` (Especialidad de la casa — Madrid). Fecha: {date_full}. Estación: {season_icon} ({season_label}).
+
+CUOTA OBLIGATORIA:
+1. **Cine (`tag: "el-capricho"`, `subcat: "cine"`, `cardType: "cine"`) — Mínimo 8 películas** adultas/jóvenes-adultos (NUNCA infantiles) en Kinépolis Madrid Ciudad de la Imagen.
+   - Prioriza las películas extraídas de Kinépolis abajo; si la lista viene vacía o corta, usa estrenos actuales reales en cartelera de España (con `url: "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"`).
+   - Incluye `formatLabel` (ej. `"VOSE · VIP"` o `"4DX · IMAX"`), `formatStyle` (ej. `"background-color:#4a232b;color:#ffb4bc;"`), `title`, `synopsis`, `why`, `cta: "🍿 Ver pases en Kinépolis ↗"`, `url`.
+   - **NUNCA incluyas `place` ni `price` en tarjetas de cine.**
+2. **Teatro, Musicales y Circo (`tag: "el-capricho"`, `subcat: "teatro"` o `"circo"`, `cardType: "stage"`) — Mínimo 6 eventos adultos** en Madrid (NUNCA infantiles).
+   - `pill2`: `"🎭 Musical"`, `"🎭 Teatro"` o `"🎪 Circo"`.
+   - Incluye `title`, `synopsis`, `why`, `place`, `price`, `cta`, `url` (URL real de los artículos o `https://www.esmadrid.com/agenda-madrid`).
+3. **De temporada (`tag: "de-temporada"`, `cardType: "temporada"`) — Mínimo 3 tarjetas** de ocio en Madrid **SIN alcohol ni fiesta nocturna/tardeo**:
+   - Combina subcategorías: `eventos` (`pill2: "✨ ..."`), `escape` (`pill2: "🔒 Escape Room"` — siempre candado 🔒), `gastro` (`pill2: "🍽️ Gastronómico"`), `ocio` (`pill2: "{season_icon} ..."`).
+   - Incluye `title`, `synopsis`, `why`, `place`, `price`, `cta`, `url`.
+
+PELÍCULAS DETECTADAS EN KINÉPOLIS CIUDAD DE LA IMAGEN:
+{movies_json}
+
+AGENDA Y OCIO DE MADRID (RSS):
+{leisure_json}
+
+ESQUEMA DE RESPUESTA JSON:
+{{
+  "especialidad": [
+    {{
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Laser Ultra",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "...",
+      "synopsis": "...",
+      "why": "...",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/..."
+    }}
+  ]
+}}
+"""
+
+
+def build_keys_and_charts_prompt(date_full: str, all_news: list[dict[str, Any]]) -> str:
+    compact = [
+        {
+            "id": n.get("id"),
+            "origin": n.get("origin"),
+            "tag": n.get("tag"),
+            "shortTitle": n.get("shortTitle"),
+            "shortSummary": n.get("shortSummary"),
+        }
+        for n in all_news
+    ]
+    compact_json = json.dumps(compact, ensure_ascii=False, indent=1)
+
+    return f"""Eres el editor de portada de «RESPIRO A LA CARTA» ({date_full}).
+A partir de las noticias ya redactadas hoy, genera:
+1. `threeKeys`: Exactamente 3 claves ejecutivas de 1 frase (lectura en 30 segundos):
+   - `"1. Madrid (Km 0)"`
+   - `"2. España (Tueste nacional)"`
+   - `"3. Mundo (De importación)"`
+2. `charts`: Entre 2 y 3 gráficos reales basados ÚNICAMENTE en cifras mencionadas en las noticias de hoy (no inventes estadísticas; si una noticia tiene cifras comparables, úsalas). Cada gráfico debe indicar el `newsId` de la noticia a la que se asocia.
+
+NOTICIAS DE HOY:
+{compact_json}
+
+DEVUELVE ÚNICAMENTE JSON VÁLIDO:
+{{
+  "threeKeys": [
+    {{"originLabel": "1. Madrid (Km 0)", "text": "..."}},
+    {{"originLabel": "2. España (Tueste nacional)", "text": "..."}},
+    {{"originLabel": "3. Mundo (De importación)", "text": "..."}}
+  ],
+  "charts": {{
+    "chartEjemplo1": {{
+      "newsId": "km0-1",
+      "title": "📊 Título descriptivo",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " %",
+      "labels": ["A", "B"],
+      "values": [40, 20],
+      "colors": ["#664891", "#8f5c38"]
+    }}
+  }}
+}}
+"""
+
+
+def get_season_info(today: dt.date) -> tuple[str, str]:
+    m, d = today.month, today.day
+    if (m == 12 and d >= 21) or m in (1, 2) or (m == 3 and d < 20):
+        return "❄️", "Novedades de invierno"
+    if (m == 3 and d >= 20) or m in (4, 5) or (m == 6 and d < 21):
+        return "🌸", "Novedades de primavera"
+    if (m == 6 and d >= 21) or m in (7, 8) or (m == 9 and d < 23):
+        return "☀️", "Novedades de verano"
+    return "🍂", "Novedades de otoño"
+
+
+SPANISH_DAYS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
+SPANISH_MONTHS = [
+    "", "enero", "febrero", "marzo", "abril", "mayo", "junio",
+    "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre",
+]
+
+
+def format_spanish_date(today: dt.date) -> str:
+    return f"{SPANISH_DAYS[today.weekday()]}, {today.day} de {SPANISH_MONTHS[today.month]} de {today.year}"

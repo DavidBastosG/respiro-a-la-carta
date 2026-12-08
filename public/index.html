@@ -1,0 +1,3440 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth" data-menu="desayuno">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RESPIRO A LA CARTA</title>
+  <meta name="theme-color" content="#664891" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Respiro" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js v4 -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <!-- Google Fonts: Playfair Display + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ===================================================================== */
+    /* VARIABLES DE TEMA POR MENÚ (CLARO Y OSCURO) — DISEÑO CONGELADO v1     */
+    /* ===================================================================== */
+    :root,
+    html[data-menu="desayuno"] {
+      --bg-page: #f8f5fc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1eaf9;
+      --border-soft: #e2d5f3;
+      --text-main: #231a30;
+      --text-muted: #65587a;
+      --accent: #664891;
+      --accent-hover: #523778;
+      --accent-soft-bg: #eee4fb;
+      --accent-soft-text: #553482;
+    }
+    html.dark[data-menu="desayuno"] {
+      --bg-page: #14101c;
+      --bg-card: #1e182a;
+      --bg-subtle: #282038;
+      --border-soft: #3a2e52;
+      --text-main: #f3effa;
+      --text-muted: #b6a8ce;
+      --accent: #8b68bd;
+      --accent-hover: #9f7dd0;
+      --accent-soft-bg: #322449;
+      --accent-soft-text: #decaff;
+    }
+
+    html[data-menu="matcha"] {
+      --bg-page: #f5f8f2;
+      --bg-card: #ffffff;
+      --bg-subtle: #e9f2e4;
+      --border-soft: #d3e2cb;
+      --text-main: #1b281f;
+      --text-muted: #526859;
+      --accent: #3a6b4c;
+      --accent-hover: #2d553c;
+      --accent-soft-bg: #e1f0e6;
+      --accent-soft-text: #275237;
+    }
+    html.dark[data-menu="matcha"] {
+      --bg-page: #0f1712;
+      --bg-card: #17221b;
+      --bg-subtle: #203026;
+      --border-soft: #2e4537;
+      --text-main: #eef5f0;
+      --text-muted: #a3bca9;
+      --accent: #4c8c64;
+      --accent-hover: #5ca276;
+      --accent-soft-bg: #1e3828;
+      --accent-soft-text: #b7ebd0;
+    }
+
+    /* Café con leche: paleta cálida clásica de prensa (crema y café) */
+    html[data-menu="cafe-con-leche"] {
+      --bg-page: #faf7f2;
+      --bg-card: #ffffff;
+      --bg-subtle: #f3ece2;
+      --border-soft: #e5d8c7;
+      --text-main: #241c15;
+      --text-muted: #6b5d51;
+      --accent: #8f5c38;
+      --accent-hover: #744728;
+      --accent-soft-bg: #f5e8da;
+      --accent-soft-text: #6e4122;
+    }
+    html.dark[data-menu="cafe-con-leche"] {
+      --bg-page: #171310;
+      --bg-card: #221c17;
+      --bg-subtle: #2d251f;
+      --border-soft: #43372d;
+      --text-main: #f7f2ec;
+      --text-muted: #bfb1a3;
+      --accent: #b57a50;
+      --accent-hover: #c98c60;
+      --accent-soft-bg: #3a2b20;
+      --accent-soft-text: #f3d2b3;
+    }
+
+    /* Té negro: paleta grisácea / grafito / pizarra editorial */
+    html[data-menu="te-negro"] {
+      --bg-page: #f3f4f6;
+      --bg-card: #ffffff;
+      --bg-subtle: #e9ecef;
+      --border-soft: #d5dae0;
+      --text-main: #181c22;
+      --text-muted: #5c6572;
+      --accent: #3e4756;
+      --accent-hover: #2b323d;
+      --accent-soft-bg: #e5e8ed;
+      --accent-soft-text: #2e3642;
+    }
+    html.dark[data-menu="te-negro"] {
+      --bg-page: #101215;
+      --bg-card: #191c21;
+      --bg-subtle: #232830;
+      --border-soft: #333a45;
+      --text-main: #f1f3f6;
+      --text-muted: #a4aebc;
+      --accent: #68768a;
+      --accent-hover: #7c8ba1;
+      --accent-soft-bg: #262c36;
+      --accent-soft-text: #dce2eb;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .theme-card {
+      background-color: var(--bg-card);
+      border-color: var(--border-soft);
+      color: var(--text-main);
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+    .theme-subtle {
+      background-color: var(--bg-subtle);
+      color: var(--text-main);
+      transition: background-color 0.25s ease;
+    }
+    .theme-muted {
+      color: var(--text-muted);
+    }
+    .theme-accent-bg {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .theme-accent-bg:hover {
+      background-color: var(--accent-hover);
+    }
+    .theme-accent-soft {
+      background-color: var(--accent-soft-bg);
+      color: var(--accent-soft-text);
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Indicadores visuales de scroll horizontal en la barra de orígenes */
+    .origin-scroll-fade {
+      pointer-events: none;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 2.25rem;
+      z-index: 10;
+      transition: opacity 0.2s ease;
+    }
+    .origin-scroll-fade-left {
+      left: 0;
+      background: linear-gradient(to right, var(--bg-page) 25%, transparent);
+    }
+    .origin-scroll-fade-right {
+      right: 0;
+      background: linear-gradient(to left, var(--bg-page) 25%, transparent);
+    }
+
+    details[open] > summary .details-chevron {
+      transform: rotate(180deg);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in {
+      animation: fadeIn 0.24s ease-out forwards;
+    }
+
+    /* Especialidad de la casa: adaptada al menú activo */
+    .especialidad-theme-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      box-shadow: 0 2px 10px rgba(28, 25, 23, 0.04);
+      color: var(--text-main);
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+    .especialidad-theme-box {
+      background-color: var(--bg-subtle);
+      border-radius: 12px;
+      padding: 14px 16px;
+      transition: background-color 0.25s ease;
+    }
+    .especialidad-theme-btn {
+      background-color: var(--accent);
+      color: #ffffff;
+      border-radius: 14px;
+      transition: background-color 0.2s ease;
+    }
+    .especialidad-theme-btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    /* ===================================================================== */
+    /* TARJETAS DE TEMPORADA (4 ESTACIONES: INVIERNO, OTOÑO, VERANO, PRIMAV.)*/
+    /* ===================================================================== */
+    .season-card {
+      position: relative;
+      overflow: visible;
+      border-radius: 18px;
+      border: 1.5px solid var(--season-border);
+      background: linear-gradient(155deg, var(--season-bg-1) 0%, var(--season-bg-2) 100%);
+      box-shadow: 0 8px 24px var(--season-shadow);
+      color: var(--season-text);
+      margin-top: 16px;
+      transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+    }
+    .season-card > * {
+      position: relative;
+      z-index: 2;
+    }
+    /* Corona 3D superior que sobresale del borde de la tarjeta (como la claqueta de cine) */
+    .card-3d-crown {
+      position: absolute;
+      left: -2px;
+      right: -2px;
+      top: -16px;
+      height: 36px;
+      pointer-events: none;
+      z-index: 4;
+      overflow: visible;
+    }
+    /* Capa interior recortada para partículas animadas (nieve, hojas, pétalos, olas, focos) */
+    .card-3d-fx {
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .card-3d-fx svg.fx-bg-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    /* Partículas animadas GPU-composited */
+    .fx-particle {
+      position: absolute;
+      top: -18px;
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+    @keyframes snowFall {
+      0%   { transform: translate3d(0, -10px, 0) rotate(0deg); opacity: 0; }
+      15%  { opacity: 0.9; }
+      85%  { opacity: 0.8; }
+      100% { transform: translate3d(18px, 360px, 0) rotate(180deg); opacity: 0; }
+    }
+    @keyframes leafDrift {
+      0%   { transform: translate3d(0, -14px, 0) rotate(-18deg); opacity: 0; }
+      15%  { opacity: 0.82; }
+      50%  { transform: translate3d(-26px, 170px, 0) rotate(28deg); opacity: 0.78; }
+      85%  { opacity: 0.65; }
+      100% { transform: translate3d(16px, 360px, 0) rotate(-22deg); opacity: 0; }
+    }
+    @keyframes petalFloat {
+      0%   { transform: translate3d(0, -12px, 0) rotate(0deg) scale(0.9); opacity: 0; }
+      15%  { opacity: 0.85; }
+      50%  { transform: translate3d(-22px, 165px, 0) rotate(110deg) scale(1.05); opacity: 0.78; }
+      100% { transform: translate3d(14px, 355px, 0) rotate(240deg) scale(0.85); opacity: 0; }
+    }
+    @keyframes sunPulse {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.85; }
+      50%      { transform: scale(1.06) rotate(12deg); opacity: 1; }
+    }
+    @keyframes waveFlow {
+      0%, 100% { transform: translate3d(0, 8px, 0); }
+      50%      { transform: translate3d(-16px, -4px, 0); }
+    }
+    @keyframes waveFlowAlt {
+      0%, 100% { transform: translate3d(-14px, 4px, 0); }
+      50%      { transform: translate3d(8px, -6px, 0); }
+    }
+    @keyframes bulbTwinkle {
+      0%, 100% { opacity: 0.55; }
+      50%      { opacity: 1; }
+    }
+    @keyframes steamRise {
+      0%   { transform: translate3d(0, 14px, 0) scaleY(0.9); opacity: 0; }
+      40%  { opacity: 0.55; }
+      100% { transform: translate3d(4px, -28px, 0) scaleY(1.15); opacity: 0; }
+    }
+    @keyframes brassGlint {
+      0%, 100% { opacity: 0.35; transform: scale(0.92); }
+      50%      { opacity: 0.85; transform: scale(1.08); }
+    }
+    /* Flor de primavera que se abre y se cierra lentamente */
+    @keyframes flowerBloomOuter {
+      0%, 100% { transform: scale(0.76) rotate(-10deg); opacity: 0.78; }
+      50%      { transform: scale(1.05) rotate(6deg); opacity: 0.98; }
+    }
+    @keyframes flowerBloomInner {
+      0%, 100% { transform: scale(0.70) rotate(12deg); opacity: 0.82; }
+      50%      { transform: scale(1.04) rotate(-6deg); opacity: 1; }
+    }
+    .fx-bloom-outer {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: flowerBloomOuter 6.5s ease-in-out infinite;
+    }
+    .fx-bloom-inner {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: flowerBloomInner 6.5s ease-in-out infinite;
+    }
+    .fx-steam {
+      animation: steamRise var(--dur, 5.5s) ease-in-out var(--delay, 0s) infinite;
+    }
+    .fx-glint {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: brassGlint var(--dur, 3.8s) ease-in-out var(--delay, 0s) infinite;
+    }
+    .fx-snow {
+      border-radius: 9999px;
+      background: radial-gradient(circle at 35% 35%, #ffffff, #bae6fd 70%, rgba(147,197,253,0.4) 100%);
+      box-shadow: 0 0 6px rgba(255, 255, 255, 0.9);
+      animation: snowFall var(--dur, 7s) linear var(--delay, 0s) infinite;
+    }
+    .fx-leaf {
+      animation: leafDrift var(--dur, 8s) ease-in-out var(--delay, 0s) infinite;
+    }
+    .fx-petal {
+      border-radius: 70% 10% 70% 10%;
+      background: linear-gradient(135deg, #ffffff 0%, #dcfce7 55%, #86efac 100%);
+      box-shadow: 0 2px 5px rgba(22, 163, 74, 0.2);
+      animation: petalFloat var(--dur, 8s) ease-in-out var(--delay, 0s) infinite;
+    }
+    .fx-sunmote {
+      border-radius: 9999px;
+      background: radial-gradient(circle at 35% 35%, #ffffff, #fde047 65%, rgba(245,158,11,0) 100%);
+      box-shadow: 0 0 8px rgba(250, 204, 21, 0.55);
+      animation: snowFall var(--dur, 8.5s) ease-in-out var(--delay, 0s) infinite;
+    }
+    .fx-wave-wrap {
+      position: absolute;
+      left: -30px;
+      right: -30px;
+      bottom: -4px;
+      height: 46px;
+      pointer-events: none;
+    }
+    .fx-wave-back {
+      position: absolute;
+      inset: 0;
+      animation: waveFlowAlt 6.8s ease-in-out infinite;
+    }
+    .fx-wave-front {
+      position: absolute;
+      inset: 0;
+      animation: waveFlow 5.2s ease-in-out infinite;
+    }
+    .fx-sun-orb {
+      transform-origin: 332px 68px;
+      animation: sunPulse 7s ease-in-out infinite;
+    }
+    .fx-bulb {
+      animation: bulbTwinkle 2.2s ease-in-out var(--delay, 0s) infinite;
+    }
+    /* Cortinas laterales 3D interactivas para Teatro: empiezan extendidas cubriendo parte del texto y al pasar el ratón/tocar se recogen en el telón con lazo dorado */
+    .capricho-teatro {
+      padding-left: 2.85rem !important;
+      padding-right: 2.85rem !important;
+      cursor: pointer;
+    }
+    .teatro-curtain-layer {
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 6;
+    }
+    /* Paños extendidos iniciales (finos en los bordes para leer siempre el título y texto, y se recogen suavemente en el lazo) */
+    .teatro-drape-left,
+    .teatro-drape-right {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 38px;
+      pointer-events: none;
+      transition:
+        transform 1.15s cubic-bezier(0.32, 0.04, 0.2, 1),
+        opacity 0.9s ease 0.22s,
+        box-shadow 1.05s ease;
+    }
+    .teatro-drape-left {
+      left: 0;
+      transform-origin: left 42%;
+      background:
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.12) 0px, rgba(255,255,255,0.12) 5px, rgba(0,0,0,0.24) 5px, rgba(0,0,0,0.24) 14px),
+        linear-gradient(180deg, #581c87 0%, #7e22ce 52%, #3b0764 100%);
+      border-right: 2px solid #eab308;
+      box-shadow: 7px 0 20px rgba(59, 7, 100, 0.36);
+    }
+    .teatro-drape-right {
+      right: 0;
+      transform-origin: right 42%;
+      background:
+        repeating-linear-gradient(270deg, rgba(255,255,255,0.12) 0px, rgba(255,255,255,0.12) 5px, rgba(0,0,0,0.24) 5px, rgba(0,0,0,0.24) 14px),
+        linear-gradient(180deg, #581c87 0%, #7e22ce 52%, #3b0764 100%);
+      border-left: 2px solid #eab308;
+      box-shadow: -7px 0 20px rgba(59, 7, 100, 0.36);
+    }
+    /* Telones recogidos con lazo dorado (emergen suavemente mientras la tela se pliega y enrolla) */
+    .teatro-curtain-left,
+    .teatro-curtain-right {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 30px;
+      pointer-events: none;
+      opacity: 0;
+      transition:
+        transform 1.15s cubic-bezier(0.32, 0.04, 0.2, 1),
+        opacity 0.85s ease 0.18s;
+    }
+    .teatro-curtain-left {
+      left: 0;
+      transform-origin: left 44%;
+      transform: scaleX(2.1) skewX(2.5deg);
+    }
+    .teatro-curtain-right {
+      right: 0;
+      transform-origin: right 44%;
+      transform: scaleX(2.1) skewX(-2.5deg);
+    }
+    .teatro-curtain-left svg,
+    .teatro-curtain-right svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .teatro-stage-glow {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 8%, rgba(254, 240, 138, 0.34) 0%, rgba(192, 132, 252, 0.12) 48%, transparent 72%);
+      opacity: 0.35;
+      transition: opacity 1.1s ease;
+    }
+    /* Al pasar el ratón o tocar (móvil): la tela se pliega y recoge suavemente en el lazo dorado */
+    .capricho-teatro:hover .teatro-drape-left,
+    .capricho-teatro:focus-within .teatro-drape-left,
+    .capricho-teatro.curtains-open .teatro-drape-left {
+      transform: scaleX(0.24) skewX(-3deg);
+      opacity: 0;
+      box-shadow: 2px 0 6px rgba(59, 7, 100, 0.15);
+    }
+    .capricho-teatro:hover .teatro-drape-right,
+    .capricho-teatro:focus-within .teatro-drape-right,
+    .capricho-teatro.curtains-open .teatro-drape-right {
+      transform: scaleX(0.24) skewX(3deg);
+      opacity: 0;
+      box-shadow: -2px 0 6px rgba(59, 7, 100, 0.15);
+    }
+    .capricho-teatro:hover .teatro-curtain-left,
+    .capricho-teatro:focus-within .teatro-curtain-left,
+    .capricho-teatro.curtains-open .teatro-curtain-left {
+      transform: scaleX(1) skewX(0deg);
+      opacity: 1;
+    }
+    .capricho-teatro:hover .teatro-curtain-right,
+    .capricho-teatro:focus-within .teatro-curtain-right,
+    .capricho-teatro.curtains-open .teatro-curtain-right {
+      transform: scaleX(1) skewX(0deg);
+      opacity: 1;
+    }
+    .capricho-teatro:hover .teatro-stage-glow,
+    .capricho-teatro:focus-within .teatro-stage-glow,
+    .capricho-teatro.curtains-open .teatro-stage-glow {
+      opacity: 1;
+    }
+    .capricho-teatro:hover .teatro-stage-glow,
+    .capricho-teatro:focus-within .teatro-stage-glow {
+      opacity: 1;
+    }
+
+    /* Focos cruzados interactivos de gran carpa para Circo */
+    .circo-beam-left,
+    .circo-beam-right {
+      position: absolute;
+      top: -10px;
+      width: 65%;
+      height: 120%;
+      pointer-events: none;
+      opacity: 0.36;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+    }
+    .circo-beam-left {
+      left: -8%;
+      transform-origin: top left;
+      transform: rotate(-14deg);
+      background: linear-gradient(160deg, rgba(254, 240, 138, 0.42) 0%, rgba(251, 113, 133, 0.14) 45%, transparent 75%);
+      clip-path: polygon(0% 0%, 24% 0%, 100% 100%, 28% 100%);
+    }
+    .circo-beam-right {
+      right: -8%;
+      transform-origin: top right;
+      transform: rotate(14deg);
+      background: linear-gradient(200deg, rgba(254, 240, 138, 0.42) 0%, rgba(251, 113, 133, 0.14) 45%, transparent 75%);
+      clip-path: polygon(76% 0%, 100% 0%, 72% 100%, 0% 100%);
+    }
+    .capricho-circo:hover .circo-beam-left,
+    .capricho-circo:focus-within .circo-beam-left {
+      transform: rotate(2deg);
+      opacity: 0.72;
+    }
+    .capricho-circo:hover .circo-beam-right,
+    .capricho-circo:focus-within .circo-beam-right {
+      transform: rotate(-2deg);
+      opacity: 0.72;
+    }
+    .capricho-circo .card-3d-crown {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .capricho-circo:hover .card-3d-crown {
+      transform: translateY(-2px);
+    }
+    /* Pelotas de malabares en cascada real de 3 pelotas (figura en ∞: recoge fuera, lanza por dentro en parábola) */
+    @keyframes juggleArc {
+      /* Mano izquierda recoge fuera y hace el giro hacia dentro */
+      0%    { transform: translate3d(-44px, 24px, 0) scale(0.94); }
+      8%    { transform: translate3d(-32px, 34px, 0) scale(0.92); }
+      16%   { transform: translate3d(-18px, 24px, 0) scale(0.95); }
+      /* Lanzamiento en parábola desde dentro hacia arriba-derecha */
+      26%   { transform: translate3d(-2px, -24px, 0) scale(1.03); }
+      35%   { transform: translate3d(18px, -42px, 0) scale(1.06); }
+      43%   { transform: translate3d(36px, -16px, 0) scale(1.00); }
+      /* Mano derecha recoge fuera y hace el giro hacia dentro */
+      50%   { transform: translate3d(44px, 24px, 0) scale(0.94); }
+      58%   { transform: translate3d(32px, 34px, 0) scale(0.92); }
+      66%   { transform: translate3d(18px, 24px, 0) scale(0.95); }
+      /* Lanzamiento en parábola desde dentro hacia arriba-izquierda */
+      76%   { transform: translate3d(2px, -24px, 0) scale(1.03); }
+      85%   { transform: translate3d(-18px, -42px, 0) scale(1.06); }
+      93%   { transform: translate3d(-36px, -16px, 0) scale(1.00); }
+      100%  { transform: translate3d(-44px, 24px, 0) scale(0.94); }
+    }
+    .circo-juggle-ball {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: juggleArc 2.8s linear var(--delay, 0s) infinite;
+      animation-play-state: paused;
+    }
+    .capricho-circo:hover .circo-juggle-ball,
+    .capricho-circo:focus-within .circo-juggle-ball {
+      animation-play-state: running;
+    }
+    /* Nariz de payaso roja 3D colgando con goma blanca desde el margen derecho de la tarjeta de Circo */
+    @keyframes noseSway {
+      0%, 100% { transform: rotate(-4deg); }
+      50%      { transform: rotate(5deg); }
+    }
+    .circo-hanging-nose {
+      position: absolute;
+      left: -24px;
+      top: 8px;
+      width: 52px;
+      height: 86px;
+      pointer-events: none;
+      z-index: 6;
+      transform-origin: 34px 6px;
+      animation: noseSway 4.4s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .fx-snow, .fx-leaf, .fx-petal, .fx-sunmote, .fx-wave-wrap, .fx-wave-back, .fx-wave-front, .fx-sun-orb, .fx-bulb, .fx-steam, .fx-glint, .circo-juggle-ball, .fx-bloom-outer, .fx-bloom-inner, .circo-hanging-nose {
+        animation: none !important;
+      }
+    }
+    /* Efectos atmosféricos perimetrales 3D por temática */
+    .season-invierno {
+      box-shadow:
+        inset 0 10px 22px -6px rgba(255, 255, 255, 0.95),
+        inset 0 0 28px rgba(147, 197, 253, 0.45),
+        0 8px 24px rgba(29, 99, 173, 0.14);
+    }
+    html.dark .season-invierno {
+      box-shadow:
+        inset 0 8px 20px -6px rgba(186, 230, 253, 0.28),
+        inset 0 0 28px rgba(56, 139, 253, 0.22),
+        0 10px 26px rgba(0, 0, 0, 0.42);
+    }
+    .season-otono {
+      box-shadow:
+        inset 0 -10px 22px -8px rgba(180, 83, 9, 0.20),
+        inset 0 0 24px rgba(251, 191, 36, 0.16),
+        0 8px 24px rgba(181, 84, 34, 0.14);
+    }
+    .season-verano {
+      box-shadow:
+        inset 0 12px 26px -8px rgba(255, 255, 255, 0.9),
+        inset 0 0 32px rgba(250, 204, 21, 0.28),
+        0 8px 24px rgba(194, 125, 14, 0.15);
+    }
+    .season-primavera {
+      box-shadow:
+        inset 0 10px 24px -8px rgba(255, 255, 255, 0.85),
+        inset 0 0 28px rgba(74, 222, 128, 0.20),
+        0 8px 24px rgba(44, 122, 75, 0.14);
+    }
+    .capricho-teatro {
+      box-shadow:
+        inset 0 12px 26px -10px rgba(109, 40, 217, 0.22),
+        inset 0 0 28px rgba(192, 132, 252, 0.16),
+        0 8px 24px rgba(109, 40, 217, 0.14);
+    }
+    .capricho-circo {
+      box-shadow:
+        inset 0 12px 26px -10px rgba(159, 18, 57, 0.22),
+        inset 0 0 28px rgba(217, 119, 6, 0.12),
+        0 8px 24px rgba(159, 18, 57, 0.14);
+    }
+    /* De temporada · Escape Room: pizarra enigma + latón envejecido (candado y llave) */
+    .temporada-escape {
+      --season-bg-1: #f2f5f8;
+      --season-bg-2: #e1e8ef;
+      --season-border: #94a8bc;
+      --season-text: #16222e;
+      --season-accent: #27445c;
+      --season-accent-hover: #1b3144;
+      --season-pill-bg: #d4e0ec;
+      --season-pill-text: #1b3449;
+      --season-box-bg: rgba(255, 255, 255, 0.78);
+      --season-shadow: rgba(27, 49, 68, 0.14);
+      box-shadow:
+        inset 0 10px 22px -10px rgba(180, 134, 52, 0.22),
+        inset 0 0 26px rgba(39, 68, 92, 0.10),
+        0 8px 24px rgba(27, 49, 68, 0.14);
+    }
+    html.dark .temporada-escape {
+      --season-bg-1: #131b22;
+      --season-bg-2: #1c2731;
+      --season-border: #3c5468;
+      --season-text: #eaf1f7;
+      --season-accent: #b88b3b;
+      --season-accent-hover: #cca04e;
+      --season-pill-bg: #233544;
+      --season-pill-text: #f3d69c;
+      --season-box-bg: rgba(16, 24, 31, 0.72);
+      --season-shadow: rgba(0, 0, 0, 0.42);
+    }
+
+    /* De temporada · Gastronómico: lino cálido artesanal + campana cloche y cubiertos */
+    .temporada-gastro {
+      --season-bg-1: #fdfaf5;
+      --season-bg-2: #f4eadc;
+      --season-border: #d6ba96;
+      --season-text: #2c1e12;
+      --season-accent: #8c4d27;
+      --season-accent-hover: #703b1b;
+      --season-pill-bg: #ecd9c0;
+      --season-pill-text: #693718;
+      --season-box-bg: rgba(255, 255, 255, 0.80);
+      --season-shadow: rgba(140, 77, 39, 0.12);
+      box-shadow:
+        inset 0 12px 24px -10px rgba(255, 255, 255, 0.9),
+        inset 0 0 26px rgba(180, 120, 60, 0.12),
+        0 8px 24px rgba(140, 77, 39, 0.13);
+    }
+    html.dark .temporada-gastro {
+      --season-bg-1: #211a14;
+      --season-bg-2: #2d231a;
+      --season-border: #6e5035;
+      --season-text: #faf2e8;
+      --season-accent: #c97a44;
+      --season-accent-hover: #db8c56;
+      --season-pill-bg: #3f2d1e;
+      --season-pill-text: #f5cfa8;
+      --season-box-bg: rgba(26, 20, 15, 0.72);
+      --season-shadow: rgba(0, 0, 0, 0.40);
+    }
+    .season-pill-main {
+      background-color: var(--season-pill-bg);
+      color: var(--season-pill-text);
+      border: 1px solid var(--season-border);
+    }
+    .season-pill-sub {
+      background-color: var(--season-box-bg);
+      color: var(--season-text);
+    }
+    .season-box {
+      background-color: var(--season-box-bg);
+      border: 1px solid color-mix(in srgb, var(--season-border) 55%, transparent);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .season-btn {
+      background-color: var(--season-accent);
+      color: #ffffff;
+      border-radius: 14px;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+    .season-btn:hover {
+      background-color: var(--season-accent-hover);
+    }
+
+    /* Invierno: azul hielo y motivos navideños/copos */
+    .season-invierno {
+      --season-bg-1: #f2f8ff;
+      --season-bg-2: #e0effd;
+      --season-border: #9bc6f2;
+      --season-text: #10263d;
+      --season-accent: #1d63ad;
+      --season-accent-hover: #154e8a;
+      --season-pill-bg: #d4e8fc;
+      --season-pill-text: #124882;
+      --season-box-bg: rgba(255, 255, 255, 0.72);
+      --season-shadow: rgba(29, 99, 173, 0.10);
+      --season-motif-opacity: 0.24;
+    }
+    html.dark .season-invierno {
+      --season-bg-1: #101f30;
+      --season-bg-2: #162b42;
+      --season-border: #2c5580;
+      --season-text: #eaf4ff;
+      --season-accent: #3c8ce0;
+      --season-accent-hover: #539ee8;
+      --season-pill-bg: #1c3a5c;
+      --season-pill-text: #bfe0ff;
+      --season-box-bg: rgba(12, 26, 42, 0.65);
+      --season-shadow: rgba(0, 0, 0, 0.32);
+      --season-motif-opacity: 0.22;
+    }
+
+    /* Otoño: cálido anaranjado / amarronado con hojas caducas */
+    .season-otono {
+      --season-bg-1: #fff7ef;
+      --season-bg-2: #fae7d3;
+      --season-border: #e0a572;
+      --season-text: #331c0f;
+      --season-accent: #b55422;
+      --season-accent-hover: #944117;
+      --season-pill-bg: #f6d9bc;
+      --season-pill-text: #7d3612;
+      --season-box-bg: rgba(255, 255, 255, 0.68);
+      --season-shadow: rgba(181, 84, 34, 0.10);
+      --season-motif-opacity: 0.24;
+    }
+    html.dark .season-otono {
+      --season-bg-1: #241710;
+      --season-bg-2: #322015;
+      --season-border: #7a4523;
+      --season-text: #fdf1e6;
+      --season-accent: #d97236;
+      --season-accent-hover: #e6864c;
+      --season-pill-bg: #4a2a16;
+      --season-pill-text: #fbd0ad;
+      --season-box-bg: rgba(28, 17, 11, 0.65);
+      --season-shadow: rgba(0, 0, 0, 0.32);
+      --season-motif-opacity: 0.22;
+    }
+
+    /* Verano: amarillos claros luminosos con sol y olas */
+    .season-verano {
+      --season-bg-1: #fffdf0;
+      --season-bg-2: #fef2c4;
+      --season-border: #ecc354;
+      --season-text: #332709;
+      --season-accent: #c27d0e;
+      --season-accent-hover: #9e6408;
+      --season-pill-bg: #fde69c;
+      --season-pill-text: #7d4f06;
+      --season-box-bg: rgba(255, 255, 255, 0.72);
+      --season-shadow: rgba(194, 125, 14, 0.11);
+      --season-motif-opacity: 0.26;
+    }
+    html.dark .season-verano {
+      --season-bg-1: #241f0e;
+      --season-bg-2: #302912;
+      --season-border: #82691b;
+      --season-text: #fef8e1;
+      --season-accent: #e09c1f;
+      --season-accent-hover: #edb039;
+      --season-pill-bg: #4a3b12;
+      --season-pill-text: #fde598;
+      --season-box-bg: rgba(28, 24, 10, 0.65);
+      --season-shadow: rgba(0, 0, 0, 0.32);
+      --season-motif-opacity: 0.22;
+    }
+
+    /* Primavera: verde pradera luminoso y fresco (evocando hojas jóvenes de primavera) */
+    .season-primavera {
+      --season-bg-1: #f7fce9;
+      --season-bg-2: #e5f6cc;
+      --season-border: #96cf6a;
+      --season-text: #1c3114;
+      --season-accent: #448c32;
+      --season-accent-hover: #357026;
+      --season-pill-bg: #d9f2b8;
+      --season-pill-text: #2a631c;
+      --season-box-bg: rgba(255, 255, 255, 0.74);
+      --season-shadow: rgba(68, 140, 50, 0.12);
+      --season-motif-opacity: 0.24;
+    }
+    html.dark .season-primavera {
+      --season-bg-1: #142111;
+      --season-bg-2: #1e3118;
+      --season-border: #437832;
+      --season-text: #effae6;
+      --season-accent: #68b54c;
+      --season-accent-hover: #7bc75f;
+      --season-pill-bg: #26471c;
+      --season-pill-text: #ccf0b4;
+      --season-box-bg: rgba(16, 28, 13, 0.68);
+      --season-shadow: rgba(0, 0, 0, 0.34);
+      --season-motif-opacity: 0.22;
+    }
+
+    /* El capricho · Circo: rojo carpa vintage y payaso estilizado moderno */
+    .capricho-circo {
+      --season-bg-1: #fff6f6;
+      --season-bg-2: #fde5e7;
+      --season-border: #eb9da5;
+      --season-text: #381217;
+      --season-accent: #b82537;
+      --season-accent-hover: #961b2a;
+      --season-pill-bg: #fbd3d8;
+      --season-pill-text: #8c1826;
+      --season-box-bg: rgba(255, 255, 255, 0.78);
+      --season-shadow: rgba(184, 37, 55, 0.12);
+    }
+    html.dark .capricho-circo {
+      --season-bg-1: #261215;
+      --season-bg-2: #36181d;
+      --season-border: #82303b;
+      --season-text: #ffecee;
+      --season-accent: #e04659;
+      --season-accent-hover: #ed5e70;
+      --season-pill-bg: #4d1b22;
+      --season-pill-text: #ffc2c9;
+      --season-box-bg: rgba(30, 13, 16, 0.72);
+      --season-shadow: rgba(0, 0, 0, 0.36);
+    }
+
+    /* El capricho · Teatro y Musicales: violeta terciopelo y dorado escénico */
+    .capricho-teatro {
+      --season-bg-1: #faf4fc;
+      --season-bg-2: #efe0f6;
+      --season-border: #c9a1dc;
+      --season-text: #2a1436;
+      --season-accent: #732d85;
+      --season-accent-hover: #5b216b;
+      --season-pill-bg: #e5ccf2;
+      --season-pill-text: #561d66;
+      --season-box-bg: rgba(255, 255, 255, 0.78);
+      --season-shadow: rgba(115, 45, 133, 0.12);
+    }
+    html.dark .capricho-teatro {
+      --season-bg-1: #1f1326;
+      --season-bg-2: #2c1a36;
+      --season-border: #6e3d80;
+      --season-text: #f7ebfc;
+      --season-accent: #a657ba;
+      --season-accent-hover: #b96ecc;
+      --season-pill-bg: #41214d;
+      --season-pill-text: #ebd0f5;
+      --season-box-bg: rgba(24, 13, 30, 0.72);
+      --season-shadow: rgba(0, 0, 0, 0.36);
+    }
+
+    /* Cartelera de Cine Kinépolis: TARJETA CON FORMA REAL DE CLAQUETA DE CINE */
+    .cine-dark-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(165deg, #171c28 0%, #0e121b 100%);
+      border: 1.5px solid #2e374b;
+      border-radius: 6px 6px 16px 16px;
+      box-shadow:
+        0 14px 30px -8px rgba(0, 0, 0, 0.52),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      color: #f3f4f6;
+      margin-top: 18px;
+      overflow: visible;
+    }
+    /* Brazo superior articulado de la claqueta (ligeramente abierto en ángulo) */
+    .cine-clapper-arm {
+      position: relative;
+      height: 24px;
+      margin: -22px -1.5px 0 -1.5px;
+      border-radius: 7px 7px 2px 2px;
+      border: 1.5px solid #3a445c;
+      transform-origin: 14px 100%;
+      transform: rotate(-2.8deg);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, transparent 45%, rgba(0, 0, 0, 0.28) 100%),
+        repeating-linear-gradient(
+          -58deg,
+          #11151e 0px,
+          #11151e 18px,
+          #f3f4f6 18px,
+          #f3f4f6 34px
+        );
+      box-shadow: 0 5px 12px rgba(0, 0, 0, 0.38);
+      z-index: 4;
+    }
+    .cine-dark-card:hover .cine-clapper-arm {
+      transform: rotate(-0.4deg);
+    }
+    /* Bisagra metálica izquierda de la claqueta */
+    .cine-clapper-arm::before {
+      content: "";
+      position: absolute;
+      left: 8px;
+      bottom: -8px;
+      width: 24px;
+      height: 22px;
+      border-radius: 4px;
+      background: linear-gradient(145deg, #4b5563, #1f2937);
+      border: 1px solid #9ca3af;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    }
+    .cine-clapper-arm::after {
+      content: "";
+      position: absolute;
+      left: 16px;
+      bottom: -1px;
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 35% 35%, #fef08a, #f8be24 60%, #92400e 100%);
+      box-shadow: 0 0 0 1.5px #111827;
+    }
+    /* Franja inferior fija de la claqueta (rayas en ángulo opuesto) */
+    .cine-clapper-base-bar {
+      height: 20px;
+      border-bottom: 2px solid #2e374b;
+      background:
+        linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, transparent 45%, rgba(255, 255, 255, 0.06) 100%),
+        repeating-linear-gradient(
+          58deg,
+          #11151e 0px,
+          #11151e 18px,
+          #e5e7eb 18px,
+          #e5e7eb 34px
+        );
+      position: relative;
+      z-index: 3;
+    }
+    /* Cuerpo tipo pizarra de cine */
+    .cine-clapper-body {
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.25rem 1.5rem 1.5rem;
+      overflow: hidden;
+      border-radius: 0 0 15px 15px;
+    }
+    .cine-clapper-body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 86% 14%, rgba(248, 190, 36, 0.14) 0%, transparent 52%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, transparent 35%);
+    }
+    .cine-clapper-body > * {
+      position: relative;
+      z-index: 2;
+    }
+    .cine-slate-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+    }
+    .cine-yellow-btn {
+      background-color: #f8be24;
+      color: #141820;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(248, 190, 36, 0.22);
+    }
+    .cine-yellow-btn:hover {
+      background-color: #e5ab14;
+    }
+
+    /* Tipografía periodística para artículos extensos */
+    .newspaper-masthead-rule {
+      border-top: 3px double var(--border-soft);
+      border-bottom: 3px double var(--border-soft);
+    }
+    .newspaper-article {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-top: 3px solid var(--accent);
+      border-radius: 6px;
+      box-shadow: 0 2px 12px rgba(20, 16, 12, 0.04);
+      color: var(--text-main);
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+    .newspaper-dateline {
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+      letter-spacing: 0.12em;
+    }
+    .article-lead {
+      font-family: "Playfair Display", Georgia, serif;
+      font-style: italic;
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+    }
+    .article-subhead {
+      font-family: "Playfair Display", Georgia, serif;
+      font-weight: 700;
+      font-size: 1.08rem;
+      margin-top: 1.15rem;
+      margin-bottom: 0.35rem;
+      color: var(--text-main);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .newspaper-body > p:first-of-type::first-letter {
+      font-family: "Playfair Display", Georgia, serif;
+      float: left;
+      font-size: 3.1rem;
+      line-height: 0.85;
+      font-weight: 900;
+      padding-right: 0.5rem;
+      padding-top: 0.2rem;
+      color: var(--accent);
+    }
+    @media (min-width: 768px) {
+      .newspaper-columns {
+        column-count: 2;
+        column-gap: 2rem;
+        column-rule: 1px solid var(--border-soft);
+      }
+      .newspaper-columns p {
+        orphans: 3;
+        widows: 3;
+        margin-bottom: 0.9rem;
+      }
+    }
+
+    /* ===================================================================== */
+    /* TRANSICIÓN DE HOJA DE PAPEL FÍSICA (MOTOR TIPO HEYZINE / FLIPBOOK)    */
+    /* ===================================================================== */
+    .newspaper-stage {
+      position: relative;
+      overflow-x: clip;
+    }
+    #newspaper-sheet {
+      position: relative;
+      z-index: 1;
+    }
+    .paper-curl-stage {
+      position: absolute;
+      left: 0;
+      right: 0;
+      pointer-events: none;
+      z-index: 35;
+      overflow: hidden;
+      border-radius: 6px;
+      contain: layout paint;
+    }
+    /* Hoja anterior recortada en tiempo real por el plano de pliegue */
+    .paper-curl-old {
+      position: absolute;
+      inset: 0;
+      background-color: var(--bg-page);
+      overflow: hidden;
+      will-change: clip-path;
+      transform: translateZ(0);
+    }
+    /* Sombra proyectada sobre la hoja nueva que se descubre debajo */
+    .paper-curl-under-shadow {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 140px;
+      height: 300%;
+      pointer-events: none;
+      transform-origin: 0 0;
+      will-change: transform, opacity;
+      background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.28) 0%,
+        rgba(0, 0, 0, 0.12) 28%,
+        rgba(0, 0, 0, 0.03) 62%,
+        transparent 100%
+      );
+    }
+    html.dark .paper-curl-under-shadow {
+      background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.62) 0%,
+        rgba(0, 0, 0, 0.28) 32%,
+        transparent 100%
+      );
+    }
+    /* Dorso real de la hoja enrollada (recortado al polígono reflejado exacto) */
+    .paper-curl-flap {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      background-color: var(--bg-card);
+      will-change: clip-path;
+      transform: translateZ(0);
+    }
+    /* Contenido impreso reflejado geométricamente con matriz 2D exacta */
+    .paper-curl-flap-print {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transform-origin: 0 0;
+      pointer-events: none;
+      opacity: 0.58;
+      filter: contrast(0.9) saturate(0.75);
+      will-change: transform;
+    }
+    /* Brillo cilíndrico y sombra de lomo sobre la hoja enrollada */
+    .paper-curl-flap-sheen {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 240px;
+      height: 300%;
+      pointer-events: none;
+      transform-origin: 0 0;
+      will-change: transform;
+      background: linear-gradient(
+        to left,
+        rgba(0, 0, 0, 0.22) 0%,
+        rgba(255, 255, 255, 0.72) 14%,
+        rgba(255, 255, 255, 0.34) 32%,
+        rgba(0, 0, 0, 0.05) 68%,
+        rgba(0, 0, 0, 0.14) 100%
+      );
+    }
+    html.dark .paper-curl-flap-sheen {
+      background: linear-gradient(
+        to left,
+        rgba(0, 0, 0, 0.55) 0%,
+        rgba(255, 255, 255, 0.24) 14%,
+        rgba(255, 255, 255, 0.08) 34%,
+        rgba(0, 0, 0, 0.18) 70%,
+        rgba(0, 0, 0, 0.42) 100%
+      );
+    }
+    .paper-curl-snapshot-inner {
+      position: absolute;
+      left: 0;
+      right: 0;
+      pointer-events: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .paper-curl-stage { display: none !important; }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-amber-200 selection:text-stone-900">
+
+  <!-- Barra de progreso de lectura -->
+  <div class="fixed top-0 left-0 w-full h-1.5 z-50" style="background-color: var(--border-soft);">
+    <div id="reading-progress" class="h-full w-0 transition-all duration-150" style="background-color: var(--accent);"></div>
+  </div>
+
+  <!-- 1. CABECERA EDITORIAL -->
+  <header class="pt-6 pb-5 px-4 sm:px-6 border-b" style="border-color: var(--border-soft); background-color: var(--bg-page);">
+    <div class="max-w-4xl mx-auto">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] sm:text-xs font-semibold uppercase tracking-widest theme-muted">
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full" style="background-color: var(--accent);"></span>
+            <span id="header-edition-meta">Mesa reservada para Rebeca · Edición diaria</span>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <select id="archive-select" aria-label="Hemeroteca de ediciones anteriores" class="hidden px-2.5 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm cursor-pointer focus:outline-none">
+          </select>
+          <button id="theme-toggle" type="button" aria-label="Cambiar modo oscuro o claro" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
+            <span id="theme-icon">🌙</span>
+            <span id="theme-label">Oscuro</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="text-center py-4 newspaper-masthead-rule">
+        <p class="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.22em] theme-muted mb-1">
+          Diario Digital Matinal · Edición Exclusiva
+        </p>
+        <h1 class="font-display text-4xl sm:text-6xl font-black tracking-tight leading-none">
+          RESPIRO A LA CARTA
+        </h1>
+        <p class="mt-2.5 font-display italic text-sm sm:text-base theme-muted max-w-2xl mx-auto">
+          Actualidad recién hecha, exclusiva para Rebeca. Lo que hay que saber hoy, a sorbos y sin prisas.
+        </p>
+      </div>
+
+      <!-- 2. BARRA INTERACTIVA DE 4 MENÚS -->
+      <div class="mt-5 pt-4 border-t" style="border-color: var(--border-soft);">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2.5">
+          <span class="text-xs font-bold uppercase tracking-wider theme-muted">
+            ☕ ¿Qué te apetece tomar hoy?
+          </span>
+          <span id="menu-status-text" class="text-xs italic theme-muted">
+            🥐 Desayuno completo: las 17 categorías abiertas con artículos extensos de periódico sin prisas.
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          <button type="button" data-menu-btn="matcha" class="menu-btn px-3 py-2.5 rounded-xl text-left border transition-all cursor-pointer theme-card hover:opacity-90">
+            <div class="text-sm font-bold flex items-center gap-1.5"><span>🍵</span> Té matcha</div>
+            <div class="text-[11px] theme-muted">Curioso &amp; Especial</div>
+          </button>
+
+          <button type="button" data-menu-btn="cafe-con-leche" class="menu-btn px-3 py-2.5 rounded-xl text-left border transition-all cursor-pointer theme-card hover:opacity-90">
+            <div class="text-sm font-bold flex items-center gap-1.5"><span>🥛</span> Café con leche</div>
+            <div class="text-[11px] theme-muted">Rápido &amp; Descafeinado</div>
+          </button>
+
+          <button type="button" data-menu-btn="te-negro" class="menu-btn px-3 py-2.5 rounded-xl text-left border transition-all cursor-pointer theme-card hover:opacity-90">
+            <div class="text-sm font-bold flex items-center gap-1.5"><span>🫖</span> Té negro</div>
+            <div class="text-[11px] theme-muted">Día a día editorial</div>
+          </button>
+
+          <button type="button" data-menu-btn="desayuno" class="menu-btn px-3 py-2.5 rounded-xl text-left border transition-all cursor-pointer theme-accent-bg shadow-sm">
+            <div class="text-sm font-bold flex items-center gap-1.5"><span>🥐</span> Desayuno completo</div>
+            <div class="text-[11px] opacity-90">Todo el periódico</div>
+          </button>
+        </div>
+
+        <!-- PANEL CAFÉ CON LECHE: 3 claves dinámicas -->
+        <div id="panel-cafe-con-leche" class="hidden mt-3.5 p-4 rounded-2xl border theme-card shadow-sm fade-in space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-xs font-bold uppercase tracking-wider" style="color: var(--accent);">
+              ⚡ Las 3 claves del día en 30 segundos
+            </h2>
+            <span class="text-[11px] theme-muted">Resumen rápido · pulsa cualquier tarjeta para ampliar</span>
+          </div>
+          <div id="panel-cafe-con-leche-keys" class="text-sm space-y-1.5 leading-snug"></div>
+        </div>
+
+        <!-- PANEL DESAYUNO COMPLETO: Acceso rápido + Escudo Café amargo -->
+        <div id="panel-desayuno" class="mt-3.5 p-4 rounded-2xl border theme-card shadow-sm fade-in space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h2 class="text-xs font-bold uppercase tracking-wider" style="color: var(--accent);">
+                🥐 Desayuno completo · Tu ratito de paz
+              </h2>
+              <p class="text-xs theme-muted mt-0.5">
+                Todas las 17 categorías abiertas con artículos completos, K-afé, Té rojo, Curiosité y toda la Agenda de Madrid.
+              </p>
+            </div>
+            <button type="button" id="jump-especialidad-btn" class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold theme-accent-bg shadow-sm cursor-pointer">
+              🎭 Ir a Especialidad de la casa
+            </button>
+          </div>
+          <div class="pt-2.5 border-t flex items-center justify-between gap-3" style="border-color: var(--border-soft);">
+            <label class="inline-flex items-center gap-2.5 text-xs sm:text-sm font-semibold cursor-pointer select-none">
+              <input type="checkbox" id="shield-amargo-toggle" class="w-4 h-4 accent-purple-700 cursor-pointer" />
+              <span>🛡️ Escudo: ocultar Café amargo (guerras y sucesos duros)</span>
+            </label>
+            <span class="hidden sm:inline text-[11px] theme-muted">Puedes abrirlos uno a uno si te apetece</span>
+          </div>
+        </div>
+
+        <!-- GUÍA DESPLEGABLE DE LA CARTA (17 ETIQUETAS + FILTRO) -->
+        <details id="carta-guide" class="mt-3.5 rounded-2xl border theme-card overflow-hidden">
+          <summary class="flex items-center justify-between px-4 py-2.5 cursor-pointer select-none text-xs sm:text-sm font-semibold">
+            <span class="flex items-center gap-2">
+              <span>📋</span>
+              <span>Guía de la Carta (17 etiquetas) <span class="font-normal theme-muted">— pulsa cualquiera para filtrar</span></span>
+            </span>
+            <span class="details-chevron text-xs theme-muted transition-transform duration-200">▼</span>
+          </summary>
+          <div class="px-4 pb-4 pt-3 border-t space-y-3" style="border-color: var(--border-soft);">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span id="active-tag-indicator" class="text-xs theme-muted">Mostrando <strong>todas las etiquetas</strong> del menú actual.</span>
+              <button type="button" id="reset-tag-filter" class="hidden px-2.5 py-1 rounded-lg text-xs font-bold theme-accent-bg cursor-pointer">✕ Quitar filtro</button>
+            </div>
+            <div id="carta-guide-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs"></div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. NAVEGACIÓN STICKY POR 5 PESTAÑAS DE ORIGEN -->
+  <nav aria-label="Secciones de Origen" class="sticky top-1.5 z-40 backdrop-blur-md border-b shadow-sm" style="background-color: color-mix(in srgb, var(--bg-page) 94%, transparent); border-color: var(--border-soft);">
+    <div class="max-w-4xl mx-auto px-2 sm:px-6 relative">
+      <div id="origin-fade-left" class="origin-scroll-fade origin-scroll-fade-left opacity-0" aria-hidden="true"></div>
+      <div id="origin-fade-right" class="origin-scroll-fade origin-scroll-fade-right opacity-0" aria-hidden="true"></div>
+      <div id="origin-tabs-scroller" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar py-2.5 pr-4">
+
+        <!-- 1. Km 0 (Bandera Comunidad de Madrid SVG) -->
+        <button data-origin="km0" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-2 theme-accent-bg shadow-sm">
+          <svg class="w-5 h-3.5 rounded-[2px] shadow-sm shrink-0" viewBox="0 0 28 18" aria-hidden="true">
+            <rect width="28" height="18" fill="#C8102E"/>
+            <g fill="#FFFFFF">
+              <polygon points="5,2.6 5.5,4.1 7.1,4.1 5.8,5 6.3,6.5 5,5.6 3.7,6.5 4.2,5 2.9,4.1 4.5,4.1"/>
+              <polygon points="11,2.6 11.5,4.1 13.1,4.1 11.8,5 12.3,6.5 11,5.6 9.7,6.5 10.2,5 8.9,4.1 10.5,4.1"/>
+              <polygon points="17,2.6 17.5,4.1 19.1,4.1 17.8,5 18.3,6.5 17,5.6 15.7,6.5 16.2,5 14.9,4.1 16.5,4.1"/>
+              <polygon points="23,2.6 23.5,4.1 25.1,4.1 23.8,5 24.3,6.5 23,5.6 21.7,6.5 22.2,5 20.9,4.1 22.5,4.1"/>
+              <polygon points="8,10.6 8.5,12.1 10.1,12.1 8.8,13 9.3,14.5 8,13.6 6.7,14.5 7.2,13 5.9,12.1 7.5,12.1"/>
+              <polygon points="14,10.6 14.5,12.1 16.1,12.1 14.8,13 15.3,14.5 14,13.6 12.7,14.5 13.2,13 11.9,12.1 13.5,12.1"/>
+              <polygon points="20,10.6 20.5,12.1 22.1,12.1 20.8,13 21.3,14.5 20,13.6 18.7,14.5 19.2,13 17.9,12.1 19.5,12.1"/>
+            </g>
+          </svg>
+          <span>Km 0</span>
+          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/15" data-count-for="km0">0</span>
+        </button>
+
+        <!-- 2. De origen (Bandera Galicia SVG) -->
+        <button data-origin="origen" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-2 theme-card border hover:opacity-90">
+          <svg class="w-5 h-3.5 rounded-[2px] shadow-sm border border-stone-300/60 shrink-0" viewBox="0 0 28 18" aria-hidden="true">
+            <rect width="28" height="18" fill="#FFFFFF"/>
+            <polygon points="0,0 5.5,0 28,14.5 28,18 22.5,18 0,3.5" fill="#0099CC"/>
+            <path d="M12,6.2 h4 v3.3 c0,1.4 -0.9,2.4 -2,2.8 c-1.1,-0.4 -2,-1.4 -2,-2.8 z" fill="#D4AF37" stroke="#8C6D1F" stroke-width="0.4"/>
+            <rect x="12.5" y="4.9" width="3" height="1.1" rx="0.3" fill="#D4AF37"/>
+          </svg>
+          <span>De origen</span>
+          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="origen">0</span>
+        </button>
+
+        <!-- 3. Tueste nacional -->
+        <button data-origin="nacional" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5 theme-card border hover:opacity-90">
+          <span>🇪🇸</span>
+          <span>Tueste nacional</span>
+          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="nacional">0</span>
+        </button>
+
+        <!-- 4. De importación -->
+        <button data-origin="importacion" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5 theme-card border hover:opacity-90">
+          <span>🌍</span>
+          <span>De importación</span>
+          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="importacion">0</span>
+        </button>
+
+        <!-- 5. Especialidad de la casa -->
+        <button data-origin="especialidad" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5 theme-card border hover:opacity-90">
+          <span>🎭</span>
+          <span>Especialidad de la casa</span>
+          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="especialidad">0</span>
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- 4. CONTENIDO PRINCIPAL DINÁMICO (CON ESCENARIO DE HOJA DE PERIÓDICO) -->
+  <main id="newspaper-main" class="newspaper-stage max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+    <div id="newspaper-sheet">
+      <div id="section-header" class="mb-5"></div>
+      <div id="especialidad-filters" class="hidden mb-6 flex flex-wrap gap-2"></div>
+      <div id="articles-container" class="space-y-6"></div>
+    </div>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="max-w-4xl mx-auto px-4 sm:px-6 py-8 border-t text-center text-xs theme-muted" style="border-color: var(--border-soft);">
+    <p id="footer-edition-meta" class="font-bold">RESPIRO A LA CARTA</p>
+    <p class="mt-1">Edición exclusiva para Rebeca · 5 Orígenes · 17 Etiquetas · Cero deportes, cero ruido, a tu ritmo.</p>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- BLOQUE ÚNICO DE DATOS DIARIOS (ÚNICA ZONA QUE SUSTITUYE LA SKILL)     -->
+  <!-- ===================================================================== -->
+  <script>
+    /* === DYNAMIC_EDITION_LOADER === */
+    async function loadRespiroEdition() {
+      const params = new URLSearchParams(window.location.search);
+      const requestedDate = params.get('edition');
+      const isValidDate = requestedDate && /^\d{4}-\d{2}-\d{2}$/.test(requestedDate);
+      const dataUrl = isValidDate ? `data/archive/${requestedDate}.json` : 'data/latest.json';
+
+      // Populate archive selector in parallel (non-blocking)
+      fetch('data/index.json', { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((idx) => {
+          const sel = document.getElementById('archive-select');
+          if (!sel || !idx || !Array.isArray(idx.editions) || idx.editions.length < 1) return;
+          sel.innerHTML = idx.editions
+            .map((ed, i) => {
+              const label = i === 0 ? `📅 Hoy (${ed.date})` : `📅 ${ed.date}`;
+              const selected = isValidDate ? ed.date === requestedDate : i === 0;
+              return `<option value="${ed.date}" ${selected ? 'selected' : ''}>${label}</option>`;
+            })
+            .join('');
+          if (idx.editions.length > 1) sel.classList.remove('hidden');
+          sel.addEventListener('change', (e) => {
+            const val = e.target.value;
+            const latestDate = idx.editions[0] && idx.editions[0].date;
+            const nextUrl = val === latestDate ? window.location.pathname : `?edition=${encodeURIComponent(val)}`;
+            window.location.href = nextUrl;
+          });
+        })
+        .catch(() => {});
+
+      try {
+        const res = await fetch(dataUrl, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const edition = await res.json();
+        window.__bootRespiroApp(edition);
+      } catch (err) {
+        console.error('Error cargando la edición diaria:', err);
+        const mainEl = document.getElementById('newspaper-main');
+        if (mainEl) {
+          mainEl.innerHTML = `
+            <div class="max-w-xl mx-auto my-12 p-6 rounded-2xl border theme-card text-center">
+              <div class="text-3xl mb-2">☕</div>
+              <h2 class="font-display text-xl font-bold mb-2">No se pudo cargar la edición de hoy</h2>
+              <p class="text-sm theme-muted mb-4">Comprueba tu conexión a internet y recarga la página.</p>
+              <button onclick="window.location.reload()" class="px-4 py-2 rounded-full text-xs font-bold theme-accent-bg cursor-pointer">Reintentar</button>
+            </div>`;
+        }
+      }
+
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
+    }
+    window.addEventListener('DOMContentLoaded', loadRespiroEdition);
+  </script>
+
+  <!-- ===================================================================== -->
+  <!-- MOTOR CONGELADO DE LA WEB (NO MODIFICAR EN EJECUCIONES DIARIAS)       -->
+  <!-- ===================================================================== -->
+  <script>
+    window.__bootRespiroApp = function (DAILY_EDITION) {
+      const EDITION = typeof DAILY_EDITION === 'object' && DAILY_EDITION ? DAILY_EDITION : {};
+      const META = Object.assign({
+        dateFull: 'Edición de Hoy',
+        publishTime: '8:00 AM',
+        seasonIcon: '❄️',
+        seasonLabel: 'Novedades de ocio'
+      }, EDITION.meta || {});
+      const THREE_KEYS = Array.isArray(EDITION.threeKeys) ? EDITION.threeKeys : [];
+      const CHARTS_CONFIG = EDITION.charts && typeof EDITION.charts === 'object' ? EDITION.charts : {};
+      const NEWS_DATA = Array.isArray(EDITION.news) ? EDITION.news : [];
+      const ESPECIALIDAD_DATA = Array.isArray(EDITION.especialidad) ? EDITION.especialidad : [];
+
+      // Aplicar metadatos dinámicos de cabecera, título y pie
+      document.title = `RESPIRO A LA CARTA — ${META.dateFull}`;
+      const headerMetaEl = document.getElementById('header-edition-meta');
+      if (headerMetaEl) {
+        headerMetaEl.textContent = `Mesa reservada para Rebeca · ${META.dateFull} · ${META.publishTime}`;
+      }
+      const footerMetaEl = document.getElementById('footer-edition-meta');
+      if (footerMetaEl) {
+        footerMetaEl.textContent = `RESPIRO A LA CARTA · ${META.dateFull}`;
+      }
+
+      // Renderizar "Las 3 claves del día en 30 segundos"
+      const keysContainer = document.getElementById('panel-cafe-con-leche-keys');
+      if (keysContainer) {
+        keysContainer.innerHTML = THREE_KEYS.length
+          ? THREE_KEYS.map((k) => `<p><strong style="color: var(--accent);">${k.originLabel}:</strong> ${k.text}</p>`).join('')
+          : '<p class="theme-muted">Pulsa cualquier tarjeta para leer el resumen rápido del día.</p>';
+      }
+
+      // 1. DEFINICIÓN DE LAS 17 ETIQUETAS OFICIALES Y MATRIZ EXACTA
+      const TAGS = {
+        'cafe-amargo':    { label: '🖤 Café amargo',    desc: 'Guerras, Oriente Medio, armamento y sucesos graves.', badge: 'bg-stone-800 text-stone-100' },
+        'cafe-cortado':   { label: '🤎 Café cortado',   desc: 'Operaciones policiales, Guardia Civil, narco y detenciones.', badge: 'bg-amber-900/15 text-amber-950 dark:bg-amber-900/50 dark:text-amber-200' },
+        'bubble-tea':     { label: '🧋 Bubble tea',     desc: 'Acontecimientos globales de relevancia internacional.', badge: 'bg-rose-100 text-rose-900 dark:bg-rose-900/40 dark:text-rose-200' },
+        'cafe-americano': { label: '🇺🇸 Café americano', desc: 'EE. UU., Donald Trump y continente americano.', badge: 'bg-blue-100 text-blue-900 dark:bg-blue-900/50 dark:text-blue-200' },
+        'cafe-espresso':  { label: '⚡ Café espresso',  desc: 'Transporte, luz, impuestos, vivienda y avisos rápidos.', badge: 'bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-200' },
+        'k-afe':          { label: '🇰🇷 K-afé',          desc: 'Series y realities coreanos en plataformas (estilo El juego del calamar).', badge: 'bg-pink-100 text-pink-900 dark:bg-pink-900/40 dark:text-pink-200' },
+        'te-verde':       { label: '🌿 Té verde',       desc: 'Ciencia, medicina, salud, renovables y medioambiente.', badge: 'bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-200' },
+        'curiosite':      { label: '🔍 Curiosité',      desc: 'Divulgación fascinante estilo Muy Interesante.', badge: 'bg-indigo-100 text-indigo-900 dark:bg-indigo-900/40 dark:text-indigo-200' },
+        'cafe-tiempo':    { label: '🌤️ Café del tiempo',desc: 'Previsión meteorológica semanal (eltiempo.es).', badge: 'bg-sky-100 text-sky-900 dark:bg-sky-900/40 dark:text-sky-200' },
+        'cafe-bombon':    { label: '🍬 Café bombón',    desc: 'Prensa rosa, creadores, actores y cantantes (cero moda/belleza).', badge: 'bg-fuchsia-100 text-fuchsia-900 dark:bg-fuchsia-900/40 dark:text-fuchsia-200' },
+        'te-rojo':        { label: '🕵️ Té rojo',        desc: 'True crime y documentales de investigación criminal.', badge: 'bg-red-100 text-red-900 dark:bg-red-900/40 dark:text-red-200' },
+        'te-economico':   { label: '💶 Té económico',   desc: 'Economía global, BCE y finanzas internacionales.', badge: 'bg-teal-100 text-teal-900 dark:bg-teal-900/40 dark:text-teal-200' },
+        'cafe-maquina':   { label: '🤖 Café de máquina',desc: 'Innovación tecnológica, hardware e inteligencia artificial.', badge: 'bg-cyan-100 text-cyan-900 dark:bg-cyan-900/40 dark:text-cyan-200' },
+        'cafe-mezcla':    { label: '🌀 Café de mezcla', desc: 'Noticias transversales que impactan a 3 o más ámbitos.', badge: 'bg-violet-100 text-violet-900 dark:bg-violet-900/40 dark:text-violet-200' },
+        'cafe-urbano':    { label: '🏛️ Café urbano',    desc: 'Arquitectura, urbanismo y diseño (exclusivo Km 0).', badge: 'bg-orange-100 text-orange-900 dark:bg-orange-900/40 dark:text-orange-200' },
+        'el-capricho':    { label: '🧁 El capricho',    desc: 'Cine Kinépolis Ciudad de la Imagen, circo, teatro y musicales adultos.', badge: 'bg-purple-100 text-purple-900 dark:bg-purple-900/40 dark:text-purple-200' },
+        'de-temporada':   { label: '✨ De temporada',   desc: 'Eventos especiales, escape rooms, gastronomía y ocio sin alcohol.', badge: 'bg-purple-100 text-purple-900 dark:bg-purple-900/40 dark:text-purple-200' }
+      };
+
+      const ORIGIN_META = [
+        { id: 'km0',          label: 'Km 0 · Actualidad de Madrid' },
+        { id: 'origen',       label: 'De origen · Galicia (La Voz de Galicia)' },
+        { id: 'nacional',     label: 'Tueste nacional · Actualidad de España' },
+        { id: 'importacion',  label: 'De importación · Mundo, Ciencia, Tecnología y Cultura Global' },
+        { id: 'especialidad', label: 'Especialidad de la casa · Agenda Cultural y Ocio en Madrid' }
+      ];
+
+      const MATRIX = {
+        'cafe-amargo':    { matcha: 'long',  'cafe-con-leche': 'short', 'te-negro': 'long',  desayuno: 'long'  },
+        'cafe-cortado':   { matcha: 'long',  'cafe-con-leche': 'short', 'te-negro': 'long',  desayuno: 'long'  },
+        'bubble-tea':     { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'long',  desayuno: 'long'  },
+        'cafe-americano': { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'long',  desayuno: 'long'  },
+        'cafe-espresso':  { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'short', desayuno: 'short' },
+        'k-afe':          { matcha: null,    'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
+        'te-verde':       { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
+        'curiosite':      { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
+        'cafe-tiempo':    { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'short', desayuno: 'long'  },
+        'cafe-bombon':    { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
+        'te-rojo':        { matcha: null,    'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
+        'te-economico':   { matcha: null,    'cafe-con-leche': null,    'te-negro': 'short', desayuno: 'long'  },
+        'cafe-maquina':   { matcha: null,    'cafe-con-leche': null,    'te-negro': 'short', desayuno: 'long'  },
+        'cafe-mezcla':    { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'long',  desayuno: 'long'  },
+        'cafe-urbano':    { matcha: null,    'cafe-con-leche': null,    'te-negro': 'short', desayuno: 'long'  },
+        'el-capricho':    { matcha: 'long',  'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
+        'de-temporada':   { matcha: null,    'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  }
+      };
+
+      const MENU_DESCRIPTIONS = {
+        matcha: '🍵 Té matcha: días especiales y curiosos, con ciencia, curiosidades y El capricho.',
+        'cafe-con-leche': '🥛 Café con leche: lectura rápida y descafeinada con las 3 claves en 30 segundos.',
+        'te-negro': '🫖 Té negro: el día a día de los principales periódicos, combinando portadas largas y breves.',
+        desayuno: '🥐 Desayuno completo: las 17 categorías abiertas con artículos extensos de periódico sin prisas.'
+      };
+
+      // 2. ESTADO GLOBAL Y REFERENCIAS DEL DOM
+      const htmlEl = document.documentElement;
+      const sectionHeader = document.getElementById('section-header');
+      const especialidadFiltersEl = document.getElementById('especialidad-filters');
+      const articlesContainer = document.getElementById('articles-container');
+      const menuStatusText = document.getElementById('menu-status-text');
+      const panelCafeLeche = document.getElementById('panel-cafe-con-leche');
+      const panelDesayuno = document.getElementById('panel-desayuno');
+      const shieldToggle = document.getElementById('shield-amargo-toggle');
+      const cartaGuideGrid = document.getElementById('carta-guide-grid');
+      const activeTagIndicator = document.getElementById('active-tag-indicator');
+      const resetTagFilterBtn = document.getElementById('reset-tag-filter');
+
+      let currentMenu = 'desayuno';
+      let currentOrigin = 'km0';
+      let activeTagFilter = null;
+      let especialidadSubFilter = 'all';
+      let shieldAmargo = false;
+      let bombonVote = null;
+
+      try { bombonVote = localStorage.getItem('respiro_bombon_vote'); } catch (e) { bombonVote = null; }
+
+      const expandedOverrides = {};
+      const revealedAmargo = {};
+      const chartInstances = {};
+
+      // 3. AUXILIARES DE MATRIZ Y CONTEO
+      function getFormatForTag(tag, menu) {
+        return MATRIX[tag] ? MATRIX[tag][menu] : null;
+      }
+
+      function getVisibleItemsForOrigin(origin) {
+        const source = origin === 'especialidad'
+          ? ESPECIALIDAD_DATA
+          : NEWS_DATA.filter((item) => item.origin === origin);
+
+        return source.filter((item) => {
+          const fmt = getFormatForTag(item.tag, currentMenu);
+          if (!fmt) return false;
+          if (activeTagFilter && item.tag !== activeTagFilter) return false;
+          return true;
+        });
+      }
+
+      function getTotalVisibleCount() {
+        return ORIGIN_META.reduce((acc, o) => acc + getVisibleItemsForOrigin(o.id).length, 0);
+      }
+
+      function updateTabCounts() {
+        ORIGIN_META.forEach((orig) => {
+          const badge = document.querySelector(`[data-count-for="${orig.id}"]`);
+          if (badge) badge.textContent = getVisibleItemsForOrigin(orig.id).length;
+        });
+      }
+
+      function updateFilterIndicator() {
+        if (activeTagFilter && TAGS[activeTagFilter]) {
+          activeTagIndicator.innerHTML = `Filtrando por: <strong>${TAGS[activeTagFilter].label}</strong>`;
+          resetTagFilterBtn.classList.remove('hidden');
+        } else {
+          activeTagIndicator.innerHTML = 'Mostrando <strong>todas las etiquetas</strong> del menú actual.';
+          resetTagFilterBtn.classList.add('hidden');
+        }
+      }
+
+      // 4. GUÍA DE LA CARTA (17 ETIQUETAS)
+      function renderCartaGuide() {
+        cartaGuideGrid.innerHTML = Object.keys(TAGS).map((tagKey) => {
+          const info = TAGS[tagKey];
+          const fmt = getFormatForTag(tagKey, currentMenu);
+          const isSelected = activeTagFilter === tagKey;
+          const formatLabel = fmt === 'long' ? 'Largo' : fmt === 'short' ? 'Corto' : 'Oculto';
+          const opacityClass = fmt ? '' : 'opacity-55';
+          const selectedClass = isSelected ? 'ring-2 ring-offset-1 shadow-sm' : '';
+
+          return `
+            <button type="button" data-filter-tag="${tagKey}" class="carta-tag-btn text-left p-2.5 rounded-xl border theme-card hover:opacity-95 transition-all cursor-pointer ${opacityClass} ${selectedClass}" style="${isSelected ? 'border-color: var(--accent); --tw-ring-color: var(--accent);' : ''}">
+              <div class="flex items-center justify-between gap-1.5 mb-1">
+                <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${info.badge}">${info.label}</span>
+                <span class="text-[10px] font-bold uppercase tracking-wide ${fmt ? 'theme-accent-soft px-1.5 py-0.5 rounded' : 'theme-muted'}">${formatLabel}</span>
+              </div>
+              <p class="text-[11px] theme-muted leading-snug">${info.desc}</p>
+            </button>
+          `;
+        }).join('');
+
+        cartaGuideGrid.querySelectorAll('.carta-tag-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const tagKey = btn.dataset.filterTag;
+            activeTagFilter = activeTagFilter === tagKey ? null : tagKey;
+            if (activeTagFilter && currentOrigin !== null && getVisibleItemsForOrigin(currentOrigin).length === 0) {
+              const matchingOrigins = ORIGIN_META.filter((o) => getVisibleItemsForOrigin(o.id).length > 0);
+              if (matchingOrigins.length === 1) {
+                currentOrigin = matchingOrigins[0].id;
+                updateOriginTabsVisual();
+              } else if (matchingOrigins.length > 1) {
+                currentOrigin = null;
+                updateOriginTabsVisual();
+              }
+            }
+            updateFilterIndicator();
+            renderCartaGuide();
+            renderCurrentSection();
+          });
+        });
+      }
+
+      // 5. WIDGET METEOROLÓGICO EXCLUSIVO MADRID (KM 0)
+      function renderMadridWeatherWidget(w, isCompact) {
+        const alertStyles = {
+          none:   { cls: 'bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-200', dot: '🟢' },
+          yellow: { cls: 'bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-200', dot: '🟡' },
+          orange: { cls: 'bg-orange-100 text-orange-900 dark:bg-orange-900/40 dark:text-orange-200', dot: '🟠' },
+          red:    { cls: 'bg-red-100 text-red-900 dark:bg-red-900/40 dark:text-red-200', dot: '🔴' }
+        };
+        const aStyle = alertStyles[w.alertLevel] || alertStyles.none;
+
+        const weekStripHtml = !isCompact && Array.isArray(w.forecast) && w.forecast.length ? `
+          <div class="pt-3 border-t" style="border-color: var(--border-soft);">
+            <div class="text-[11px] font-bold uppercase tracking-wider theme-muted mb-2">Previsión semanal Madrid (eltiempo.es)</div>
+            <div class="grid grid-cols-3 sm:grid-cols-6 gap-2">
+              ${w.forecast.map((d) => `
+                <div class="theme-card border rounded-xl p-2 text-center space-y-0.5">
+                  <div class="text-[11px] font-bold">${d.day}</div>
+                  <div class="text-xl leading-none py-0.5">${d.icon}</div>
+                  <div class="text-xs font-bold">${d.max} <span class="font-normal theme-muted">/ ${d.min}</span></div>
+                  <div class="text-[10px] theme-muted">💧 ${d.rain}</div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        ` : '';
+
+        return `
+          <div class="rounded-2xl border p-4 sm:p-5 theme-subtle space-y-3" style="border-color: var(--border-soft);">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div class="w-14 h-14 rounded-2xl theme-card border flex items-center justify-center text-3xl shadow-sm shrink-0" aria-hidden="true">
+                  ${w.nowIcon || '🌤️'}
+                </div>
+                <div>
+                  <div class="flex items-baseline gap-2">
+                    <span class="font-display text-3xl font-black leading-none">${w.nowTemp || '--'}</span>
+                    <span class="text-xs font-semibold theme-muted">Sensación ${w.feelsLike || '--'}</span>
+                  </div>
+                  <div class="text-xs sm:text-sm font-semibold mt-0.5">${w.nowCondition || ''}</div>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="px-2.5 py-1 rounded-lg theme-card border font-bold">⬆️ Máx: ${w.maxTemp || '--'}</span>
+                <span class="px-2.5 py-1 rounded-lg theme-card border font-bold">⬇️ Mín: ${w.minTemp || '--'}</span>
+                <span class="px-2.5 py-1 rounded-lg theme-card border font-medium">🌬️ ${w.wind || '--'}</span>
+                <span class="px-2.5 py-1 rounded-lg theme-card border font-medium">💧 ${w.rain || '0 mm'}</span>
+              </div>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t" style="border-color: var(--border-soft);">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold ${aStyle.cls}">
+                <span>${aStyle.dot}</span>
+                <span>Alertas: ${w.alertStatus || 'Sin alertas activas'}</span>
+              </span>
+              ${w.dayUrl ? `
+                <a href="${w.dayUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold theme-accent-bg transition-colors">
+                  🌤️ Ver hoy por horas en eltiempo.es ↗
+                </a>
+              ` : ''}
+            </div>
+            ${weekStripHtml}
+          </div>
+        `;
+      }
+
+      // 6. TARJETA DE NOTICIA (CORTO / LARGO)
+      function renderNewsCard(item) {
+        const tagInfo = TAGS[item.tag] || { label: item.tag, badge: 'theme-subtle' };
+        const baseFormat = getFormatForTag(item.tag, currentMenu) || 'short';
+        const effectiveFormat = expandedOverrides[item.id] || baseFormat;
+
+        if (currentMenu === 'desayuno' && shieldAmargo && item.tag === 'cafe-amargo' && !revealedAmargo[item.id]) {
+          return `
+            <article class="theme-card rounded-2xl p-5 border shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 fade-in">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${tagInfo.badge}">${tagInfo.label}</span>
+                  <span class="text-xs font-semibold theme-muted">🛡️ Protegida por el Escudo de paz</span>
+                </div>
+                <p class="text-sm font-semibold opacity-80">${item.shortTitle}</p>
+              </div>
+              <button type="button" data-reveal-amargo="${item.id}" class="reveal-amargo-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold theme-accent-soft hover:opacity-90 transition-all cursor-pointer">
+                Abrir esta noticia
+              </button>
+            </article>
+          `;
+        }
+
+        if (effectiveFormat === 'short') {
+          const compactWeatherHtml = (item.origin === 'km0' && item.madridWeather) ? renderMadridWeatherWidget(item.madridWeather, true) : '';
+          return `
+            <article class="newspaper-article p-5 sm:p-6 space-y-3.5 fade-in">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b" style="border-color: var(--border-soft);">
+                <span class="px-2.5 py-0.5 rounded-sm text-[11px] font-bold uppercase tracking-wider ${tagInfo.badge}">${tagInfo.label}</span>
+                <span class="text-[11px] font-semibold uppercase tracking-widest theme-muted">Breve · Vista rápida</span>
+              </div>
+              <h2 class="font-display text-xl sm:text-2xl font-bold leading-snug">${item.shortTitle}</h2>
+              ${compactWeatherHtml}
+              <p class="text-sm leading-relaxed opacity-90">${item.shortSummary}</p>
+              <div class="pt-1 flex flex-wrap items-center justify-between gap-2">
+                <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-xs font-bold theme-accent-soft hover:opacity-90 transition-all cursor-pointer">
+                  📖 Leer artículo completo
+                </button>
+              </div>
+            </article>
+          `;
+        }
+
+        const fullWeatherHtml = (item.origin === 'km0' && item.madridWeather) ? renderMadridWeatherWidget(item.madridWeather, false) : '';
+        const leadHtml = item.longLead ? `<p class="article-lead text-base sm:text-[17px] leading-relaxed theme-muted">${item.longLead}</p>` : '';
+
+        const chartConf = item.chartId ? CHARTS_CONFIG[item.chartId] : null;
+        const chartHtml = chartConf ? `
+          <div class="pt-4 border-t" style="border-color: var(--border-soft);">
+            <h3 class="text-xs font-bold uppercase tracking-wider mb-3" style="color: var(--accent);">
+              ${chartConf.title || '📊 Gráfico interactivo'}
+            </h3>
+            <div class="relative h-56 w-full">
+              <canvas id="${item.chartId}"></canvas>
+            </div>
+          </div>
+        ` : '';
+
+        const beginnerHtml = item.beginnerBox ? `
+          <details class="rounded-xl border overflow-hidden" style="border-color: var(--border-soft);">
+            <summary class="flex items-center justify-between px-4 py-3 cursor-pointer select-none text-xs sm:text-sm font-bold theme-subtle">
+              <span>👶 Nivel principiante: ${item.beginnerBox.title}</span>
+              <span class="details-chevron text-xs theme-muted transition-transform duration-200">▼</span>
+            </summary>
+            <div class="p-4 text-sm leading-relaxed opacity-90 theme-card">
+              ${item.beginnerBox.text}
+            </div>
+          </details>
+        ` : '';
+
+        const whoHtml = Array.isArray(item.whoIsWho) && item.whoIsWho.length ? `
+          <details class="rounded-xl border overflow-hidden" style="border-color: var(--border-soft);">
+            <summary class="flex items-center justify-between px-4 py-3 cursor-pointer select-none text-xs sm:text-sm font-bold theme-subtle">
+              <span>👥 ¿Quién es quién en esta noticia? (${item.whoIsWho.length})</span>
+              <span class="details-chevron text-xs theme-muted transition-transform duration-200">▼</span>
+            </summary>
+            <div class="p-3.5 space-y-2.5 theme-card">
+              ${item.whoIsWho.map((person) => `
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 rounded-xl theme-subtle">
+                  <div>
+                    <div class="font-bold text-sm">${person.name}</div>
+                    <div class="text-xs font-semibold" style="color: var(--accent);">${person.role}</div>
+                    <p class="text-xs theme-muted mt-1 leading-relaxed">${person.desc}</p>
+                  </div>
+                  ${person.wiki ? `
+                    <a href="${person.wiki}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center px-3 py-1.5 rounded-lg text-xs font-bold theme-accent-bg transition-colors">
+                      📷 Ver perfil ↗
+                    </a>
+                  ` : ''}
+                </div>
+              `).join('')}
+            </div>
+          </details>
+        ` : '';
+
+        const moreContextHtml = item.moreContext ? `
+          <details class="rounded-xl border overflow-hidden" style="border-color: var(--border-soft);">
+            <summary class="flex items-center justify-between px-4 py-3 cursor-pointer select-none text-xs sm:text-sm font-bold theme-subtle">
+              <span>🔎 Ampliar información: datos ocultos y explicación sencilla</span>
+              <span class="details-chevron text-xs theme-muted transition-transform duration-200">▼</span>
+            </summary>
+            <div class="p-4 sm:p-5 space-y-3 text-sm leading-relaxed opacity-95 theme-card">
+              ${item.moreContext}
+            </div>
+          </details>
+        ` : '';
+
+        const bombonOptions = ['Creadores (YouTube/TikTok)', 'Música y giras', 'Actores y rodajes', 'Todo mezclado'];
+        const bombonPollHtml = item.hasBombonPoll ? `
+          <div class="p-4 rounded-xl border theme-subtle space-y-2.5" style="border-color: var(--border-soft);">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider" style="color: var(--accent);">🍬 Afina tu Café bombón</span>
+              ${bombonVote ? `<span class="text-xs font-semibold">✅ Preferencia guardada: <strong>${bombonVote}</strong></span>` : `<span class="text-xs theme-muted">¿Qué te apetece leer más aquí?</span>`}
+            </div>
+            <div class="flex flex-wrap gap-2">
+              ${bombonOptions.map((opt) => `
+                <button type="button" data-bombon-opt="${opt}" class="bombon-poll-btn px-3 py-1.5 rounded-lg text-xs font-semibold border transition-all cursor-pointer ${bombonVote === opt ? 'theme-accent-bg shadow-sm' : 'theme-card hover:opacity-90'}">
+                  ${opt}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        ` : '';
+
+        const sourcesHtml = Array.isArray(item.sources) && item.sources.length ? `
+          <div class="flex flex-wrap items-center gap-2 pt-3 border-t text-xs" style="border-color: var(--border-soft);">
+            <span class="font-bold uppercase tracking-wider theme-muted">Leer noticia completa:</span>
+            ${item.sources.map((src) => `
+              <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg font-semibold theme-accent-soft hover:opacity-85 transition-opacity">
+                📰 ${src.name} ↗
+              </a>
+            `).join('')}
+          </div>
+        ` : '';
+
+        const paragraphs = Array.isArray(item.longParagraphs) ? item.longParagraphs : [];
+        const renderParagraphBlock = (p) => {
+          const trimmed = String(p || '').trim();
+          if (!trimmed) return '';
+          if (/^<h[1-6]\b/i.test(trimmed)) {
+            const match = trimmed.match(/^(<h[1-6]\b[^>]*>[\s\S]*?<\/h[1-6]>)\s*([\s\S]*)$/i);
+            if (match) return `${match[1]}${match[2] ? `<p>${match[2]}</p>` : ''}`;
+            return trimmed;
+          }
+          if (/^<(div|ul|ol|blockquote|figure|table|p)\b/i.test(trimmed)) return trimmed;
+          return `<p>${trimmed}</p>`;
+        };
+
+        // Café del tiempo: tarjeta limpia y directa al grano (misma tipografía de título y texto, sin formato artículo)
+        if (item.tag === 'cafe-tiempo') {
+          const cleanWeatherNotes = paragraphs
+            .map((p) => String(p || '').replace(/<h[1-6]\b[^>]*>[\s\S]*?<\/h[1-6]>/gi, '').trim())
+            .filter(Boolean);
+          return `
+            <article class="theme-card rounded-2xl p-6 sm:p-8 border shadow-sm space-y-4 fade-in">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-full text-xs font-bold ${tagInfo.badge}">${tagInfo.label}</span>
+                <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn text-xs font-semibold theme-muted hover:underline cursor-pointer">
+                  ⚡ Ver vista compacta
+                </button>
+              </div>
+              <h2 class="font-display text-2xl sm:text-[28px] font-bold leading-snug">${item.shortTitle || item.longTitle}</h2>
+              ${fullWeatherHtml}
+              ${cleanWeatherNotes.length ? `
+                <div class="space-y-3 text-[15.5px] leading-[1.78] opacity-95">
+                  ${cleanWeatherNotes.map((p) => `<p>${p}</p>`).join('')}
+                </div>
+              ` : (item.shortSummary ? `<p class="text-[15.5px] leading-[1.78] opacity-95">${item.shortSummary}</p>` : '')}
+              ${sourcesHtml}
+            </article>
+          `;
+        }
+
+        const useColumns = paragraphs.length >= 2 && !(item.origin === 'km0' && item.madridWeather);
+
+        return `
+          <article class="newspaper-article p-6 sm:p-8 space-y-4 fade-in">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b" style="border-color: var(--border-soft);">
+              <span class="px-2.5 py-0.5 rounded-sm text-[11px] font-bold uppercase tracking-wider ${tagInfo.badge}">${tagInfo.label}</span>
+              <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn text-xs font-semibold theme-muted hover:underline cursor-pointer">
+                ⚡ Ver resumen corto
+              </button>
+            </div>
+            <h2 class="font-display text-2xl sm:text-[32px] font-black leading-tight tracking-tight">${item.longTitle || item.shortTitle}</h2>
+            ${leadHtml}
+            ${fullWeatherHtml}
+            <div class="newspaper-body ${useColumns ? 'newspaper-columns' : 'space-y-4'} text-[15.5px] leading-[1.78] opacity-95">
+              ${paragraphs.map(renderParagraphBlock).join('')}
+            </div>
+            ${chartHtml}
+            <div class="space-y-2.5 pt-1">
+              ${beginnerHtml}
+              ${whoHtml}
+              ${moreContextHtml}
+            </div>
+            ${bombonPollHtml}
+            ${sourcesHtml}
+          </article>
+        `;
+      }
+
+      // 7. ESPECIALIDAD DE LA CASA (CON TEMA ESTACIONAL PARA DE TEMPORADA)
+      function detectSeasonKey(item) {
+        const matchSeason = (str) => {
+          if (!str) return null;
+          if (str.includes('❄️') || /invierno|navidad/i.test(str)) return 'invierno';
+          if (str.includes('🍂') || /otoñ/i.test(str)) return 'otono';
+          if (str.includes('☀️') || /verano/i.test(str)) return 'verano';
+          if (str.includes('🌸') || /primavera/i.test(str)) return 'primavera';
+          return null;
+        };
+        const fromCard = matchSeason((item && item.pill2) || '');
+        if (fromCard) return fromCard;
+        const fromMeta = matchSeason(META.seasonIcon || '');
+        if (fromMeta) return fromMeta;
+        const m = new Date().getMonth(); // 0..11
+        if (m === 11 || m <= 1) return 'invierno';
+        if (m >= 2 && m <= 4) return 'primavera';
+        if (m >= 5 && m <= 7) return 'verano';
+        return 'otono';
+      }
+
+      const SEASON_MOTIFS = {
+        // INVIERNO: escarcha y nieve acumulada en los bordes + copo cristalino 3D + brillos helados
+        invierno: `<svg viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="invGlow" cx="84%" cy="14%" r="55%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+              <stop offset="45%" stop-color="#93c5fd" stop-opacity="0.32"/>
+              <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="invCrystal" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="50%" stop-color="#60a5fa"/>
+              <stop offset="100%" stop-color="#1d4ed8"/>
+            </linearGradient>
+            <linearGradient id="invSnowTop" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+              <stop offset="100%" stop-color="#dbeafe" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="invSnowBot" x1="0%" y1="100%" x2="0%" y2="0%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82"/>
+              <stop offset="100%" stop-color="#bfdbfe" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <!-- Halo glaciar -->
+          <rect width="400" height="420" fill="url(#invGlow)"/>
+          <!-- Nieve suave en el borde superior y base -->
+          <path d="M0 0 H400 V26 Q350 42 300 22 T200 28 T100 18 T0 30 Z" fill="url(#invSnowTop)"/>
+          <path d="M0 420 H400 V388 Q330 370 265 392 T130 384 T0 396 Z" fill="url(#invSnowBot)"/>
+          <!-- Cristal geométrico 3D facetado (adulto y moderno) -->
+          <g transform="translate(328, 76)" opacity="0.52">
+            <polygon points="0,-54 11,-14 48,-28 16,0 48,28 11,14 0,54 -11,14 -48,28 -16,0 -48,-28 -11,-14" fill="url(#invCrystal)" opacity="0.45"/>
+            <g stroke="url(#invCrystal)" stroke-width="2.2" stroke-linecap="round">
+              <line x1="0" y1="-58" x2="0" y2="58"/>
+              <line x1="-50" y1="-29" x2="50" y2="29"/>
+              <line x1="50" y1="-29" x2="-50" y2="29"/>
+              <polyline points="-10,-42 0,-32 10,-42"/>
+              <polyline points="-10,42 0,32 10,42"/>
+              <polyline points="32,-28 28,-16 40,-12"/>
+              <polyline points="-32,28 -28,16 -40,12"/>
+              <polyline points="-32,-28 -28,-16 -40,-12"/>
+              <polyline points="32,28 28,16 40,12"/>
+            </g>
+            <polygon points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" fill="#ffffff" opacity="0.85"/>
+          </g>
+          <!-- Copos y partículas de nieve alrededor de la tarjeta -->
+          <circle cx="42" cy="36" r="4" fill="#ffffff" opacity="0.8"/>
+          <circle cx="88" cy="20" r="2.5" fill="#93c5fd" opacity="0.7"/>
+          <circle cx="242" cy="34" r="3.5" fill="#ffffff" opacity="0.85"/>
+          <circle cx="372" cy="166" r="5" fill="#ffffff" opacity="0.7"/>
+          <circle cx="356" cy="248" r="3" fill="#60a5fa" opacity="0.5"/>
+          <circle cx="26" cy="340" r="4.5" fill="#ffffff" opacity="0.75"/>
+          <circle cx="364" cy="368" r="6" fill="#ffffff" opacity="0.7"/>
+          <path d="M254 114 L257 124 L267 127 L257 130 L254 140 L251 130 L241 127 L251 124 Z" fill="#60a5fa" opacity="0.55"/>
+        </svg>`,
+
+        // OTOÑO: hojas estilizadas con volumen y degradados cobre/ámbar/burdeos cayendo por el borde
+        otono: `<svg viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="otoGlow" cx="85%" cy="16%" r="58%">
+              <stop offset="0%" stop-color="#fb923c" stop-opacity="0.34"/>
+              <stop offset="55%" stop-color="#d97706" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#9a3412" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="leafCopper" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f59e0b"/>
+              <stop offset="50%" stop-color="#ea580c"/>
+              <stop offset="100%" stop-color="#9a3412"/>
+            </linearGradient>
+            <linearGradient id="leafBurgundy" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fb7185"/>
+              <stop offset="50%" stop-color="#c2410c"/>
+              <stop offset="100%" stop-color="#7c2d12"/>
+            </linearGradient>
+            <linearGradient id="leafGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fde047"/>
+              <stop offset="100%" stop-color="#d97706"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="420" fill="url(#otoGlow)"/>
+          <!-- Hoja de arce esculpida 3D en esquina superior derecha -->
+          <g transform="translate(322, 82) rotate(14)" opacity="0.56">
+            <path d="M0,-58 L12,-24 L42,-36 L26,-6 L56,6 L22,22 L30,42 L0,28 L-30,42 L-22,22 L-56,6 L-26,-6 L-42,-36 L-12,-24 Z" fill="url(#leafCopper)"/>
+            <path d="M0,-58 L0,54 M0,-14 L28,-22 M0,-14 L-28,-22 M0,8 L34,6 M0,8 L-34,6" stroke="#fff7ed" stroke-width="1.6" opacity="0.7" stroke-linecap="round"/>
+          </g>
+          <!-- Hojas estilizadas cayendo por los laterales -->
+          <g transform="translate(362, 224) rotate(-28)" opacity="0.46">
+            <path d="M0,-32 C22,-18 24,14 0,32 C-24,14 -22,-18 0,-32 Z" fill="url(#leafBurgundy)"/>
+            <path d="M0,-28 L0,38" stroke="#ffedd5" stroke-width="1.5" opacity="0.7"/>
+          </g>
+          <g transform="translate(262, 34) rotate(42)" opacity="0.42">
+            <path d="M0,-22 C16,-12 18,10 0,22 C-18,10 -16,-12 0,-22 Z" fill="url(#leafGold)"/>
+            <path d="M0,-18 L0,26" stroke="#fffbeb" stroke-width="1.2" opacity="0.75"/>
+          </g>
+          <g transform="translate(34, 376) rotate(-42)" opacity="0.38">
+            <path d="M0,-26 C18,-14 20,12 0,26 C-20,12 -18,-14 0,-26 Z" fill="url(#leafCopper)"/>
+            <path d="M0,-22 L0,30" stroke="#ffedd5" stroke-width="1.3" opacity="0.65"/>
+          </g>
+        </svg>`,
+
+        // VERANO: estética mediterránea limpia y luminosa (sol geométrico suave y fronda de palmera dorada en la esquina sin tapar texto)
+        verano: `<svg viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="sunHalo" cx="88%" cy="14%" r="52%">
+              <stop offset="0%" stop-color="#fef08a" stop-opacity="0.72"/>
+              <stop offset="48%" stop-color="#fbbf24" stop-opacity="0.22"/>
+              <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="palmGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f59e0b"/>
+              <stop offset="55%" stop-color="#d97706"/>
+              <stop offset="100%" stop-color="#92400e"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="420" fill="url(#sunHalo)"/>
+          <!-- Sol minimalista sutil en la esquina superior derecha -->
+          <g transform="translate(342, 62)" opacity="0.42">
+            <circle cx="0" cy="0" r="38" fill="#fde047" opacity="0.35"/>
+            <circle cx="0" cy="0" r="24" fill="#f59e0b" opacity="0.55"/>
+            <g stroke="#d97706" stroke-width="1.6" stroke-linecap="round" opacity="0.7">
+              <line x1="0" y1="-48" x2="0" y2="-34"/>
+              <line x1="0" y1="34" x2="0" y2="48"/>
+              <line x1="-48" y1="0" x2="-34" y2="0"/>
+              <line x1="34" y1="0" x2="48" y2="0"/>
+              <line x1="-34" y1="-34" x2="-24" y2="-24"/>
+              <line x1="24" y1="24" x2="34" y2="34"/>
+              <line x1="34" y1="-34" x2="24" y2="-24"/>
+              <line x1="-24" y1="24" x2="-34" y2="34"/>
+            </g>
+          </g>
+          <!-- Hoja de palmera mediterránea estilizada pegada al borde derecho (deja el texto limpio) -->
+          <g transform="translate(396, 152) rotate(-18)" opacity="0.26" fill="url(#palmGold)">
+            <path d="M0,0 C-26,-16 -56,-18 -84,-6 C-56,-4 -28,2 0,10 Z"/>
+            <path d="M0,12 C-28,2 -58,6 -82,22 C-54,18 -26,18 0,22 Z"/>
+            <path d="M0,24 C-24,20 -50,28 -72,46 C-46,38 -22,34 0,34 Z"/>
+            <path d="M0,-12 C-20,-30 -44,-38 -70,-34 C-46,-26 -22,-16 0,-2 Z"/>
+          </g>
+        </svg>`,
+
+        // PRIMAVERA: misma sintonía editorial que Otoño (tonos verdes + flor blanca marfil/crema que se abre y cierra lentamente)
+        primavera: `<svg viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="priGlow" cx="85%" cy="18%" r="56%">
+              <stop offset="0%" stop-color="#86efac" stop-opacity="0.34"/>
+              <stop offset="52%" stop-color="#4ade80" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#15803d" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="priLeafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#4ade80"/>
+              <stop offset="55%" stop-color="#16a34a"/>
+              <stop offset="100%" stop-color="#14532d"/>
+            </linearGradient>
+            <linearGradient id="priPetalOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="65%" stop-color="#f0fdf4"/>
+              <stop offset="100%" stop-color="#bbf7d0"/>
+            </linearGradient>
+            <linearGradient id="priPetalInner" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="70%" stop-color="#fefce8"/>
+              <stop offset="100%" stop-color="#fde68a"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="420" fill="url(#priGlow)"/>
+          <!-- Hojas verdes esculpidas en la base de la flor (misma sintonía que Otoño) -->
+          <g transform="translate(324, 86)" opacity="0.72">
+            <path d="M-8,12 C-42,6 -52,32 -22,42 C-6,42 2,26 -8,12 Z" fill="url(#priLeafGrad)" opacity="0.58"/>
+            <path d="M12,10 C44,2 56,28 28,40 C12,40 4,24 12,10 Z" fill="url(#priLeafGrad)" opacity="0.52"/>
+            <path d="M-4,-12 C-28,-42 -2,-56 12,-30 C12,-18 4,-10 -4,-12 Z" fill="url(#priLeafGrad)" opacity="0.45"/>
+            <!-- Corona exterior de pétalos blancos suaves que se abre y cierra lentamente -->
+            <g class="fx-bloom-outer">
+              <ellipse cx="0" cy="-24" rx="12" ry="23" fill="url(#priPetalOuter)" stroke="#86efac" stroke-width="1"/>
+              <ellipse cx="22.8" cy="-7.4" rx="12" ry="23" transform="rotate(72 22.8 -7.4)" fill="url(#priPetalOuter)" stroke="#86efac" stroke-width="1"/>
+              <ellipse cx="14.1" cy="19.4" rx="12" ry="23" transform="rotate(144 14.1 19.4)" fill="url(#priPetalOuter)" stroke="#86efac" stroke-width="1"/>
+              <ellipse cx="-14.1" cy="19.4" rx="12" ry="23" transform="rotate(216 -14.1 19.4)" fill="url(#priPetalOuter)" stroke="#86efac" stroke-width="1"/>
+              <ellipse cx="-22.8" cy="-7.4" rx="12" ry="23" transform="rotate(288 -22.8 -7.4)" fill="url(#priPetalOuter)" stroke="#86efac" stroke-width="1"/>
+            </g>
+            <!-- Corona interior de pétalos crema suave -->
+            <g class="fx-bloom-inner">
+              <ellipse cx="0" cy="-15" rx="8.5" ry="15" transform="rotate(36 0 0)" fill="url(#priPetalInner)" stroke="#d9f99d" stroke-width="0.9"/>
+              <ellipse cx="0" cy="-15" rx="8.5" ry="15" transform="rotate(108 0 0)" fill="url(#priPetalInner)" stroke="#d9f99d" stroke-width="0.9"/>
+              <ellipse cx="0" cy="-15" rx="8.5" ry="15" transform="rotate(180 0 0)" fill="url(#priPetalInner)" stroke="#d9f99d" stroke-width="0.9"/>
+              <ellipse cx="0" cy="-15" rx="8.5" ry="15" transform="rotate(252 0 0)" fill="url(#priPetalInner)" stroke="#d9f99d" stroke-width="0.9"/>
+              <ellipse cx="0" cy="-15" rx="8.5" ry="15" transform="rotate(324 0 0)" fill="url(#priPetalInner)" stroke="#d9f99d" stroke-width="0.9"/>
+            </g>
+            <!-- Centro dorado cálido -->
+            <circle cx="0" cy="0" r="8.5" fill="#facc15"/>
+            <circle cx="-2.2" cy="-2.2" r="2.8" fill="#fef9c3" opacity="0.9"/>
+          </g>
+          <!-- Hojas verdes cayendo sutiles por los laterales (mismo equilibrio que Otoño) -->
+          <g transform="translate(362, 224) rotate(-28)" opacity="0.42">
+            <path d="M0,-28 C18,-16 20,12 0,28 C-20,12 -18,-16 0,-28 Z" fill="url(#priLeafGrad)"/>
+            <path d="M0,-24 L0,32" stroke="#dcfce7" stroke-width="1.4" opacity="0.7"/>
+          </g>
+          <g transform="translate(34, 376) rotate(-42)" opacity="0.34">
+            <path d="M0,-22 C15,-12 17,10 0,22 C-17,10 -15,-12 0,-22 Z" fill="url(#priLeafGrad)"/>
+            <path d="M0,-18 L0,26" stroke="#dcfce7" stroke-width="1.2" opacity="0.65"/>
+          </g>
+        </svg>`,
+
+        // CIRCO (ROJO CARPA): cascada de 3 pelotas de malabares translúcidas en el fondo superior derecho (sin tapar texto) + payaso equilibrista en monociclo abajo
+        circo: `<svg viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="cirGlow" cx="86%" cy="18%" r="54%">
+              <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.18"/>
+              <stop offset="55%" stop-color="#be123c" stop-opacity="0.06"/>
+              <stop offset="100%" stop-color="#881337" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="cirLineGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fde047"/>
+              <stop offset="50%" stop-color="#d97706"/>
+              <stop offset="100%" stop-color="#92400e"/>
+            </linearGradient>
+            <linearGradient id="cirLineCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#e11d48"/>
+              <stop offset="60%" stop-color="#9f1239"/>
+              <stop offset="100%" stop-color="#4c0519"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="420" fill="url(#cirGlow)"/>
+          <!-- 3 pelotas de malabares translúcidas en cascada ∞ en el fondo superior derecho -->
+          <g transform="translate(324, 90)" opacity="0.34">
+            <g class="circo-juggle-ball" style="--delay:0s;">
+              <circle cx="0" cy="0" r="8.5" fill="url(#cirLineCrimson)"/>
+              <circle cx="-2.4" cy="-2.6" r="2.2" fill="#ffffff" opacity="0.75"/>
+            </g>
+            <g class="circo-juggle-ball" style="--delay:-0.93s;">
+              <circle cx="0" cy="0" r="8.5" fill="url(#cirLineGold)"/>
+              <circle cx="-2.4" cy="-2.6" r="2.2" fill="#ffffff" opacity="0.8"/>
+            </g>
+            <g class="circo-juggle-ball" style="--delay:-1.86s;">
+              <circle cx="0" cy="0" r="8.2" fill="#fff5f5" stroke="url(#cirLineCrimson)" stroke-width="1.6"/>
+              <circle cx="-2.2" cy="-2.4" r="2" fill="#ffffff"/>
+            </g>
+          </g>
+          <!-- Monociclo vintage estático más grande y reconocible en la parte inferior con transparencia suave -->
+          <g transform="translate(310, 304) rotate(-10) scale(1.42)" opacity="0.44">
+            <path d="M-14,-44 Q0,-51 14,-44 Q8,-37 0,-38 Q-8,-37 -14,-44 Z" fill="url(#cirLineCrimson)" stroke="url(#cirLineGold)" stroke-width="1.4"/>
+            <line x1="0" y1="-38" x2="0" y2="-16" stroke="url(#cirLineGold)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M-14,0 C-14,-16 14,-16 14,0" stroke="url(#cirLineCrimson)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            <circle cx="0" cy="14" r="24" stroke="url(#cirLineCrimson)" stroke-width="3.2" fill="rgba(255,255,255,0.18)"/>
+            <circle cx="0" cy="14" r="19" stroke="url(#cirLineGold)" stroke-width="1.2" stroke-dasharray="3 3"/>
+            <line x1="0" y1="-9" x2="0" y2="37" stroke="url(#cirLineGold)" stroke-width="1.2"/>
+            <line x1="-23" y1="14" x2="23" y2="14" stroke="url(#cirLineGold)" stroke-width="1.2"/>
+            <line x1="-16" y1="-2" x2="16" y2="30" stroke="url(#cirLineGold)" stroke-width="1.1"/>
+            <line x1="16" y1="-2" x2="-16" y2="30" stroke="url(#cirLineGold)" stroke-width="1.1"/>
+            <circle cx="0" cy="14" r="4" fill="url(#cirLineGold)"/>
+            <line x1="0" y1="14" x2="-11" y2="23" stroke="url(#cirLineCrimson)" stroke-width="2.2" stroke-linecap="round"/>
+            <rect x="-17" y="21.5" width="9" height="3.2" rx="1.4" fill="url(#cirLineGold)"/>
+            <line x1="0" y1="14" x2="11" y2="5" stroke="url(#cirLineCrimson)" stroke-width="2.2" stroke-linecap="round"/>
+            <rect x="8" y="3.5" width="9" height="3.2" rx="1.4" fill="url(#cirLineGold)"/>
+          </g>
+        </svg>`,
+
+        // TEATRO Y MUSICALES (VIOLETA TERCIOPELO): máscaras clásicas sobrias en línea fina (SIN círculos alrededor)
+        teatro: `<svg viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="teaSpotlight" cx="86%" cy="18%" r="54%">
+              <stop offset="0%" stop-color="#c084fc" stop-opacity="0.20"/>
+              <stop offset="52%" stop-color="#7e22ce" stop-opacity="0.07"/>
+              <stop offset="100%" stop-color="#3b0764" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="teaLineGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#facc15"/>
+              <stop offset="50%" stop-color="#b45309"/>
+              <stop offset="100%" stop-color="#78350f"/>
+            </linearGradient>
+            <linearGradient id="teaLinePlum" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#a855f7"/>
+              <stop offset="55%" stop-color="#6b21a8"/>
+              <stop offset="100%" stop-color="#3b0764"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="420" fill="url(#teaSpotlight)"/>
+          <!-- Máscaras tradicionales de teatro esculpidas (más arriba lejos del texto + oro más nítido y visible) -->
+          <g transform="translate(330, 48) scale(1.12)" opacity="0.84">
+            <!-- Máscara izquierda: Tragedia tradicional (silueta griega esculpida, cejas tristes y lágrima sutil) -->
+            <g transform="translate(-16, 8) rotate(-12)">
+              <!-- Silueta clásica con frente arqueada, pómulos suaves y barbilla afinada -->
+              <path d="M-17,-18 C-17,-25 -8,-28 0,-26 C8,-28 17,-25 17,-18 C18,-8 17,2 14,11 C11,20 5,26 0,28 C-5,26 -11,20 -14,11 C-17,2 -18,-8 -17,-18 Z" fill="url(#teaLinePlum)" fill-opacity="0.18" stroke="url(#teaLinePlum)" stroke-width="1.5" stroke-linejoin="round"/>
+              <!-- Línea fina interior de contorno y puente nasal -->
+              <path d="M-13,-17 C-12,-21 -5,-23 0,-22 C5,-23 12,-21 13,-17" stroke="url(#teaLinePlum)" stroke-width="0.75" opacity="0.55" fill="none"/>
+              <path d="M0,-9 L-1.2,2 Q0,4 1.2,2" stroke="url(#teaLinePlum)" stroke-width="0.95" opacity="0.65" fill="none" stroke-linecap="round"/>
+              <!-- Cejas y ojos almendrados de expresión triste (/ \) -->
+              <path d="M-11,-9 Q-6,-13 -2,-11 M2,-11 Q6,-13 11,-9" stroke="url(#teaLinePlum)" stroke-width="1.15" stroke-linecap="round"/>
+              <path d="M-11,-3 Q-6.5,-7.5 -2.5,-4.5 Q-6.5,-2 -11,-3 Z" fill="url(#teaLinePlum)" opacity="0.72"/>
+              <path d="M11,-3 Q6.5,-7.5 2.5,-4.5 Q6.5,-2 11,-3 Z" fill="url(#teaLinePlum)" opacity="0.72"/>
+              <!-- Pequeña lágrima clásica bajo el ojo izquierdo -->
+              <path d="M-9,1 C-10.5,4 -8.5,6 -7.5,4 C-7,2.8 -8.2,1.6 -9,1 Z" fill="url(#teaLineGold)" opacity="0.9"/>
+              <!-- Boca abierta de tragedia clásica -->
+              <path d="M-7,15 C-4,9.5 4,9.5 7,15 C4,12.5 -4,12.5 -7,15 Z" fill="url(#teaLinePlum)" opacity="0.72" stroke="url(#teaLinePlum)" stroke-width="0.8"/>
+            </g>
+            <!-- Máscara derecha: Comedia tradicional (oro más contrastado y legible manteniendo el tono dorado) -->
+            <g transform="translate(16, -4) rotate(12)">
+              <!-- Silueta clásica esculpida con ligero borde superior de corona teatral -->
+              <path d="M-18,-19 C-18,-26 -9,-29 0,-27 C9,-29 18,-26 18,-19 C19,-8 18,3 15,12 C12,21 5,27 0,29 C-5,27 -12,21 -15,12 C-18,3 -19,-8 -18,-19 Z" fill="url(#teaLineGold)" fill-opacity="0.30" stroke="url(#teaLineGold)" stroke-width="1.8" stroke-linejoin="round"/>
+              <!-- Filigrana fina superior y puente nasal -->
+              <path d="M-13,-18 C-12,-22 -5,-24 0,-23 C5,-24 12,-22 13,-18" stroke="url(#teaLineGold)" stroke-width="0.95" opacity="0.8" fill="none"/>
+              <path d="M0,-9 L-1.2,2 Q0,4 1.2,2" stroke="url(#teaLineGold)" stroke-width="1.1" opacity="0.85" fill="none" stroke-linecap="round"/>
+              <!-- Cejas arqueadas alegres y ojos en medialuna sonriente -->
+              <path d="M-12,-11 Q-7,-15 -2,-11 M2,-11 Q7,-15 12,-11" stroke="url(#teaLineGold)" stroke-width="1.35" stroke-linecap="round"/>
+              <path d="M-11,-4 Q-6.5,-9.5 -2,-4 Q-6.5,-6.5 -11,-4 Z" fill="url(#teaLineGold)" opacity="0.95"/>
+              <path d="M2,-4 Q6.5,-9.5 11,-4 Q6.5,-6.5 2,-4 Z" fill="url(#teaLineGold)" opacity="0.95"/>
+              <!-- Sonrisa teatral clásica esculpida -->
+              <path d="M-9,8 C-5,17 5,17 9,8 C4,11 -4,11 -9,8 Z" fill="url(#teaLineGold)" opacity="0.92" stroke="url(#teaLineGold)" stroke-width="1"/>
+            </g>
+          </g>
+        </svg>`,
+
+        // ESCAPE ROOM: estética adulta de misterio/enigma en pizarra y latón (candado arquitectónico, llave antigua y líneas de brújula)
+        escape: `<svg viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="escGlow" cx="84%" cy="18%" r="54%">
+              <stop offset="0%" stop-color="#d4a24c" stop-opacity="0.28"/>
+              <stop offset="55%" stop-color="#476c8a" stop-opacity="0.12"/>
+              <stop offset="100%" stop-color="#1e293b" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fef08a"/>
+              <stop offset="42%" stop-color="#c69337"/>
+              <stop offset="100%" stop-color="#6b4814"/>
+            </linearGradient>
+            <linearGradient id="steelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#94a3b8"/>
+              <stop offset="50%" stop-color="#334155"/>
+              <stop offset="100%" stop-color="#0f172a"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="420" fill="url(#escGlow)"/>
+          <!-- Círculos técnicos de mecanismo / relojería en trazo fino -->
+          <g transform="translate(324, 96)" opacity="0.28" stroke="#64748b" stroke-width="1">
+            <circle cx="0" cy="0" r="76" stroke-dasharray="4 5"/>
+            <circle cx="0" cy="0" r="62"/>
+            <line x1="-84" y1="0" x2="84" y2="0" opacity="0.5"/>
+            <line x1="0" y1="-84" x2="0" y2="84" opacity="0.5"/>
+          </g>
+          <!-- Candado minimalista 3D metálico (acero + cerradura de latón) -->
+          <g transform="translate(326, 98) rotate(8)" opacity="0.62">
+            <!-- Arco del candado -->
+            <path d="M-18,-14 V-32 C-18,-46 18,-46 18,-32 V-14" stroke="url(#brassGrad)" stroke-width="6.5" stroke-linecap="round"/>
+            <!-- Cuerpo sólido biselado -->
+            <rect x="-30" y="-14" width="60" height="52" rx="9" fill="url(#steelGrad)" stroke="url(#brassGrad)" stroke-width="1.6"/>
+            <!-- Bocallave dorado -->
+            <circle cx="0" cy="6" r="6.5" fill="url(#brassGrad)"/>
+            <polygon points="-3.5,10 3.5,10 5.5,24 -5.5,24" fill="url(#brassGrad)"/>
+          </g>
+          <!-- Llave antigua estilizada en diagonal -->
+          <g transform="translate(262, 134) rotate(-36)" opacity="0.52">
+            <circle cx="-26" cy="0" r="12" stroke="url(#brassGrad)" stroke-width="3.2"/>
+            <circle cx="-26" cy="0" r="5" stroke="url(#brassGrad)" stroke-width="1.4"/>
+            <line x1="-14" y1="0" x2="36" y2="0" stroke="url(#brassGrad)" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M20,0 V11 M28,0 V8 M34,0 V11" stroke="url(#brassGrad)" stroke-width="2.6" stroke-linecap="round"/>
+          </g>
+          <!-- Destello sutil de latón -->
+          <path class="fx-glint" style="--dur:4.2s;--delay:0s;" d="M294 42 L297 50 L305 53 L297 56 L294 64 L291 56 L283 53 L291 50 Z" fill="#eab308"/>
+        </svg>`,
+
+        // GASTRONÓMICO: estética editorial de alta cocina (plato concéntrico, cubiertos estilizados en bronce y vapor cálido)
+        gastro: `<svg viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="gasGlow" cx="84%" cy="18%" r="55%">
+              <stop offset="0%" stop-color="#f5d0a9" stop-opacity="0.48"/>
+              <stop offset="55%" stop-color="#c98b55" stop-opacity="0.14"/>
+              <stop offset="100%" stop-color="#7c4a22" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="cutleryBronze" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fef3c7"/>
+              <stop offset="45%" stop-color="#b5763e"/>
+              <stop offset="100%" stop-color="#5c3314"/>
+            </linearGradient>
+            <linearGradient id="platePorcelain" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+              <stop offset="100%" stop-color="#e7d5be" stop-opacity="0.45"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="420" fill="url(#gasGlow)"/>
+          <!-- Plato de porcelana minimalista en relieve suave -->
+          <g transform="translate(324, 98)" opacity="0.65">
+            <circle cx="0" cy="0" r="62" fill="url(#platePorcelain)" stroke="#c7a57e" stroke-width="1.4"/>
+            <circle cx="0" cy="0" r="44" stroke="#c7a57e" stroke-width="1" opacity="0.65"/>
+            <!-- Tenedor y cuchillo estilizados cruzados con elegancia editorial -->
+            <g transform="rotate(-34)" stroke="url(#cutleryBronze)" stroke-linecap="round">
+              <line x1="0" y1="-34" x2="0" y2="38" stroke-width="3.2"/>
+              <path d="M-7,-34 V-18 C-7,-12 7,-12 7,-18 V-34 M-2.5,-34 V-18 M2.5,-34 V-18" stroke-width="2"/>
+            </g>
+            <g transform="rotate(34)">
+              <path d="M-2,-36 C6,-30 7,-8 2,4 L2,38 L-2,38 Z" fill="url(#cutleryBronze)"/>
+            </g>
+          </g>
+          <!-- Hilos finos de vapor aromático subiendo suavemente -->
+          <path class="fx-steam" style="--dur:5.4s;--delay:0s;" d="M298 62 Q292 48 299 36 Q306 24 299 12" stroke="#b5763e" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>
+          <path class="fx-steam" style="--dur:6.2s;--delay:-2.2s;" d="M324 52 Q318 38 325 26 Q332 14 325 4" stroke="#b5763e" stroke-width="1.6" stroke-linecap="round" opacity="0.4"/>
+          <path class="fx-steam" style="--dur:5.8s;--delay:-3.8s;" d="M348 64 Q342 50 349 38 Q356 26 349 16" stroke="#b5763e" stroke-width="1.6" stroke-linecap="round" opacity="0.38"/>
+        </svg>`,
+
+        // CINE (NEGRO + DORADO KINÉPOLIS): haz de proyector, claqueta 3D estilizada, perforaciones 35mm y bokeh
+        cine: `<svg viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="cineBeam" x1="100%" y1="0%" x2="18%" y2="100%">
+              <stop offset="0%" stop-color="#f8be24" stop-opacity="0.30"/>
+              <stop offset="48%" stop-color="#f8be24" stop-opacity="0.08"/>
+              <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+            </linearGradient>
+            <radialGradient id="cineFlare" cx="84%" cy="16%" r="52%">
+              <stop offset="0%" stop-color="#fde68a" stop-opacity="0.32"/>
+              <stop offset="50%" stop-color="#f8be24" stop-opacity="0.10"/>
+              <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="clapperBody" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#334155"/>
+              <stop offset="55%" stop-color="#1e293b"/>
+              <stop offset="100%" stop-color="#0f172a"/>
+            </linearGradient>
+            <linearGradient id="clapperGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fef08a"/>
+              <stop offset="50%" stop-color="#f8be24"/>
+              <stop offset="100%" stop-color="#b45309"/>
+            </linearGradient>
+          </defs>
+          <!-- Haz de proyector cinematográfico y flare dorado -->
+          <polygon points="400,0 230,0 90,420 400,420" fill="url(#cineBeam)"/>
+          <rect width="400" height="420" fill="url(#cineFlare)"/>
+          <!-- Tira lateral sutil de película 35mm en el borde derecho -->
+          <g fill="#f8be24" opacity="0.16">
+            <rect x="382" y="18" width="10" height="14" rx="2"/>
+            <rect x="382" y="44" width="10" height="14" rx="2"/>
+            <rect x="382" y="70" width="10" height="14" rx="2"/>
+            <rect x="382" y="176" width="10" height="14" rx="2"/>
+            <rect x="382" y="202" width="10" height="14" rx="2"/>
+            <rect x="382" y="228" width="10" height="14" rx="2"/>
+            <rect x="382" y="254" width="10" height="14" rx="2"/>
+            <rect x="382" y="340" width="10" height="14" rx="2"/>
+            <rect x="382" y="366" width="10" height="14" rx="2"/>
+          </g>
+          <!-- Claqueta 3D moderna y estilizada -->
+          <g transform="translate(314, 92) rotate(12)" opacity="0.72">
+            <!-- Cuerpo inferior de la claqueta -->
+            <rect x="-46" y="-12" width="92" height="62" rx="7" fill="url(#clapperBody)" stroke="#475569" stroke-width="1.6"/>
+            <!-- Franja superior fija -->
+            <rect x="-46" y="-12" width="92" height="14" rx="2" fill="#0f172a"/>
+            <polygon points="-38,-12 -24,-12 -30,2 -44,2" fill="url(#clapperGold)"/>
+            <polygon points="-12,-12 2,-12 -4,2 -18,2" fill="url(#clapperGold)"/>
+            <polygon points="14,-12 28,-12 22,2 8,2" fill="url(#clapperGold)"/>
+            <!-- Líneas editoriales de pizarra -->
+            <line x1="-34" y1="16" x2="34" y2="16" stroke="#94a3b8" stroke-width="1.4" opacity="0.5"/>
+            <line x1="-34" y1="30" x2="10" y2="30" stroke="#94a3b8" stroke-width="1.4" opacity="0.4"/>
+            <line x1="16" y1="16" x2="16" y2="40" stroke="#94a3b8" stroke-width="1.2" opacity="0.35"/>
+            <!-- Brazo superior abierto (ángulo dinámico de acción) -->
+            <g transform="translate(-44, -12) rotate(-22)">
+              <rect x="0" y="-15" width="92" height="15" rx="3" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+              <polygon points="10,-15 24,-15 18,0 4,0" fill="url(#clapperGold)"/>
+              <polygon points="36,-15 50,-15 44,0 30,0" fill="url(#clapperGold)"/>
+              <polygon points="62,-15 76,-15 70,0 56,0" fill="url(#clapperGold)"/>
+              <!-- Remache metálico de bisagra -->
+              <circle cx="6" cy="-7" r="3" fill="#fef08a"/>
+            </g>
+          </g>
+          <!-- Destellos de proyector y bokeh sutil -->
+          <path d="M244 42 L247 50 L255 53 L247 56 L244 64 L241 56 L233 53 L241 50 Z" fill="#fde047" opacity="0.65"/>
+          <circle cx="272" cy="146" r="10" fill="#f8be24" opacity="0.12"/>
+          <circle cx="348" cy="210" r="6" fill="#38bdf8" opacity="0.16"/>
+          <circle cx="44" cy="368" r="12" fill="#f8be24" opacity="0.08"/>
+        </svg>`
+      };
+
+      const CARD_3D_DECOR = {
+        invierno: {
+          crown: `<svg viewBox="0 0 400 42" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+            <defs>
+              <linearGradient id="snowCapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="68%" stop-color="#e0f2fe"/>
+                <stop offset="100%" stop-color="#93c5fd"/>
+              </linearGradient>
+              <filter id="snowCapShadow" x="-5%" y="-10%" width="110%" height="140%">
+                <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#1d63ad" flood-opacity="0.22"/>
+              </filter>
+            </defs>
+            <!-- Nieve acumulada 3D sobre el borde superior + pequeños carámbanos de hielo -->
+            <path d="M8,16 Q42,2 82,12 T164,8 T248,11 T328,5 T392,16 L396,24 Q372,22 356,31 Q342,20 318,26 Q284,18 256,28 Q232,19 196,25 Q162,17 132,30 Q108,20 74,26 Q42,19 18,28 L4,22 Z" fill="url(#snowCapGrad)" filter="url(#snowCapShadow)"/>
+            <polygon points="94,24 98,38 102,24" fill="#bae6fd" opacity="0.85"/>
+            <polygon points="250,25 254,40 258,25" fill="#e0f2fe" opacity="0.9"/>
+            <polygon points="352,27 355,39 358,27" fill="#bae6fd" opacity="0.85"/>
+          </svg>`,
+          particles: `
+            <span class="fx-particle fx-snow" style="left:12%;width:7px;height:7px;--dur:6.8s;--delay:-1.2s;"></span>
+            <span class="fx-particle fx-snow" style="left:28%;width:5px;height:5px;--dur:8.2s;--delay:-3.4s;"></span>
+            <span class="fx-particle fx-snow" style="left:48%;width:8px;height:8px;--dur:7.4s;--delay:-0.5s;"></span>
+            <span class="fx-particle fx-snow" style="left:68%;width:6px;height:6px;--dur:6.2s;--delay:-4.1s;"></span>
+            <span class="fx-particle fx-snow" style="left:84%;width:9px;height:9px;--dur:7.9s;--delay:-2.3s;"></span>
+            <span class="fx-particle fx-snow" style="left:92%;width:5px;height:5px;--dur:9.0s;--delay:-5.2s;"></span>
+          `
+        },
+        otono: {
+          crown: `<svg viewBox="0 0 400 36" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+            <!-- Rama fina superior con hojas otoñales en relieve -->
+            <path d="M14,16 Q110,6 205,14 T388,12" stroke="#9a3412" stroke-width="2.6" fill="none" opacity="0.45" stroke-linecap="round"/>
+            <path d="M62,11 C74,2 88,8 78,19 C68,23 58,18 62,11 Z" fill="#ea580c" opacity="0.8"/>
+            <path d="M196,12 C210,3 222,10 212,21 C202,24 192,18 196,12 Z" fill="#d97706" opacity="0.82"/>
+            <path d="M332,9 C346,0 358,8 348,19 C338,22 328,16 332,9 Z" fill="#b45309" opacity="0.85"/>
+          </svg>`,
+          particles: `
+            <svg class="fx-particle fx-leaf" style="left:16%;width:18px;height:18px;--dur:8.4s;--delay:-1.1s;" viewBox="0 0 24 24"><path d="M12 2 C18 7 19 15 12 22 C5 15 6 7 12 2 Z" fill="#ea580c" opacity="0.72"/></svg>
+            <svg class="fx-particle fx-leaf" style="left:46%;width:15px;height:15px;--dur:9.6s;--delay:-4.2s;" viewBox="0 0 24 24"><path d="M12 2 C18 7 19 15 12 22 C5 15 6 7 12 2 Z" fill="#d97706" opacity="0.68"/></svg>
+            <svg class="fx-particle fx-leaf" style="left:76%;width:20px;height:20px;--dur:7.6s;--delay:-2.5s;" viewBox="0 0 24 24"><path d="M12 2 C18 7 19 15 12 22 C5 15 6 7 12 2 Z" fill="#c2410c" opacity="0.72"/></svg>
+            <svg class="fx-particle fx-leaf" style="left:88%;width:14px;height:14px;--dur:10.2s;--delay:-6.0s;" viewBox="0 0 24 24"><path d="M12 2 C18 7 19 15 12 22 C5 15 6 7 12 2 Z" fill="#f59e0b" opacity="0.7"/></svg>
+          `
+        },
+        verano: {
+          crown: `<svg viewBox="0 0 400 42" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+            <defs>
+              <linearGradient id="sandCapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#fef9c3"/>
+                <stop offset="52%" stop-color="#f3cf82"/>
+                <stop offset="100%" stop-color="#d49b42"/>
+              </linearGradient>
+              <filter id="sandCapShadow" x="-5%" y="-10%" width="110%" height="140%">
+                <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#92400e" flood-opacity="0.22"/>
+              </filter>
+            </defs>
+            <!-- Duna de arena cálida 3D acumulada sobre el borde superior (mismo lenguaje que la nieve de invierno) -->
+            <path d="M6,18 Q52,4 106,13 T212,9 T316,13 T394,17 L396,24 Q362,21 334,27 Q292,19 252,25 Q206,18 164,26 Q116,19 72,26 Q34,20 10,25 L4,22 Z" fill="url(#sandCapGrad)" filter="url(#sandCapShadow)"/>
+            <!-- Granitos dorados sutiles en la arena -->
+            <circle cx="84" cy="14" r="1.4" fill="#b45309" opacity="0.35"/>
+            <circle cx="196" cy="13" r="1.3" fill="#ffffff" opacity="0.7"/>
+            <circle cx="294" cy="15" r="1.4" fill="#b45309" opacity="0.32"/>
+            <circle cx="348" cy="17" r="1.2" fill="#ffffff" opacity="0.65"/>
+          </svg>`,
+          particles: `
+            <svg class="fx-bg-svg" viewBox="0 0 400 420" preserveAspectRatio="xMaxYMin slice" fill="none" aria-hidden="true">
+              <!-- Pequeños destellos de luz solar fijos (sin caer) -->
+              <path class="fx-glint" style="--dur:3.6s;--delay:0s;" d="M276 42 L278.5 48 L284.5 50.5 L278.5 53 L276 59 L273.5 53 L267.5 50.5 L273.5 48 Z" fill="#f59e0b"/>
+              <path class="fx-glint" style="--dur:4.4s;--delay:-1.5s;" d="M368 124 L370 128.5 L374.5 130.5 L370 132.5 L368 137 L366 132.5 L361.5 130.5 L366 128.5 Z" fill="#eab308"/>
+              <path class="fx-glint" style="--dur:4.0s;--delay:-2.6s;" d="M36 68 L37.8 72 L41.8 73.8 L37.8 75.6 L36 79.6 L34.2 75.6 L30.2 73.8 L34.2 72 Z" fill="#f59e0b"/>
+            </svg>
+            <div class="fx-wave-wrap">
+              <div class="fx-wave-back">
+                <svg viewBox="0 0 460 46" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+                  <path d="M0 18 Q58 6 115 18 T230 18 T345 18 T460 18 V46 H0 Z" fill="#0ea5e9" opacity="0.16"/>
+                </svg>
+              </div>
+              <div class="fx-wave-front">
+                <svg viewBox="0 0 460 46" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+                  <path d="M0 24 Q58 12 115 24 T230 24 T345 24 T460 24 V46 H0 Z" fill="#38bdf8" opacity="0.24"/>
+                  <path d="M0 24 Q58 12 115 24 T230 24 T345 24 T460 24" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.65"/>
+                </svg>
+              </div>
+            </div>
+          `
+        },
+        primavera: {
+          crown: `<svg viewBox="0 0 400 40" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+            <defs>
+              <radialGradient id="sakuraGrad" cx="50%" cy="50%" r="55%">
+                <stop offset="0%" stop-color="#f9a8d4"/>
+                <stop offset="45%" stop-color="#fce7f3"/>
+                <stop offset="100%" stop-color="#ffffff"/>
+              </radialGradient>
+            </defs>
+            <!-- Rama ligera de cerezo en primavera con hojas verde lima frescas y 3 flores de cerezo delicadas -->
+            <path d="M14,17 Q110,7 205,15 T388,13" stroke="#4d7c0f" stroke-width="2.3" fill="none" opacity="0.48" stroke-linecap="round"/>
+            <path d="M58,12 C70,3 84,9 74,20 C64,24 54,19 58,12 Z" fill="#65a30d" opacity="0.82"/>
+            <path d="M198,13 C212,4 224,11 214,22 C204,25 194,19 198,13 Z" fill="#4d7c0f" opacity="0.80"/>
+            <path d="M336,10 C350,1 362,9 352,20 C342,23 332,17 336,10 Z" fill="#84cc16" opacity="0.85"/>
+            <!-- Flor de cerezo 1 (izquierda) -->
+            <g transform="translate(124, 13)">
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(72)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(144)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(216)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(288)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <circle cx="0" cy="0" r="1.9" fill="#f59e0b"/>
+            </g>
+            <!-- Flor de cerezo 2 (centro-derecha) -->
+            <g transform="translate(268, 15) scale(1.12)">
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(72)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(144)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(216)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(288)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <circle cx="0" cy="0" r="1.9" fill="#f59e0b"/>
+            </g>
+            <!-- Pequeño capullo de cerezo junto a la hoja derecha -->
+            <g transform="translate(310, 12) scale(0.82)">
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(72)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(144)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(216)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <path d="M0,-2 C-3,-8 -1,-10 0,-8 C1,-10 3,-8 0,-2 Z" transform="rotate(288)" fill="url(#sakuraGrad)" stroke="#f472b6" stroke-width="0.45"/>
+              <circle cx="0" cy="0" r="1.8" fill="#f59e0b"/>
+            </g>
+          </svg>`,
+          particles: `
+            <svg class="fx-particle fx-leaf" style="left:16%;width:16px;height:16px;--dur:8.6s;--delay:-1.1s;" viewBox="0 0 24 24"><path d="M12 2 C18 7 19 15 12 22 C5 15 6 7 12 2 Z" fill="#22c55e" opacity="0.62"/></svg>
+            <svg class="fx-particle fx-leaf" style="left:48%;width:14px;height:14px;--dur:9.8s;--delay:-4.2s;" viewBox="0 0 24 24"><path d="M12 2 C18 7 19 15 12 22 C5 15 6 7 12 2 Z" fill="#4ade80" opacity="0.58"/></svg>
+            <svg class="fx-particle fx-leaf" style="left:78%;width:17px;height:17px;--dur:7.9s;--delay:-2.5s;" viewBox="0 0 24 24"><path d="M12 2 C18 7 19 15 12 22 C5 15 6 7 12 2 Z" fill="#16a34a" opacity="0.60"/></svg>
+          `
+        },
+        circo: {
+          crown: `<svg viewBox="0 0 400 42" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+            <defs>
+              <linearGradient id="tentStripeRed" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#e11d48"/>
+                <stop offset="100%" stop-color="#9f1239"/>
+              </linearGradient>
+              <linearGradient id="tentStripeCream" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="100%" stop-color="#ffe4e6"/>
+              </linearGradient>
+            </defs>
+            <!-- Dosel festoneado 3D de gran carpa de circo con bombillas doradas -->
+            <path d="M2,18 L200,2 L398,18 Z" fill="url(#tentStripeRed)" opacity="0.92"/>
+            <polygon points="200,2 140,18 260,18" fill="url(#tentStripeCream)" opacity="0.95"/>
+            <polygon points="200,2 175,18 225,18" fill="url(#tentStripeRed)" opacity="0.95"/>
+            <path d="M2,18 Q22,32 42,18 Q62,32 82,18 Q102,32 122,18 Q142,32 162,18 Q182,32 202,18 Q222,32 242,18 Q262,32 282,18 Q302,32 322,18 Q342,32 362,18 Q380,32 398,18 Z" fill="url(#tentStripeRed)"/>
+            <circle class="fx-bulb" style="--delay:0s;" cx="42" cy="21" r="3" fill="#fef08a"/>
+            <circle class="fx-bulb" style="--delay:0.4s;" cx="122" cy="21" r="3" fill="#fef08a"/>
+            <circle class="fx-bulb" style="--delay:0.8s;" cx="202" cy="21" r="3.4" fill="#fde047"/>
+            <circle class="fx-bulb" style="--delay:1.2s;" cx="282" cy="21" r="3" fill="#fef08a"/>
+            <circle class="fx-bulb" style="--delay:1.6s;" cx="362" cy="21" r="3" fill="#fef08a"/>
+          </svg>`,
+          particles: `
+            <div class="circo-beam-left"></div>
+            <div class="circo-beam-right"></div>
+          `,
+          overlay: `
+            <div class="circo-hanging-nose" aria-hidden="true">
+              <svg viewBox="0 0 52 86" width="100%" height="100%" fill="none" aria-hidden="true">
+                <defs>
+                  <radialGradient id="redNose3D" cx="35%" cy="28%" r="68%">
+                    <stop offset="0%" stop-color="#fda4af"/>
+                    <stop offset="28%" stop-color="#e11d48"/>
+                    <stop offset="78%" stop-color="#9f1239"/>
+                    <stop offset="100%" stop-color="#4c0519"/>
+                  </radialGradient>
+                  <filter id="noseDrop" x="-20%" y="-15%" width="150%" height="150%">
+                    <feDropShadow dx="1" dy="4" stdDeviation="2.6" flood-color="#4c0519" flood-opacity="0.34"/>
+                  </filter>
+                </defs>
+                <!-- Goma elástica blanca abrazando la esquina redondeada izquierda de la tarjeta y bajando en V tensa hacia ambos lados de la nariz -->
+                <path d="M40,4 Q32,4 30,12 L38,56" stroke="#94a3b8" stroke-width="3.2" stroke-linecap="round" opacity="0.5"/>
+                <path d="M40,4 Q32,4 30,12 L38,56" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+                <path d="M34,2 Q27,6 25,16 L14,56" stroke="#94a3b8" stroke-width="3.2" stroke-linecap="round" opacity="0.5"/>
+                <path d="M34,2 Q27,6 25,16 L14,56" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+                <!-- Nariz roja de payaso 3D colgando literalmente de la goma (con muesca inferior realista de nariz de espuma) -->
+                <g filter="url(#noseDrop)">
+                  <circle cx="26" cy="58" r="14.5" fill="url(#redNose3D)"/>
+                  <!-- Ojales laterales donde entra la goma blanca -->
+                  <circle cx="13.5" cy="57" r="1.8" fill="#ffffff"/>
+                  <circle cx="38.5" cy="57" r="1.8" fill="#ffffff"/>
+                  <!-- Brillo 3D y muesca inferior característica de nariz de payaso -->
+                  <ellipse cx="21" cy="52" rx="4.6" ry="2.8" transform="rotate(-26 21 52)" fill="#ffffff" opacity="0.68"/>
+                  <path d="M23,71.5 Q26,67 29,71.5" stroke="#4c0519" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+                </g>
+              </svg>
+            </div>
+          `
+        },
+        teatro: {
+          crown: `<svg viewBox="0 0 400 40" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+            <defs>
+              <linearGradient id="velvetSwag" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#581c87"/>
+                <stop offset="65%" stop-color="#7e22ce"/>
+                <stop offset="100%" stop-color="#3b0764"/>
+              </linearGradient>
+              <linearGradient id="goldTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#ca8a04"/>
+                <stop offset="50%" stop-color="#fef08a"/>
+                <stop offset="100%" stop-color="#a16207"/>
+              </linearGradient>
+            </defs>
+            <!-- Bambalina de telón de teatro 3D con ribete dorado -->
+            <path d="M2,14 Q68,36 134,14 Q200,38 266,14 Q332,36 398,14 L398,8 L2,8 Z" fill="url(#velvetSwag)"/>
+            <path d="M2,14 Q68,36 134,14 Q200,38 266,14 Q332,36 398,14" stroke="url(#goldTrim)" stroke-width="2.4" fill="none"/>
+          </svg>`,
+          particles: `
+            <div class="teatro-stage-glow"></div>
+          `,
+          overlay: `
+            <div class="teatro-curtain-layer" aria-hidden="true">
+              <div class="teatro-drape-left"></div>
+              <div class="teatro-drape-right"></div>
+              <div class="teatro-curtain-left">
+                <svg viewBox="0 0 30 400" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="sideVelvetL" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#3b0764"/>
+                      <stop offset="45%" stop-color="#7e22ce"/>
+                      <stop offset="82%" stop-color="#581c87"/>
+                      <stop offset="100%" stop-color="#3b0764"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M0,0 H28 Q23,92 10,174 L14,400 H0 Z" fill="url(#sideVelvetL)"/>
+                  <path d="M9,0 Q8,90 5,174 L6,400" stroke="rgba(255,255,255,0.16)" stroke-width="1.4" fill="none"/>
+                  <path d="M18,0 Q15,88 8,174 L10,400" stroke="rgba(0,0,0,0.22)" stroke-width="1.2" fill="none"/>
+                  <path d="M28,0 Q23,92 10,174 L14,400" stroke="#eab308" stroke-width="1.8" fill="none"/>
+                  <path d="M0,170 Q8,176 13,174 Q8,180 0,178 Z" fill="#fef08a" stroke="#b45309" stroke-width="0.9"/>
+                  <circle cx="11" cy="175" r="2.6" fill="#facc15" stroke="#92400e" stroke-width="0.8"/>
+                  <path d="M11,177 L14,191 M10,177 L8,190" stroke="#eab308" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="teatro-curtain-right">
+                <svg viewBox="0 0 30 400" preserveAspectRatio="none" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="sideVelvetR" x1="100%" y1="0%" x2="0%" y2="0%">
+                      <stop offset="0%" stop-color="#3b0764"/>
+                      <stop offset="45%" stop-color="#7e22ce"/>
+                      <stop offset="82%" stop-color="#581c87"/>
+                      <stop offset="100%" stop-color="#3b0764"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M30,0 H2 Q7,92 20,174 L16,400 H30 Z" fill="url(#sideVelvetR)"/>
+                  <path d="M21,0 Q22,90 25,174 L24,400" stroke="rgba(255,255,255,0.16)" stroke-width="1.4" fill="none"/>
+                  <path d="M12,0 Q15,88 22,174 L20,400" stroke="rgba(0,0,0,0.22)" stroke-width="1.2" fill="none"/>
+                  <path d="M2,0 Q7,92 20,174 L16,400" stroke="#eab308" stroke-width="1.8" fill="none"/>
+                  <path d="M30,170 Q22,176 17,174 Q22,180 30,178 Z" fill="#fef08a" stroke="#b45309" stroke-width="0.9"/>
+                  <circle cx="19" cy="175" r="2.6" fill="#facc15" stroke="#92400e" stroke-width="0.8"/>
+                  <path d="M19,177 L16,191 M20,177 L22,190" stroke="#eab308" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+          `
+        },
+        escape: {
+          crown: `<svg viewBox="0 0 400 40" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+            <defs>
+              <linearGradient id="shackleBrass" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fef08a"/>
+                <stop offset="45%" stop-color="#c69337"/>
+                <stop offset="100%" stop-color="#6b4814"/>
+              </linearGradient>
+            </defs>
+            <!-- Arco metálico 3D de candado sobresaliendo en el centro superior -->
+            <path d="M174,20 V13 C174,3 226,3 226,13 V20" stroke="url(#shackleBrass)" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+            <rect x="166" y="16" width="68" height="6" rx="3" fill="#27445c" stroke="url(#shackleBrass)" stroke-width="1.2"/>
+          </svg>`,
+          particles: ``
+        },
+        gastro: {
+          crown: `<svg viewBox="0 0 400 40" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+            <defs>
+              <linearGradient id="clocheSilver" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#b5763e"/>
+                <stop offset="45%" stop-color="#fef3c7"/>
+                <stop offset="100%" stop-color="#8c4d27"/>
+              </linearGradient>
+            </defs>
+            <!-- Cúpula elegante 3D de campana gastronómica (cloche) coronando el borde superior -->
+            <path d="M138,20 Q200,3 262,20 Z" fill="url(#clocheSilver)" opacity="0.92"/>
+            <circle cx="200" cy="6" r="4.5" fill="url(#clocheSilver)" stroke="#703b1b" stroke-width="1"/>
+            <rect x="128" y="18" width="144" height="4" rx="2" fill="#8c4d27" opacity="0.85"/>
+          </svg>`,
+          particles: ``
+        }
+      };
+
+      function renderEspecialidadCard(item) {
+        if (item.cardType === 'cine') {
+          return `
+            <article class="cine-dark-card fade-in">
+              <div class="cine-clapper-arm" aria-hidden="true"></div>
+              <div class="cine-clapper-base-bar" aria-hidden="true"></div>
+              <div class="cine-clapper-body">
+                <div class="space-y-3">
+                  <div class="cine-slate-meta">
+                    <div class="flex flex-wrap gap-2">
+                      <span class="px-2.5 py-1 rounded-full text-[11px] font-bold" style="background-color:#422b59;color:#e5c4ff;">🧁 El capricho</span>
+                      ${item.formatLabel ? `<span class="px-2.5 py-1 rounded-full text-[11px] font-bold" style="${item.formatStyle || 'background-color:#1b3a4b;color:#8be0ff;'}">${item.formatLabel}</span>` : ''}
+                    </div>
+                  </div>
+                  <h3 class="font-display text-xl font-bold text-white leading-snug">${item.title}</h3>
+                  <p class="text-sm leading-relaxed" style="color:#c9d1d9;">${item.synopsis}</p>
+                  ${item.why ? `<p class="text-xs italic pt-2 border-t border-slate-700/60" style="color:#a8b3cf;"><strong>Por qué merece la pena:</strong> ${item.why}</p>` : ''}
+                </div>
+                <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="cine-yellow-btn w-full inline-flex items-center justify-center px-4 py-3 text-xs font-bold transition-colors">
+                  ${item.cta || '🍿 Comprar entradas en Kinépolis ↗'}
+                </a>
+              </div>
+            </article>
+          `;
+        }
+
+        if (item.cardType === 'temporada') {
+          const isEscape = item.subcat === 'escape' || /escape|🔒/i.test(item.pill2 || '');
+          const isGastro = item.subcat === 'gastro' || /gastron|🍽️/i.test(item.pill2 || '');
+          let themeClass, motifSvg, decor;
+
+          if (isEscape) {
+            themeClass = 'temporada-escape';
+            motifSvg = SEASON_MOTIFS.escape;
+            decor = CARD_3D_DECOR.escape;
+          } else if (isGastro) {
+            themeClass = 'temporada-gastro';
+            motifSvg = SEASON_MOTIFS.gastro;
+            decor = CARD_3D_DECOR.gastro;
+          } else {
+            const seasonKey = detectSeasonKey(item);
+            themeClass = `season-${seasonKey}`;
+            motifSvg = SEASON_MOTIFS[seasonKey] || SEASON_MOTIFS.invierno;
+            decor = CARD_3D_DECOR[seasonKey] || CARD_3D_DECOR.invierno;
+          }
+
+          return `
+            <article class="season-card ${themeClass} p-6 pt-7 flex flex-col justify-between gap-4 fade-in">
+              <div class="card-3d-crown" aria-hidden="true">${decor.crown}</div>
+              <div class="card-3d-fx" aria-hidden="true">${motifSvg.replace('<svg ', '<svg class="fx-bg-svg" ')}${decor.particles}</div>
+              <div class="space-y-3">
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-full text-[11px] font-bold season-pill-main">✨ De temporada</span>
+                  ${item.pill2 ? `<span class="px-2.5 py-1 rounded-full text-[11px] font-semibold season-pill-sub">${item.pill2}</span>` : ''}
+                </div>
+                <h3 class="font-display text-xl font-bold leading-snug">${item.title}</h3>
+                <p class="text-sm leading-relaxed opacity-90">${item.synopsis}</p>
+                ${item.why ? `<p class="text-xs italic opacity-80"><strong>Por qué merece la pena:</strong> ${item.why}</p>` : ''}
+                ${item.place || item.price ? `
+                <div class="season-box text-xs space-y-1">
+                  ${item.place ? `<p>📍 <strong>Lugar:</strong> ${item.place}</p>` : ''}
+                  ${item.price ? `<p>💶 <strong>Precio orientativo:</strong> ${item.price}</p>` : ''}
+                </div>` : ''}
+              </div>
+              <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="season-btn w-full inline-flex items-center justify-center px-4 py-3 text-xs font-bold">
+                ${item.cta || 'Ver información ↗'}
+              </a>
+            </article>
+          `;
+        }
+
+        const isCirco = item.subcat === 'circo' || /circo|🎪/i.test(item.pill2 || '');
+        const stageClass = isCirco ? 'capricho-circo' : 'capricho-teatro';
+        const stageMotif = isCirco ? SEASON_MOTIFS.circo : SEASON_MOTIFS.teatro;
+        const stageDecor = isCirco ? CARD_3D_DECOR.circo : CARD_3D_DECOR.teatro;
+
+        return `
+          <article class="season-card ${stageClass} p-6 pt-7 flex flex-col justify-between gap-4 fade-in">
+            <div class="card-3d-crown" aria-hidden="true">${stageDecor.crown}</div>
+            <div class="card-3d-fx" aria-hidden="true">${stageMotif.replace('<svg ', '<svg class="fx-bg-svg" ')}${stageDecor.particles}</div>
+            ${stageDecor.overlay || ''}
+            <div class="space-y-3">
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-bold season-pill-main">🧁 El capricho</span>
+                ${item.pill2 ? `<span class="px-2.5 py-1 rounded-full text-[11px] font-semibold season-pill-sub">${item.pill2}</span>` : ''}
+              </div>
+              <h3 class="font-display text-xl font-bold leading-snug">${item.title}</h3>
+              <p class="text-sm leading-relaxed opacity-90">${item.synopsis}</p>
+              ${item.why ? `<p class="text-xs italic opacity-80"><strong>Por qué merece la pena:</strong> ${item.why}</p>` : ''}
+              ${item.place || item.price ? `
+              <div class="season-box text-xs space-y-1">
+                ${item.place ? `<p>📍 <strong>Lugar:</strong> ${item.place}</p>` : ''}
+                ${item.price ? `<p>💶 <strong>Precio orientativo:</strong> ${item.price}</p>` : ''}
+              </div>` : ''}
+            </div>
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="season-btn w-full inline-flex items-center justify-center px-4 py-3 text-xs font-bold">
+              ${item.cta || 'Ver información ↗'}
+            </a>
+          </article>
+        `;
+      }
+
+      function buildEspecialidadFiltersHtml() {
+        const showTemporada = Boolean(getFormatForTag('de-temporada', currentMenu));
+        const filters = [
+          { id: 'all', label: 'Todos' },
+          { id: 'cine', label: '🎬 Cine' },
+          { id: 'circo', label: '🎪 Circo' },
+          { id: 'teatro', label: '🎭 Teatro y musicales' }
+        ];
+        if (showTemporada) {
+          filters.push(
+            { id: 'eventos', label: '✨ Eventos especiales' },
+            { id: 'escape', label: '🔒 Escape rooms' },
+            { id: 'gastro', label: '🍽️ Gastronómico' },
+            { id: 'ocio', label: `${META.seasonIcon} ${META.seasonLabel}` }
+          );
+        }
+        if (!filters.some((f) => f.id === especialidadSubFilter)) especialidadSubFilter = 'all';
+
+        return filters.map((f) => `
+          <button type="button" data-esp-filter="${f.id}" class="esp-filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer ${especialidadSubFilter === f.id ? 'theme-accent-bg shadow-sm' : 'theme-card border hover:opacity-90'}">
+            ${f.label}
+          </button>
+        `).join('');
+      }
+
+      function bindDynamicCardEvents() {
+        articlesContainer.querySelectorAll('.toggle-format-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.toggleFormat;
+            const item = NEWS_DATA.find((n) => n.id === id);
+            if (!item) return;
+            const currentEff = expandedOverrides[id] || getFormatForTag(item.tag, currentMenu) || 'short';
+            expandedOverrides[id] = currentEff === 'long' ? 'short' : 'long';
+            renderCurrentSection();
+          });
+        });
+
+        articlesContainer.querySelectorAll('.reveal-amargo-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            revealedAmargo[btn.dataset.revealAmargo] = true;
+            renderCurrentSection();
+          });
+        });
+
+        articlesContainer.querySelectorAll('.bombon-poll-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const val = btn.dataset.bombonOpt;
+            bombonVote = val;
+            try { localStorage.setItem('respiro_bombon_vote', val); } catch (e) {}
+            renderCurrentSection();
+          });
+        });
+
+        document.querySelectorAll('.esp-filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            especialidadSubFilter = btn.dataset.espFilter;
+            renderCurrentSection();
+          });
+        });
+
+        // Permitir abrir/cerrar el telón de Teatro con un toque en móvil
+        articlesContainer.querySelectorAll('.capricho-teatro').forEach((card) => {
+          card.addEventListener('click', (e) => {
+            if (e.target.closest('a')) return;
+            card.classList.toggle('curtains-open');
+          });
+        });
+      }
+
+      // 8. RENDERIZADO DE LA SECCIÓN ACTIVA
+      function renderCurrentSection() {
+        updateTabCounts();
+
+        Object.keys(chartInstances).forEach((k) => {
+          chartInstances[k].destroy();
+          delete chartInstances[k];
+        });
+
+        if (currentOrigin === null) {
+          especialidadFiltersEl.classList.add('hidden');
+          const totalCount = getTotalVisibleCount();
+
+          sectionHeader.innerHTML = `
+            <div class="newspaper-dateline py-2 flex flex-wrap items-center justify-between gap-2 text-xs font-bold uppercase" style="color: var(--accent);">
+              <span>📰 Portada general · Todos los orígenes</span>
+            </div>
+          `;
+
+          if (totalCount === 0) {
+            articlesContainer.innerHTML = buildEmptyStateHtml();
+            bindEmptyStateEvents();
+            return;
+          }
+
+          let combinedHtml = '';
+          ORIGIN_META.forEach((orig) => {
+            const origItems = getVisibleItemsForOrigin(orig.id);
+            if (origItems.length === 0) return;
+
+            combinedHtml += `
+              <div class="space-y-5 pt-2">
+                <div class="flex items-center justify-between gap-2 pb-2 border-b" style="border-color: var(--border-soft);">
+                  <h2 class="text-xs sm:text-sm font-bold uppercase tracking-wider" style="color: var(--accent);">
+                    ${orig.label}
+                  </h2>
+                  <span class="text-xs font-semibold theme-muted">${origItems.length} elementos</span>
+                </div>
+            `;
+
+            if (orig.id === 'especialidad') {
+              const filtersMarkup = buildEspecialidadFiltersHtml();
+              const filteredEsp = origItems.filter((it) => especialidadSubFilter === 'all' || it.subcat === especialidadSubFilter);
+              combinedHtml += `
+                <div class="flex flex-wrap gap-2">${filtersMarkup}</div>
+                <div class="grid md:grid-cols-2 gap-5">${filteredEsp.map(renderEspecialidadCard).join('')}</div>
+              `;
+            } else {
+              combinedHtml += `<div class="space-y-6">${origItems.map(renderNewsCard).join('')}</div>`;
+            }
+
+            combinedHtml += `</div>`;
+          });
+
+          articlesContainer.innerHTML = combinedHtml;
+          bindDynamicCardEvents();
+          initVisibleCharts();
+          return;
+        }
+
+        const activeMeta = ORIGIN_META.find((o) => o.id === currentOrigin);
+        const items = getVisibleItemsForOrigin(currentOrigin);
+
+        sectionHeader.innerHTML = `
+          <div class="newspaper-dateline py-2 flex flex-wrap items-center justify-between gap-2 text-xs font-bold uppercase" style="color: var(--accent);">
+            <span>${activeMeta ? activeMeta.label : ''}</span>
+          </div>
+        `;
+
+        const deselectBtn = document.getElementById('deselect-origin-btn');
+        if (deselectBtn) deselectBtn.addEventListener('click', () => setOrigin(null));
+
+        if (items.length === 0) {
+          especialidadFiltersEl.classList.add('hidden');
+          articlesContainer.innerHTML = buildEmptyStateHtml();
+          bindEmptyStateEvents();
+          return;
+        }
+
+        if (currentOrigin === 'especialidad') {
+          especialidadFiltersEl.classList.remove('hidden');
+          especialidadFiltersEl.innerHTML = buildEspecialidadFiltersHtml();
+          const filteredEsp = items.filter((it) => especialidadSubFilter === 'all' || it.subcat === especialidadSubFilter);
+          articlesContainer.innerHTML = `<div class="grid md:grid-cols-2 gap-5">${filteredEsp.map(renderEspecialidadCard).join('')}</div>`;
+          bindDynamicCardEvents();
+          return;
+        }
+
+        especialidadFiltersEl.classList.add('hidden');
+        articlesContainer.innerHTML = items.map(renderNewsCard).join('');
+        bindDynamicCardEvents();
+        initVisibleCharts();
+      }
+
+      function buildEmptyStateHtml() {
+        return `
+          <div class="theme-card rounded-2xl p-8 border text-center space-y-4 fade-in">
+            <div class="text-3xl">☕</div>
+            <h2 class="font-display text-xl font-bold">Esta sección descansa en tu menú actual</h2>
+            <p class="text-sm theme-muted max-w-md mx-auto">
+              ${activeTagFilter
+                ? `No hay noticias con la etiqueta <strong>${TAGS[activeTagFilter].label}</strong> en esta selección.`
+                : `El menú actual oculta las categorías de esta sección para ofrecerte una lectura más ligera.`}
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
+              ${activeTagFilter ? `<button type="button" id="empty-clear-tag" class="px-4 py-2 rounded-xl text-xs font-bold theme-accent-bg cursor-pointer">Quitar filtro de etiqueta</button>` : ''}
+              ${currentOrigin !== null ? `<button type="button" id="empty-show-all-origins" class="px-4 py-2 rounded-xl text-xs font-bold theme-accent-soft cursor-pointer">📰 Ver todos los orígenes</button>` : ''}
+              <button type="button" data-switch-menu="desayuno" class="empty-switch-btn px-4 py-2 rounded-xl text-xs font-bold theme-accent-bg cursor-pointer">🥐 Cambiar a Desayuno completo</button>
+              <button type="button" data-switch-menu="matcha" class="empty-switch-btn px-4 py-2 rounded-xl text-xs font-bold theme-accent-soft cursor-pointer">🍵 Cambiar a Té matcha</button>
+            </div>
+          </div>
+        `;
+      }
+
+      function bindEmptyStateEvents() {
+        const clearBtn = document.getElementById('empty-clear-tag');
+        if (clearBtn) {
+          clearBtn.addEventListener('click', () => {
+            activeTagFilter = null;
+            updateFilterIndicator();
+            renderCartaGuide();
+            renderCurrentSection();
+          });
+        }
+        const allOriginsBtn = document.getElementById('empty-show-all-origins');
+        if (allOriginsBtn) allOriginsBtn.addEventListener('click', () => setOrigin(null));
+        articlesContainer.querySelectorAll('.empty-switch-btn').forEach((b) => {
+          b.addEventListener('click', () => setMenu(b.dataset.switchMenu));
+        });
+      }
+
+      // 9. MOTOR GENÉRICO DE GRÁFICOS CHART.JS (LEE DAILY_EDITION.charts)
+      function initVisibleCharts() {
+        if (typeof Chart === 'undefined') return;
+        const isDark = htmlEl.classList.contains('dark');
+        const textColor = isDark ? '#D6D3D1' : '#44403C';
+        const gridColor = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.06)';
+        const defaultPalette = ['#664891', '#8f5c38', '#3a6b4c', '#3e4756', '#2563eb', '#b91c1c'];
+
+        Object.keys(CHARTS_CONFIG).forEach((chartId) => {
+          const canvas = document.getElementById(chartId);
+          if (!canvas) return;
+          const cfg = CHARTS_CONFIG[chartId];
+          if (!cfg || !Array.isArray(cfg.labels) || !Array.isArray(cfg.values)) return;
+
+          const chartType = cfg.type || 'bar';
+          const isHorizontal = Boolean(cfg.horizontal);
+          const unit = cfg.unit || '';
+          const colors = Array.isArray(cfg.colors) && cfg.colors.length ? cfg.colors : defaultPalette;
+
+          const valueScale = {
+            beginAtZero: true,
+            ticks: { color: textColor, callback: (v) => v + unit },
+            grid: { color: gridColor }
+          };
+          if (typeof cfg.max === 'number') valueScale.max = cfg.max;
+
+          const categoryScale = {
+            ticks: { color: textColor },
+            grid: { display: false }
+          };
+
+          const options = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: chartType === 'doughnut', labels: { color: textColor } }
+            }
+          };
+
+          if (chartType === 'bar' || chartType === 'line') {
+            if (isHorizontal && chartType === 'bar') options.indexAxis = 'y';
+            options.scales = isHorizontal
+              ? { x: valueScale, y: categoryScale }
+              : { y: valueScale, x: categoryScale };
+          }
+
+          chartInstances[chartId] = new Chart(canvas, {
+            type: chartType,
+            data: {
+              labels: cfg.labels,
+              datasets: [{
+                label: cfg.datasetLabel || cfg.title || 'Dato',
+                data: cfg.values,
+                backgroundColor: colors,
+                borderColor: chartType === 'line' ? colors[0] : undefined,
+                borderRadius: chartType === 'bar' ? 8 : 0,
+                tension: chartType === 'line' ? 0.3 : 0
+              }]
+            },
+            options
+          });
+        });
+      }
+
+      // 10. INTERACCIÓN DE MENÚS, ORÍGENES Y TEMA OSCURO
+      function setMenu(menu) {
+        currentMenu = menu;
+        htmlEl.setAttribute('data-menu', menu);
+        menuStatusText.textContent = MENU_DESCRIPTIONS[menu];
+        Object.keys(expandedOverrides).forEach((k) => delete expandedOverrides[k]);
+
+        document.querySelectorAll('.menu-btn').forEach((btn) => {
+          const active = btn.dataset.menuBtn === menu;
+          btn.classList.toggle('theme-accent-bg', active);
+          btn.classList.toggle('shadow-sm', active);
+          btn.classList.toggle('theme-card', !active);
+          const sub = btn.querySelector('div:last-child');
+          if (sub) {
+            sub.classList.toggle('opacity-90', active);
+            sub.classList.toggle('theme-muted', !active);
+          }
+        });
+
+        panelCafeLeche.classList.toggle('hidden', menu !== 'cafe-con-leche');
+        panelDesayuno.classList.toggle('hidden', menu !== 'desayuno');
+
+        renderCartaGuide();
+        renderCurrentSection();
+      }
+
+      function updateOriginTabsVisual() {
+        document.querySelectorAll('.origin-tab').forEach((tab) => {
+          const active = currentOrigin !== null && tab.dataset.origin === currentOrigin;
+          tab.classList.toggle('theme-accent-bg', active);
+          tab.classList.toggle('shadow-sm', active);
+          tab.classList.toggle('theme-card', !active);
+          tab.classList.toggle('border', !active);
+          tab.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+      }
+
+      const ORIGIN_ORDER = ORIGIN_META.map((o) => o.id);
+      const newspaperSheet = document.getElementById('newspaper-sheet');
+      const newspaperMain = document.getElementById('newspaper-main');
+      let isTurningPage = false;
+
+      function setOrigin(origin, direction) {
+        if (origin === currentOrigin) return;
+
+        // Determinar dirección automáticamente si no se especifica
+        let dir = direction;
+        if (!dir) {
+          const prevIdx = currentOrigin ? ORIGIN_ORDER.indexOf(currentOrigin) : -1;
+          const nextIdx = origin ? ORIGIN_ORDER.indexOf(origin) : -1;
+          if (prevIdx !== -1 && nextIdx !== -1) {
+            dir = nextIdx >= prevIdx ? 'next' : 'prev';
+          } else {
+            dir = 'next';
+          }
+        }
+
+        const applySwitch = () => {
+          currentOrigin = origin;
+          updateOriginTabsVisual();
+          renderCurrentSection();
+          // Centrar pestaña activa en la barra de orígenes
+          if (origin && originScroller) {
+            const activeTab = originScroller.querySelector(`[data-origin="${origin}"]`);
+            if (activeTab) {
+              activeTab.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+            }
+          }
+          if (window.scrollY > 120) {
+            window.scrollTo({ top: 0, behavior: 'auto' });
+          }
+        };
+
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!newspaperSheet || prefersReduced) {
+          applySwitch();
+          return;
+        }
+
+        if (isTurningPage) return;
+        isTurningPage = true;
+
+        // Calcular la ventana visible exacta del pliego para que la esquina inferior
+        // siempre se enrolle justo donde está leyendo Rebeca
+        const mainRect = newspaperMain.getBoundingClientRect();
+        const W = Math.max(mainRect.width, 300);
+        const visibleTop = Math.max(0, -mainRect.top);
+        const H = Math.max(360, Math.min(mainRect.height - visibleTop, window.innerHeight - Math.max(0, mainRect.top)));
+
+        const curlStage = document.createElement('div');
+        curlStage.className = 'paper-curl-stage';
+        curlStage.style.top = `${visibleTop}px`;
+        curlStage.style.height = `${H}px`;
+        curlStage.setAttribute('aria-hidden', 'true');
+
+        // Clonar el contenido impreso actual alineado con la franja visible
+        const buildSnapshotClone = () => {
+          const wrap = document.createElement('div');
+          wrap.className = 'paper-curl-snapshot-inner px-4 sm:px-6 py-6 sm:py-8';
+          wrap.style.top = `${-visibleTop}px`;
+          const clone = newspaperSheet.cloneNode(true);
+          clone.removeAttribute('id');
+          clone.querySelectorAll('[id]').forEach((el) => el.removeAttribute('id'));
+          clone.querySelectorAll('canvas').forEach((c) => c.remove());
+          clone.style.pointerEvents = 'none';
+          wrap.appendChild(clone);
+          return wrap;
+        };
+
+        // 1. Sombra proyectada sobre la nueva hoja debajo
+        const underShadow = document.createElement('div');
+        underShadow.className = 'paper-curl-under-shadow';
+
+        // 2. Hoja anterior recortada dinámicamente por el pliegue
+        const oldPageEl = document.createElement('div');
+        oldPageEl.className = 'paper-curl-old';
+        oldPageEl.appendChild(buildSnapshotClone());
+
+        // 3. Dorso enrollado con reflejo geométrico exacto del contenido impreso + brillo cilíndrico
+        const flapEl = document.createElement('div');
+        flapEl.className = 'paper-curl-flap';
+        const flapPrint = document.createElement('div');
+        flapPrint.className = 'paper-curl-flap-print';
+        flapPrint.appendChild(buildSnapshotClone());
+        const flapSheen = document.createElement('div');
+        flapSheen.className = 'paper-curl-flap-sheen';
+        flapEl.appendChild(flapPrint);
+        flapEl.appendChild(flapSheen);
+
+        curlStage.appendChild(underShadow);
+        curlStage.appendChild(oldPageEl);
+        curlStage.appendChild(flapEl);
+
+        // Recortador de polígonos de Sutherland-Hodgman respecto a la mediatriz del pliegue
+        const rectPoly = [[0, 0], [W, 0], [W, H], [0, H]];
+        const clipHalfPlane = (poly, mx, my, nx, ny, keepSign) => {
+          const out = [];
+          const n = poly.length;
+          for (let i = 0; i < n; i++) {
+            const a = poly[i];
+            const b = poly[(i + 1) % n];
+            const da = ((a[0] - mx) * nx + (a[1] - my) * ny) * keepSign;
+            const db = ((b[0] - mx) * nx + (b[1] - my) * ny) * keepSign;
+            if (da >= 0) {
+              out.push(a);
+              if (db < 0) {
+                const t = da / (da - db);
+                out.push([a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])]);
+              }
+            } else if (db >= 0) {
+              const t = da / (da - db);
+              out.push([a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])]);
+            }
+          }
+          return out;
+        };
+
+        const toClipPath = (poly) => {
+          if (!poly.length) return 'polygon(0px 0px, 0px 0px, 0px 0px)';
+          return `polygon(${poly.map((pt) => `${pt[0].toFixed(1)}px ${pt[1].toFixed(1)}px`).join(', ')})`;
+        };
+
+        // Mostrar la nueva hoja debajo inmediatamente (sin scroll brusco durante el volteo)
+        currentOrigin = origin;
+        updateOriginTabsVisual();
+        renderCurrentSection();
+        if (origin && originScroller) {
+          const activeTab = originScroller.querySelector(`[data-origin="${origin}"]`);
+          if (activeTab) {
+            activeTab.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+          }
+        }
+        newspaperMain.appendChild(curlStage);
+
+        const isPrev = dir === 'prev';
+        const cx = isPrev ? 0 : W;
+        const cy = H;
+        const duration = 700;
+        const startTime = performance.now();
+
+        const easeInOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+
+        const stepFrame = (now) => {
+          const rawT = Math.min(1, (now - startTime) / duration);
+          const e = easeInOutCubic(rawT);
+
+          // Trayectoria en arco natural de la esquina inferior levantada (igual que Heyzine/Turn.js)
+          const px = isPrev ? (2 * W * e) : (W - 2 * W * e);
+          const lift = Math.sin(Math.PI * e) * Math.min(H * 0.32, 220);
+          const py = H - lift - 0.5;
+
+          // Mediatriz exacta entre la esquina original C y el punto arrastrado P
+          const mx = (cx + px) * 0.5;
+          const my = (cy + py) * 0.5;
+          const vx = cx - px;
+          const vy = cy - py;
+          const dist = Math.hypot(vx, vy) || 1;
+          const nx = vx / dist;
+          const ny = vy / dist;
+          const phi = Math.atan2(ny, nx);
+
+          // 1. Recorte de la hoja antigua (lado opuesto a la esquina levantada)
+          const oldPoly = clipHalfPlane(rectPoly, mx, my, nx, ny, -1);
+          oldPageEl.style.clipPath = toClipPath(oldPoly);
+
+          // 2. Polígono de la esquina despegada y su reflejo exacto sobre el pliegue
+          const peeledPoly = clipHalfPlane(rectPoly, mx, my, nx, ny, 1);
+          const k = 2 * (mx * nx + my * ny);
+          const a = 1 - 2 * nx * nx;
+          const b = -2 * nx * ny;
+          const d = 1 - 2 * ny * ny;
+          const tx = k * nx;
+          const ty = k * ny;
+
+          const reflectedPoly = peeledPoly.map(([qx, qy]) => [
+            a * qx + b * qy + tx,
+            b * qx + d * qy + ty
+          ]);
+          flapEl.style.clipPath = toClipPath(reflectedPoly);
+
+          // 3. Matriz 2D exacta para reflejar el contenido impreso sin costura en el pliegue
+          flapPrint.style.transform = `matrix(${a.toFixed(5)}, ${b.toFixed(5)}, ${b.toFixed(5)}, ${d.toFixed(5)}, ${tx.toFixed(2)}, ${ty.toFixed(2)})`;
+
+          // 4. Posicionar brillo cilíndrico y sombra proyectada exactamente a lo largo del pliegue
+          const deg = (phi * 180) / Math.PI;
+          const fadeOut = rawT > 0.85 ? (1 - rawT) / 0.15 : 1;
+          underShadow.style.opacity = (Math.sin(Math.PI * e) * 0.95 * fadeOut).toFixed(3);
+          underShadow.style.transform = `translate3d(${mx.toFixed(1)}px, ${my.toFixed(1)}px, 0) rotate(${deg.toFixed(2)}deg) translate3d(0px, -50%, 0)`;
+
+          flapSheen.style.transform = `translate3d(${mx.toFixed(1)}px, ${my.toFixed(1)}px, 0) rotate(${deg.toFixed(2)}deg) translate3d(-100%, -50%, 0)`;
+
+          if (rawT < 1) {
+            requestAnimationFrame(stepFrame);
+          } else {
+            curlStage.remove();
+            isTurningPage = false;
+            if (window.scrollY > 120) {
+              window.scrollTo({ top: 0, behavior: 'auto' });
+            }
+          }
+        };
+
+        requestAnimationFrame(stepFrame);
+      }
+
+      function stepOriginBySwipe(direction) {
+        // direction: 'next' (deslizar hacia la izquierda) | 'prev' (deslizar hacia la derecha)
+        if (currentOrigin === null) {
+          // Ninguna categoría seleccionada: ir al primero o al último
+          const target = direction === 'next' ? ORIGIN_ORDER[0] : ORIGIN_ORDER[ORIGIN_ORDER.length - 1];
+          setOrigin(target, direction);
+          return;
+        }
+        const idx = ORIGIN_ORDER.indexOf(currentOrigin);
+        const nextIdx = direction === 'next'
+          ? (idx + 1) % ORIGIN_ORDER.length
+          : (idx - 1 + ORIGIN_ORDER.length) % ORIGIN_ORDER.length;
+        setOrigin(ORIGIN_ORDER[nextIdx], direction);
+      }
+
+      // Gesto táctil horizontal (móvil) + scroll lateral de trackpad en el contenido principal
+      if (newspaperMain) {
+        let touchStartX = 0;
+        let touchStartY = 0;
+        let touchStartTime = 0;
+
+        newspaperMain.addEventListener('touchstart', (e) => {
+          if (e.touches.length !== 1) return;
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+          touchStartTime = Date.now();
+        }, { passive: true });
+
+        newspaperMain.addEventListener('touchend', (e) => {
+          if (!e.changedTouches.length) return;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          const elapsed = Date.now() - touchStartTime;
+          if (elapsed < 700 && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+            stepOriginBySwipe(dx < 0 ? 'next' : 'prev');
+          }
+        }, { passive: true });
+
+        let lastWheelTurn = 0;
+        newspaperMain.addEventListener('wheel', (e) => {
+          const now = Date.now();
+          if (now - lastWheelTurn < 650) return;
+          if (Math.abs(e.deltaX) > 40 && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.6) {
+            lastWheelTurn = now;
+            stepOriginBySwipe(e.deltaX > 0 ? 'next' : 'prev');
+          }
+        }, { passive: true });
+      }
+
+      document.querySelectorAll('.menu-btn').forEach((b) => {
+        b.addEventListener('click', () => setMenu(b.dataset.menuBtn));
+      });
+
+      document.querySelectorAll('.origin-tab').forEach((t) => {
+        t.addEventListener('click', () => {
+          const clicked = t.dataset.origin;
+          setOrigin(currentOrigin === clicked ? null : clicked);
+        });
+      });
+
+      document.getElementById('jump-especialidad-btn').addEventListener('click', () => setOrigin('especialidad'));
+
+      shieldToggle.addEventListener('change', () => {
+        shieldAmargo = shieldToggle.checked;
+        if (shieldAmargo) Object.keys(revealedAmargo).forEach((k) => delete revealedAmargo[k]);
+        renderCurrentSection();
+      });
+
+      document.getElementById('reset-tag-filter').addEventListener('click', () => {
+        activeTagFilter = null;
+        updateFilterIndicator();
+        renderCartaGuide();
+        renderCurrentSection();
+      });
+
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        const isDark = htmlEl.classList.toggle('dark');
+        document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
+        document.getElementById('theme-label').textContent = isDark ? 'Claro' : 'Oscuro';
+        renderCurrentSection();
+      });
+
+      window.addEventListener('scroll', () => {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        document.getElementById('reading-progress').style.width = pct + '%';
+      });
+
+      const originScroller = document.getElementById('origin-tabs-scroller');
+      const originFadeLeft = document.getElementById('origin-fade-left');
+      const originFadeRight = document.getElementById('origin-fade-right');
+
+      function updateOriginScrollFades() {
+        if (!originScroller || !originFadeLeft || !originFadeRight) return;
+        const maxScroll = originScroller.scrollWidth - originScroller.clientWidth;
+        const hasOverflow = maxScroll > 4;
+        originFadeLeft.style.opacity = hasOverflow && originScroller.scrollLeft > 4 ? '1' : '0';
+        originFadeRight.style.opacity = hasOverflow && originScroller.scrollLeft < maxScroll - 4 ? '1' : '0';
+      }
+
+      if (originScroller) {
+        originScroller.addEventListener('scroll', updateOriginScrollFades, { passive: true });
+        window.addEventListener('resize', updateOriginScrollFades, { passive: true });
+      }
+
+      updateOriginTabsVisual();
+      setMenu('desayuno');
+      requestAnimationFrame(updateOriginScrollFades);
+    };
+  </script>
+</body>
+</html>

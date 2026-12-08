@@ -1,0 +1,48 @@
+name: Deploy PWA Shell
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'public/**'
+      - '.github/workflows/deploy-site.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code (main)
+        uses: actions/checkout@v4
+
+      - name: Preserve existing live archive from gh-pages
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: _published
+
+      - name: Keep live editions if already generated
+        run: |
+          if [ -d "_published/data/archive" ] && [ -f "_published/data/latest.json" ]; then
+            mkdir -p public/data/archive
+            cp -f _published/data/archive/*.json public/data/archive/ 2>/dev/null || true
+            cp -f _published/data/latest.json public/data/latest.json
+            cp -f _published/data/index.json public/data/index.json 2>/dev/null || true
+          fi
+
+      - name: Publish to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages
+          commit_message: "chore(site): deploy PWA shell"

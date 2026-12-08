@@ -1,0 +1,75 @@
+name: Daily Edition Generator
+
+on:
+  schedule:
+    # 05:45 UTC = 06:45 CET (invierno) / 07:45 CEST (verano) en España -> siempre listo antes de las 08:00
+    - cron: '45 5 * * *'
+  workflow_dispatch:
+    inputs:
+      force_especialidad:
+        description: 'Forzar refresco de cartelera Kinépolis y ocio (aunque no sea jueves)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  generate-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code (main)
+        uses: actions/checkout@v4
+
+      - name: Preserve existing archive from gh-pages
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: _published
+
+      - name: Restore existing archive into public/data
+        run: |
+          if [ -d "_published/data/archive" ]; then
+            mkdir -p public/data/archive
+            cp -f _published/data/archive/*.json public/data/archive/ 2>/dev/null || true
+          fi
+          if [ -f "_published/data/latest.json" ]; then
+            cp -f _published/data/latest.json public/data/latest.json
+          fi
+          if [ -f "_published/data/index.json" ]; then
+            cp -f _published/data/index.json public/data/index.json
+          fi
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate today's edition
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          ARGS="--out-dir public/data"
+          if [ "${{ github.event.inputs.force_especialidad }}" = "true" ]; then
+            ARGS="$ARGS --force-especialidad"
+          fi
+          python scripts/generate_edition.py $ARGS
+
+      - name: Publish PWA + archive to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages
+          commit_message: "chore(edition): daily update $(date -u +'%Y-%m-%d')"
