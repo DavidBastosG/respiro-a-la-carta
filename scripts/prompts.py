@@ -141,31 +141,50 @@ def build_especialidad_prompt(
     season_label: str,
     kinepolis_movies: list[dict[str, str]],
     leisure_items: list[dict[str, str]],
+    prev_especialidad: list[dict[str, Any]] | None = None,
 ) -> str:
     movies_json = json.dumps(kinepolis_movies, ensure_ascii=False, indent=1)
     leisure_json = json.dumps(leisure_items[:30], ensure_ascii=False, indent=1)
+    prev_json = json.dumps(prev_especialidad or [], ensure_ascii=False, indent=1)
 
     return f"""{COMMON_EDITORIAL_RULES}
 
 SECCIÓN: `especialidad` (Especialidad de la casa — Madrid). Fecha: {date_full}. Estación: {season_icon} ({season_label}).
 
-CUOTA OBLIGATORIA:
+REGLA DE ORO ANTI-GENÉRICOS (ESTRICTO E INNEGOCIABLE):
+- PROHIBIDO ABSOLUTAMENTE crear tarjetas genéricas o de relleno del estilo «Hay teatros en Gran Vía», «Salas de tensión e ingenio en Chamberí», «Escape rooms en Madrid», «Ruta de cafeterías» o «Planes gastronómicos».
+- TODA tarjeta de Teatro/Musicales/Circo, Escape Room o Evento Gastronómico DEBE corresponder a UNA obra, espectáculo, sala de escape o evento gastronómico CONCRETO con nombre propio real.
+- Si en la agenda RSS de abajo NO hay ninguna novedad concreta real de teatro, de escape room o de evento gastronómico:
+  1. NO inventes ni metas ninguna tarjeta genérica.
+  2. Reutiliza exactamente las tarjetas concretas vigentes de la misma semana (en `CARTELERA VIGENTE DE LA SEMANA` abajo) cuya cartelera aún siga activa.
+  3. Si tampoco existe ninguna tarjeta concreta vigente para esa subcategoría, OMITE esa subcategoría por completo (es mejor 0 tarjetas que una tarjeta genérica).
+
+ESTRUCTURA POR CATEGORÍA:
 1. **Cine (`tag: "el-capricho"`, `subcat: "cine"`, `cardType: "cine"`) — Mínimo 8 películas** adultas/jóvenes-adultos (NUNCA infantiles) en Kinépolis Madrid Ciudad de la Imagen.
    - Prioriza las películas extraídas de Kinépolis abajo; si la lista viene vacía o corta, usa estrenos actuales reales en cartelera de España (con `url: "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"`).
    - Incluye `formatLabel` (ej. `"VOSE · VIP"` o `"4DX · IMAX"`), `formatStyle` (ej. `"background-color:#4a232b;color:#ffb4bc;"`), `title`, `synopsis`, `why`, `cta: "🍿 Ver pases en Kinépolis ↗"`, `url`.
    - **NUNCA incluyas `place` ni `price` en tarjetas de cine.**
-2. **Teatro, Musicales y Circo (`tag: "el-capricho"`, `subcat: "teatro"` o `"circo"`, `cardType: "stage"`) — Mínimo 6 eventos adultos** en Madrid (NUNCA infantiles).
+2. **Teatro, Musicales y Circo (`tag: "el-capricho"`, `subcat: "teatro"` o `"circo"`, `cardType: "stage"`) — Hasta 6 espectáculos concretos adultos** en Madrid (NUNCA infantiles, NUNCA tarjetas genéricas).
    - `pill2`: `"🎭 Musical"`, `"🎭 Teatro"` o `"🎪 Circo"`.
-   - Incluye `title`, `synopsis`, `why`, `place`, `price`, `cta`, `url` (URL real de los artículos o `https://www.esmadrid.com/agenda-madrid`).
-3. **De temporada (`tag: "de-temporada"`, `cardType: "temporada"`) — Mínimo 3 tarjetas** de ocio en Madrid **SIN alcohol ni fiesta nocturna/tardeo**:
-   - Combina subcategorías: `eventos` (`pill2: "✨ ..."`), `escape` (`pill2: "🔒 Escape Room"` — siempre candado 🔒), `gastro` (`pill2: "🍽️ Gastronómico"`), `ocio` (`pill2: "{season_icon} ..."`).
-   - Incluye `title`, `synopsis`, `why`, `place`, `price`, `cta`, `url`.
+   - `title`: Nombre EXACTO de la obra o musical (ej. `"La Familia Addams, el musical"`, `"SIX, el Musical"`).
+   - `synopsis`: Explica claramente el **género** (comedia, musical, thriller teatral, drama, circo...) y **de qué trata la obra/trama** con detalle (2–3 frases).
+   - `why`: Explica **por qué le puede interesar a Rebeca** basándote en sus gustos (teatro y musicales adultos, comedia inteligente, buenas historias, misterio, desconexión cultural sin prisas).
+   - `place`: Nombre exacto del teatro o recinto en Madrid (y calle/zona).
+   - `price`: Precio aproximado real (ej. `"Desde ~26 € – 68 €"`).
+   - `cta` y `url` (URL real de los artículos o `https://www.esmadrid.com/agenda-madrid`).
+3. **De temporada (`tag: "de-temporada"`, `cardType: "temporada"`) — Ocio concreto en Madrid SIN alcohol ni fiesta nocturna/tardeo**:
+   - Subcategorías permitidas: `eventos` (`pill2: "✨ ..."`), `escape` (`pill2: "🔒 Escape Room"` — siempre candado 🔒), `gastro` (`pill2: "🍽️ Gastronómico"`), `ocio` (`pill2: "{season_icon} ..."`).
+   - **Escape Room (`subcat: "escape"`)**: SOLO salas concretas con nombre propio real (nombre de la experiencia y empresa). En `synopsis` explica la temática/trama y mecánica; en `why` por qué le encaja a Rebeca; en `place` el local concreto donde se juega en Madrid; en `price` el precio aproximado por persona. Si no hay una sala concreta nueva ni vigente, NO pongas tarjeta de `escape`.
+   - **Gastronómico (`subcat: "gastro"`)**: SOLO eventos, mercados, pop-ups o propuestas gastronómicas concretas con nombre propio real (NUNCA rutas genéricas). Explica qué es (`synopsis`), por qué le puede gustar a Rebeca (`why`), dónde es exactamente (`place`) y precio aproximado (`price`). Si no hay novedad concreta ni vigente, NO pongas tarjeta de `gastro`.
 
 PELÍCULAS DETECTADAS EN KINÉPOLIS CIUDAD DE LA IMAGEN:
 {movies_json}
 
 AGENDA Y OCIO DE MADRID (RSS):
 {leisure_json}
+
+CARTELERA VIGENTE DE LA SEMANA (reutilizable si no hay novedades concretas en esa subcategoría; descarta cualquier tarjeta genérica):
+{prev_json}
 
 ESQUEMA DE RESPUESTA JSON:
 {{

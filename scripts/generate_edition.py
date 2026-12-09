@@ -21,7 +21,11 @@ from prompts import (
     format_spanish_date,
     get_season_info,
 )
-from qa_validator import sanitize_and_validate
+from qa_validator import (
+    CONCRETE_ESPECIALIDAD_SUBCATS,
+    is_generic_especialidad_card,
+    sanitize_and_validate,
+)
 from sources import fetch_kinepolis_movies, fetch_madrid_weather, fetch_rss_for_origin
 
 MADRID_TZ = ZoneInfo("Europe/Madrid")
@@ -316,6 +320,10 @@ def main() -> int:
         time.sleep(5)  # Polite spacing for Free Tier RPM
 
     # 3. Especialidad de la casa
+    prev_esp_clean = [
+        item for item in (prev_esp or [])
+        if isinstance(item, dict) and not is_generic_especialidad_card(item)
+    ]
     if need_especialidad:
         esp_prompt = build_especialidad_prompt(
             date_full=date_full,
@@ -323,12 +331,26 @@ def main() -> int:
             season_label=season_label,
             kinepolis_movies=kinepolis_movies,
             leisure_items=leisure_items,
+            prev_especialidad=prev_esp_clean,
         )
         esp_res = call_llm_json(client, models, openrouter_key, openrouter_models, esp_prompt, label="especialidad")
-        especialidad = esp_res.get("especialidad", [])
+        raw_esp = esp_res.get("especialidad", [])
+        especialidad = [
+            item for item in (raw_esp if isinstance(raw_esp, list) else [])
+            if isinstance(item, dict) and not is_generic_especialidad_card(item)
+        ]
+        # Si no hay novedad concreta nueva en teatro/circo/escape/gastro, reutilizar
+        # las tarjetas concretas vigentes de la misma semana (y si no hay, no poner nada).
+        for subcat in CONCRETE_ESPECIALIDAD_SUBCATS:
+            has_new = any(str(e.get("subcat", "")).lower() == subcat for e in especialidad)
+            if not has_new:
+                carried = [e for e in prev_esp_clean if str(e.get("subcat", "")).lower() == subcat]
+                if carried:
+                    print(f"  [Especialidad] Sin novedades concretas en '{subcat}': reutilizando {len(carried)} tarjeta(s) vigente(s).")
+                    especialidad.extend(carried)
         time.sleep(5)
     else:
-        especialidad = prev_esp or []
+        especialidad = prev_esp_clean
 
     # 4. Three keys + real charts
     print("[3/4] Generando Las 3 claves del día y gráficos...")

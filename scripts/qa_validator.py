@@ -1,6 +1,7 @@
 """Automatic QA sanitizer and validator enforcing Biblia Editorial — RESPIRO A LA CARTA."""
 from __future__ import annotations
 
+import re
 from typing import Any
 
 EXCLUDED_WHO_IS_WHO = {
@@ -27,6 +28,45 @@ BLOCKED_STREAMING_DOMAINS = (
     "primevideo.com",
     "disneyplus.com",
 )
+
+CONCRETE_ESPECIALIDAD_SUBCATS = {"teatro", "circo", "escape", "gastro"}
+
+GENERIC_ESPECIALIDAD_RE = re.compile(
+    r"\b("
+    r"hay\s+teatros?|"
+    r"teatros?\s+(en|de)\s+(la\s+)?gran\s+v[ií]a|"
+    r"teatros?\s+en\s+madrid|"
+    r"cartelera\s+de\s+teatro|"
+    r"musicales?\s+en\s+(la\s+)?gran\s+v[ií]a|"
+    r"salas?\s+de\s+(tensi[oó]n|escape|ingenio|misterio)|"
+    r"escape\s+rooms?\s+en\s+madrid|"
+    r"mejores\s+(escape|teatros?|musicales?|restaurantes?)|"
+    r"ruta\s+de\s+(cafeter[ií]as|tapas|bares|obradores|restaurantes)|"
+    r"eventos?\s+gastron[oó]micos?\s+en\s+madrid|"
+    r"planes?\s+gastron[oó]micos?\s+en\s+madrid|"
+    r"propuestas?\s+gastron[oó]micas?\s+en\s+madrid"
+    r")\b",
+    re.IGNORECASE,
+)
+
+
+def is_generic_especialidad_card(item: dict[str, Any]) -> bool:
+    """Return True if a teatro/circo/escape/gastro card is generic or missing concrete details."""
+    subcat = str(item.get("subcat", "")).strip().lower()
+    if subcat not in CONCRETE_ESPECIALIDAD_SUBCATS:
+        return False
+
+    title = str(item.get("title", "")).strip()
+    synopsis = str(item.get("synopsis", "")).strip()
+    why = str(item.get("why", "")).strip()
+    place = str(item.get("place", "")).strip()
+    price = str(item.get("price", "")).strip()
+
+    if not title or not synopsis or not why or not place or not price:
+        return True
+    if GENERIC_ESPECIALIDAD_RE.search(title):
+        return True
+    return False
 
 VALID_NEWS_TAGS = {
     "cafe-amargo", "cafe-cortado", "bubble-tea", "cafe-americano",
@@ -150,6 +190,13 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             item["tag"] = "de-temporada"
             item["cardType"] = "temporada"
             item["pill2"] = "🔒 Escape Room"
+
+        if is_generic_especialidad_card(item):
+            warnings.append(
+                f"Dropped generic/incomplete especialidad card ({item.get('subcat')}): {item.get('title', '?')}"
+            )
+            continue
+
         cleaned_esp.append(item)
 
     edition["especialidad"] = cleaned_esp
@@ -163,13 +210,7 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             warnings.append(f"Origin '{origin}' below quota: {by_origin.get(origin, 0)} < {minimum}")
 
     cine_count = sum(1 for e in cleaned_esp if e.get("subcat") == "cine")
-    stage_count = sum(1 for e in cleaned_esp if e.get("subcat") in ("teatro", "circo"))
-    temp_count = sum(1 for e in cleaned_esp if e.get("tag") == "de-temporada")
     if cine_count < 8:
         warnings.append(f"Especialidad cine below quota: {cine_count} < 8")
-    if stage_count < 6:
-        warnings.append(f"Especialidad teatro/circo below quota: {stage_count} < 6")
-    if temp_count < 2:
-        warnings.append(f"Especialidad temporada below quota: {temp_count} < 2")
 
     return edition, warnings
