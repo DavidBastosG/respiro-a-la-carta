@@ -306,7 +306,7 @@ def fetch_kinepolis_movies(max_movies: int = 16) -> list[dict[str, str]]:
     return movies
 
 
-# Canales oficiales de YouTea (Ciber-café) — monitorizados diariamente vía YouTube Atom RSS
+# Canales oficiales de YouTea (Cibercafé) — monitorizados diariamente vía YouTube Atom RSS
 YOUTEA_CHANNELS: list[dict[str, str]] = [
     {"handle": "@MarthaCaballero", "name": "Martha Caballero", "channel_id": "UCXepLmTcO1wQHR0FVt_SL1A"},
     {"handle": "@AnitaMateu", "name": "Anita Mateu", "channel_id": "UCFf0_VXN-6sH_hZkcaBRWZw"},

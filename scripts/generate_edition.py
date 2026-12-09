@@ -252,7 +252,7 @@ def main() -> int:
         print(f"  - {origin}: {len(items)} artículos RSS válidos")
 
     youtea_videos = fetch_youtea_videos(hours_window=36)
-    print(f"  - youtea (Ciber-café): {len(youtea_videos)} vídeos nuevos en las últimas 36h")
+    print(f"  - youtea (Cibercafé): {len(youtea_videos)} vídeos nuevos en las últimas 36h")
 
     prev_esp = load_previous_especialidad(args.out_dir)
     need_especialidad = args.force_especialidad or is_thursday or prev_esp is None
@@ -331,7 +331,7 @@ def main() -> int:
         all_news.extend(block_news)
         time.sleep(5)  # Polite spacing for Free Tier RPM
 
-    # 2b. Tarjetas deterministas de YouTea (Ciber-café) para vídeos nuevos de los 8 canales de Rebeca
+    # 2b. Tarjetas deterministas de YouTea (Cibercafé) para vídeos nuevos de los 8 canales de Rebeca
     for v in youtea_videos:
         desc_text = v.get("description") or ""
         summary = f"Nuevo vídeo subido el {v['publishedMadrid']} por {v['channelName']} ({v['handle']})."

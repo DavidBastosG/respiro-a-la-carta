@@ -143,7 +143,7 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             warnings.append(f"Tag '{tag}' only allowed in km0 (found in {origin}) -> cafe-espresso")
             item["tag"] = "cafe-espresso"
 
-        # Always route K-afé, Té rojo, and YouTea into Ciber-café
+        # Always route K-afé, Té rojo, and YouTea into Cibercafé
         if tag in ("k-afe", "te-rojo", "youtea"):
             item["origin"] = "cibercafe"
             origin = "cibercafe"
