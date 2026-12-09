@@ -106,7 +106,7 @@ VALID_NEWS_TAGS = {
     "cafe-amargo", "cafe-cortado", "bubble-tea", "cafe-americano",
     "cafe-espresso", "k-afe", "te-verde", "curiosite", "cafe-tiempo",
     "cafe-bombon", "te-rojo", "te-economico", "cafe-maquina",
-    "cafe-mezcla", "cafe-urbano",
+    "cafe-mezcla", "cafe-urbano", "youtea",
 }
 
 
@@ -142,6 +142,11 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
         if tag in ("cafe-urbano", "cafe-tiempo") and origin != "km0":
             warnings.append(f"Tag '{tag}' only allowed in km0 (found in {origin}) -> cafe-espresso")
             item["tag"] = "cafe-espresso"
+
+        # Always route K-afé, Té rojo, and YouTea into Ciber-café
+        if tag in ("k-afe", "te-rojo", "youtea"):
+            item["origin"] = "cibercafe"
+            origin = "cibercafe"
 
         # Enforce whoIsWho exclusion list
         if isinstance(item.get("whoIsWho"), list):
@@ -256,7 +261,7 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
     by_origin: dict[str, int] = {}
     for n in cleaned_news:
         by_origin[n.get("origin", "?")] = by_origin.get(n.get("origin", "?"), 0) + 1
-    for origin, minimum in [("km0", 5), ("origen", 4), ("nacional", 6), ("importacion", 9)]:
+    for origin, minimum in [("km0", 5), ("origen", 4), ("nacional", 6), ("importacion", 7)]:
         if by_origin.get(origin, 0) < minimum:
             warnings.append(f"Origin '{origin}' below quota: {by_origin.get(origin, 0)} < {minimum}")
 

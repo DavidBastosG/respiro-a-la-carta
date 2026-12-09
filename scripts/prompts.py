@@ -97,8 +97,8 @@ ORIGEN: `importacion` (De importación — Mundo + Secciones Especiales). Fecha:
 CUOTA OBLIGATORIA: Genera entre 10 y 12 tarjetas en total, ordenadas por relevancia y cubriendo OBLIGATORIAMENTE:
 - 5 a 6 noticias internacionales/ciencia/tech/economía global (`cafe-amargo` solo conflictos/guerras, `cafe-americano` EE. UU./América, `bubble-tea` cumbres/ONU/tendencias globales, `te-economico`, `te-verde`, `cafe-maquina`).
 - 1 tarjeta de `curiosite` (divulgación fascinante estilo Muy Interesante). TEMA DE HOY (rotación semanal): **{curiosite_topic}**. `moreContext: null`.
-- 1 tarjeta de `k-afe`: recomendación concreta de serie o reality coreano real en Netflix/HBO/Prime afín a El juego del calamar, El plan del diablo, The 8 Show o Tribunal de menores (sinopsis + por qué encaja, `sources: []`, `moreContext: null`).
-- 1 tarjeta de `te-rojo`: recomendación concreta de documental o serie real de true crime / investigación criminal en Netflix/HBO/Prime (`sources: []`, `moreContext: null`).
+- 1 tarjeta de `k-afe` (con `"origin": "cibercafe"`): recomendación concreta de serie o reality coreano real en Netflix/HBO/Prime afín a El juego del calamar, El plan del diablo, The 8 Show o Tribunal de menores (sinopsis + por qué encaja, `sources: []`, `moreContext: null`).
+- 1 tarjeta de `te-rojo` (con `"origin": "cibercafe"`): recomendación concreta de documental o serie real de true crime / investigación criminal en Netflix/HBO/Prime (`sources: []`, `moreContext: null`).
 - 1 tarjeta de `cafe-bombon`: prensa rosa / creadores / actores / cantantes (CERO moda, belleza o maquillaje). Poner `hasBombonPoll: true` y `moreContext: null`.
 IDs: `"imp-1"`, `"imp-2"`, ...
 """

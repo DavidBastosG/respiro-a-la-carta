@@ -26,7 +26,12 @@ from qa_validator import (
     is_generic_especialidad_card,
     sanitize_and_validate,
 )
-from sources import fetch_kinepolis_movies, fetch_madrid_weather, fetch_rss_for_origin
+from sources import (
+    fetch_kinepolis_movies,
+    fetch_madrid_weather,
+    fetch_rss_for_origin,
+    fetch_youtea_videos,
+)
 
 MADRID_TZ = ZoneInfo("Europe/Madrid")
 DEFAULT_MODELS = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
@@ -246,6 +251,9 @@ def main() -> int:
     for origin, items in rss_by_origin.items():
         print(f"  - {origin}: {len(items)} artículos RSS válidos")
 
+    youtea_videos = fetch_youtea_videos(hours_window=36)
+    print(f"  - youtea (Ciber-café): {len(youtea_videos)} vídeos nuevos en las últimas 36h")
+
     prev_esp = load_previous_especialidad(args.out_dir)
     need_especialidad = args.force_especialidad or is_thursday or prev_esp is None
     kinepolis_movies: list[dict[str, str]] = []
@@ -322,6 +330,38 @@ def main() -> int:
                 })
         all_news.extend(block_news)
         time.sleep(5)  # Polite spacing for Free Tier RPM
+
+    # 2b. Tarjetas deterministas de YouTea (Ciber-café) para vídeos nuevos de los 8 canales de Rebeca
+    for v in youtea_videos:
+        desc_text = v.get("description") or ""
+        summary = f"Nuevo vídeo subido el {v['publishedMadrid']} por {v['channelName']} ({v['handle']})."
+        if desc_text:
+            summary = f"{summary} {desc_text}"
+        all_news.append({
+            "id": f"cib-yt-{v['videoId']}",
+            "origin": "cibercafe",
+            "tag": "youtea",
+            "youtubeVideo": {
+                "videoId": v["videoId"],
+                "title": v["title"],
+                "channelName": v["channelName"],
+                "handle": v["handle"],
+                "url": v["url"],
+                "publishedMadrid": v["publishedMadrid"],
+            },
+            "shortTitle": f"{v['channelName']} ({v['handle']}): «{v['title']}»",
+            "shortSummary": summary,
+            "longTitle": f"Nuevo vídeo en YouTube de {v['channelName']} ({v['handle']}): «{v['title']}»",
+            "longLead": f"{v['channelName']} ({v['handle']}) ha publicado nuevo vídeo el {v['publishedMadrid']}.",
+            "longParagraphs": [
+                desc_text if desc_text else f"Ya tienes disponible en YouTube el nuevo vídeo de {v['channelName']} ({v['handle']}): «{v['title']}».",
+            ],
+            "beginnerBox": None,
+            "whoIsWho": [],
+            "moreContext": None,
+            "hasBombonPoll": False,
+            "sources": [{"name": f"YouTube — {v['channelName']} ({v['handle']})", "url": v["url"]}],
+        })
 
     # 3. Especialidad de la casa
     prev_esp_clean = [

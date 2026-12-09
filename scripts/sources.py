@@ -4,8 +4,10 @@ from __future__ import annotations
 import datetime as dt
 import html
 import re
+import xml.etree.ElementTree as ET
 from typing import Any
 from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
 
 import feedparser
 import requests
@@ -302,3 +304,78 @@ def fetch_kinepolis_movies(max_movies: int = 16) -> list[dict[str, str]]:
     except Exception as exc:
         print(f"  [Kinépolis warn] {exc}")
     return movies
+
+
+# Canales oficiales de YouTea (Ciber-café) — monitorizados diariamente vía YouTube Atom RSS
+YOUTEA_CHANNELS: list[dict[str, str]] = [
+    {"handle": "@MarthaCaballero", "name": "Martha Caballero", "channel_id": "UCXepLmTcO1wQHR0FVt_SL1A"},
+    {"handle": "@AnitaMateu", "name": "Anita Mateu", "channel_id": "UCFf0_VXN-6sH_hZkcaBRWZw"},
+    {"handle": "@amordelbueno8_", "name": "danielagartija", "channel_id": "UCrh12WE0yuXyM0fIp4yu_HA"},
+    {"handle": "@MimiXXL", "name": "Mimi XXL", "channel_id": "UCLGex0XDdgDzoAupKDUWbgw"},
+    {"handle": "@DianinaXLChannel", "name": "Dianina XL", "channel_id": "UCk1eicvmBw9BEBKwVhMqZhg"},
+    {"handle": "@Martarodrigzg", "name": "Marta Rodriguez Gomez", "channel_id": "UCeb3afRePKnUnlLpiSRgYkA"},
+    {"handle": "@Joelus", "name": "Joelus", "channel_id": "UCPVgGq6gXb9rZN-3DomNEew"},
+    {"handle": "@Joelus2.0", "name": "Joelus2.0", "channel_id": "UCoEmV39pZ11KylB17ZwIxuA"},
+]
+
+
+def fetch_youtea_videos(hours_window: int = 36) -> list[dict[str, str]]:
+    """Fetch new videos uploaded in the last `hours_window` hours across Rebeca's YouTea channels."""
+    madrid_tz = ZoneInfo("Europe/Madrid")
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    cutoff = now_utc - dt.timedelta(hours=hours_window)
+    ns = {
+        "atom": "http://www.w3.org/2005/Atom",
+        "yt": "http://www.youtube.com/xml/schemas/2015",
+        "media": "http://search.yahoo.com/mrss/",
+    }
+    videos: list[dict[str, str]] = []
+    seen_ids: set[str] = set()
+
+    for ch in YOUTEA_CHANNELS:
+        rss_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={ch['channel_id']}"
+        try:
+            resp = requests.get(rss_url, headers={"User-Agent": USER_AGENT}, timeout=HTTP_TIMEOUT)
+            if resp.status_code != 200:
+                continue
+            root = ET.fromstring(resp.content)
+            feed_author = (root.findtext("atom:title", default="", namespaces=ns) or ch["name"]).strip()
+            for entry in root.findall("atom:entry", namespaces=ns):
+                vid = (entry.findtext("yt:videoId", default="", namespaces=ns) or "").strip()
+                if not vid or vid in seen_ids:
+                    continue
+                pub_raw = (entry.findtext("atom:published", default="", namespaces=ns) or "").strip()
+                if not pub_raw:
+                    continue
+                try:
+                    pub_dt = dt.datetime.fromisoformat(pub_raw.replace("Z", "+00:00"))
+                except ValueError:
+                    continue
+                if pub_dt < cutoff:
+                    continue
+
+                title = _clean_text(entry.findtext("atom:title", default="", namespaces=ns) or "", max_len=180)
+                if not title:
+                    continue
+                desc_raw = entry.findtext("media:group/media:description", default="", namespaces=ns) or ""
+                desc = _clean_text(desc_raw, max_len=240)
+                link_el = entry.find("atom:link[@rel='alternate']", namespaces=ns)
+                href = (link_el.get("href") if link_el is not None else "") or f"https://www.youtube.com/watch?v={vid}"
+                pub_madrid = pub_dt.astimezone(madrid_tz).strftime("%d/%m a las %H:%M")
+
+                seen_ids.add(vid)
+                videos.append({
+                    "videoId": vid,
+                    "title": title,
+                    "channelName": feed_author,
+                    "handle": ch["handle"],
+                    "url": href,
+                    "publishedIso": pub_dt.isoformat(),
+                    "publishedMadrid": pub_madrid,
+                    "description": desc,
+                })
+        except Exception as exc:
+            print(f"  [YouTea warn] {ch['handle']}: {exc}")
+
+    videos.sort(key=lambda v: v["publishedIso"], reverse=True)
+    return videos
