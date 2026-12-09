@@ -142,14 +142,20 @@ def build_especialidad_prompt(
     kinepolis_movies: list[dict[str, str]],
     leisure_items: list[dict[str, str]],
     prev_especialidad: list[dict[str, Any]] | None = None,
+    season_key: str = "",
+    season_name: str = "",
 ) -> str:
     movies_json = json.dumps(kinepolis_movies, ensure_ascii=False, indent=1)
     leisure_json = json.dumps(leisure_items[:30], ensure_ascii=False, indent=1)
     prev_json = json.dumps(prev_especialidad or [], ensure_ascii=False, indent=1)
+    season_special = f"{season_icon} Especial {season_name}" if season_name else f"{season_icon} {season_label}"
 
     return f"""{COMMON_EDITORIAL_RULES}
 
-SECCIÓN: `especialidad` (Especialidad de la casa — Madrid). Fecha: {date_full}. Estación: {season_icon} ({season_label}).
+SECCIÓN: `especialidad` (Especialidad de la casa — Madrid). Fecha: {date_full}.
+ESTACIÓN VIGENTE EN ESPAÑA PARA ESTA FECHA: **{season_name or season_label}** (`seasonKey: "{season_key}"`, icono `{season_icon}`, etiqueta `"{season_special}"` / `"{season_icon} {season_label}"`).
+- Calendario astronómico oficial en España: Primavera (20 mar – 20 jun), Verano (21 jun – 22 sep), Otoño (23 sep – 20 dic), Invierno (21 dic – 19 mar).
+- **REGLA ESTACIONAL ESTRICTA**: TODAS las tarjetas estacionales (`subcat: "eventos"` u `"ocio"`) DEBEN pertenecer EXCLUSIVAMENTE a la estación vigente (**{season_name or season_label}**, `{season_icon}`). PROHIBIDO generar tarjetas de otras estaciones (por ejemplo, si estamos en Otoño, NUNCA pongas «Especial Invierno», «Especial Primavera» ni «Especial Verano» ni el icono ❄️). Incluye siempre `"seasonKey": "{season_key}"` en esas tarjetas.
 
 REGLA DE ORO ANTI-GENÉRICOS (ESTRICTO E INNEGOCIABLE):
 - PROHIBIDO ABSOLUTAMENTE crear tarjetas genéricas o de relleno del estilo «Hay teatros en Gran Vía», «Salas de tensión e ingenio en Chamberí», «Escape rooms en Madrid», «Ruta de cafeterías» o «Planes gastronómicos».
@@ -173,7 +179,7 @@ ESTRUCTURA POR CATEGORÍA:
    - `price`: Precio aproximado real (ej. `"Desde ~26 € – 68 €"`).
    - `cta` y `url` (URL real de los artículos o `https://www.esmadrid.com/agenda-madrid`).
 3. **De temporada (`tag: "de-temporada"`, `cardType: "temporada"`) — Ocio concreto en Madrid SIN alcohol ni fiesta nocturna/tardeo**:
-   - Subcategorías permitidas: `eventos` (`pill2: "✨ ..."`), `escape` (`pill2: "🔒 Escape Room"` — siempre candado 🔒), `gastro` (`pill2: "🍽️ Gastronómico"`), `ocio` (`pill2: "{season_icon} ..."`).
+   - Subcategorías permitidas: `eventos` (`pill2: "{season_special}"`, `seasonKey: "{season_key}"`), `escape` (`pill2: "🔒 Escape Room"` — siempre candado 🔒), `gastro` (`pill2: "🍽️ Gastronómico"`), `ocio` (`pill2: "{season_icon} {season_label}"`, `seasonKey: "{season_key}"`).
    - **Escape Room (`subcat: "escape"`)**: SOLO salas concretas con nombre propio real (nombre de la experiencia y empresa). En `synopsis` explica la temática/trama y mecánica; en `why` por qué le encaja a Rebeca; en `place` el local concreto donde se juega en Madrid; en `price` el precio aproximado por persona. Si no hay una sala concreta nueva ni vigente, NO pongas tarjeta de `escape`.
    - **Gastronómico (`subcat: "gastro"`)**: SOLO eventos, mercados, pop-ups o propuestas gastronómicas concretas con nombre propio real (NUNCA rutas genéricas). Explica qué es (`synopsis`), por qué le puede gustar a Rebeca (`why`), dónde es exactamente (`place`) y precio aproximado (`price`). Si no hay novedad concreta ni vigente, NO pongas tarjeta de `gastro`.
 
@@ -254,15 +260,45 @@ DEVUELVE ÚNICAMENTE JSON VÁLIDO:
 """
 
 
-def get_season_info(today: dt.date) -> tuple[str, str]:
+def get_season_details(today: dt.date) -> dict[str, str]:
+    """Return exact astronomical season details for Spain (Northern Hemisphere)."""
     m, d = today.month, today.day
     if (m == 12 and d >= 21) or m in (1, 2) or (m == 3 and d < 20):
-        return "❄️", "Novedades de invierno"
+        return {
+            "key": "invierno",
+            "name": "Invierno",
+            "icon": "❄️",
+            "label": "Novedades de invierno",
+            "special": "❄️ Especial Invierno",
+        }
     if (m == 3 and d >= 20) or m in (4, 5) or (m == 6 and d < 21):
-        return "🌸", "Novedades de primavera"
+        return {
+            "key": "primavera",
+            "name": "Primavera",
+            "icon": "🌸",
+            "label": "Novedades de primavera",
+            "special": "🌸 Especial Primavera",
+        }
     if (m == 6 and d >= 21) or m in (7, 8) or (m == 9 and d < 23):
-        return "☀️", "Novedades de verano"
-    return "🍂", "Novedades de otoño"
+        return {
+            "key": "verano",
+            "name": "Verano",
+            "icon": "☀️",
+            "label": "Novedades de verano",
+            "special": "☀️ Especial Verano",
+        }
+    return {
+        "key": "otono",
+        "name": "Otoño",
+        "icon": "🍂",
+        "label": "Novedades de otoño",
+        "special": "🍂 Especial Otoño",
+    }
+
+
+def get_season_info(today: dt.date) -> tuple[str, str]:
+    info = get_season_details(today)
+    return info["icon"], info["label"]
 
 
 SPANISH_DAYS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]

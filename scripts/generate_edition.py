@@ -19,7 +19,7 @@ from prompts import (
     build_keys_and_charts_prompt,
     build_origin_prompt,
     format_spanish_date,
-    get_season_info,
+    get_season_details,
 )
 from qa_validator import (
     CONCRETE_ESPECIALIDAD_SUBCATS,
@@ -227,7 +227,11 @@ def main() -> int:
     today = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(MADRID_TZ).date()
     date_iso = today.isoformat()
     date_full = format_spanish_date(today)
-    season_icon, season_label = get_season_info(today)
+    season = get_season_details(today)
+    season_key = season["key"]
+    season_name = season["name"]
+    season_icon = season["icon"]
+    season_label = season["label"]
     is_thursday = today.weekday() == 3
 
     print(f"=== RESPIRO A LA CARTA · Generador diario ({date_full}) ===")
@@ -332,6 +336,8 @@ def main() -> int:
             kinepolis_movies=kinepolis_movies,
             leisure_items=leisure_items,
             prev_especialidad=prev_esp_clean,
+            season_key=season_key,
+            season_name=season_name,
         )
         esp_res = call_llm_json(client, models, openrouter_key, openrouter_models, esp_prompt, label="especialidad")
         raw_esp = esp_res.get("especialidad", [])
@@ -373,6 +379,7 @@ def main() -> int:
         "meta": {
             "dateFull": date_full,
             "publishTime": "8:00 AM",
+            "seasonKey": season_key,
             "seasonIcon": season_icon,
             "seasonLabel": season_label,
         },

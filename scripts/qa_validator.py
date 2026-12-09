@@ -31,6 +31,40 @@ BLOCKED_STREAMING_DOMAINS = (
 
 CONCRETE_ESPECIALIDAD_SUBCATS = {"teatro", "circo", "escape", "gastro"}
 
+SEASON_META_BY_KEY: dict[str, dict[str, str]] = {
+    "invierno": {"icon": "❄️", "special": "❄️ Especial Invierno", "ocio": "❄️ Novedades de invierno"},
+    "primavera": {"icon": "🌸", "special": "🌸 Especial Primavera", "ocio": "🌸 Novedades de primavera"},
+    "verano": {"icon": "☀️", "special": "☀️ Especial Verano", "ocio": "☀️ Novedades de verano"},
+    "otono": {"icon": "🍂", "special": "🍂 Especial Otoño", "ocio": "🍂 Novedades de otoño"},
+}
+
+
+def _detect_explicit_season(text: str) -> str | None:
+    if not text:
+        return None
+    low = text.lower()
+    if "🍂" in text or "otoñ" in low or "otono" in low:
+        return "otono"
+    if "🌸" in text or "primavera" in low:
+        return "primavera"
+    if "☀️" in text or "verano" in low:
+        return "verano"
+    if "❄️" in text or "invierno" in low:
+        return "invierno"
+    return None
+
+
+def _edition_season_key(edition: dict[str, Any]) -> str | None:
+    meta = edition.get("meta") if isinstance(edition.get("meta"), dict) else {}
+    key = str(meta.get("seasonKey", "")).strip().lower()
+    if key in SEASON_META_BY_KEY:
+        return key
+    for field in (meta.get("seasonIcon", ""), meta.get("seasonLabel", "")):
+        detected = _detect_explicit_season(str(field))
+        if detected:
+            return detected
+    return None
+
 GENERIC_ESPECIALIDAD_RE = re.compile(
     r"\b("
     r"hay\s+teatros?|"
@@ -171,11 +205,13 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
         esp = []
         edition["especialidad"] = esp
 
+    active_season = _edition_season_key(edition)
     cleaned_esp: list[dict[str, Any]] = []
     for item in esp:
         if not isinstance(item, dict):
             continue
-        if item.get("subcat") == "cine" or item.get("cardType") == "cine":
+        subcat = str(item.get("subcat", "")).strip().lower()
+        if subcat == "cine" or item.get("cardType") == "cine":
             item["tag"] = "el-capricho"
             item["subcat"] = "cine"
             item["cardType"] = "cine"
@@ -186,10 +222,25 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             item.setdefault("formatStyle", "background-color:#4a232b;color:#ffb4bc;")
             item.setdefault("cta", "🍿 Ver pases en Kinépolis ↗")
             item.setdefault("url", "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/")
-        elif item.get("subcat") == "escape":
+        elif subcat == "escape":
             item["tag"] = "de-temporada"
             item["cardType"] = "temporada"
             item["pill2"] = "🔒 Escape Room"
+        elif item.get("cardType") == "temporada" and subcat not in ("escape", "gastro") and active_season:
+            # Drop cards explicitly tagged for a different season
+            card_season = (
+                _detect_explicit_season(str(item.get("seasonKey", "")))
+                or _detect_explicit_season(str(item.get("pill2", "")))
+                or _detect_explicit_season(str(item.get("id", "")))
+            )
+            if card_season and card_season != active_season:
+                warnings.append(
+                    f"Dropped off-season temporada card ({card_season} != {active_season}): {item.get('title', '?')}"
+                )
+                continue
+            item["seasonKey"] = active_season
+            smeta = SEASON_META_BY_KEY[active_season]
+            item["pill2"] = smeta["ocio"] if subcat == "ocio" else smeta["special"]
 
         if is_generic_especialidad_card(item):
             warnings.append(
