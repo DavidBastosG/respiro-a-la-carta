@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-12-08T18:28:00+01:00",
+  "updatedAt": "2026-12-09T07:41:28+01:00",
   "editions": [
+    {
+      "date": "2026-12-09",
+      "dateFull": "Miércoles, 9 de diciembre de 2026",
+      "file": "data/archive/2026-12-09.json"
+    },
     {
       "date": "2026-12-08",
       "dateFull": "Martes, 8 de diciembre de 2026",
