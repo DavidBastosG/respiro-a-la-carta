@@ -2,9 +2,10 @@ name: Daily Edition Generator
 
 on:
   schedule:
-    # Disparo a las 07:00 hora exacta de España todo el año (06:00 UTC en invierno CET / 05:00 UTC en verano CEST)
-    - cron: '0 5 * * *'
-    - cron: '0 6 * * *'
+    # Disparo a las 06:45 hora exacta de España todo el año (05:45 UTC en invierno CET / 04:45 UTC en verano CEST)
+    # Además, evitar el minuto :00 reduce los retrasos de cola de GitHub Actions
+    - cron: '45 4 * * *'
+    - cron: '45 5 * * *'
   workflow_dispatch:
     inputs:
       force_especialidad:
@@ -24,14 +25,21 @@ jobs:
   generate-and-publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Check Madrid local hour (07:00 CET/CEST)
+      - name: Check active seasonal schedule (06:45 CET/CEST Europe/Madrid)
         id: check_time
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            HOUR_MADRID=$(TZ="Europe/Madrid" date +%H)
-            if [ "$HOUR_MADRID" != "07" ]; then
+            OFFSET=$(TZ="Europe/Madrid" date +%z)
+            SCHED="${{ github.event.schedule }}"
+            echo "Schedule='${SCHED}' | Offset Madrid='${OFFSET}' | Hora Madrid=$(TZ='Europe/Madrid' date '+%Y-%m-%d %H:%M %Z')"
+            if [ "$OFFSET" = "+0100" ] && [ "$SCHED" != "45 5 * * *" ]; then
               echo "skip=true" >> "$GITHUB_OUTPUT"
-              echo "Son las ${HOUR_MADRID}:xx en Madrid; esperando al disparo de las 07:00."
+              echo "Horario de invierno (CET, +0100): omitiendo el disparo de verano (45 4 * * *)."
+              exit 0
+            fi
+            if [ "$OFFSET" = "+0200" ] && [ "$SCHED" != "45 4 * * *" ]; then
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "Horario de verano (CEST, +0200): omitiendo el disparo de invierno (45 5 * * *)."
               exit 0
             fi
           fi
