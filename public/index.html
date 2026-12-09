@@ -1874,7 +1874,7 @@
 
       let currentMenu = 'desayuno';
       let currentOrigin = 'nacional';
-      let activeTagFilter = null;
+      let activeTagFilters = new Set();
       let especialidadSubFilter = 'all';
       let shieldAmargo = false;
       let bombonVote = null;
@@ -1896,10 +1896,11 @@
           : NEWS_DATA.filter((item) => item.origin === origin);
 
         return source.filter((item) => {
+          if (activeTagFilters.size > 0) {
+            return activeTagFilters.has(item.tag);
+          }
           const fmt = getFormatForTag(item.tag, currentMenu);
-          if (!fmt) return false;
-          if (activeTagFilter && item.tag !== activeTagFilter) return false;
-          return true;
+          return Boolean(fmt);
         });
       }
 
@@ -1915,29 +1916,34 @@
       }
 
       function updateFilterIndicator() {
-        if (activeTagFilter && TAGS[activeTagFilter]) {
-          activeTagIndicator.innerHTML = `Filtrando por: <strong>${TAGS[activeTagFilter].label}</strong>`;
+        const selectedKeys = Array.from(activeTagFilters).filter((k) => TAGS[k]);
+        if (selectedKeys.length > 0) {
+          const labels = selectedKeys.map((k) => `<strong>${TAGS[k].label}</strong>`).join(', ');
+          activeTagIndicator.innerHTML = selectedKeys.length === 1
+            ? `Filtrando por: ${labels}`
+            : `Filtrando por (${selectedKeys.length}): ${labels}`;
+          resetTagFilterBtn.textContent = selectedKeys.length === 1 ? '✕ Quitar filtro' : `✕ Quitar filtros (${selectedKeys.length})`;
           resetTagFilterBtn.classList.remove('hidden');
         } else {
-          activeTagIndicator.innerHTML = 'Mostrando <strong>todas las etiquetas</strong> del menú actual.';
+          activeTagIndicator.innerHTML = 'Mostrando <strong>todas las etiquetas</strong> del menú actual. Pulsa varias para combinarlas.';
           resetTagFilterBtn.classList.add('hidden');
         }
       }
 
-      // 4. GUÍA DE LA CARTA (17 ETIQUETAS)
+      // 4. GUÍA DE LA CARTA (17 ETIQUETAS — SELECCIÓN MÚLTIPLE)
       function renderCartaGuide() {
         cartaGuideGrid.innerHTML = Object.keys(TAGS).map((tagKey) => {
           const info = TAGS[tagKey];
           const fmt = getFormatForTag(tagKey, currentMenu);
-          const isSelected = activeTagFilter === tagKey;
+          const isSelected = activeTagFilters.has(tagKey);
           const formatLabel = fmt === 'long' ? 'Largo' : fmt === 'short' ? 'Corto' : 'Oculto';
-          const opacityClass = fmt ? '' : 'opacity-55';
+          const opacityClass = (fmt || isSelected) ? '' : 'opacity-55';
           const selectedClass = isSelected ? 'ring-2 ring-offset-1 shadow-sm' : '';
 
           return `
-            <button type="button" data-filter-tag="${tagKey}" class="carta-tag-btn text-left p-2.5 rounded-xl border theme-card hover:opacity-95 transition-all cursor-pointer ${opacityClass} ${selectedClass}" style="${isSelected ? 'border-color: var(--accent); --tw-ring-color: var(--accent);' : ''}">
+            <button type="button" data-filter-tag="${tagKey}" aria-pressed="${isSelected ? 'true' : 'false'}" class="carta-tag-btn text-left p-2.5 rounded-xl border theme-card hover:opacity-95 transition-all cursor-pointer ${opacityClass} ${selectedClass}" style="${isSelected ? 'border-color: var(--accent); --tw-ring-color: var(--accent);' : ''}">
               <div class="flex items-center justify-between gap-1.5 mb-1">
-                <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${info.badge}">${info.label}</span>
+                <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${info.badge}">${isSelected ? '✓ ' : ''}${info.label}</span>
                 <span class="text-[10px] font-bold uppercase tracking-wide ${fmt ? 'theme-accent-soft px-1.5 py-0.5 rounded' : 'theme-muted'}">${formatLabel}</span>
               </div>
               <p class="text-[11px] theme-muted leading-snug">${info.desc}</p>
@@ -1948,8 +1954,12 @@
         cartaGuideGrid.querySelectorAll('.carta-tag-btn').forEach((btn) => {
           btn.addEventListener('click', () => {
             const tagKey = btn.dataset.filterTag;
-            activeTagFilter = activeTagFilter === tagKey ? null : tagKey;
-            if (activeTagFilter && currentOrigin !== null && getVisibleItemsForOrigin(currentOrigin).length === 0) {
+            if (activeTagFilters.has(tagKey)) {
+              activeTagFilters.delete(tagKey);
+            } else {
+              activeTagFilters.add(tagKey);
+            }
+            if (activeTagFilters.size > 0 && currentOrigin !== null && getVisibleItemsForOrigin(currentOrigin).length === 0) {
               const matchingOrigins = ORIGIN_META.filter((o) => getVisibleItemsForOrigin(o.id).length > 0);
               if (matchingOrigins.length === 1) {
                 currentOrigin = matchingOrigins[0].id;
@@ -3101,7 +3111,7 @@
       }
 
       function buildEspecialidadFiltersHtml() {
-        const showTemporada = Boolean(getFormatForTag('de-temporada', currentMenu));
+        const showTemporada = Boolean(getFormatForTag('de-temporada', currentMenu)) || activeTagFilters.has('de-temporada');
         const filters = [
           { id: 'all', label: 'Todos' },
           { id: 'cine', label: '🎬 Cine' },
@@ -3268,17 +3278,19 @@
       }
 
       function buildEmptyStateHtml() {
+        const selectedKeys = Array.from(activeTagFilters).filter((k) => TAGS[k]);
+        const selectedLabels = selectedKeys.map((k) => `<strong>${TAGS[k].label}</strong>`).join(', ');
         return `
           <div class="theme-card rounded-2xl p-8 border text-center space-y-4 fade-in">
             <div class="text-3xl">☕</div>
             <h2 class="font-display text-xl font-bold">Esta sección descansa en tu menú actual</h2>
             <p class="text-sm theme-muted max-w-md mx-auto">
-              ${activeTagFilter
-                ? `No hay noticias con la etiqueta <strong>${TAGS[activeTagFilter].label}</strong> en esta selección.`
+              ${selectedKeys.length > 0
+                ? `No hay noticias con ${selectedKeys.length === 1 ? 'la etiqueta' : 'las etiquetas'} ${selectedLabels} en esta selección.`
                 : `El menú actual oculta las categorías de esta sección para ofrecerte una lectura más ligera.`}
             </p>
             <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
-              ${activeTagFilter ? `<button type="button" id="empty-clear-tag" class="px-4 py-2 rounded-xl text-xs font-bold theme-accent-bg cursor-pointer">Quitar filtro de etiqueta</button>` : ''}
+              ${selectedKeys.length > 0 ? `<button type="button" id="empty-clear-tag" class="px-4 py-2 rounded-xl text-xs font-bold theme-accent-bg cursor-pointer">${selectedKeys.length === 1 ? 'Quitar filtro de etiqueta' : 'Quitar filtros de etiquetas'}</button>` : ''}
               ${currentOrigin !== null ? `<button type="button" id="empty-show-all-origins" class="px-4 py-2 rounded-xl text-xs font-bold theme-accent-soft cursor-pointer">📰 Ver todos los orígenes</button>` : ''}
               <button type="button" data-switch-menu="desayuno" class="empty-switch-btn px-4 py-2 rounded-xl text-xs font-bold theme-accent-bg cursor-pointer">🥐 Cambiar a Desayuno completo</button>
               <button type="button" data-switch-menu="matcha" class="empty-switch-btn px-4 py-2 rounded-xl text-xs font-bold theme-accent-soft cursor-pointer">🍵 Cambiar a Té matcha</button>
@@ -3291,7 +3303,7 @@
         const clearBtn = document.getElementById('empty-clear-tag');
         if (clearBtn) {
           clearBtn.addEventListener('click', () => {
-            activeTagFilter = null;
+            activeTagFilters.clear();
             updateFilterIndicator();
             renderCartaGuide();
             renderCurrentSection();
@@ -3719,7 +3731,7 @@
       });
 
       document.getElementById('reset-tag-filter').addEventListener('click', () => {
-        activeTagFilter = null;
+        activeTagFilters.clear();
         updateFilterIndicator();
         renderCartaGuide();
         renderCurrentSection();
