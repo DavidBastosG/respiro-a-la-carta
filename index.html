@@ -1461,6 +1461,13 @@
           <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="especialidad">0</span>
         </button>
 
+        <!-- 6. Ciber-café -->
+        <button data-origin="cibercafe" class="origin-tab shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5 theme-card border hover:opacity-90">
+          <span>💻</span>
+          <span>Ciber-café</span>
+          <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="cibercafe">0</span>
+        </button>
+
       </div>
     </div>
   </nav>
@@ -1772,7 +1779,12 @@
 
       const THREE_KEYS = Array.isArray(EDITION.threeKeys) ? EDITION.threeKeys : [];
       const CHARTS_CONFIG = EDITION.charts && typeof EDITION.charts === 'object' ? EDITION.charts : {};
-      const NEWS_DATA = Array.isArray(EDITION.news) ? EDITION.news : [];
+      const NEWS_DATA = (Array.isArray(EDITION.news) ? EDITION.news : []).map((item) => {
+        if (item && (item.tag === 'k-afe' || item.tag === 'te-rojo' || item.tag === 'youtea')) {
+          return Object.assign({}, item, { origin: 'cibercafe' });
+        }
+        return item;
+      });
       const ESPECIALIDAD_DATA = (Array.isArray(EDITION.especialidad) ? EDITION.especialidad : []).filter((item) => {
         if (!item || item.cardType !== 'temporada') return true;
         const sub = String(item.subcat || '').toLowerCase();
@@ -1803,19 +1815,22 @@
           : '<p class="theme-muted">Pulsa cualquier tarjeta para leer el resumen rápido del día.</p>';
       }
 
-      // 1. DEFINICIÓN DE LAS 17 ETIQUETAS OFICIALES Y MATRIZ EXACTA
+      // 1. DEFINICIÓN DE LAS 18 ETIQUETAS OFICIALES Y MATRIZ EXACTA
+      const YOUTUBE_ICON_SVG = `<svg class="inline-block w-4 h-3 -mt-0.5 shrink-0" viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="4" fill="#FF0000"/><polygon points="9.5,4.2 9.5,12.8 16.5,8.5" fill="#FFFFFF"/></svg>`;
+
       const TAGS = {
         'cafe-amargo':    { label: '🖤 Café amargo',    desc: 'Guerras, Oriente Medio, armamento y sucesos graves.', badge: 'bg-stone-800 text-stone-100' },
         'cafe-cortado':   { label: '🤎 Café cortado',   desc: 'Operaciones policiales, Guardia Civil, narco y detenciones.', badge: 'bg-amber-900/15 text-amber-950 dark:bg-amber-900/50 dark:text-amber-200' },
         'bubble-tea':     { label: '🧋 Bubble tea',     desc: 'Acontecimientos globales de relevancia internacional.', badge: 'bg-rose-100 text-rose-900 dark:bg-rose-900/40 dark:text-rose-200' },
         'cafe-americano': { label: '🇺🇸 Café americano', desc: 'EE. UU., Donald Trump y continente americano.', badge: 'bg-blue-100 text-blue-900 dark:bg-blue-900/50 dark:text-blue-200' },
         'cafe-espresso':  { label: '⚡ Café espresso',  desc: 'Transporte, luz, impuestos, vivienda y avisos rápidos.', badge: 'bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-200' },
-        'k-afe':          { label: '🇰🇷 K-afé',          desc: 'Series y realities coreanos en plataformas (estilo El juego del calamar).', badge: 'bg-pink-100 text-pink-900 dark:bg-pink-900/40 dark:text-pink-200' },
+        'k-afe':          { label: '🇰🇷 K-afé',          desc: 'Series y realities coreanos en plataformas (Ciber-café).', badge: 'bg-pink-100 text-pink-900 dark:bg-pink-900/40 dark:text-pink-200' },
         'te-verde':       { label: '🌿 Té verde',       desc: 'Ciencia, medicina, salud, renovables y medioambiente.', badge: 'bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-200' },
         'curiosite':      { label: '🔍 Curiosité',      desc: 'Divulgación fascinante estilo Muy Interesante.', badge: 'bg-indigo-100 text-indigo-900 dark:bg-indigo-900/40 dark:text-indigo-200' },
         'cafe-tiempo':    { label: '🌤️ Café del tiempo',desc: 'Previsión meteorológica semanal (eltiempo.es).', badge: 'bg-sky-100 text-sky-900 dark:bg-sky-900/40 dark:text-sky-200' },
         'cafe-bombon':    { label: '🍬 Café bombón',    desc: 'Prensa rosa, creadores, actores y cantantes (cero moda/belleza).', badge: 'bg-fuchsia-100 text-fuchsia-900 dark:bg-fuchsia-900/40 dark:text-fuchsia-200' },
-        'te-rojo':        { label: '🕵️ Té rojo',        desc: 'True crime y documentales de investigación criminal.', badge: 'bg-red-100 text-red-900 dark:bg-red-900/40 dark:text-red-200' },
+        'te-rojo':        { label: '🕵️ Té rojo',        desc: 'True crime y documentales de investigación criminal (Ciber-café).', badge: 'bg-red-100 text-red-900 dark:bg-red-900/40 dark:text-red-200' },
+        'youtea':         { label: `${YOUTUBE_ICON_SVG} YouTea`, desc: 'Avisos de nuevos vídeos en tus canales favoritos de YouTube (Ciber-café).', badge: 'bg-red-100 text-red-900 dark:bg-red-900/40 dark:text-red-200 inline-flex items-center gap-1.5' },
         'te-economico':   { label: '💶 Té económico',   desc: 'Economía global, BCE y finanzas internacionales.', badge: 'bg-teal-100 text-teal-900 dark:bg-teal-900/40 dark:text-teal-200' },
         'cafe-maquina':   { label: '🤖 Café de máquina',desc: 'Innovación tecnológica, hardware e inteligencia artificial.', badge: 'bg-cyan-100 text-cyan-900 dark:bg-cyan-900/40 dark:text-cyan-200' },
         'cafe-mezcla':    { label: '🌀 Café de mezcla', desc: 'Noticias transversales que impactan a 3 o más ámbitos.', badge: 'bg-violet-100 text-violet-900 dark:bg-violet-900/40 dark:text-violet-200' },
@@ -1829,7 +1844,8 @@
         { id: 'importacion',  label: 'De importación · Mundo, Ciencia, Tecnología y Cultura Global' },
         { id: 'km0',          label: 'Km 0 · Actualidad de Madrid' },
         { id: 'origen',       label: 'De origen · Galicia' },
-        { id: 'especialidad', label: 'Especialidad de la casa · Agenda Cultural y Ocio en Madrid' }
+        { id: 'especialidad', label: 'Especialidad de la casa · Agenda Cultural y Ocio en Madrid' },
+        { id: 'cibercafe',    label: 'Ciber-café · K-afé, Té rojo y YouTea' }
       ];
 
       const MATRIX = {
@@ -1844,6 +1860,7 @@
         'cafe-tiempo':    { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'short', desayuno: 'long'  },
         'cafe-bombon':    { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
         'te-rojo':        { matcha: null,    'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
+        'youtea':         { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'short', desayuno: 'short' },
         'te-economico':   { matcha: null,    'cafe-con-leche': null,    'te-negro': 'short', desayuno: 'long'  },
         'cafe-maquina':   { matcha: null,    'cafe-con-leche': null,    'te-negro': 'short', desayuno: 'long'  },
         'cafe-mezcla':    { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'long',  desayuno: 'long'  },
@@ -1856,7 +1873,7 @@
         matcha: '🍵 Té matcha: días especiales y curiosos, con ciencia, curiosidades y El capricho.',
         'cafe-con-leche': '☕ Café con leche: lectura rápida y descafeinada con las 3 claves en 30 segundos.',
         'te-negro': '🫖 Té negro: el día a día de los principales periódicos, combinando portadas largas y breves.',
-        desayuno: '🥐 Desayuno completo: las 17 categorías abiertas con artículos extensos de periódico sin prisas.'
+        desayuno: '🥐 Desayuno completo: las 18 categorías abiertas con artículos extensos de periódico sin prisas.'
       };
 
       // 2. ESTADO GLOBAL Y REFERENCIAS DEL DOM
@@ -2045,6 +2062,30 @@
         const tagInfo = TAGS[item.tag] || { label: item.tag, badge: 'theme-subtle' };
         const baseFormat = getFormatForTag(item.tag, currentMenu) || 'short';
         const effectiveFormat = expandedOverrides[item.id] || baseFormat;
+
+        if (item.tag === 'youtea') {
+          const yt = item.youtubeVideo || {};
+          const videoUrl = yt.url || (Array.isArray(item.sources) && item.sources[0] ? item.sources[0].url : 'https://www.youtube.com');
+          const videoTitle = yt.title || item.shortTitle;
+          const creator = yt.channelName ? `${yt.channelName}${yt.handle ? ` (${yt.handle})` : ''}` : 'Nuevo vídeo en YouTube';
+          return `
+            <article class="newspaper-article p-5 sm:p-6 space-y-3.5 fade-in" style="border-top-color: #FF0000;">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b" style="border-color: var(--border-soft);">
+                <span class="px-2.5 py-0.5 rounded-sm text-[11px] font-bold uppercase tracking-wider ${tagInfo.badge}">${tagInfo.label}</span>
+                <span class="text-[11px] font-semibold uppercase tracking-widest theme-muted">${yt.publishedMadrid ? `Subido el ${yt.publishedMadrid}` : 'Nuevo vídeo'}</span>
+              </div>
+              <div class="text-xs font-bold uppercase tracking-wider" style="color: #cc0000;">📺 ${creator}</div>
+              <h2 class="font-display text-xl sm:text-2xl font-bold leading-snug">${videoTitle}</h2>
+              ${item.shortSummary ? `<p class="text-sm leading-relaxed opacity-90">${item.shortSummary}</p>` : ''}
+              <div class="pt-1 flex flex-wrap items-center justify-between gap-2">
+                <a href="${videoUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold text-white shadow-sm hover:opacity-90 transition-all" style="background-color: #cc0000;">
+                  ${YOUTUBE_ICON_SVG}
+                  <span>Ver vídeo en YouTube ↗</span>
+                </a>
+              </div>
+            </article>
+          `;
+        }
 
         if (currentMenu === 'desayuno' && shieldAmargo && item.tag === 'cafe-amargo' && !revealedAmargo[item.id]) {
           return `
