@@ -258,6 +258,7 @@ def main() -> int:
     parser.add_argument("--force-especialidad", action="store_true", help="Force refreshing Kinépolis/ocio")
     parser.add_argument("--retention-days", type=int, default=90)
     parser.add_argument("--dry-run-sources", action="store_true", help="Test RSS + weather + Kinépolis without calling Gemini")
+    parser.add_argument("--enrich-glossary", action="store_true", help="Call LLM API to append up to 3 new glossary terms (off by default to save API quota)")
     args = parser.parse_args()
 
     today = dt.date.fromisoformat(args.date) if args.date else dt.datetime.now(MADRID_TZ).date()
@@ -484,83 +485,87 @@ def main() -> int:
             news_by_id[target_news_id]["chartId"] = chart_id
             charts[chart_id] = cfg
 
-    # 4b. Optional fault-tolerant daily enrichment of Nivel A1 Glosario Vivo
-    try:
-        glossary = load_glossary(args.out_dir)
-        glossary_terms = glossary.setdefault("terms", [])
-        existing_terms: list[str] = []
-        existing_norm: set[str] = set()
-        existing_ids: set[str] = set()
-        for entry in glossary_terms:
-            if not isinstance(entry, dict):
-                continue
-            eid = str(entry.get("id") or "").strip().lower()
-            if eid:
-                existing_ids.add(eid)
-            t_name = str(entry.get("term") or "").strip()
-            if t_name:
-                existing_terms.append(t_name)
-                existing_norm.add(t_name.lower())
-            for alias in entry.get("aliases") or []:
-                a_str = str(alias).strip()
-                if a_str:
-                    existing_terms.append(a_str)
-                    existing_norm.add(a_str.lower())
-
-        time.sleep(5)
-        gl_prompt = build_glossary_terms_prompt(date_full, all_news, existing_terms)
-        gl_res = call_llm_json(client, models, openrouter_key, openrouter_models, gl_prompt, label="glossary_new_terms")
-        raw_new_terms = gl_res.get("terms", [])
-        added_count = 0
-        if isinstance(raw_new_terms, list):
-            for candidate in raw_new_terms:
-                if added_count >= 3:
-                    break
-                if not isinstance(candidate, dict):
+    # 4b. Optional fault-tolerant daily enrichment of Nivel A1 Glosario Vivo (opt-in to avoid extra API quota)
+    if args.enrich_glossary:
+        try:
+            glossary = load_glossary(args.out_dir)
+            glossary_terms = glossary.setdefault("terms", [])
+            existing_terms: list[str] = []
+            existing_norm: set[str] = set()
+            existing_ids: set[str] = set()
+            for entry in glossary_terms:
+                if not isinstance(entry, dict):
                     continue
-                term_str = str(candidate.get("term") or "").strip()
-                short_def = str(candidate.get("shortDef") or "").strip()
-                explanation = str(candidate.get("explanation") or "").strip()
-                analogy = str(candidate.get("analogy") or "").strip()
-                example = str(candidate.get("example") or "").strip()
-                if not (term_str and short_def and explanation and analogy and example):
-                    continue
-                if term_str.lower() in existing_norm:
-                    continue
-                slug_id = _slugify_ascii(str(candidate.get("id") or term_str))
-                if not slug_id or slug_id in existing_ids:
-                    continue
-                category = str(candidate.get("category") or "Ciencia y Medicina").strip()
-                clean_aliases: list[str] = []
-                for alias in candidate.get("aliases") or []:
+                eid = str(entry.get("id") or "").strip().lower()
+                if eid:
+                    existing_ids.add(eid)
+                t_name = str(entry.get("term") or "").strip()
+                if t_name:
+                    existing_terms.append(t_name)
+                    existing_norm.add(t_name.lower())
+                for alias in entry.get("aliases") or []:
                     a_str = str(alias).strip()
-                    if len(a_str) >= 3 and a_str.lower() != term_str.lower() and a_str.lower() not in existing_norm:
-                        if a_str.lower() not in {x.lower() for x in clean_aliases}:
-                            clean_aliases.append(a_str)
-                glossary_terms.append({
-                    "id": slug_id,
-                    "term": term_str,
-                    "aliases": clean_aliases,
-                    "category": category,
-                    "shortDef": short_def,
-                    "explanation": explanation,
-                    "analogy": analogy,
-                    "example": example,
-                })
-                existing_ids.add(slug_id)
-                existing_norm.add(term_str.lower())
-                for a_str in clean_aliases:
-                    existing_norm.add(a_str.lower())
-                added_count += 1
+                    if a_str:
+                        existing_terms.append(a_str)
+                        existing_norm.add(a_str.lower())
 
-        if added_count >= 1:
-            glossary["updatedAt"] = date_iso
-            save_glossary(args.out_dir, glossary)
-            print(f"  [Glosario] +{added_count} término(s) nuevo(s) Nivel A1 añadidos (total: {len(glossary_terms)}).")
-        else:
-            print(f"  [Glosario] Sin términos nuevos hoy (total: {len(glossary_terms)}).")
-    except Exception as exc:
-        print(f"  [Glosario warn] No se pudo actualizar el glosario hoy (no bloquea la edición): {exc}")
+            time.sleep(5)
+            gl_prompt = build_glossary_terms_prompt(date_full, all_news, existing_terms)
+            gl_res = call_llm_json(client, models, openrouter_key, openrouter_models, gl_prompt, label="glossary_new_terms")
+            raw_new_terms = gl_res.get("terms", [])
+            added_count = 0
+            if isinstance(raw_new_terms, list):
+                for candidate in raw_new_terms:
+                    if added_count >= 3:
+                        break
+                    if not isinstance(candidate, dict):
+                        continue
+                    term_str = str(candidate.get("term") or "").strip()
+                    short_def = str(candidate.get("shortDef") or "").strip()
+                    explanation = str(candidate.get("explanation") or "").strip()
+                    analogy = str(candidate.get("analogy") or "").strip()
+                    example = str(candidate.get("example") or "").strip()
+                    if not (term_str and short_def and explanation and analogy and example):
+                        continue
+                    if term_str.lower() in existing_norm:
+                        continue
+                    slug_id = _slugify_ascii(str(candidate.get("id") or term_str))
+                    if not slug_id or slug_id in existing_ids:
+                        continue
+                    category = str(candidate.get("category") or "Ciencia y Medicina").strip()
+                    clean_aliases: list[str] = []
+                    for alias in candidate.get("aliases") or []:
+                        a_str = str(alias).strip()
+                        if len(a_str) >= 3 and a_str.lower() != term_str.lower() and a_str.lower() not in existing_norm:
+                            if a_str.lower() not in {x.lower() for x in clean_aliases}:
+                                clean_aliases.append(a_str)
+                    glossary_terms.append({
+                        "id": slug_id,
+                        "term": term_str,
+                        "aliases": clean_aliases,
+                        "category": category,
+                        "shortDef": short_def,
+                        "explanation": explanation,
+                        "analogy": analogy,
+                        "example": example,
+                    })
+                    existing_ids.add(slug_id)
+                    existing_norm.add(term_str.lower())
+                    for a_str in clean_aliases:
+                        existing_norm.add(a_str.lower())
+                    added_count += 1
+
+            if added_count >= 1:
+                glossary["updatedAt"] = date_iso
+                save_glossary(args.out_dir, glossary)
+                print(f"  [Glosario] +{added_count} término(s) nuevo(s) Nivel A1 añadidos (total: {len(glossary_terms)}).")
+            else:
+                print(f"  [Glosario] Sin términos nuevos hoy (total: {len(glossary_terms)}).")
+        except Exception as exc:
+            print(f"  [Glosario warn] No se pudo actualizar el glosario hoy (no bloquea la edición): {exc}")
+    else:
+        glossary = load_glossary(args.out_dir)
+        print(f"  [Glosario] Modo local sin gasto de API: {len(glossary.get('terms', []))} términos listos para enlazado automático en la web.")
 
     edition: dict[str, Any] = {
         "meta": {
