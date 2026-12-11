@@ -1527,7 +1527,7 @@
             ¿Qué te apetece tomar hoy?
           </h2>
           <p id="menu-status-text" class="text-[11px] sm:text-xs italic theme-muted sm:text-right leading-snug">
-            🥐 Desayuno completo: las 18 categorías abiertas con artículos extensos de periódico sin prisas.
+            ☕ Elige tu bebida de hoy para desplegar el periódico.
           </p>
         </div>
 
@@ -1547,9 +1547,9 @@
             <div class="text-[11px] theme-muted">Día a día editorial</div>
           </button>
 
-          <button type="button" data-menu-btn="desayuno" class="menu-btn px-3 py-2.5 rounded-xl text-left border transition-all cursor-pointer theme-accent-bg shadow-sm">
+          <button type="button" data-menu-btn="desayuno" class="menu-btn px-3 py-2.5 rounded-xl text-left border transition-all cursor-pointer theme-card hover:opacity-90">
             <div class="text-sm font-bold flex items-center gap-1.5"><span>🥐</span> Desayuno completo</div>
-            <div class="text-[11px] opacity-90">Todo el periódico</div>
+            <div class="text-[11px] theme-muted">Todo el periódico</div>
           </button>
         </div>
 
@@ -1565,7 +1565,7 @@
         </div>
 
         <!-- PANEL DESAYUNO COMPLETO: Acceso rápido + Escudo Café amargo -->
-        <div id="panel-desayuno" class="mt-3.5 p-4 rounded-2xl border theme-card shadow-sm fade-in space-y-3">
+        <div id="panel-desayuno" class="hidden mt-3.5 p-4 rounded-2xl border theme-card shadow-sm fade-in space-y-3">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
               <h2 class="text-xs font-bold uppercase tracking-wider" style="color: var(--accent);">
@@ -1621,7 +1621,7 @@
   </header>
 
   <!-- 3. NAVEGACIÓN STICKY POR 5 PESTAÑAS DE ORIGEN -->
-  <nav id="origin-nav" aria-label="Secciones de Origen" class="sticky top-1.5 z-40 backdrop-blur-md border-b shadow-sm" style="background-color: color-mix(in srgb, var(--bg-page) 94%, transparent); border-color: var(--border-soft);">
+  <nav id="origin-nav" aria-label="Secciones de Origen" class="hidden sticky top-1.5 z-40 backdrop-blur-md border-b shadow-sm" style="background-color: color-mix(in srgb, var(--bg-page) 94%, transparent); border-color: var(--border-soft);">
     <div class="max-w-4xl mx-auto px-2 sm:px-6 relative">
       <div id="origin-fade-left" class="origin-scroll-fade origin-scroll-fade-left opacity-0" aria-hidden="true"></div>
       <div id="origin-fade-right" class="origin-scroll-fade origin-scroll-fade-right opacity-0" aria-hidden="true"></div>
@@ -1691,7 +1691,7 @@
 
   <!-- 4. CONTENIDO PRINCIPAL DINÁMICO (CON ESCENARIO DE HOJA DE PERIÓDICO) -->
   <main id="newspaper-main" class="newspaper-stage max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
-    <div id="newspaper-sheet">
+    <div id="newspaper-sheet" class="hidden">
       <div id="section-header" class="mb-5"></div>
       <div id="especialidad-filters" class="hidden mb-6 flex flex-wrap gap-2"></div>
       <div id="cibercafe-filters" class="hidden mb-6 flex flex-wrap gap-2"></div>
@@ -2193,10 +2193,11 @@
       const resetTagFilterBtn = document.getElementById('reset-tag-filter');
       const headerMenusWrapper = document.getElementById('header-menus-wrapper');
       const originNavEl = document.getElementById('origin-nav');
+      const newspaperSheet = document.getElementById('newspaper-sheet');
       const pastEditionBannerEl = document.getElementById('past-edition-banner');
       const markReadWrapperEl = document.getElementById('mark-read-wrapper');
 
-      let currentMenu = 'desayuno';
+      let currentMenu = null;
       let currentOrigin = 'nacional';
       let activeTagFilters = new Set();
       let especialidadSubFilter = 'all';
@@ -2213,6 +2214,7 @@
 
       // 3. AUXILIARES DE MATRIZ Y CONTEO
       function getFormatForTag(tag, menu) {
+        if (!menu) return null;
         return MATRIX[tag] ? MATRIX[tag][menu] : null;
       }
 
@@ -2251,19 +2253,22 @@
           resetTagFilterBtn.textContent = selectedKeys.length === 1 ? '✕ Quitar filtro' : `✕ Quitar filtros (${selectedKeys.length})`;
           resetTagFilterBtn.classList.remove('hidden');
         } else {
-          activeTagIndicator.innerHTML = 'Mostrando <strong>todas las etiquetas</strong> del menú actual. Pulsa varias para combinarlas.';
+          activeTagIndicator.innerHTML = currentMenu === null
+            ? 'Elige una bebida arriba o pulsa una o varias etiquetas para filtrar.'
+            : 'Mostrando <strong>todas las etiquetas</strong> del menú actual. Pulsa varias para combinarlas.';
           resetTagFilterBtn.classList.add('hidden');
         }
       }
 
       // 4. GUÍA DE LA CARTA (17 ETIQUETAS — SELECCIÓN MÚLTIPLE)
       function renderCartaGuide() {
+        const hasMenu = currentMenu !== null;
         cartaGuideGrid.innerHTML = Object.keys(TAGS).map((tagKey) => {
           const info = TAGS[tagKey];
-          const fmt = getFormatForTag(tagKey, currentMenu);
+          const fmt = hasMenu ? getFormatForTag(tagKey, currentMenu) : null;
           const isSelected = activeTagFilters.has(tagKey);
-          const formatLabel = fmt === 'long' ? 'Largo' : fmt === 'short' ? 'Corto' : 'Oculto';
-          const opacityClass = (fmt || isSelected) ? '' : 'opacity-55';
+          const formatLabel = !hasMenu ? 'Carta' : (fmt === 'long' ? 'Largo' : fmt === 'short' ? 'Corto' : 'Oculto');
+          const opacityClass = (!hasMenu || fmt || isSelected) ? '' : 'opacity-55';
           const selectedClass = isSelected ? 'ring-2 ring-offset-1 shadow-sm' : '';
 
           return `
@@ -2302,7 +2307,29 @@
             updateFilterIndicator();
             renderCartaGuide();
             if (typeof closeHorroscopoView === 'function') closeHorroscopoView();
-            renderCurrentSection();
+            if (currentMenu === null) {
+              if (activeTagFilters.size > 0) {
+                if (originNavEl) originNavEl.classList.remove('hidden');
+                if (newspaperSheet) {
+                  const wasHidden = newspaperSheet.classList.contains('hidden');
+                  newspaperSheet.classList.remove('hidden');
+                  if (wasHidden) {
+                    newspaperSheet.classList.remove('fade-in');
+                    void newspaperSheet.offsetWidth;
+                    newspaperSheet.classList.add('fade-in');
+                  }
+                }
+                renderCurrentSection();
+                if (typeof updateOriginScrollFades === 'function') {
+                  requestAnimationFrame(updateOriginScrollFades);
+                }
+              } else {
+                if (originNavEl) originNavEl.classList.add('hidden');
+                if (newspaperSheet && !isHorroscopoActive) newspaperSheet.classList.add('hidden');
+              }
+            } else {
+              renderCurrentSection();
+            }
           });
         });
       }
@@ -4051,6 +4078,7 @@
 
       function syncFocusedChrome() {
         const isFocused = Boolean(focusedArticleId);
+        const hasNewspaperContent = isFocused || currentMenu !== null || activeTagFilters.size > 0;
         if (isFocused) {
           htmlEl.setAttribute('data-focused-article', '1');
           currentMenu = 'desayuno';
@@ -4060,7 +4088,10 @@
           htmlEl.setAttribute('data-menu', currentMenu || 'desayuno');
         }
         if (headerMenusWrapper) headerMenusWrapper.classList.toggle('hidden', isFocused);
-        if (originNavEl) originNavEl.classList.toggle('hidden', isFocused);
+        if (originNavEl) originNavEl.classList.toggle('hidden', isFocused || !hasNewspaperContent);
+        if (newspaperSheet && !isHorroscopoActive) {
+          newspaperSheet.classList.toggle('hidden', !hasNewspaperContent);
+        }
         if (pastEditionBannerEl) {
           if (isFocused) {
             pastEditionBannerEl.classList.add('hidden');
@@ -4401,10 +4432,46 @@
       }
 
       // 10. INTERACCIÓN DE MENÚS, ORÍGENES Y TEMA OSCURO
+      const UNSELECTED_MENU_STATUS = '☕ Elige tu bebida de hoy para desplegar el periódico.';
+
+      function applyUnselectedMenuState() {
+        currentMenu = null;
+        htmlEl.setAttribute('data-menu', 'desayuno');
+        if (menuStatusText) menuStatusText.textContent = UNSELECTED_MENU_STATUS;
+        Object.keys(expandedOverrides).forEach((k) => delete expandedOverrides[k]);
+
+        document.querySelectorAll('.menu-btn').forEach((btn) => {
+          btn.classList.remove('theme-accent-bg', 'shadow-sm');
+          btn.classList.add('theme-card');
+          const sub = btn.querySelector('div:last-child');
+          if (sub) {
+            sub.classList.remove('opacity-90');
+            sub.classList.add('theme-muted');
+          }
+        });
+
+        if (panelCafeLeche) panelCafeLeche.classList.add('hidden');
+        if (panelDesayuno) panelDesayuno.classList.add('hidden');
+
+        if (activeTagFilters.size === 0) {
+          if (originNavEl) originNavEl.classList.add('hidden');
+          if (newspaperSheet && !isHorroscopoActive) {
+            newspaperSheet.classList.add('hidden');
+          }
+        }
+
+        updateFilterIndicator();
+        renderCartaGuide();
+      }
+
       function setMenu(menu) {
         if (focusedArticleId) {
           focusedArticleId = null;
           clearFocusedArticleUrl();
+        }
+        if (!menu) {
+          applyUnselectedMenuState();
+          return;
         }
         currentMenu = menu;
         htmlEl.setAttribute('data-menu', menu);
@@ -4429,11 +4496,25 @@
         if (typeof closeHorroscopoView === 'function') closeHorroscopoView();
         cibercafeSubFilter = 'all';
         currentOrigin = 'nacional';
+
+        if (originNavEl && !focusedArticleId) {
+          originNavEl.classList.remove('hidden');
+        }
+        if (newspaperSheet) {
+          newspaperSheet.classList.remove('hidden', 'fade-in');
+          void newspaperSheet.offsetWidth;
+          newspaperSheet.classList.add('fade-in');
+        }
+
         updateOriginTabsVisual();
         if (originScroller) originScroller.scrollTo({ left: 0, behavior: 'auto' });
 
+        updateFilterIndicator();
         renderCartaGuide();
         renderCurrentSection();
+        if (typeof updateOriginScrollFades === 'function') {
+          requestAnimationFrame(updateOriginScrollFades);
+        }
       }
 
       function isCibercafeVisible() {
@@ -4471,7 +4552,6 @@
       }
 
       const ORIGIN_ORDER = ORIGIN_META.map((o) => o.id);
-      const newspaperSheet = document.getElementById('newspaper-sheet');
       const newspaperMain = document.getElementById('newspaper-main');
       const horroscopoView = document.getElementById('horroscopo-view');
       const horroscopoNavBtn = document.getElementById('horroscopo-nav-btn');
@@ -4511,7 +4591,13 @@
         if (!isHorroscopoActive) return;
         isHorroscopoActive = false;
         if (horroscopoView) horroscopoView.classList.add('hidden');
-        if (newspaperSheet) newspaperSheet.classList.remove('hidden');
+        if (newspaperSheet) {
+          if (currentMenu !== null || activeTagFilters.size > 0 || focusedArticleId) {
+            newspaperSheet.classList.remove('hidden');
+          } else {
+            newspaperSheet.classList.add('hidden');
+          }
+        }
         updateOriginTabsVisual();
       }
 
@@ -4887,7 +4973,9 @@
         const isDark = htmlEl.classList.toggle('dark');
         document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
         document.getElementById('theme-label').textContent = isDark ? 'Claro' : 'Oscuro';
-        renderCurrentSection();
+        if (currentMenu !== null || activeTagFilters.size > 0 || focusedArticleId) {
+          renderCurrentSection();
+        }
       });
 
       window.addEventListener('scroll', () => {
@@ -4920,7 +5008,7 @@
       const requestedOriginParam = bootParams.get('origin');
       const requestedMenuParam = bootParams.get('menu');
       const validMenus = ['matcha', 'cafe-con-leche', 'te-negro', 'desayuno'];
-      const initialMenu = (requestedArticleId || requestedTitleHint) ? 'desayuno' : (validMenus.includes(requestedMenuParam) ? requestedMenuParam : 'desayuno');
+      const initialMenu = (requestedArticleId || requestedTitleHint) ? 'desayuno' : (validMenus.includes(requestedMenuParam) ? requestedMenuParam : null);
 
       const glossaryOpenBtn = document.getElementById('glossary-open-btn');
       if (glossaryOpenBtn && !glossaryOpenBtn.dataset.glossaryBound) {
@@ -5006,7 +5094,9 @@
       }
       window.__onGlossaryReady = function (data) {
         initGlossaryData(data);
-        renderCurrentSection();
+        if (currentMenu !== null || activeTagFilters.size > 0 || focusedArticleId) {
+          renderCurrentSection();
+        }
       };
 
       updateOriginTabsVisual();
