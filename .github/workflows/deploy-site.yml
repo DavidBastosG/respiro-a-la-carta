@@ -38,25 +38,7 @@ jobs:
             cp -f _published/data/latest.json public/data/latest.json
             cp -f _published/data/index.json public/data/index.json 2>/dev/null || true
           fi
-          if [ -f "_published/data/glossary.json" ]; then
-            mkdir -p public/data
-            python3 - <<'PY'
-import json, pathlib
-pub = pathlib.Path("_published/data/glossary.json")
-loc = pathlib.Path("public/data/glossary.json")
-d_pub = json.loads(pub.read_text(encoding="utf-8")) if pub.exists() else {"version": 1, "terms": []}
-d_loc = json.loads(loc.read_text(encoding="utf-8")) if loc.exists() else {"version": 1, "terms": []}
-merged = list(d_loc.get("terms", []))
-seen = {t.get("id") for t in merged if isinstance(t, dict)}
-for t in d_pub.get("terms", []):
-    if isinstance(t, dict) and t.get("id") and t["id"] not in seen:
-        merged.append(t)
-        seen.add(t["id"])
-out = {"version": d_loc.get("version", 1), "updatedAt": max(str(d_loc.get("updatedAt", "")), str(d_pub.get("updatedAt", ""))), "terms": merged}
-loc.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print(f"Merged glossary.json: {len(merged)} terms")
-PY
-          fi
+          # public/data/glossary.json en main es la fuente única de verdad (permite añadir y borrar términos).
 
       - name: Publish to gh-pages
         uses: peaceiris/actions-gh-pages@v4

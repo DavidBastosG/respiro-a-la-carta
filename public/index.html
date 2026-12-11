@@ -2425,20 +2425,33 @@
       let glossaryPatternMap = new Map();
       let glossarySearchQuery = '';
       let glossaryCategoryFilter = 'all';
+      const GLOSSARY_MASTERED_STORAGE_KEY = 'respiro_glossary_mastered_v1';
 
-      const GLOSSARY_SKIP_TAGS = new Set(['a', 'button', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'script', 'style', 'code']);
+      function loadGlossaryMasteredIds() {
+        try {
+          const raw = localStorage.getItem(GLOSSARY_MASTERED_STORAGE_KEY);
+          const parsed = raw ? JSON.parse(raw) : [];
+          return new Set(Array.isArray(parsed) ? parsed.filter((x) => typeof x === 'string' && x.trim()) : []);
+        } catch (_err) {
+          return new Set();
+        }
+      }
 
-      function initGlossaryData(rawGlossary) {
-        const list = Array.isArray(rawGlossary)
-          ? rawGlossary
-          : (rawGlossary && Array.isArray(rawGlossary.terms) ? rawGlossary.terms : []);
-        glossaryTerms = list.filter((e) => e && typeof e.id === 'string' && e.id.trim() && typeof e.term === 'string' && e.term.trim());
-        glossaryById = new Map();
+      let glossaryMasteredIds = loadGlossaryMasteredIds();
+
+      function saveGlossaryMasteredIds() {
+        try {
+          localStorage.setItem(GLOSSARY_MASTERED_STORAGE_KEY, JSON.stringify(Array.from(glossaryMasteredIds)));
+        } catch (_err) {
+          // Ignore storage quota / private mode errors
+        }
+      }
+
+      function rebuildGlossaryMatcher() {
         glossaryPatternMap = new Map();
-
         const candidates = [];
         glossaryTerms.forEach((entry) => {
-          glossaryById.set(entry.id, entry);
+          if (glossaryMasteredIds.has(entry.id)) return;
           const phrases = [entry.term].concat(Array.isArray(entry.aliases) ? entry.aliases : []);
           phrases.forEach((rawPhrase) => {
             const phrase = String(rawPhrase || '').trim();
@@ -2465,6 +2478,35 @@
         } else {
           glossaryMatcher = null;
         }
+      }
+
+      function setGlossaryTermMastered(termId, isMastered) {
+        if (!termId) return;
+        if (isMastered) {
+          glossaryMasteredIds.add(termId);
+        } else {
+          glossaryMasteredIds.delete(termId);
+        }
+        saveGlossaryMasteredIds();
+        rebuildGlossaryMatcher();
+        if (typeof renderCurrentSection === 'function' && (currentMenu !== null || activeTagFilters.size > 0 || focusedArticleId)) {
+          renderCurrentSection();
+        }
+      }
+
+      const GLOSSARY_SKIP_TAGS = new Set(['a', 'button', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'script', 'style', 'code']);
+
+      function initGlossaryData(rawGlossary) {
+        const list = Array.isArray(rawGlossary)
+          ? rawGlossary
+          : (rawGlossary && Array.isArray(rawGlossary.terms) ? rawGlossary.terms : []);
+        glossaryTerms = list.filter((e) => e && typeof e.id === 'string' && e.id.trim() && typeof e.term === 'string' && e.term.trim());
+        glossaryById = new Map();
+        glossaryTerms.forEach((entry) => {
+          glossaryById.set(entry.id, entry);
+        });
+
+        rebuildGlossaryMatcher();
 
         const openBtn = document.getElementById('glossary-open-btn');
         if (openBtn) {
@@ -2537,11 +2579,13 @@
         if (subtitle) subtitle.textContent = 'Explicación sencilla, paso a paso y sin tecnicismos.';
 
         const categoryLabel = escapeHtml(entry.category || 'Concepto clave');
+        const isMastered = glossaryMasteredIds.has(entry.id);
         body.innerHTML = `
           <div class="space-y-4 fade-in">
             <div class="flex flex-wrap items-center gap-2">
               <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold theme-accent-soft">${categoryLabel}</span>
               <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold theme-subtle theme-muted">Nivel A1 · Sin tecnicismos</span>
+              <span id="glossary-mastered-badge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 ${isMastered ? '' : 'hidden'}">✓ Ya entendido</span>
             </div>
 
             <h3 class="font-display text-2xl font-bold leading-snug">${escapeHtml(entry.term)}</h3>
@@ -2574,14 +2618,34 @@
               </div>
             ` : ''}
 
-            <div class="pt-3 border-t flex justify-end" style="border-color: var(--border-soft);">
+            <div class="pt-3 border-t flex flex-wrap items-center justify-between gap-2.5" style="border-color: var(--border-soft);">
+              <label for="glossary-mastered-checkbox" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl border text-xs font-bold cursor-pointer select-none transition-all ${isMastered ? 'theme-accent-soft' : 'theme-card hover:opacity-90'}" style="border-color: var(--border-soft);">
+                <input id="glossary-mastered-checkbox" type="checkbox" ${isMastered ? 'checked' : ''} class="w-4 h-4 rounded accent-current cursor-pointer" />
+                <span>Ya lo entiendo</span>
+              </label>
+
               <button id="glossary-show-all-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold theme-accent-soft hover:opacity-90 transition-all cursor-pointer">
                 <span>📖</span>
-                <span>Ver todos los conceptos del glosario</span>
+                <span>Ver glosario</span>
               </button>
             </div>
           </div>
         `;
+
+        const masteredCb = document.getElementById('glossary-mastered-checkbox');
+        if (masteredCb) {
+          masteredCb.addEventListener('change', (e) => {
+            const checked = Boolean(e.target.checked);
+            setGlossaryTermMastered(entry.id, checked);
+            const badge = document.getElementById('glossary-mastered-badge');
+            if (badge) badge.classList.toggle('hidden', !checked);
+            const lbl = masteredCb.closest('label');
+            if (lbl) {
+              lbl.classList.toggle('theme-accent-soft', checked);
+              lbl.classList.toggle('theme-card', !checked);
+            }
+          });
+        }
 
         const showAllBtn = document.getElementById('glossary-show-all-btn');
         if (showAllBtn) {
@@ -2599,9 +2663,16 @@
         if (!listEl) return;
 
         const q = glossarySearchQuery.trim().toLowerCase();
+        const showingMastered = glossaryCategoryFilter === '__mastered__';
         const filtered = glossaryTerms.filter((entry) => {
-          if (glossaryCategoryFilter !== 'all' && (entry.category || 'Otros') !== glossaryCategoryFilter) {
-            return false;
+          const isMastered = glossaryMasteredIds.has(entry.id);
+          if (showingMastered) {
+            if (!isMastered) return false;
+          } else {
+            if (isMastered) return false;
+            if (glossaryCategoryFilter !== 'all' && (entry.category || 'Otros') !== glossaryCategoryFilter) {
+              return false;
+            }
           }
           if (!q) return true;
           const haystack = [
@@ -2616,22 +2687,51 @@
         if (!filtered.length) {
           listEl.innerHTML = `
             <div class="p-5 rounded-xl theme-subtle text-center space-y-1">
-              <p class="text-sm font-semibold">No hay conceptos que coincidan</p>
-              <p class="text-xs theme-muted">Prueba con otra palabra o cambia la categoría.</p>
+              <p class="text-sm font-semibold">${showingMastered ? 'Todavía no has marcado ningún concepto como entendido' : 'No hay conceptos que coincidan'}</p>
+              <p class="text-xs theme-muted">${showingMastered ? 'Cuando marques "Ya lo entiendo" dentro de un término, aparecerá aquí y se ocultará del glosario activo.' : 'Prueba con otra palabra o cambia la categoría.'}</p>
             </div>
           `;
           return;
         }
 
-        listEl.innerHTML = filtered.map((entry) => `
+        const masteredHeaderHtml = showingMastered ? `
+          <div class="p-3 rounded-xl theme-subtle border flex flex-wrap items-center justify-between gap-2 mb-2" style="border-color: var(--border-soft);">
+            <p class="text-xs theme-muted leading-snug flex-1 min-w-[180px]">Estos conceptos están ocultos en tus noticias. Copia la lista cuando quieras borrarlos definitivamente.</p>
+            <button id="glossary-copy-mastered-btn" type="button" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold theme-accent-bg hover:opacity-90 transition-all cursor-pointer">
+              <span>📋</span>
+              <span>Copiar lista</span>
+            </button>
+          </div>
+        ` : '';
+
+        listEl.innerHTML = masteredHeaderHtml + filtered.map((entry) => `
           <button type="button" data-glossary-pick="${escapeAttr(entry.id)}" class="w-full text-left p-3 rounded-xl border theme-card hover:opacity-90 transition-all cursor-pointer space-y-1">
             <div class="flex items-center justify-between gap-2">
-              <span class="font-bold text-sm">${escapeHtml(entry.term)}</span>
+              <span class="font-bold text-sm">${showingMastered ? '✓ ' : ''}${escapeHtml(entry.term)}</span>
               <span class="shrink-0 px-2 py-0.5 rounded-full text-[10px] font-bold theme-accent-soft">${escapeHtml(entry.category || 'General')}</span>
             </div>
             ${entry.shortDef ? `<p class="text-xs theme-muted leading-relaxed line-clamp-2">${escapeHtml(entry.shortDef)}</p>` : ''}
           </button>
         `).join('');
+
+        const copyMasteredBtn = document.getElementById('glossary-copy-mastered-btn');
+        if (copyMasteredBtn) {
+          copyMasteredBtn.addEventListener('click', async () => {
+            const masteredEntries = glossaryTerms.filter((e) => glossaryMasteredIds.has(e.id));
+            const payload = `Borra del glosario estos conceptos que ya entiendo: ${masteredEntries.map((e) => `${e.term} (${e.id})`).join(', ')}`;
+            try {
+              if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+                await navigator.clipboard.writeText(payload);
+              }
+              copyMasteredBtn.innerHTML = '<span>✓</span><span>¡Copiado!</span>';
+              setTimeout(() => {
+                copyMasteredBtn.innerHTML = '<span>📋</span><span>Copiar lista</span>';
+              }, 2200);
+            } catch (_err) {
+              window.prompt('Copia esta lista de conceptos entendidos:', payload);
+            }
+          });
+        }
 
         listEl.querySelectorAll('[data-glossary-pick]').forEach((btn) => {
           btn.addEventListener('click', () => {
@@ -2647,10 +2747,13 @@
         const subtitle = document.getElementById('glossary-modal-subtitle');
         if (!body) return;
 
+        const masteredCount = glossaryTerms.filter((e) => glossaryMasteredIds.has(e.id)).length;
+        const activeCount = glossaryTerms.length - masteredCount;
+
         if (heading) heading.innerHTML = '<span>📖</span> Glosario Nivel A1';
         if (subtitle) {
           subtitle.textContent = glossaryTerms.length
-            ? `${glossaryTerms.length} conceptos explicados sin tecnicismos.`
+            ? `${activeCount} activos${masteredCount ? ` · ${masteredCount} ya entendidos` : ''} — explicados sin tecnicismos.`
             : 'Conceptos difíciles explicados en lenguaje sencillo y sin tecnicismos.';
         }
 
@@ -2662,10 +2765,11 @@
               <input id="glossary-search-input" type="search" value="${escapeAttr(glossarySearchQuery)}" placeholder="Buscar concepto (ej. BCE, cuántica, PIB...)" aria-label="Buscar concepto en el glosario" class="w-full px-3.5 py-2.5 rounded-xl text-sm border theme-card focus:outline-none focus:ring-2" style="border-color: var(--border-soft); --tw-ring-color: var(--accent);" />
             </div>
             <div id="glossary-category-pills" class="flex flex-wrap gap-1.5">
-              <button type="button" data-glossary-cat="all" class="px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all cursor-pointer ${glossaryCategoryFilter === 'all' ? 'theme-accent-bg' : 'theme-card hover:opacity-90'}">Todas (${glossaryTerms.length})</button>
+              <button type="button" data-glossary-cat="all" class="px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all cursor-pointer ${glossaryCategoryFilter === 'all' ? 'theme-accent-bg' : 'theme-card hover:opacity-90'}">Activos (${activeCount})</button>
               ${categories.map((cat) => `
                 <button type="button" data-glossary-cat="${escapeAttr(cat)}" class="px-2.5 py-1 rounded-full text-[11px] font-semibold border transition-all cursor-pointer ${glossaryCategoryFilter === cat ? 'theme-accent-bg' : 'theme-card hover:opacity-90'}">${escapeHtml(cat)}</button>
               `).join('')}
+              <button type="button" data-glossary-cat="__mastered__" class="px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all cursor-pointer ${glossaryCategoryFilter === '__mastered__' ? 'theme-accent-bg' : 'theme-card hover:opacity-90'}">✓ Entendidos (${masteredCount})</button>
             </div>
             <div id="glossary-results-list" class="space-y-2 pt-1"></div>
           </div>
