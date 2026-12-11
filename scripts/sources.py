@@ -129,6 +129,151 @@ def _clean_text(raw: str, max_len: int = 360) -> str:
     return text
 
 
+def _is_valid_editorial_image(url: str) -> str:
+    """Return a clean HTTPS image URL if suitable for an article, else empty string."""
+    u = (url or "").strip()
+    if not u:
+        return ""
+    if u.startswith("//"):
+        u = "https:" + u
+    elif u.startswith("http://"):
+        u = "https://" + u[len("http://"):]
+    if not u.startswith("https://"):
+        return ""
+    low = u.lower()
+    blocked_parts = (
+        ".svg", ".ico", "1x1", "pixel", "spacer", "favicon",
+        "sprite", "blank.gif", "gravatar", "doubleclick", "scorecardresearch",
+    )
+    if any(part in low for part in blocked_parts):
+        return ""
+    return u
+
+
+def _extract_rss_image(entry: Any) -> str:
+    """Extract a lead image URL from an RSS/Atom entry."""
+    candidates: list[tuple[int, str]] = []
+
+    media_content = entry.get("media_content") or []
+    if isinstance(media_content, list):
+        for mc in media_content:
+            if not isinstance(mc, dict):
+                continue
+            url = _is_valid_editorial_image(str(mc.get("url") or ""))
+            if not url:
+                continue
+            medium = str(mc.get("medium") or "").lower()
+            mtype = str(mc.get("type") or "").lower()
+            if medium and medium != "image" and not mtype.startswith("image/"):
+                continue
+            try:
+                width = int(mc.get("width") or 0)
+            except (TypeError, ValueError):
+                width = 0
+            candidates.append((width, url))
+
+    if candidates:
+        candidates.sort(key=lambda pair: pair[0], reverse=True)
+        return candidates[0][1]
+
+    media_thumbs = entry.get("media_thumbnail") or []
+    if isinstance(media_thumbs, list):
+        for mt in media_thumbs:
+            if isinstance(mt, dict):
+                url = _is_valid_editorial_image(str(mt.get("url") or ""))
+                if url:
+                    return url
+
+    for key in ("enclosures", "links"):
+        seq = entry.get(key) or []
+        if isinstance(seq, list):
+            for item in seq:
+                if not isinstance(item, dict):
+                    continue
+                if key == "links" and item.get("rel") != "enclosure":
+                    continue
+                itype = str(item.get("type") or "").lower()
+                href = str(item.get("href") or item.get("url") or "")
+                if itype.startswith("image/") or re.search(r"\.(jpe?g|png|webp|avif)(\?|$)", href, re.IGNORECASE):
+                    url = _is_valid_editorial_image(href)
+                    if url:
+                        return url
+
+    html_blobs: list[str] = []
+    content_list = entry.get("content") or []
+    if isinstance(content_list, list):
+        for c in content_list:
+            if isinstance(c, dict) and c.get("value"):
+                html_blobs.append(str(c["value"]))
+    for field in ("summary", "description"):
+        val = entry.get(field)
+        if val:
+            html_blobs.append(str(val))
+
+    for blob in html_blobs:
+        if "<img" not in blob.lower():
+            continue
+        soup = BeautifulSoup(blob, "html.parser")
+        for img in soup.find_all("img"):
+            src = _is_valid_editorial_image(str(img.get("src") or img.get("data-src") or ""))
+            if src:
+                return src
+
+    return ""
+
+
+def fetch_og_image(url: str) -> str:
+    """Best-effort fetch of og:image / twitter:image from an article page."""
+    if not url or not url.startswith("http"):
+        return ""
+    try:
+        resp = requests.get(
+            url,
+            headers={"User-Agent": USER_AGENT, "Accept-Language": "es-ES,es;q=0.9"},
+            timeout=6,
+        )
+        if resp.status_code != 200:
+            return ""
+        soup = BeautifulSoup(resp.text[:120000], "html.parser")
+        selectors = [
+            ("meta", {"property": "og:image"}),
+            ("meta", {"name": "og:image"}),
+            ("meta", {"name": "twitter:image"}),
+            ("meta", {"property": "twitter:image"}),
+        ]
+        for tag_name, attrs in selectors:
+            tag = soup.find(tag_name, attrs=attrs)
+            if tag and tag.get("content"):
+                clean = _is_valid_editorial_image(str(tag["content"]))
+                if clean:
+                    return clean
+    except Exception:
+        return ""
+    return ""
+
+
+def fetch_wikipedia_thumbnail(wiki_url: str) -> str:
+    """Best-effort fetch of a person's portrait thumbnail from Wikipedia REST summary API."""
+    if not wiki_url:
+        return ""
+    m = re.match(r"^https?://([a-z]{2})\.wikipedia\.org/wiki/([^#?]+)", wiki_url.strip(), re.IGNORECASE)
+    if not m:
+        return ""
+    lang, title = m.group(1).lower(), m.group(2)
+    api_url = f"https://{lang}.wikipedia.org/api/rest_v1/page/summary/{title}"
+    try:
+        resp = requests.get(api_url, headers={"User-Agent": USER_AGENT}, timeout=5)
+        if resp.status_code != 200:
+            return ""
+        data = resp.json()
+        thumb = ""
+        if isinstance(data.get("thumbnail"), dict):
+            thumb = str(data["thumbnail"].get("source") or "")
+        return _is_valid_editorial_image(thumb)
+    except Exception:
+        return ""
+
+
 def _is_sports(title: str, summary: str) -> bool:
     hay = f"{title} {summary}".lower()
     return any(kw in hay for kw in SPORTS_BLOCKLIST)
@@ -177,6 +322,7 @@ def fetch_rss_for_origin(origin: str, max_per_feed: int = 12, max_total: int = 5
                 "title": title,
                 "summary": summary,
                 "url": url,
+                "image": _extract_rss_image(entry),
                 "published": str(entry.get("published") or ""),
             })
             count += 1
@@ -319,6 +465,47 @@ YOUTEA_CHANNELS: list[dict[str, str]] = [
 ]
 
 
+def _is_youtube_short(video_id: str, href: str, title: str, desc: str) -> bool:
+    """Return True if a YouTube entry is a Short/Reel rather than a full video."""
+    if "/shorts/" in (href or "").lower():
+        return True
+    if re.search(r"(?:^|\s)#shorts?\b", f"{title} {desc}", re.IGNORECASE):
+        return True
+    if not video_id:
+        return False
+
+    shorts_url = f"https://www.youtube.com/shorts/{video_id}"
+    try:
+        resp = requests.head(
+            shorts_url,
+            headers={"User-Agent": USER_AGENT},
+            allow_redirects=False,
+            timeout=8,
+        )
+        if resp.status_code == 200:
+            return True
+        if resp.status_code in (301, 302, 303, 307, 308):
+            return False
+        if resp.status_code == 405 or resp.status_code >= 400:
+            resp_get = requests.get(
+                shorts_url,
+                headers={"User-Agent": USER_AGENT},
+                allow_redirects=False,
+                stream=True,
+                timeout=8,
+            )
+            try:
+                if resp_get.status_code == 200:
+                    return True
+                if resp_get.status_code in (301, 302, 303, 307, 308):
+                    return False
+            finally:
+                resp_get.close()
+    except Exception as exc:
+        print(f"  [YouTea Shorts check warn] {video_id}: {exc}")
+    return False
+
+
 def fetch_youtea_videos(hours_window: int = 36) -> list[dict[str, str]]:
     """Fetch new videos uploaded in the last `hours_window` hours across Rebeca's YouTea channels."""
     madrid_tz = ZoneInfo("Europe/Madrid")
@@ -361,6 +548,8 @@ def fetch_youtea_videos(hours_window: int = 36) -> list[dict[str, str]]:
                 desc = _clean_text(desc_raw, max_len=240)
                 link_el = entry.find("atom:link[@rel='alternate']", namespaces=ns)
                 href = (link_el.get("href") if link_el is not None else "") or f"https://www.youtube.com/watch?v={vid}"
+                if _is_youtube_short(vid, href, title, desc):
+                    continue
                 pub_madrid = pub_dt.astimezone(madrid_tz).strftime("%d/%m a las %H:%M")
 
                 seen_ids.add(vid)

@@ -58,7 +58,7 @@ No añadir subcategorías visibles extra en las noticias normales. La plantilla 
 3. **`bubble-tea`**: Acontecimientos globales de relevancia internacional (ONU, cumbres mundiales, tendencias sociales globales) que no encajen en otra etiqueta más específica.  
 4. **`cafe-americano`**: Actualidad de Estados Unidos, Donald Trump y noticias vinculadas directamente con el continente americano.  
 5. **`cafe-espresso`**: Noticias prácticas de lectura rápida (transporte/Metro/DGT, precio de la luz PVPC, impuestos, vivienda, huelgas).  
-6. **`k-afe`**: Estrenos y recomendaciones **con títulos concretos reales** de series o realities coreanos en Netflix, HBO o Prime Video, afines a *El juego del calamar*, *El plan del diablo*, *The 8 Show*, *Así aprenderás* y *Tribunal de menores*. Explicar sinopsis y por qué encaja. **Sin enlaces a plataformas.**  
+6. **`k-afe`**: Estrenos recientes o recomendaciones muy concretas y poco conocidas **con títulos reales** de series o realities coreanos en Netflix, HBO o Prime Video, afines a sus gustos (estrategia, juegos mentales, thriller psicológico, drama judicial). **PROHIBIDO recomendar las series ya vistas de ejemplo:** *El juego del calamar* (*Squid Game*), *El plan del diablo* (*The Devil's Plan*), *The 8 Show*, *Así aprenderás* y *Tribunal de menores* (*Juvenile Justice*). Si hoy no hay ningún estreno o recomendación nueva que merezca la pena, omitir la tarjeta. **Sin enlaces a plataformas.**  
 7. **`te-verde`**: Ciencia, medicina, salud pública, renovables, reino animal y sostenibilidad medioambiental.  
 8. **`curiosite`**: Divulgación fascinante fuera del circuito informativo habitual (estilo *Muy Interesante*). Aplicar rotación semanal (ver Sección 6).  
 9. **`cafe-tiempo`**: Previsión meteorológica semanal y fenómenos atmosféricos tomando como referencia **`eltiempo.es`**. Exclusiva de `origin: "km0"`.  
@@ -78,7 +78,7 @@ No añadir subcategorías visibles extra en las noticias normales. La plantilla 
 17. **`de-temporada`** *(en `especialidad`)*: Ocio temático en Madrid **sin alcohol ni fiesta nocturna/tardeo** (`cardType: "temporada"`). La plantilla aplica automáticamente un diseño 3D diferente según `subcat` (y en `eventos`/`ocio` toma la estación automáticamente de `meta.seasonIcon`):  
     * Subcategorías internas (`subcat`):  
       * `eventos` (`pill2: "✨ ..."` → **tarjeta 3D de la estación actual**): Eventos especiales de la estación actual (Navidad/invierno, primavera, verano, otoño, festivales culturales, luces inmersivas).  
-      * `escape` (`pill2: "🔒 Escape Room"` → **tarjeta 3D candado pizarra/latón**): **Siempre icono de candado `🔒`** (nunca llave).  
+      * `escape` (`pill2: "🔒 Escape Room"` → **tarjeta 3D candado pizarra/latón**): **Siempre icono de candado `🔒`** (nunca llave). Solo salas concretas con nombre propio (nunca genéricos tipo «Salas de escape en Madrid»), si hay estreno o temática alineada con los gustos de Rebeca (**investigación, crimen, asesinos, tensión SIN miedo/terror/sustos/actores, Harry Potter/magia, ingenio con tecnología**). Si no hay novedad o sala interesante, omitir la categoría ese día.  
       * `gastro` (`pill2: "🍽️ Gastronómico"` → **tarjeta 3D campana cloche/bistró**): Aperturas curiosas, obradores, cafeterías de especialidad, ramen, rutas dulces.  
       * `ocio` (`pill2` con icono de estación: `❄️` invierno / `🌸` primavera / `☀️` verano / `🍂` otoño → **tarjeta 3D de la estación actual**): Exposiciones inmersivas, talleres creativos, VR, salas de juego nuevas.
 

@@ -31,6 +31,30 @@ BLOCKED_STREAMING_DOMAINS = (
 
 CONCRETE_ESPECIALIDAD_SUBCATS = {"teatro", "circo", "escape", "gastro"}
 
+EXCLUDED_KAFE_RE = re.compile(
+    r"\b("
+    r"el\s+juego\s+del\s+calamar|squid\s+game|"
+    r"el\s+plan\s+del\s+diablo|the\s+devil'?s\s+plan|devils\s+plan|"
+    r"the\s+8\s+show|el\s+8\s+show|"
+    r"as[ií]\s+aprender[aá]s|"
+    r"tribunal\s+de\s+menores|juvenile\s+justice"
+    r")\b",
+    re.IGNORECASE,
+)
+
+FORBIDDEN_ESCAPE_HORROR_RE = re.compile(
+    r"(?<!sin\s)(?<!no\s)\b("
+    r"pasaje\s+del\s+terror|"
+    r"terror\s+extremo|"
+    r"miedo\s+extremo|"
+    r"sustos\s+garantizados|"
+    r"con\s+actores|"
+    r"actor\s+en\s+vivo|"
+    r"actores\s+en\s+vivo"
+    r")\b",
+    re.IGNORECASE,
+)
+
 SEASON_META_BY_KEY: dict[str, dict[str, str]] = {
     "invierno": {"icon": "❄️", "special": "❄️ Especial Invierno", "ocio": "❄️ Novedades de invierno"},
     "primavera": {"icon": "🌸", "special": "🌸 Especial Primavera", "ocio": "🌸 Novedades de primavera"},
@@ -73,7 +97,11 @@ GENERIC_ESPECIALIDAD_RE = re.compile(
     r"cartelera\s+de\s+teatro|"
     r"musicales?\s+en\s+(la\s+)?gran\s+v[ií]a|"
     r"salas?\s+de\s+(tensi[oó]n|escape|ingenio|misterio)|"
-    r"escape\s+rooms?\s+en\s+madrid|"
+    r"escape\s+rooms?\s+(en|de)\s+madrid|"
+    r"escapismo\s+en\s+madrid|"
+    r"juegos?\s+de\s+escape\s+(en|de)\s+madrid|"
+    r"planes?\s+de\s+escape|"
+    r"tarde\s+de\s+escape|"
     r"mejores\s+(escape|teatros?|musicales?|restaurantes?)|"
     r"ruta\s+de\s+(cafeter[ií]as|tapas|bares|obradores|restaurantes)|"
     r"eventos?\s+gastron[oó]micos?\s+en\s+madrid|"
@@ -99,6 +127,8 @@ def is_generic_especialidad_card(item: dict[str, Any]) -> bool:
     if not title or not synopsis or not why or not place or not price:
         return True
     if GENERIC_ESPECIALIDAD_RE.search(title):
+        return True
+    if subcat == "escape" and FORBIDDEN_ESCAPE_HORROR_RE.search(f"{title} {synopsis} {why}"):
         return True
     return False
 
@@ -148,7 +178,23 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             item["origin"] = "cibercafe"
             origin = "cibercafe"
 
-        # Enforce whoIsWho exclusion list
+        # Drop K-afé recommendations for example series Rebeca has already seen
+        if tag == "k-afe":
+            kafe_titles = f"{item.get('shortTitle', '')} {item.get('longTitle', '')}"
+            if EXCLUDED_KAFE_RE.search(kafe_titles):
+                warnings.append(f"Dropped already-seen K-afé example series: {item.get('shortTitle', '?')}")
+                continue
+
+        # Validate optional article image
+        if "image" in item:
+            img_val = item.get("image")
+            if not isinstance(img_val, str) or not img_val.strip().startswith("https://"):
+                item.pop("image", None)
+                item.pop("imageCaption", None)
+            else:
+                item["image"] = img_val.strip()
+
+        # Enforce whoIsWho exclusion list and validate optional portrait image
         if isinstance(item.get("whoIsWho"), list):
             filtered_who = []
             for person in item["whoIsWho"]:
@@ -158,6 +204,12 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
                 if any(ex in name_low for ex in EXCLUDED_WHO_IS_WHO):
                     warnings.append(f"Removed excluded politician '{person.get('name')}' from whoIsWho")
                     continue
+                if "image" in person:
+                    p_img = person.get("image")
+                    if not isinstance(p_img, str) or not p_img.strip().startswith("https://"):
+                        person.pop("image", None)
+                    else:
+                        person["image"] = p_img.strip()
                 filtered_who.append(person)
             item["whoIsWho"] = filtered_who
 

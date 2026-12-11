@@ -81,6 +81,8 @@ function getFeaturedArticles(edition) {
     const best = pool[0];
 
     featured.push({
+      id: best.id || "",
+      origin: orig.id,
       originLabel: orig.label,
       title: best.shortTitle,
       summary: best.shortSummary || best.longLead || "",
@@ -89,6 +91,8 @@ function getFeaturedArticles(edition) {
 
   if (!featured.length) {
     featured.push({
+      id: "",
+      origin: "",
       originLabel: "☕ Hoy",
       title: "Tu edición diaria ya está lista",
       summary: "Pulsa para leer las noticias más relevantes de hoy sin prisas.",
@@ -181,7 +185,6 @@ async function createWidget() {
   const isMedium = family === "medium" || family === "large";
 
   const w = new ListWidget();
-  w.url = SITE_URL;
   w.setPadding(isMedium ? 8 : 7, isMedium ? 9 : 7, isMedium ? 7 : 7, isMedium ? 9 : 7);
 
   // Marco exterior lavanda suave (Desayuno completo)
@@ -247,8 +250,13 @@ async function createWidget() {
   const featured = getFeaturedArticles(edition);
   const slot = Math.floor(Date.now() / (30 * 60 * 1000)) % featured.length;
   const item = featured[slot];
+  const deepUrl = item && item.id
+    ? `${SITE_URL}?menu=desayuno&article=${encodeURIComponent(item.id)}${item.origin ? `&origin=${encodeURIComponent(item.origin)}` : ""}`
+    : SITE_URL;
+  w.url = deepUrl;
 
   const articleCard = sheet.addStack();
+  articleCard.url = deepUrl;
   articleCard.layoutVertically();
   articleCard.backgroundColor = new Color(PALETTE.cardBg);
   articleCard.cornerRadius = 6;

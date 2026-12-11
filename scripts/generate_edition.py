@@ -29,7 +29,9 @@ from qa_validator import (
 from sources import (
     fetch_kinepolis_movies,
     fetch_madrid_weather,
+    fetch_og_image,
     fetch_rss_for_origin,
+    fetch_wikipedia_thumbnail,
     fetch_youtea_videos,
 )
 
@@ -363,6 +365,43 @@ def main() -> int:
             "sources": [{"name": f"YouTube — {v['channelName']} ({v['handle']})", "url": v["url"]}],
         })
 
+    # 2c. Enriquecimiento determinista de imágenes reales (RSS -> og:image) y retratos whoIsWho (Wikipedia)
+    rss_image_by_url: dict[str, str] = {}
+    for origin_items in rss_by_origin.values():
+        for r_item in origin_items:
+            r_url = str(r_item.get("url") or "").split("?")[0].rstrip("/")
+            r_img = str(r_item.get("image") or "").strip()
+            if r_url and r_img.startswith("https://"):
+                rss_image_by_url[r_url] = r_img
+
+    for item in all_news:
+        if not isinstance(item, dict):
+            continue
+        if item.get("tag") not in ("cafe-tiempo", "youtea") and not item.get("image"):
+            sources_list = item.get("sources") if isinstance(item.get("sources"), list) else []
+            for s_idx, src in enumerate(sources_list):
+                if not isinstance(src, dict):
+                    continue
+                s_url = str(src.get("url") or "").strip()
+                norm_s_url = s_url.split("?")[0].rstrip("/")
+                img_url = rss_image_by_url.get(norm_s_url, "")
+                if not img_url and s_idx == 0 and s_url.startswith("http"):
+                    img_url = fetch_og_image(s_url)
+                if img_url and img_url.startswith("https://"):
+                    item["image"] = img_url
+                    src_label = str(src.get("name") or "").split("—")[0].strip()
+                    if src_label:
+                        item["imageCaption"] = f"Imagen vía {src_label}"
+                    break
+
+        who_list = item.get("whoIsWho")
+        if isinstance(who_list, list):
+            for person in who_list:
+                if isinstance(person, dict) and person.get("wiki") and not person.get("image"):
+                    thumb = fetch_wikipedia_thumbnail(str(person["wiki"]))
+                    if thumb and thumb.startswith("https://"):
+                        person["image"] = thumb
+
     # 3. Especialidad de la casa
     prev_esp_clean = [
         item for item in (prev_esp or [])
@@ -385,9 +424,10 @@ def main() -> int:
             item for item in (raw_esp if isinstance(raw_esp, list) else [])
             if isinstance(item, dict) and not is_generic_especialidad_card(item)
         ]
-        # Si no hay novedad concreta nueva en teatro/circo/escape/gastro, reutilizar
+        # Si no hay novedad concreta nueva en teatro/circo/gastro, reutilizar
         # las tarjetas concretas vigentes de la misma semana (y si no hay, no poner nada).
-        for subcat in CONCRETE_ESPECIALIDAD_SUBCATS:
+        # Nota: en 'escape', si no hay estreno o sala interesante esta semana, se omite.
+        for subcat in ("teatro", "circo", "gastro"):
             has_new = any(str(e.get("subcat", "")).lower() == subcat for e in especialidad)
             if not has_new:
                 carried = [e for e in prev_esp_clean if str(e.get("subcat", "")).lower() == subcat]
