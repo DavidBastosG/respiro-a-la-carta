@@ -1029,6 +1029,15 @@
       background-color: #e5ab14;
     }
 
+    .article-figure {
+      margin: 0.75rem 0;
+      box-shadow: 0 2px 10px rgba(20, 16, 12, 0.06);
+    }
+    .article-deep-highlight {
+      box-shadow: 0 0 0 3px var(--accent), 0 10px 28px rgba(102, 72, 145, 0.22);
+      transition: box-shadow 0.4s ease;
+    }
+
     /* Tipografía periodística para artículos extensos */
     .newspaper-masthead-rule {
       border-top: 3px double var(--border-soft);
@@ -1321,7 +1330,7 @@
             ¿Qué te apetece tomar hoy?
           </h2>
           <p id="menu-status-text" class="text-[11px] sm:text-xs italic theme-muted sm:text-right leading-snug">
-            🥐 Desayuno completo: las 17 categorías abiertas con artículos extensos de periódico sin prisas.
+            🥐 Desayuno completo: las 18 categorías abiertas con artículos extensos de periódico sin prisas.
           </p>
         </div>
 
@@ -1366,7 +1375,7 @@
                 🥐 Desayuno completo · Tu ratito de paz
               </h2>
               <p class="text-xs theme-muted mt-0.5">
-                Todas las 17 categorías abiertas con artículos completos, K-afé, Té rojo, Curiosité y toda la Agenda de Madrid.
+                Todas las 18 categorías abiertas con artículos completos, K-afé, Té rojo, Curiosité y toda la Agenda de Madrid.
               </p>
             </div>
             <button type="button" id="jump-especialidad-btn" class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold theme-accent-bg shadow-sm cursor-pointer">
@@ -1382,12 +1391,12 @@
           </div>
         </div>
 
-        <!-- GUÍA DESPLEGABLE DE LA CARTA (17 ETIQUETAS + FILTRO) -->
+        <!-- OTRAS OPCIONES DE LA CARTA (18 ETIQUETAS + FILTRO) -->
         <details id="carta-guide" class="mt-3.5 rounded-2xl border theme-card overflow-hidden">
           <summary class="flex items-center justify-between px-4 py-2.5 cursor-pointer select-none text-xs sm:text-sm font-semibold">
             <span class="flex items-center gap-2">
               <span>📋</span>
-              <span>Guía de la Carta (17 etiquetas) <span class="font-normal theme-muted">— pulsa cualquiera para filtrar</span></span>
+              <span>Otras opciones de la carta (18 etiquetas) <span class="font-normal theme-muted">— pulsa cualquiera para filtrar</span></span>
             </span>
             <span class="details-chevron text-xs theme-muted transition-transform duration-200">▼</span>
           </summary>
@@ -1477,6 +1486,7 @@
     <div id="newspaper-sheet">
       <div id="section-header" class="mb-5"></div>
       <div id="especialidad-filters" class="hidden mb-6 flex flex-wrap gap-2"></div>
+      <div id="cibercafe-filters" class="hidden mb-6 flex flex-wrap gap-2"></div>
       <div id="articles-container" class="space-y-6"></div>
       <div id="sheet-bottom-corners" class="relative h-12 mt-2 hidden">
         <button id="corner-turn-prev" type="button" aria-label="Página anterior" title="Página anterior" class="page-corner-fold page-corner-fold-left">
@@ -1498,7 +1508,7 @@
       </button>
     </div>
     <p id="footer-edition-meta" class="font-bold">RESPIRO A LA CARTA</p>
-    <p class="mt-1">Edición exclusiva para Rebeca · 5 Orígenes · 17 Etiquetas · Cero deportes, cero ruido, a tu ritmo.</p>
+    <p class="mt-1">Edición exclusiva para Rebeca · 6 Orígenes · 18 Etiquetas · Cero deportes, cero ruido, a tu ritmo.</p>
   </footer>
 
   <!-- MODAL HEMEROTECA (ÍNDICE DE EDICIONES ANTERIORES) -->
@@ -1786,8 +1796,12 @@
         return item;
       });
       const ESPECIALIDAD_DATA = (Array.isArray(EDITION.especialidad) ? EDITION.especialidad : []).filter((item) => {
-        if (!item || item.cardType !== 'temporada') return true;
+        if (!item) return false;
         const sub = String(item.subcat || '').toLowerCase();
+        if (sub === 'escape' && /\b(salas?\s+de\s+(escape|tensi[oó]n|ingenio|misterio)|escape\s+rooms?\s+(en|de)\s+madrid|mejores\s+escape)\b/i.test(String(item.title || ''))) {
+          return false;
+        }
+        if (item.cardType !== 'temporada') return true;
         if (sub === 'escape' || sub === 'gastro') return true;
         const explicit =
           detectExplicitSeasonFromText(item.seasonKey) ||
@@ -1854,13 +1868,13 @@
         'bubble-tea':     { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'long',  desayuno: 'long'  },
         'cafe-americano': { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'long',  desayuno: 'long'  },
         'cafe-espresso':  { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'short', desayuno: 'short' },
-        'k-afe':          { matcha: null,    'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
+        'k-afe':          { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
         'te-verde':       { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
         'curiosite':      { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
         'cafe-tiempo':    { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'short', desayuno: 'long'  },
         'cafe-bombon':    { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
-        'te-rojo':        { matcha: null,    'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
-        'youtea':         { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'short', desayuno: 'short' },
+        'te-rojo':        { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  },
+        'youtea':         { matcha: 'short', 'cafe-con-leche': null,    'te-negro': null,    desayuno: 'short' },
         'te-economico':   { matcha: null,    'cafe-con-leche': null,    'te-negro': 'short', desayuno: 'long'  },
         'cafe-maquina':   { matcha: null,    'cafe-con-leche': null,    'te-negro': 'short', desayuno: 'long'  },
         'cafe-mezcla':    { matcha: 'short', 'cafe-con-leche': 'short', 'te-negro': 'long',  desayuno: 'long'  },
@@ -1880,6 +1894,7 @@
       const htmlEl = document.documentElement;
       const sectionHeader = document.getElementById('section-header');
       const especialidadFiltersEl = document.getElementById('especialidad-filters');
+      const cibercafeFiltersEl = document.getElementById('cibercafe-filters');
       const articlesContainer = document.getElementById('articles-container');
       const menuStatusText = document.getElementById('menu-status-text');
       const panelCafeLeche = document.getElementById('panel-cafe-con-leche');
@@ -1893,6 +1908,7 @@
       let currentOrigin = 'nacional';
       let activeTagFilters = new Set();
       let especialidadSubFilter = 'all';
+      let cibercafeSubFilter = 'all';
       let shieldAmargo = false;
       let bombonVote = null;
 
@@ -2058,27 +2074,38 @@
       }
 
       // 6. TARJETA DE NOTICIA (CORTO / LARGO)
+      function escapeAttr(str) {
+        return String(str || '').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      }
+
       function renderNewsCard(item) {
         const tagInfo = TAGS[item.tag] || { label: item.tag, badge: 'theme-subtle' };
         const baseFormat = getFormatForTag(item.tag, currentMenu) || 'short';
         const effectiveFormat = expandedOverrides[item.id] || baseFormat;
+        const safeId = escapeAttr(item.id);
 
         if (item.tag === 'youtea') {
           const yt = item.youtubeVideo || {};
           const videoUrl = yt.url || (Array.isArray(item.sources) && item.sources[0] ? item.sources[0].url : 'https://www.youtube.com');
           const videoTitle = yt.title || item.shortTitle;
           const creator = yt.channelName ? `${yt.channelName}${yt.handle ? ` (${yt.handle})` : ''}` : 'Nuevo vídeo en YouTube';
+          const thumbHtml = yt.videoId ? `
+            <a href="${escapeAttr(videoUrl)}" target="_blank" rel="noopener noreferrer" class="block overflow-hidden rounded-xl border" style="border-color: var(--border-soft);">
+              <img src="https://i.ytimg.com/vi/${escapeAttr(yt.videoId)}/hqdefault.jpg" alt="${escapeAttr(videoTitle)}" loading="lazy" decoding="async" class="w-full max-h-64 object-cover block" onerror="this.closest('a').remove()" />
+            </a>
+          ` : '';
           return `
-            <article class="newspaper-article p-5 sm:p-6 space-y-3.5 fade-in" style="border-top-color: #FF0000;">
+            <article id="article-${safeId}" data-article-id="${safeId}" class="newspaper-article p-5 sm:p-6 space-y-3.5 fade-in" style="border-top-color: #FF0000;">
               <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b" style="border-color: var(--border-soft);">
                 <span class="px-2.5 py-0.5 rounded-sm text-[11px] font-bold uppercase tracking-wider ${tagInfo.badge}">${tagInfo.label}</span>
                 <span class="text-[11px] font-semibold uppercase tracking-widest theme-muted">${yt.publishedMadrid ? `Subido el ${yt.publishedMadrid}` : 'Nuevo vídeo'}</span>
               </div>
               <div class="text-xs font-bold uppercase tracking-wider" style="color: #cc0000;">📺 ${creator}</div>
               <h2 class="font-display text-xl sm:text-2xl font-bold leading-snug">${videoTitle}</h2>
+              ${thumbHtml}
               ${item.shortSummary ? `<p class="text-sm leading-relaxed opacity-90">${item.shortSummary}</p>` : ''}
               <div class="pt-1 flex flex-wrap items-center justify-between gap-2">
-                <a href="${videoUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold text-white shadow-sm hover:opacity-90 transition-all" style="background-color: #cc0000;">
+                <a href="${escapeAttr(videoUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold text-white shadow-sm hover:opacity-90 transition-all" style="background-color: #cc0000;">
                   ${YOUTUBE_ICON_SVG}
                   <span>Ver vídeo en YouTube ↗</span>
                 </a>
@@ -2089,7 +2116,7 @@
 
         if (currentMenu === 'desayuno' && shieldAmargo && item.tag === 'cafe-amargo' && !revealedAmargo[item.id]) {
           return `
-            <article class="theme-card rounded-2xl p-5 border shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 fade-in">
+            <article id="article-${safeId}" data-article-id="${safeId}" class="theme-card rounded-2xl p-5 border shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3 fade-in">
               <div class="space-y-1">
                 <div class="flex items-center gap-2">
                   <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${tagInfo.badge}">${tagInfo.label}</span>
@@ -2106,13 +2133,19 @@
 
         if (effectiveFormat === 'short') {
           const compactWeatherHtml = (item.origin === 'km0' && item.madridWeather) ? renderMadridWeatherWidget(item.madridWeather, true) : '';
+          const shortImageHtml = item.image ? `
+            <figure class="article-figure overflow-hidden rounded-lg border" style="border-color: var(--border-soft); background-color: var(--bg-subtle);">
+              <img src="${escapeAttr(item.image)}" alt="${escapeAttr(item.shortTitle)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="w-full max-h-52 object-cover block" onerror="this.closest('figure').remove()" />
+            </figure>
+          ` : '';
           return `
-            <article class="newspaper-article p-5 sm:p-6 space-y-3.5 fade-in">
+            <article id="article-${safeId}" data-article-id="${safeId}" class="newspaper-article p-5 sm:p-6 space-y-3.5 fade-in">
               <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b" style="border-color: var(--border-soft);">
                 <span class="px-2.5 py-0.5 rounded-sm text-[11px] font-bold uppercase tracking-wider ${tagInfo.badge}">${tagInfo.label}</span>
                 <span class="text-[11px] font-semibold uppercase tracking-widest theme-muted">Breve · Vista rápida</span>
               </div>
               <h2 class="font-display text-xl sm:text-2xl font-bold leading-snug">${item.shortTitle}</h2>
+              ${shortImageHtml}
               ${compactWeatherHtml}
               <p class="text-sm leading-relaxed opacity-90">${item.shortSummary}</p>
               <div class="pt-1 flex flex-wrap items-center justify-between gap-2">
@@ -2126,6 +2159,12 @@
 
         const fullWeatherHtml = (item.origin === 'km0' && item.madridWeather) ? renderMadridWeatherWidget(item.madridWeather, false) : '';
         const leadHtml = item.longLead ? `<p class="article-lead text-base sm:text-[17px] leading-relaxed theme-muted">${item.longLead}</p>` : '';
+        const longImageHtml = item.image ? `
+          <figure class="article-figure overflow-hidden rounded-lg border" style="border-color: var(--border-soft); background-color: var(--bg-subtle);">
+            <img src="${escapeAttr(item.image)}" alt="${escapeAttr(item.longTitle || item.shortTitle)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="w-full max-h-[380px] object-cover block" onerror="this.closest('figure').remove()" />
+            ${item.imageCaption ? `<figcaption class="px-3 py-1.5 text-[11px] italic theme-muted border-t" style="border-color: var(--border-soft);">${item.imageCaption}</figcaption>` : ''}
+          </figure>
+        ` : '';
 
         const chartConf = item.chartId ? CHARTS_CONFIG[item.chartId] : null;
         const chartHtml = chartConf ? `
@@ -2159,11 +2198,14 @@
             </summary>
             <div class="p-3.5 space-y-2.5 theme-card">
               ${item.whoIsWho.map((person) => `
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-3 rounded-xl theme-subtle">
-                  <div>
-                    <div class="font-bold text-sm">${person.name}</div>
-                    <div class="text-xs font-semibold" style="color: var(--accent);">${person.role}</div>
-                    <p class="text-xs theme-muted mt-1 leading-relaxed">${person.desc}</p>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3 rounded-xl theme-subtle">
+                  <div class="flex items-start gap-3">
+                    ${person.image ? `<img src="${escapeAttr(person.image)}" alt="${escapeAttr(person.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="w-12 h-12 rounded-full object-cover shrink-0 border" style="border-color: var(--border-soft);" onerror="this.remove()" />` : ''}
+                    <div>
+                      <div class="font-bold text-sm">${person.name}</div>
+                      <div class="text-xs font-semibold" style="color: var(--accent);">${person.role}</div>
+                      <p class="text-xs theme-muted mt-1 leading-relaxed">${person.desc}</p>
+                    </div>
                   </div>
                   ${person.wiki ? `
                     <a href="${person.wiki}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center px-3 py-1.5 rounded-lg text-xs font-bold theme-accent-bg transition-colors">
@@ -2235,7 +2277,7 @@
             .map((p) => String(p || '').replace(/<h[1-6]\b[^>]*>[\s\S]*?<\/h[1-6]>/gi, '').trim())
             .filter(Boolean);
           return `
-            <article class="theme-card rounded-2xl p-6 sm:p-8 border shadow-sm space-y-4 fade-in">
+            <article id="article-${safeId}" data-article-id="${safeId}" class="theme-card rounded-2xl p-6 sm:p-8 border shadow-sm space-y-4 fade-in">
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <span class="px-3 py-1 rounded-full text-xs font-bold ${tagInfo.badge}">${tagInfo.label}</span>
                 <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn text-xs font-semibold theme-muted hover:underline cursor-pointer">
@@ -2257,7 +2299,7 @@
         const useColumns = paragraphs.length >= 2 && !(item.origin === 'km0' && item.madridWeather);
 
         return `
-          <article class="newspaper-article p-6 sm:p-8 space-y-4 fade-in">
+          <article id="article-${safeId}" data-article-id="${safeId}" class="newspaper-article p-6 sm:p-8 space-y-4 fade-in">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b" style="border-color: var(--border-soft);">
               <span class="px-2.5 py-0.5 rounded-sm text-[11px] font-bold uppercase tracking-wider ${tagInfo.badge}">${tagInfo.label}</span>
               <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn text-xs font-semibold theme-muted hover:underline cursor-pointer">
@@ -2266,6 +2308,7 @@
             </div>
             <h2 class="font-display text-2xl sm:text-[32px] font-black leading-tight tracking-tight">${item.longTitle || item.shortTitle}</h2>
             ${leadHtml}
+            ${longImageHtml}
             ${fullWeatherHtml}
             <div class="newspaper-body ${useColumns ? 'newspaper-columns' : 'space-y-4'} text-[15.5px] leading-[1.78] opacity-95">
               ${paragraphs.map(renderParagraphBlock).join('')}
@@ -3151,8 +3194,10 @@
         `;
       }
 
-      function buildEspecialidadFiltersHtml() {
+      function buildEspecialidadFiltersHtml(visibleItems) {
         const showTemporada = Boolean(getFormatForTag('de-temporada', currentMenu)) || activeTagFilters.has('de-temporada');
+        const sourceItems = Array.isArray(visibleItems) ? visibleItems : ESPECIALIDAD_DATA;
+        const hasEscape = sourceItems.some((it) => it && it.subcat === 'escape');
         const filters = [
           { id: 'all', label: 'Todos' },
           { id: 'cine', label: '🎬 Cine' },
@@ -3160,9 +3205,9 @@
           { id: 'teatro', label: '🎭 Teatro y musicales' }
         ];
         if (showTemporada) {
+          filters.push({ id: 'eventos', label: '✨ Eventos especiales' });
+          if (hasEscape) filters.push({ id: 'escape', label: '🔒 Escape rooms' });
           filters.push(
-            { id: 'eventos', label: '✨ Eventos especiales' },
-            { id: 'escape', label: '🔒 Escape rooms' },
             { id: 'gastro', label: '🍽️ Gastronómico' },
             { id: 'ocio', label: `${META.seasonIcon} ${META.seasonLabel}` }
           );
@@ -3171,6 +3216,22 @@
 
         return filters.map((f) => `
           <button type="button" data-esp-filter="${f.id}" class="esp-filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer ${especialidadSubFilter === f.id ? 'theme-accent-bg shadow-sm' : 'theme-card border hover:opacity-90'}">
+            ${f.label}
+          </button>
+        `).join('');
+      }
+
+      function buildCibercafeFiltersHtml() {
+        const filters = [
+          { id: 'all', label: 'Todos' },
+          { id: 'k-afe', label: '🇰🇷 K-afé' },
+          { id: 'te-rojo', label: '🕵️ Té rojo' },
+          { id: 'youtea', label: `${YOUTUBE_ICON_SVG} YouTea` }
+        ];
+        if (!filters.some((f) => f.id === cibercafeSubFilter)) cibercafeSubFilter = 'all';
+
+        return filters.map((f) => `
+          <button type="button" data-cib-filter="${f.id}" class="cib-filter-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer ${cibercafeSubFilter === f.id ? 'theme-accent-bg shadow-sm' : 'theme-card border hover:opacity-90'}">
             ${f.label}
           </button>
         `).join('');
@@ -3211,6 +3272,21 @@
           });
         });
 
+        document.querySelectorAll('.cib-filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            cibercafeSubFilter = btn.dataset.cibFilter;
+            renderCurrentSection();
+          });
+        });
+
+        const cibResetBtn = document.getElementById('cib-reset-subfilter');
+        if (cibResetBtn) {
+          cibResetBtn.addEventListener('click', () => {
+            cibercafeSubFilter = 'all';
+            renderCurrentSection();
+          });
+        }
+
         // Permitir abrir/cerrar el telón de Teatro con un toque en móvil
         articlesContainer.querySelectorAll('.capricho-teatro').forEach((card) => {
           card.addEventListener('click', (e) => {
@@ -3231,6 +3307,7 @@
 
         if (currentOrigin === null) {
           especialidadFiltersEl.classList.add('hidden');
+          if (cibercafeFiltersEl) cibercafeFiltersEl.classList.add('hidden');
           const totalCount = getTotalVisibleCount();
 
           sectionHeader.innerHTML = `
@@ -3247,6 +3324,7 @@
 
           let combinedHtml = '';
           ORIGIN_META.forEach((orig) => {
+            if (orig.id === 'cibercafe' && !isCibercafeVisible()) return;
             const origItems = getVisibleItemsForOrigin(orig.id);
             if (origItems.length === 0) return;
 
@@ -3261,11 +3339,21 @@
             `;
 
             if (orig.id === 'especialidad') {
-              const filtersMarkup = buildEspecialidadFiltersHtml();
+              const filtersMarkup = buildEspecialidadFiltersHtml(origItems);
               const filteredEsp = origItems.filter((it) => especialidadSubFilter === 'all' || it.subcat === especialidadSubFilter);
               combinedHtml += `
                 <div class="flex flex-wrap gap-2">${filtersMarkup}</div>
                 <div class="grid md:grid-cols-2 gap-5">${filteredEsp.map(renderEspecialidadCard).join('')}</div>
+              `;
+            } else if (orig.id === 'cibercafe') {
+              const cibFiltersMarkup = buildCibercafeFiltersHtml();
+              const filteredCib = origItems.filter((it) => cibercafeSubFilter === 'all' || it.tag === cibercafeSubFilter);
+              combinedHtml += `
+                <div class="flex flex-wrap gap-2">${cibFiltersMarkup}</div>
+                ${filteredCib.length
+                  ? `<div class="space-y-6">${filteredCib.map(renderNewsCard).join('')}</div>`
+                  : `<div class="theme-card rounded-2xl p-6 border text-center space-y-2"><p class="text-sm theme-muted">No hay publicaciones de esta etiqueta en Cibercafé hoy.</p></div>`
+                }
               `;
             } else {
               combinedHtml += `<div class="space-y-6">${origItems.map(renderNewsCard).join('')}</div>`;
@@ -3295,6 +3383,7 @@
 
         if (items.length === 0) {
           especialidadFiltersEl.classList.add('hidden');
+          if (cibercafeFiltersEl) cibercafeFiltersEl.classList.add('hidden');
           articlesContainer.innerHTML = buildEmptyStateHtml();
           bindEmptyStateEvents();
           renderPageTurnDock();
@@ -3302,8 +3391,9 @@
         }
 
         if (currentOrigin === 'especialidad') {
+          if (cibercafeFiltersEl) cibercafeFiltersEl.classList.add('hidden');
           especialidadFiltersEl.classList.remove('hidden');
-          especialidadFiltersEl.innerHTML = buildEspecialidadFiltersHtml();
+          especialidadFiltersEl.innerHTML = buildEspecialidadFiltersHtml(items);
           const filteredEsp = items.filter((it) => especialidadSubFilter === 'all' || it.subcat === especialidadSubFilter);
           articlesContainer.innerHTML = `<div class="grid md:grid-cols-2 gap-5">${filteredEsp.map(renderEspecialidadCard).join('')}</div>`;
           bindDynamicCardEvents();
@@ -3311,7 +3401,33 @@
           return;
         }
 
+        if (currentOrigin === 'cibercafe') {
+          especialidadFiltersEl.classList.add('hidden');
+          if (cibercafeFiltersEl) {
+            cibercafeFiltersEl.classList.remove('hidden');
+            cibercafeFiltersEl.innerHTML = buildCibercafeFiltersHtml();
+          }
+          const filteredCib = items.filter((it) => cibercafeSubFilter === 'all' || it.tag === cibercafeSubFilter);
+          if (filteredCib.length === 0) {
+            articlesContainer.innerHTML = `
+              <div class="theme-card rounded-2xl p-8 border text-center space-y-3 fade-in">
+                <div class="text-3xl">💻</div>
+                <h2 class="font-display text-xl font-bold">Hoy no hay novedades en esta etiqueta de Cibercafé</h2>
+                <p class="text-sm theme-muted max-w-md mx-auto">Cuando haya un nuevo vídeo o estreno que encaje contigo aparecerá aquí.</p>
+                <button type="button" id="cib-reset-subfilter" class="px-4 py-2 rounded-xl text-xs font-bold theme-accent-bg cursor-pointer">Ver todo Cibercafé</button>
+              </div>
+            `;
+          } else {
+            articlesContainer.innerHTML = filteredCib.map(renderNewsCard).join('');
+          }
+          bindDynamicCardEvents();
+          initVisibleCharts();
+          renderPageTurnDock();
+          return;
+        }
+
         especialidadFiltersEl.classList.add('hidden');
+        if (cibercafeFiltersEl) cibercafeFiltersEl.classList.add('hidden');
         articlesContainer.innerHTML = items.map(renderNewsCard).join('');
         bindDynamicCardEvents();
         initVisibleCharts();
@@ -3443,6 +3559,7 @@
         panelCafeLeche.classList.toggle('hidden', menu !== 'cafe-con-leche');
         panelDesayuno.classList.toggle('hidden', menu !== 'desayuno');
 
+        cibercafeSubFilter = 'all';
         currentOrigin = 'nacional';
         updateOriginTabsVisual();
         if (originScroller) originScroller.scrollTo({ left: 0, behavior: 'auto' });
@@ -3451,8 +3568,22 @@
         renderCurrentSection();
       }
 
+      function isCibercafeVisible() {
+        return (
+          currentMenu === 'matcha' ||
+          currentMenu === 'desayuno' ||
+          activeTagFilters.has('k-afe') ||
+          activeTagFilters.has('te-rojo') ||
+          activeTagFilters.has('youtea')
+        );
+      }
+
       function updateOriginTabsVisual() {
+        const showCiber = isCibercafeVisible();
         document.querySelectorAll('.origin-tab').forEach((tab) => {
+          if (tab.dataset.origin === 'cibercafe') {
+            tab.classList.toggle('hidden', !showCiber);
+          }
           const active = currentOrigin !== null && tab.dataset.origin === currentOrigin;
           tab.classList.toggle('theme-accent-bg', active);
           tab.classList.toggle('shadow-sm', active);
@@ -3460,6 +3591,9 @@
           tab.classList.toggle('border', !active);
           tab.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
+        if (typeof updateOriginScrollFades === 'function') {
+          requestAnimationFrame(updateOriginScrollFades);
+        }
       }
 
       const ORIGIN_ORDER = ORIGIN_META.map((o) => o.id);
@@ -3689,17 +3823,26 @@
         requestAnimationFrame(stepFrame);
       }
 
+      function getActiveOriginOrder() {
+        return ORIGIN_ORDER.filter((id) => id !== 'cibercafe' || isCibercafeVisible());
+      }
+
       function stepOriginBySwipe(direction) {
+        const activeOrder = getActiveOriginOrder();
         if (currentOrigin === null) {
-          const target = direction === 'next' ? ORIGIN_ORDER[0] : ORIGIN_ORDER[ORIGIN_ORDER.length - 1];
+          const target = direction === 'next' ? activeOrder[0] : activeOrder[activeOrder.length - 1];
           setOrigin(target, direction);
           return;
         }
-        const idx = ORIGIN_ORDER.indexOf(currentOrigin);
+        const idx = activeOrder.indexOf(currentOrigin);
+        if (idx === -1) {
+          setOrigin(activeOrder[0], direction);
+          return;
+        }
         const nextIdx = direction === 'next'
-          ? (idx + 1) % ORIGIN_ORDER.length
-          : (idx - 1 + ORIGIN_ORDER.length) % ORIGIN_ORDER.length;
-        setOrigin(ORIGIN_ORDER[nextIdx], direction);
+          ? (idx + 1) % activeOrder.length
+          : (idx - 1 + activeOrder.length) % activeOrder.length;
+        setOrigin(activeOrder[nextIdx], direction);
       }
 
       // Gesto táctil horizontal con bloqueo de eje en todo el documento de artículos (móvil y tablet)
@@ -3809,8 +3952,49 @@
         window.addEventListener('resize', updateOriginScrollFades, { passive: true });
       }
 
+      const bootParams = new URLSearchParams(window.location.search);
+      const requestedArticleId = bootParams.get('article');
+      const requestedOriginParam = bootParams.get('origin');
+      const requestedMenuParam = bootParams.get('menu');
+      const validMenus = ['matcha', 'cafe-con-leche', 'te-negro', 'desayuno'];
+      const initialMenu = requestedArticleId ? 'desayuno' : (validMenus.includes(requestedMenuParam) ? requestedMenuParam : 'desayuno');
+
       updateOriginTabsVisual();
-      setMenu('desayuno');
+      setMenu(initialMenu);
+
+      if (requestedArticleId) {
+        const targetItem = NEWS_DATA.find((n) => n && n.id === requestedArticleId);
+        if (targetItem) {
+          currentOrigin = targetItem.origin;
+          expandedOverrides[targetItem.id] = 'long';
+          revealedAmargo[targetItem.id] = true;
+          updateOriginTabsVisual();
+          renderCurrentSection();
+          if (originScroller) {
+            const activeTab = originScroller.querySelector(`[data-origin="${targetItem.origin}"]`);
+            if (activeTab) {
+              activeTab.scrollIntoView({ behavior: 'auto', inline: 'center', block: 'nearest' });
+            }
+          }
+          requestAnimationFrame(() => {
+            setTimeout(() => {
+              const el = document.getElementById(`article-${targetItem.id}`);
+              if (!el) return;
+              const navEl = document.getElementById('origin-nav');
+              const navHeight = navEl ? navEl.offsetHeight : 0;
+              const y = Math.max(0, el.getBoundingClientRect().top + window.scrollY - navHeight - 18);
+              window.scrollTo({ top: y, behavior: 'smooth' });
+              el.classList.add('article-deep-highlight');
+              setTimeout(() => el.classList.remove('article-deep-highlight'), 3000);
+            }, 80);
+          });
+        } else if (requestedOriginParam && ORIGIN_ORDER.includes(requestedOriginParam)) {
+          currentOrigin = requestedOriginParam;
+          updateOriginTabsVisual();
+          renderCurrentSection();
+        }
+      }
+
       requestAnimationFrame(updateOriginScrollFades);
     };
   </script>
