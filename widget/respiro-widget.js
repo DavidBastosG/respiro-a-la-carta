@@ -250,8 +250,9 @@ async function createWidget() {
   const featured = getFeaturedArticles(edition);
   const slot = Math.floor(Date.now() / (30 * 60 * 1000)) % featured.length;
   const item = featured[slot];
+  const titleHint = item && item.title ? `&t=${encodeURIComponent(String(item.title).slice(0, 48))}` : "";
   const deepUrl = item && item.id
-    ? `${SITE_URL}?menu=desayuno&article=${encodeURIComponent(item.id)}${item.origin ? `&origin=${encodeURIComponent(item.origin)}` : ""}`
+    ? `${SITE_URL}?menu=desayuno&article=${encodeURIComponent(item.id)}${item.origin ? `&origin=${encodeURIComponent(item.origin)}` : ""}${titleHint}`
     : SITE_URL;
   w.url = deepUrl;
 

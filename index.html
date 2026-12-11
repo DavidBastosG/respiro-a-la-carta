@@ -1488,7 +1488,7 @@
       </div>
 
       <!-- 2. BARRA INTERACTIVA DE 4 MENÚS -->
-      <div class="mt-4">
+      <div id="header-menus-wrapper" class="mt-4">
         <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1.5 sm:gap-4 mb-3">
           <h2 class="text-sm sm:text-base font-extrabold uppercase tracking-wider shrink-0 transition-colors" style="color: var(--accent);">
             ¿Qué te apetece tomar hoy?
@@ -1770,7 +1770,10 @@
             const match = idx.editions.find((e) => e.date === requestedDate);
             if (banner && label) {
               label.textContent = match ? match.dateFull : requestedDate;
-              banner.classList.remove('hidden');
+              banner.dataset.hasPastEdition = '1';
+              if (!document.documentElement.hasAttribute('data-focused-article')) {
+                banner.classList.remove('hidden');
+              }
             }
             if (backLink) backLink.href = window.location.pathname;
           }
@@ -1798,7 +1801,10 @@
             }
 
             if (markWrap && markBtn && markIcon && markLabel) {
-              markWrap.classList.remove('hidden');
+              markWrap.dataset.ready = '1';
+              if (!document.documentElement.hasAttribute('data-focused-article')) {
+                markWrap.classList.remove('hidden');
+              }
               if (isCurrentRead) {
                 markIcon.textContent = '✅';
                 markLabel.textContent = 'Edición marcada como leída (pulsar para desmarcar)';
@@ -1875,7 +1881,15 @@
         .catch(() => {});
 
       try {
-        const res = await fetch(dataUrl, { cache: 'no-store' });
+        let res = await fetch(dataUrl, { cache: 'no-store' });
+        if (!res.ok && isValidDate) {
+          res = await fetch('data/latest.json', { cache: 'no-store' });
+          const banner = document.getElementById('past-edition-banner');
+          if (banner) {
+            delete banner.dataset.hasPastEdition;
+            banner.classList.add('hidden');
+          }
+        }
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const edition = await res.json();
         window.__bootRespiroApp(edition);
@@ -1937,6 +1951,12 @@
 
       const EDITION = typeof DAILY_EDITION === 'object' && DAILY_EDITION ? DAILY_EDITION : {};
       const _edDate = parseSpanishEditionDate(EDITION.meta && EDITION.meta.dateFull);
+      const _urlEditionParam = new URLSearchParams(window.location.search).get('edition');
+      const EDITION_DATE_ISO = (_urlEditionParam && /^\d{4}-\d{2}-\d{2}$/.test(_urlEditionParam))
+        ? _urlEditionParam
+        : (_edDate instanceof Date && !isNaN(_edDate.getTime())
+          ? `${_edDate.getFullYear()}-${String(_edDate.getMonth() + 1).padStart(2, '0')}-${String(_edDate.getDate()).padStart(2, '0')}`
+          : '');
       const ACTIVE_SEASON_KEY = getSpainSeasonKeyFromDate(_edDate || new Date());
       const ACTIVE_SEASON = SPAIN_SEASONS[ACTIVE_SEASON_KEY];
       const META = Object.assign({
@@ -2089,6 +2109,10 @@
       const cartaGuideGrid = document.getElementById('carta-guide-grid');
       const activeTagIndicator = document.getElementById('active-tag-indicator');
       const resetTagFilterBtn = document.getElementById('reset-tag-filter');
+      const headerMenusWrapper = document.getElementById('header-menus-wrapper');
+      const originNavEl = document.getElementById('origin-nav');
+      const pastEditionBannerEl = document.getElementById('past-edition-banner');
+      const markReadWrapperEl = document.getElementById('mark-read-wrapper');
 
       let currentMenu = 'desayuno';
       let currentOrigin = 'nacional';
@@ -2096,6 +2120,7 @@
       let especialidadSubFilter = 'all';
       let cibercafeSubFilter = 'all';
       let shieldAmargo = false;
+      let focusedArticleId = null;
       let bombonVote = null;
 
       try { bombonVote = localStorage.getItem('respiro_bombon_vote'); } catch (e) { bombonVote = null; }
@@ -2172,6 +2197,10 @@
 
         cartaGuideGrid.querySelectorAll('.carta-tag-btn').forEach((btn) => {
           btn.addEventListener('click', () => {
+            if (focusedArticleId) {
+              focusedArticleId = null;
+              clearFocusedArticleUrl();
+            }
             const tagKey = btn.dataset.filterTag;
             if (activeTagFilters.has(tagKey)) {
               activeTagFilters.delete(tagKey);
@@ -2265,11 +2294,89 @@
         return String(str || '').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
       }
 
+      function buildArticleShareUrl(item) {
+        const baseUrl = `${window.location.origin}${window.location.pathname}`;
+        const parts = [];
+        if (EDITION_DATE_ISO) {
+          parts.push(`edition=${encodeURIComponent(EDITION_DATE_ISO)}`);
+        }
+        parts.push('menu=desayuno');
+        parts.push(`article=${encodeURIComponent(item.id)}`);
+        if (item.origin) {
+          parts.push(`origin=${encodeURIComponent(item.origin)}`);
+        }
+        const titleHintSource = item.shortTitle || item.longTitle || (item.youtubeVideo && item.youtubeVideo.title) || '';
+        if (titleHintSource) {
+          parts.push(`t=${encodeURIComponent(String(titleHintSource).slice(0, 48))}`);
+        }
+        return `${baseUrl}?${parts.join('&')}`;
+      }
+
+      async function shareArticle(item, btnEl) {
+        if (!item) return;
+        const shareUrl = buildArticleShareUrl(item);
+        const shareTitle = `${item.longTitle || item.shortTitle || (item.youtubeVideo && item.youtubeVideo.title) || 'Artículo'} — RESPIRO A LA CARTA`;
+        const shareText = `☕ ${item.shortTitle || item.longTitle || (item.youtubeVideo && item.youtubeVideo.title) || 'Mira este artículo de Respiro a la Carta'}`;
+
+        if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+          try {
+            await navigator.share({ title: shareTitle, text: shareText, url: shareUrl });
+            return;
+          } catch (err) {
+            if (err && err.name === 'AbortError') return;
+          }
+        }
+
+        let copied = false;
+        if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          try {
+            await navigator.clipboard.writeText(shareUrl);
+            copied = true;
+          } catch (e) {
+            copied = false;
+          }
+        }
+        if (!copied) {
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = shareUrl;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.top = '-9999px';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.focus();
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            copied = true;
+          } catch (e) {}
+        }
+
+        if (btnEl && copied) {
+          if (!btnEl.dataset.origLabel) {
+            btnEl.dataset.origLabel = btnEl.innerHTML;
+          }
+          if (btnEl.__copyTimer) {
+            clearTimeout(btnEl.__copyTimer);
+          }
+          btnEl.innerHTML = '✅ ¡Enlace copiado!';
+          btnEl.__copyTimer = setTimeout(() => {
+            if (btnEl.dataset.origLabel) {
+              btnEl.innerHTML = btnEl.dataset.origLabel;
+            }
+            btnEl.__copyTimer = null;
+          }, 2400);
+        }
+      }
+
       function renderNewsCard(item) {
         const tagInfo = TAGS[item.tag] || { label: item.tag, badge: 'theme-subtle' };
         const baseFormat = getFormatForTag(item.tag, currentMenu) || 'short';
         const effectiveFormat = expandedOverrides[item.id] || baseFormat;
         const safeId = escapeAttr(item.id);
+        const isFocusedItem = focusedArticleId === item.id;
+        const shareBtnHtml = `<button type="button" data-share-article="${safeId}" class="share-article-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold border theme-accent-soft hover:opacity-90 transition-all cursor-pointer" style="border-color: var(--border-soft);">📤 Compartir artículo</button>`;
 
         if (item.tag === 'youtea') {
           const yt = item.youtubeVideo || {};
@@ -2296,6 +2403,7 @@
                   ${YOUTUBE_ICON_SVG}
                   <span>Ver vídeo en YouTube ↗</span>
                 </a>
+                ${shareBtnHtml}
               </div>
             </article>
           `;
@@ -2339,6 +2447,7 @@
                 <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-xs font-bold theme-accent-soft hover:opacity-90 transition-all cursor-pointer">
                   📖 Leer artículo completo
                 </button>
+                ${shareBtnHtml}
               </div>
             </article>
           `;
@@ -2434,8 +2543,9 @@
           </div>
         ` : '';
 
-        const sourcesHtml = Array.isArray(item.sources) && item.sources.length ? `
-          <div class="flex flex-wrap items-center gap-2 pt-3 border-t text-xs" style="border-color: var(--border-soft);">
+        const hasSources = Array.isArray(item.sources) && item.sources.length > 0;
+        const sourcesInlineHtml = hasSources ? `
+          <div class="flex flex-wrap items-center gap-2 text-xs">
             <span class="font-bold uppercase tracking-wider theme-muted">Leer noticia completa:</span>
             ${item.sources.map((src) => `
               <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg font-semibold theme-accent-soft hover:opacity-85 transition-opacity">
@@ -2444,6 +2554,12 @@
             `).join('')}
           </div>
         ` : '';
+        const cardFooterHtml = `
+          <div class="pt-3 border-t flex flex-wrap items-center ${hasSources ? 'justify-between' : 'justify-end'} gap-2.5" style="border-color: var(--border-soft);">
+            ${sourcesInlineHtml}
+            ${shareBtnHtml}
+          </div>
+        `;
 
         const paragraphs = Array.isArray(item.longParagraphs) ? item.longParagraphs : [];
         const renderParagraphBlock = (p) => {
@@ -2467,9 +2583,10 @@
             <article id="article-${safeId}" data-article-id="${safeId}" class="theme-card rounded-2xl p-6 sm:p-8 border shadow-sm space-y-4 fade-in">
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <span class="px-3 py-1 rounded-full text-xs font-bold ${tagInfo.badge}">${tagInfo.label}</span>
+                ${!isFocusedItem ? `
                 <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn text-xs font-semibold theme-muted hover:underline cursor-pointer">
                   ⚡ Ver vista compacta
-                </button>
+                </button>` : ''}
               </div>
               <h2 class="font-display text-2xl sm:text-[28px] font-bold leading-snug">${item.shortTitle || item.longTitle}</h2>
               ${fullWeatherHtml}
@@ -2478,7 +2595,7 @@
                   ${cleanWeatherNotes.map((p) => `<p>${p}</p>`).join('')}
                 </div>
               ` : (item.shortSummary ? `<p class="text-[15.5px] leading-[1.78] opacity-95">${item.shortSummary}</p>` : '')}
-              ${sourcesHtml}
+              ${cardFooterHtml}
             </article>
           `;
         }
@@ -2489,9 +2606,10 @@
           <article id="article-${safeId}" data-article-id="${safeId}" class="newspaper-article p-6 sm:p-8 space-y-4 fade-in">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b" style="border-color: var(--border-soft);">
               <span class="px-2.5 py-0.5 rounded-sm text-[11px] font-bold uppercase tracking-wider ${tagInfo.badge}">${tagInfo.label}</span>
+              ${!isFocusedItem ? `
               <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn text-xs font-semibold theme-muted hover:underline cursor-pointer">
                 ⚡ Ver resumen corto
-              </button>
+              </button>` : ''}
             </div>
             <h2 class="font-display text-2xl sm:text-[32px] font-black leading-tight tracking-tight">${item.longTitle || item.shortTitle}</h2>
             ${leadHtml}
@@ -2507,7 +2625,7 @@
               ${moreContextHtml}
             </div>
             ${bombonPollHtml}
-            ${sourcesHtml}
+            ${cardFooterHtml}
           </article>
         `;
       }
@@ -3436,6 +3554,15 @@
           });
         });
 
+        articlesContainer.querySelectorAll('.share-article-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.shareArticle;
+            const item = NEWS_DATA.find((n) => n && n.id === id);
+            if (!item) return;
+            shareArticle(item, btn);
+          });
+        });
+
         articlesContainer.querySelectorAll('.reveal-amargo-btn').forEach((btn) => {
           btn.addEventListener('click', () => {
             revealedAmargo[btn.dataset.revealAmargo] = true;
@@ -3483,6 +3610,90 @@
         });
       }
 
+      function clearFocusedArticleUrl() {
+        try {
+          const url = new URL(window.location.href);
+          let changed = false;
+          ['article', 'origin', 'menu', 't'].forEach((k) => {
+            if (url.searchParams.has(k)) {
+              url.searchParams.delete(k);
+              changed = true;
+            }
+          });
+          if (changed) {
+            const cleanSearch = url.searchParams.toString();
+            const cleanUrl = `${url.pathname}${cleanSearch ? `?${cleanSearch}` : ''}${url.hash || ''}`;
+            window.history.replaceState({}, '', cleanUrl);
+          }
+        } catch (e) {}
+      }
+
+      function syncFocusedChrome() {
+        const isFocused = Boolean(focusedArticleId);
+        if (isFocused) {
+          htmlEl.setAttribute('data-focused-article', '1');
+          currentMenu = 'desayuno';
+          htmlEl.setAttribute('data-menu', 'desayuno');
+        } else {
+          htmlEl.removeAttribute('data-focused-article');
+          htmlEl.setAttribute('data-menu', currentMenu || 'desayuno');
+        }
+        if (headerMenusWrapper) headerMenusWrapper.classList.toggle('hidden', isFocused);
+        if (originNavEl) originNavEl.classList.toggle('hidden', isFocused);
+        if (pastEditionBannerEl) {
+          if (isFocused) {
+            pastEditionBannerEl.classList.add('hidden');
+          } else {
+            pastEditionBannerEl.classList.toggle('hidden', pastEditionBannerEl.dataset.hasPastEdition !== '1');
+          }
+        }
+        if (markReadWrapperEl) {
+          if (isFocused) {
+            markReadWrapperEl.classList.add('hidden');
+          } else if (markReadWrapperEl.dataset.ready === '1') {
+            markReadWrapperEl.classList.remove('hidden');
+          }
+        }
+      }
+
+      function exitFocusedArticle(targetOrigin) {
+        focusedArticleId = null;
+        clearFocusedArticleUrl();
+        currentMenu = 'desayuno';
+        htmlEl.setAttribute('data-menu', 'desayuno');
+        if (menuStatusText) menuStatusText.textContent = MENU_DESCRIPTIONS.desayuno;
+        document.querySelectorAll('.menu-btn').forEach((btn) => {
+          const active = btn.dataset.menuBtn === 'desayuno';
+          btn.classList.toggle('theme-accent-bg', active);
+          btn.classList.toggle('shadow-sm', active);
+          btn.classList.toggle('theme-card', !active);
+          const sub = btn.querySelector('div:last-child');
+          if (sub) {
+            sub.classList.toggle('opacity-90', active);
+            sub.classList.toggle('theme-muted', !active);
+          }
+        });
+        if (panelCafeLeche) panelCafeLeche.classList.add('hidden');
+        if (panelDesayuno) panelDesayuno.classList.remove('hidden');
+        syncFocusedChrome();
+        if (targetOrigin !== undefined) {
+          currentOrigin = targetOrigin;
+        }
+        updateOriginTabsVisual();
+        renderCartaGuide();
+        renderCurrentSection();
+        if (currentOrigin && typeof originScroller !== 'undefined' && originScroller) {
+          const activeTab = originScroller.querySelector(`[data-origin="${currentOrigin}"]`);
+          if (activeTab) {
+            activeTab.scrollIntoView({ behavior: 'auto', inline: 'center', block: 'nearest' });
+          }
+        }
+        if (typeof updateOriginScrollFades === 'function') {
+          requestAnimationFrame(updateOriginScrollFades);
+        }
+        scrollToMagazineNav();
+      }
+
       // 8. RENDERIZADO DE LA SECCIÓN ACTIVA
       function renderCurrentSection() {
         updateTabCounts();
@@ -3491,6 +3702,49 @@
           chartInstances[k].destroy();
           delete chartInstances[k];
         });
+
+        if (focusedArticleId) {
+          const focusedItem = NEWS_DATA.find((n) => n && n.id === focusedArticleId);
+          if (!focusedItem) {
+            focusedArticleId = null;
+          } else {
+            syncFocusedChrome();
+            especialidadFiltersEl.classList.add('hidden');
+            if (cibercafeFiltersEl) cibercafeFiltersEl.classList.add('hidden');
+            expandedOverrides[focusedItem.id] = 'long';
+            revealedAmargo[focusedItem.id] = true;
+            const activeMeta = ORIGIN_META.find((o) => o.id === focusedItem.origin);
+
+            sectionHeader.innerHTML = `
+              <div class="newspaper-dateline py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs font-bold uppercase" style="color: var(--accent);">
+                <span>☕ Artículo compartido · ${META.dateFull}${activeMeta ? ` · ${activeMeta.label.split('·')[0].trim()}` : ''}</span>
+                <button type="button" data-exit-focused="1" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold theme-accent-bg shadow-sm cursor-pointer hover:opacity-90 transition-all normal-case tracking-normal">
+                  🥐 Ver carta completa
+                </button>
+              </div>
+            `;
+
+            articlesContainer.innerHTML = `
+              ${renderNewsCard(focusedItem)}
+              <div class="pt-2 flex flex-wrap items-center justify-between gap-3">
+                <button type="button" data-exit-focused="1" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold theme-accent-bg shadow-sm cursor-pointer hover:opacity-90 transition-all">
+                  🥐 Ver carta completa
+                </button>
+              </div>
+            `;
+
+            document.querySelectorAll('[data-exit-focused]').forEach((btn) => {
+              btn.addEventListener('click', () => exitFocusedArticle(focusedItem.origin));
+            });
+
+            bindDynamicCardEvents();
+            initVisibleCharts();
+            renderPageTurnDock();
+            return;
+          }
+        }
+
+        syncFocusedChrome();
 
         if (currentOrigin === null) {
           especialidadFiltersEl.classList.add('hidden');
@@ -3727,6 +3981,10 @@
 
       // 10. INTERACCIÓN DE MENÚS, ORÍGENES Y TEMA OSCURO
       function setMenu(menu) {
+        if (focusedArticleId) {
+          focusedArticleId = null;
+          clearFocusedArticleUrl();
+        }
         currentMenu = menu;
         htmlEl.setAttribute('data-menu', menu);
         menuStatusText.textContent = MENU_DESCRIPTIONS[menu];
@@ -3803,6 +4061,11 @@
 
       function openHorroscopoView() {
         if (!horroscopoView || !newspaperSheet) return;
+        if (focusedArticleId) {
+          focusedArticleId = null;
+          clearFocusedArticleUrl();
+          syncFocusedChrome();
+        }
         isHorroscopoActive = true;
         newspaperSheet.classList.add('hidden');
         horroscopoView.classList.remove('hidden');
@@ -3848,7 +4111,7 @@
       }
 
       function renderPageTurnDock() {
-        if (sheetBottomCorners) sheetBottomCorners.classList.toggle('hidden', !currentOrigin);
+        if (sheetBottomCorners) sheetBottomCorners.classList.toggle('hidden', !currentOrigin || Boolean(focusedArticleId));
       }
 
       if (cornerPrevBtn) cornerPrevBtn.addEventListener('click', () => stepOriginBySwipe('prev'));
@@ -4088,7 +4351,7 @@
         let ignoreSwipe = false;
 
         newspaperMain.addEventListener('touchstart', (e) => {
-          if (isHorroscopoActive || e.touches.length !== 1) {
+          if (isHorroscopoActive || Boolean(focusedArticleId) || e.touches.length !== 1) {
             ignoreSwipe = true;
             return;
           }
@@ -4138,10 +4401,18 @@
           const clicked = t.dataset.origin;
           if (isHorroscopoActive) {
             closeHorroscopoView();
+            if (focusedArticleId) {
+              exitFocusedArticle(clicked);
+              return;
+            }
             currentOrigin = clicked;
             updateOriginTabsVisual();
             renderCurrentSection();
             scrollToMagazineNav();
+            return;
+          }
+          if (focusedArticleId) {
+            exitFocusedArticle(clicked);
             return;
           }
           setOrigin(currentOrigin === clicked ? null : clicked);
@@ -4149,6 +4420,16 @@
       });
 
       document.getElementById('jump-especialidad-btn').addEventListener('click', () => {
+        if (focusedArticleId) {
+          focusedArticleId = null;
+          clearFocusedArticleUrl();
+          if (isHorroscopoActive) closeHorroscopoView();
+          currentOrigin = 'especialidad';
+          updateOriginTabsVisual();
+          renderCurrentSection();
+          scrollToMagazineNav();
+          return;
+        }
         if (isHorroscopoActive) {
           closeHorroscopoView();
           currentOrigin = 'especialidad';
@@ -4167,6 +4448,10 @@
       });
 
       document.getElementById('reset-tag-filter').addEventListener('click', () => {
+        if (focusedArticleId) {
+          focusedArticleId = null;
+          clearFocusedArticleUrl();
+        }
         activeTagFilters.clear();
         updateFilterIndicator();
         renderCartaGuide();
@@ -4207,39 +4492,46 @@
 
       const bootParams = new URLSearchParams(window.location.search);
       const requestedArticleId = bootParams.get('article');
+      const requestedTitleHint = (bootParams.get('t') || '').trim().toLowerCase();
       const requestedOriginParam = bootParams.get('origin');
       const requestedMenuParam = bootParams.get('menu');
       const validMenus = ['matcha', 'cafe-con-leche', 'te-negro', 'desayuno'];
-      const initialMenu = requestedArticleId ? 'desayuno' : (validMenus.includes(requestedMenuParam) ? requestedMenuParam : 'desayuno');
+      const initialMenu = (requestedArticleId || requestedTitleHint) ? 'desayuno' : (validMenus.includes(requestedMenuParam) ? requestedMenuParam : 'desayuno');
 
       updateOriginTabsVisual();
       setMenu(initialMenu);
 
-      if (requestedArticleId) {
-        const targetItem = NEWS_DATA.find((n) => n && n.id === requestedArticleId);
+      if (requestedArticleId || requestedTitleHint) {
+        let targetItem = null;
+        if (requestedTitleHint) {
+          const hint22 = requestedTitleHint.slice(0, 22);
+          const hint24 = requestedTitleHint.slice(0, 24);
+          const hint28 = requestedTitleHint.slice(0, 28);
+          targetItem =
+            (requestedArticleId
+              ? NEWS_DATA.find((n) => n && n.id === requestedArticleId && (n.shortTitle || n.longTitle || '').toLowerCase().includes(hint22))
+              : null) ||
+            NEWS_DATA.find((n) => {
+              if (!n) return false;
+              const st = (n.shortTitle || '').toLowerCase();
+              return st.startsWith(hint24) || st.includes(hint28);
+            }) ||
+            (requestedArticleId ? NEWS_DATA.find((n) => n && n.id === requestedArticleId) : null);
+        } else if (requestedArticleId) {
+          targetItem = NEWS_DATA.find((n) => n && n.id === requestedArticleId);
+        }
+
         if (targetItem) {
           currentOrigin = targetItem.origin;
+          focusedArticleId = targetItem.id;
           expandedOverrides[targetItem.id] = 'long';
           revealedAmargo[targetItem.id] = true;
           updateOriginTabsVisual();
           renderCurrentSection();
-          if (originScroller) {
-            const activeTab = originScroller.querySelector(`[data-origin="${targetItem.origin}"]`);
-            if (activeTab) {
-              activeTab.scrollIntoView({ behavior: 'auto', inline: 'center', block: 'nearest' });
-            }
-          }
           requestAnimationFrame(() => {
-            setTimeout(() => {
-              const el = document.getElementById(`article-${targetItem.id}`);
-              if (!el) return;
-              const navEl = document.getElementById('origin-nav');
-              const navHeight = navEl ? navEl.offsetHeight : 0;
-              const y = Math.max(0, el.getBoundingClientRect().top + window.scrollY - navHeight - 18);
-              window.scrollTo({ top: y, behavior: 'smooth' });
-              el.classList.add('article-deep-highlight');
-              setTimeout(() => el.classList.remove('article-deep-highlight'), 3000);
-            }, 80);
+            document.documentElement.scrollTop = 0;
+            document.body.scrollTop = 0;
+            window.scrollTo(0, 0);
           });
         } else if (requestedOriginParam && ORIGIN_ORDER.includes(requestedOriginParam)) {
           currentOrigin = requestedOriginParam;
