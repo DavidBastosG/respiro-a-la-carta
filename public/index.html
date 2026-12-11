@@ -1441,6 +1441,27 @@
     @media (prefers-reduced-motion: reduce) {
       .paper-curl-stage { display: none !important; }
     }
+
+    /* ===================================================================== */
+    /* GLOSARIO VIVO NIVEL A1 (PALABRAS SUBRAYADAS INTERACTIVAS)             */
+    /* ===================================================================== */
+    .glossary-term {
+      border-bottom: 1.5px dotted var(--accent);
+      color: inherit;
+      background: transparent;
+      padding: 0 1px;
+      border-radius: 3px;
+      cursor: pointer;
+      font: inherit;
+      display: inline;
+      transition: background-color 0.15s ease;
+    }
+    .glossary-term:hover,
+    .glossary-term:focus-visible {
+      background-color: var(--accent-soft-bg);
+      color: var(--accent-soft-text);
+      outline: none;
+    }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-amber-200 selection:text-stone-900">
@@ -1466,6 +1487,10 @@
             <span>📅</span>
             <span>Hemeroteca</span>
             <span id="archive-count-badge" class="hidden px-1.5 py-0.5 rounded-full text-[10px] font-bold theme-accent-bg"></span>
+          </button>
+          <button id="glossary-open-btn" type="button" aria-label="Abrir glosario nivel principiante A1" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
+            <span>📖</span>
+            <span>Glosario</span>
           </button>
           <button id="theme-toggle" type="button" aria-label="Cambiar modo oscuro o claro" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
             <span id="theme-icon">🌙</span>
@@ -1707,6 +1732,22 @@
     </div>
   </dialog>
 
+  <!-- MODAL GLOSARIO VIVO (NIVEL A1 · SIN TECNICISMOS) -->
+  <dialog id="glossary-modal" class="p-0 rounded-2xl border shadow-2xl w-[92vw] max-w-lg backdrop:bg-black/50 backdrop:backdrop-blur-xs" style="background-color: var(--bg-page); border-color: var(--border-soft); color: inherit;">
+    <div class="p-5">
+      <div class="flex items-start justify-between gap-3 pb-3 border-b" style="border-color: var(--border-soft);">
+        <div>
+          <h2 id="glossary-modal-heading" class="font-display text-xl font-bold flex items-center gap-2"><span>📖</span> Glosario Nivel A1</h2>
+          <p id="glossary-modal-subtitle" class="text-xs theme-muted mt-0.5">Conceptos difíciles explicados en lenguaje sencillo y sin tecnicismos.</p>
+        </div>
+        <button id="glossary-close-btn" type="button" aria-label="Cerrar glosario" class="px-2.5 py-1 rounded-full text-xs font-bold theme-card border hover:opacity-80 cursor-pointer">✕</button>
+      </div>
+      <div id="glossary-modal-body" class="mt-4 max-h-[70vh] overflow-y-auto pr-1">
+        <p class="text-xs theme-muted py-4 text-center">Cargando glosario…</p>
+      </div>
+    </div>
+  </dialog>
+
   <!-- ===================================================================== -->
   <!-- BLOQUE ÚNICO DE DATOS DIARIOS (ÚNICA ZONA QUE SUSTITUYE LA SKILL)     -->
   <!-- ===================================================================== -->
@@ -1761,6 +1802,36 @@
           }
         });
       }
+
+      const glossaryModal = document.getElementById('glossary-modal');
+      const glossaryCloseBtn = document.getElementById('glossary-close-btn');
+      if (glossaryCloseBtn && glossaryModal) {
+        glossaryCloseBtn.addEventListener('click', () => glossaryModal.close());
+      }
+      if (glossaryModal) {
+        glossaryModal.addEventListener('click', (e) => {
+          const rect = glossaryModal.getBoundingClientRect();
+          if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) {
+            glossaryModal.close();
+          }
+        });
+      }
+
+      // Load Nivel A1 Glosario Vivo in parallel (non-blocking)
+      fetch('data/glossary.json', { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((gData) => {
+          const normalized = Array.isArray(gData)
+            ? { terms: gData }
+            : (gData && Array.isArray(gData.terms) ? gData : { terms: [] });
+          window.__RESPIRO_GLOSSARY = normalized;
+          if (typeof window.__onGlossaryReady === 'function') {
+            window.__onGlossaryReady(normalized);
+          }
+        })
+        .catch(() => {
+          window.__RESPIRO_GLOSSARY = { terms: [] };
+        });
 
       // Populate archive modal, read status & banner in parallel (non-blocking)
       fetch('data/index.json', { cache: 'no-store' })
@@ -2301,6 +2372,306 @@
         return String(str || '').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
       }
 
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function escapeRegExp(str) {
+        return String(str).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      }
+
+      // =====================================================================
+      // GLOSARIO VIVO NIVEL A1 (AUTO-LINKER + MODAL INTERACTIVO)
+      // =====================================================================
+      let glossaryTerms = [];
+      let glossaryById = new Map();
+      let glossaryMatcher = null;
+      let glossaryPatternMap = new Map();
+      let glossarySearchQuery = '';
+      let glossaryCategoryFilter = 'all';
+
+      const GLOSSARY_SKIP_TAGS = new Set(['a', 'button', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'script', 'style', 'code']);
+
+      function initGlossaryData(rawGlossary) {
+        const list = Array.isArray(rawGlossary)
+          ? rawGlossary
+          : (rawGlossary && Array.isArray(rawGlossary.terms) ? rawGlossary.terms : []);
+        glossaryTerms = list.filter((e) => e && typeof e.id === 'string' && e.id.trim() && typeof e.term === 'string' && e.term.trim());
+        glossaryById = new Map();
+        glossaryPatternMap = new Map();
+
+        const candidates = [];
+        glossaryTerms.forEach((entry) => {
+          glossaryById.set(entry.id, entry);
+          const phrases = [entry.term].concat(Array.isArray(entry.aliases) ? entry.aliases : []);
+          phrases.forEach((rawPhrase) => {
+            const phrase = String(rawPhrase || '').trim();
+            if (phrase.length >= 3) {
+              candidates.push({ phrase, entry });
+            }
+          });
+        });
+
+        candidates.sort((a, b) => b.phrase.length - a.phrase.length);
+
+        const uniquePhrases = [];
+        candidates.forEach(({ phrase, entry }) => {
+          const key = phrase.toLowerCase();
+          if (!glossaryPatternMap.has(key)) {
+            glossaryPatternMap.set(key, entry);
+            uniquePhrases.push(phrase);
+          }
+        });
+
+        if (uniquePhrases.length > 0) {
+          const alternation = uniquePhrases.map((p) => escapeRegExp(p)).join('|');
+          glossaryMatcher = new RegExp(`(?<![\\p{L}\\p{N}])(${alternation})(?![\\p{L}\\p{N}])`, 'giu');
+        } else {
+          glossaryMatcher = null;
+        }
+
+        const openBtn = document.getElementById('glossary-open-btn');
+        if (openBtn) {
+          if (glossaryTerms.length >= 1) {
+            openBtn.classList.remove('hidden');
+          } else {
+            openBtn.classList.add('hidden');
+          }
+        }
+      }
+
+      function enrichHtmlWithGlossary(htmlStr, usedTermIds) {
+        if (!htmlStr || !glossaryMatcher) return String(htmlStr || '');
+        const parts = String(htmlStr).split(/(<[^>]+>)/g);
+        const skipCounts = Object.create(null);
+        let skipDepth = 0;
+
+        return parts.map((part) => {
+          if (!part) return '';
+          if (part.charCodeAt(0) === 60 && part.charCodeAt(part.length - 1) === 62) {
+            const closeMatch = part.match(/^<\/([a-z0-9]+)\b/i);
+            if (closeMatch) {
+              const tag = closeMatch[1].toLowerCase();
+              if (GLOSSARY_SKIP_TAGS.has(tag) && skipCounts[tag] > 0) {
+                skipCounts[tag] -= 1;
+                skipDepth = Math.max(0, skipDepth - 1);
+              }
+              return part;
+            }
+            const openMatch = part.match(/^<([a-z0-9]+)\b/i);
+            if (openMatch && !/\/\s*>$/.test(part)) {
+              const tag = openMatch[1].toLowerCase();
+              if (GLOSSARY_SKIP_TAGS.has(tag)) {
+                skipCounts[tag] = (skipCounts[tag] || 0) + 1;
+                skipDepth += 1;
+              }
+            }
+            return part;
+          }
+
+          if (skipDepth > 0 || !part.trim()) return part;
+
+          glossaryMatcher.lastIndex = 0;
+          return part.replace(glossaryMatcher, (matchedText, _group, offset, fullStr) => {
+            if (offset > 0 && fullStr[offset - 1] === '&' && fullStr[offset + matchedText.length] === ';') {
+              return matchedText;
+            }
+            const entry = glossaryPatternMap.get(matchedText.toLowerCase());
+            if (!entry) return matchedText;
+            if (usedTermIds && usedTermIds.has(entry.id)) return matchedText;
+            if (usedTermIds) usedTermIds.add(entry.id);
+            return `<button type="button" class="glossary-term" data-glossary-id="${escapeAttr(entry.id)}" title="Pulsa para ver la explicación sencilla (Nivel A1)">${matchedText}</button>`;
+          });
+        }).join('');
+      }
+
+      function openGlossaryTerm(termId) {
+        const entry = glossaryById.get(termId);
+        if (!entry) {
+          openGlossaryExplorer();
+          return;
+        }
+        const modal = document.getElementById('glossary-modal');
+        const body = document.getElementById('glossary-modal-body');
+        const heading = document.getElementById('glossary-modal-heading');
+        const subtitle = document.getElementById('glossary-modal-subtitle');
+        if (!modal || !body) return;
+
+        if (heading) heading.innerHTML = '<span>📖</span> Glosario Nivel A1';
+        if (subtitle) subtitle.textContent = 'Explicación sencilla, paso a paso y sin tecnicismos.';
+
+        const categoryLabel = escapeHtml(entry.category || 'Concepto clave');
+        body.innerHTML = `
+          <div class="space-y-4 fade-in">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold theme-accent-soft">${categoryLabel}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold theme-subtle theme-muted">Nivel A1 · Sin tecnicismos</span>
+            </div>
+
+            <h3 class="font-display text-2xl font-bold leading-snug">${escapeHtml(entry.term)}</h3>
+
+            ${entry.shortDef ? `
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider theme-muted">En 1 frase</p>
+                <p class="text-sm sm:text-[15px] font-medium leading-relaxed">${escapeHtml(entry.shortDef)}</p>
+              </div>
+            ` : ''}
+
+            ${entry.explanation ? `
+              <div class="space-y-1">
+                <p class="text-[11px] font-bold uppercase tracking-wider theme-muted">Cómo funciona (paso a paso)</p>
+                <p class="text-sm leading-relaxed opacity-95">${escapeHtml(entry.explanation)}</p>
+              </div>
+            ` : ''}
+
+            ${entry.analogy ? `
+              <div class="p-3.5 rounded-xl theme-subtle border space-y-1" style="border-color: var(--border-soft);">
+                <p class="text-xs font-bold" style="color: var(--accent);">💡 Imagínalo así</p>
+                <p class="text-sm leading-relaxed opacity-95">${escapeHtml(entry.analogy)}</p>
+              </div>
+            ` : ''}
+
+            ${entry.example ? `
+              <div class="space-y-1">
+                <p class="text-xs font-bold theme-muted">☕ Ejemplo del día a día</p>
+                <p class="text-sm leading-relaxed opacity-95">${escapeHtml(entry.example)}</p>
+              </div>
+            ` : ''}
+
+            <div class="pt-3 border-t flex justify-end" style="border-color: var(--border-soft);">
+              <button id="glossary-show-all-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold theme-accent-soft hover:opacity-90 transition-all cursor-pointer">
+                <span>📖</span>
+                <span>Ver todos los conceptos del glosario</span>
+              </button>
+            </div>
+          </div>
+        `;
+
+        const showAllBtn = document.getElementById('glossary-show-all-btn');
+        if (showAllBtn) {
+          showAllBtn.addEventListener('click', () => renderGlossaryExplorer());
+        }
+
+        if (!modal.open) {
+          modal.showModal();
+        }
+        body.scrollTop = 0;
+      }
+
+      function renderGlossaryExplorerResults() {
+        const listEl = document.getElementById('glossary-results-list');
+        if (!listEl) return;
+
+        const q = glossarySearchQuery.trim().toLowerCase();
+        const filtered = glossaryTerms.filter((entry) => {
+          if (glossaryCategoryFilter !== 'all' && (entry.category || 'Otros') !== glossaryCategoryFilter) {
+            return false;
+          }
+          if (!q) return true;
+          const haystack = [
+            entry.term,
+            entry.category,
+            entry.shortDef,
+            ...(Array.isArray(entry.aliases) ? entry.aliases : [])
+          ].join(' ').toLowerCase();
+          return haystack.includes(q);
+        });
+
+        if (!filtered.length) {
+          listEl.innerHTML = `
+            <div class="p-5 rounded-xl theme-subtle text-center space-y-1">
+              <p class="text-sm font-semibold">No hay conceptos que coincidan</p>
+              <p class="text-xs theme-muted">Prueba con otra palabra o cambia la categoría.</p>
+            </div>
+          `;
+          return;
+        }
+
+        listEl.innerHTML = filtered.map((entry) => `
+          <button type="button" data-glossary-pick="${escapeAttr(entry.id)}" class="w-full text-left p-3 rounded-xl border theme-card hover:opacity-90 transition-all cursor-pointer space-y-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-sm">${escapeHtml(entry.term)}</span>
+              <span class="shrink-0 px-2 py-0.5 rounded-full text-[10px] font-bold theme-accent-soft">${escapeHtml(entry.category || 'General')}</span>
+            </div>
+            ${entry.shortDef ? `<p class="text-xs theme-muted leading-relaxed line-clamp-2">${escapeHtml(entry.shortDef)}</p>` : ''}
+          </button>
+        `).join('');
+
+        listEl.querySelectorAll('[data-glossary-pick]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.getAttribute('data-glossary-pick');
+            if (id) openGlossaryTerm(id);
+          });
+        });
+      }
+
+      function renderGlossaryExplorer() {
+        const body = document.getElementById('glossary-modal-body');
+        const heading = document.getElementById('glossary-modal-heading');
+        const subtitle = document.getElementById('glossary-modal-subtitle');
+        if (!body) return;
+
+        if (heading) heading.innerHTML = '<span>📖</span> Glosario Nivel A1';
+        if (subtitle) {
+          subtitle.textContent = glossaryTerms.length
+            ? `${glossaryTerms.length} conceptos explicados sin tecnicismos.`
+            : 'Conceptos difíciles explicados en lenguaje sencillo y sin tecnicismos.';
+        }
+
+        const categories = Array.from(new Set(glossaryTerms.map((e) => e.category || 'Otros'))).sort((a, b) => a.localeCompare(b, 'es'));
+
+        body.innerHTML = `
+          <div class="space-y-3 fade-in">
+            <div>
+              <input id="glossary-search-input" type="search" value="${escapeAttr(glossarySearchQuery)}" placeholder="Buscar concepto (ej. BCE, cuántica, PIB...)" aria-label="Buscar concepto en el glosario" class="w-full px-3.5 py-2.5 rounded-xl text-sm border theme-card focus:outline-none focus:ring-2" style="border-color: var(--border-soft); --tw-ring-color: var(--accent);" />
+            </div>
+            <div id="glossary-category-pills" class="flex flex-wrap gap-1.5">
+              <button type="button" data-glossary-cat="all" class="px-2.5 py-1 rounded-full text-[11px] font-bold border transition-all cursor-pointer ${glossaryCategoryFilter === 'all' ? 'theme-accent-bg' : 'theme-card hover:opacity-90'}">Todas (${glossaryTerms.length})</button>
+              ${categories.map((cat) => `
+                <button type="button" data-glossary-cat="${escapeAttr(cat)}" class="px-2.5 py-1 rounded-full text-[11px] font-semibold border transition-all cursor-pointer ${glossaryCategoryFilter === cat ? 'theme-accent-bg' : 'theme-card hover:opacity-90'}">${escapeHtml(cat)}</button>
+              `).join('')}
+            </div>
+            <div id="glossary-results-list" class="space-y-2 pt-1"></div>
+          </div>
+        `;
+
+        const searchInput = document.getElementById('glossary-search-input');
+        if (searchInput) {
+          searchInput.addEventListener('input', (e) => {
+            glossarySearchQuery = e.target.value || '';
+            renderGlossaryExplorerResults();
+          });
+        }
+
+        body.querySelectorAll('[data-glossary-cat]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            glossaryCategoryFilter = btn.getAttribute('data-glossary-cat') || 'all';
+            body.querySelectorAll('[data-glossary-cat]').forEach((b) => {
+              const isAct = (b.getAttribute('data-glossary-cat') || 'all') === glossaryCategoryFilter;
+              b.classList.toggle('theme-accent-bg', isAct);
+              b.classList.toggle('theme-card', !isAct);
+            });
+            renderGlossaryExplorerResults();
+          });
+        });
+
+        renderGlossaryExplorerResults();
+      }
+
+      function openGlossaryExplorer() {
+        const modal = document.getElementById('glossary-modal');
+        if (!modal) return;
+        renderGlossaryExplorer();
+        if (!modal.open) {
+          modal.showModal();
+        }
+      }
+
       function buildArticleShareUrl(item) {
         const baseUrl = `${window.location.origin}${window.location.pathname}`;
         const parts = [];
@@ -2434,6 +2805,16 @@
         }
 
         if (effectiveFormat === 'short') {
+          const usedGlossaryIds = new Set();
+          const linkedShortSummary = enrichHtmlWithGlossary(item.shortSummary || '', usedGlossaryIds);
+          const shortGlossaryHintHtml = usedGlossaryIds.size > 0 ? `
+            <div class="pt-0.5">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-medium theme-subtle theme-muted">
+                <span>💡</span>
+                <span>Pulsa las palabras subrayadas para ver su explicación sencilla (Nivel A1)</span>
+              </span>
+            </div>
+          ` : '';
           const compactWeatherHtml = (item.origin === 'km0' && item.madridWeather) ? renderMadridWeatherWidget(item.madridWeather, true) : '';
           const shortImageHtml = item.image ? `
             <figure class="article-figure overflow-hidden rounded-lg border" style="border-color: var(--border-soft); background-color: var(--bg-subtle);">
@@ -2449,7 +2830,8 @@
               <h2 class="font-display text-xl sm:text-2xl font-bold leading-snug">${item.shortTitle}</h2>
               ${shortImageHtml}
               ${compactWeatherHtml}
-              <p class="text-sm leading-relaxed opacity-90">${item.shortSummary}</p>
+              <p class="text-sm leading-relaxed opacity-90">${linkedShortSummary}</p>
+              ${shortGlossaryHintHtml}
               <div class="pt-1 flex flex-wrap items-center justify-between gap-2">
                 <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-xs font-bold theme-accent-soft hover:opacity-90 transition-all cursor-pointer">
                   📖 Leer artículo completo
@@ -2460,8 +2842,12 @@
           `;
         }
 
+        const usedGlossaryIds = new Set();
         const fullWeatherHtml = (item.origin === 'km0' && item.madridWeather) ? renderMadridWeatherWidget(item.madridWeather, false) : '';
-        const leadHtml = item.longLead ? `<p class="article-lead text-base sm:text-[17px] leading-relaxed theme-muted">${item.longLead}</p>` : '';
+        const linkedLongLead = item.longLead
+          ? (item.tag === 'cafe-tiempo' ? item.longLead : enrichHtmlWithGlossary(item.longLead, usedGlossaryIds))
+          : '';
+        const leadHtml = linkedLongLead ? `<p class="article-lead text-base sm:text-[17px] leading-relaxed theme-muted">${linkedLongLead}</p>` : '';
         const longImageHtml = item.image ? `
           <figure class="article-figure overflow-hidden rounded-lg border" style="border-color: var(--border-soft); background-color: var(--bg-subtle);">
             <img src="${escapeAttr(item.image)}" alt="${escapeAttr(item.longTitle || item.shortTitle)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="w-full max-h-[380px] object-cover block" onerror="this.closest('figure').remove()" />
@@ -2572,13 +2958,17 @@
         const renderParagraphBlock = (p) => {
           const trimmed = String(p || '').trim();
           if (!trimmed) return '';
+          let rendered = '';
           if (/^<h[1-6]\b/i.test(trimmed)) {
             const match = trimmed.match(/^(<h[1-6]\b[^>]*>[\s\S]*?<\/h[1-6]>)\s*([\s\S]*)$/i);
-            if (match) return `${match[1]}${match[2] ? `<p>${match[2]}</p>` : ''}`;
-            return trimmed;
+            if (match) rendered = `${match[1]}${match[2] ? `<p>${match[2]}</p>` : ''}`;
+            else rendered = trimmed;
+          } else if (/^<(div|ul|ol|blockquote|figure|table|p)\b/i.test(trimmed)) {
+            rendered = trimmed;
+          } else {
+            rendered = `<p>${trimmed}</p>`;
           }
-          if (/^<(div|ul|ol|blockquote|figure|table|p)\b/i.test(trimmed)) return trimmed;
-          return `<p>${trimmed}</p>`;
+          return enrichHtmlWithGlossary(rendered, usedGlossaryIds);
         };
 
         // Café del tiempo: tarjeta limpia y directa al grano (misma tipografía de título y texto, sin formato artículo)
@@ -2608,6 +2998,15 @@
         }
 
         const useColumns = paragraphs.length >= 2 && !(item.origin === 'km0' && item.madridWeather);
+        const renderedParagraphsHtml = paragraphs.map(renderParagraphBlock).join('');
+        const glossaryHintHtml = usedGlossaryIds.size > 0 ? `
+          <div class="pt-1">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-[11px] font-medium theme-subtle theme-muted">
+              <span>💡</span>
+              <span>Pulsa las palabras subrayadas para ver su explicación sencilla (Nivel A1)</span>
+            </span>
+          </div>
+        ` : '';
 
         return `
           <article id="article-${safeId}" data-article-id="${safeId}" class="newspaper-article p-6 sm:p-8 space-y-4 fade-in">
@@ -2623,7 +3022,7 @@
             ${longImageHtml}
             ${fullWeatherHtml}
             <div class="newspaper-body ${useColumns ? 'newspaper-columns' : 'space-y-4'} text-[15.5px] leading-[1.78] opacity-95">
-              ${paragraphs.map(renderParagraphBlock).join('')}
+              ${renderedParagraphsHtml}
             </div>
             ${chartHtml}
             <div class="space-y-2.5 pt-1">
@@ -2632,6 +3031,7 @@
               ${moreContextHtml}
             </div>
             ${bombonPollHtml}
+            ${glossaryHintHtml}
             ${cardFooterHtml}
           </article>
         `;
@@ -3615,6 +4015,16 @@
             card.classList.toggle('curtains-open');
           });
         });
+
+        // Palabras interactivas del Glosario Vivo Nivel A1
+        articlesContainer.querySelectorAll('.glossary-term').forEach((btn) => {
+          btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const termId = btn.dataset.glossaryId;
+            if (termId) openGlossaryTerm(termId);
+          });
+        });
       }
 
       function clearFocusedArticleUrl() {
@@ -4507,6 +4917,20 @@
       const requestedMenuParam = bootParams.get('menu');
       const validMenus = ['matcha', 'cafe-con-leche', 'te-negro', 'desayuno'];
       const initialMenu = (requestedArticleId || requestedTitleHint) ? 'desayuno' : (validMenus.includes(requestedMenuParam) ? requestedMenuParam : 'desayuno');
+
+      const glossaryOpenBtn = document.getElementById('glossary-open-btn');
+      if (glossaryOpenBtn && !glossaryOpenBtn.dataset.glossaryBound) {
+        glossaryOpenBtn.dataset.glossaryBound = '1';
+        glossaryOpenBtn.addEventListener('click', () => openGlossaryExplorer());
+      }
+
+      if (window.__RESPIRO_GLOSSARY) {
+        initGlossaryData(window.__RESPIRO_GLOSSARY);
+      }
+      window.__onGlossaryReady = function (data) {
+        initGlossaryData(data);
+        renderCurrentSection();
+      };
 
       updateOriginTabsVisual();
       setMenu(initialMenu);

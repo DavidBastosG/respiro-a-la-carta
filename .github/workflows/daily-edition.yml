@@ -60,6 +60,10 @@ jobs:
           if [ -f "_published/data/index.json" ]; then
             cp -f _published/data/index.json public/data/index.json
           fi
+          if [ -f "_published/data/glossary.json" ]; then
+            mkdir -p public/data
+            cp -f _published/data/glossary.json public/data/glossary.json
+          fi
 
       - name: Setup Python 3.12
         if: steps.check_existing.outputs.skip != 'true'

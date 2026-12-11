@@ -8,6 +8,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
@@ -16,6 +17,7 @@ import requests
 
 from prompts import (
     build_especialidad_prompt,
+    build_glossary_terms_prompt,
     build_keys_and_charts_prompt,
     build_origin_prompt,
     format_spanish_date,
@@ -175,6 +177,33 @@ def load_previous_especialidad(out_dir: Path) -> list[dict[str, Any]] | None:
     except Exception:
         return None
     return None
+
+
+def _slugify_ascii(text: str) -> str:
+    norm = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    slug = re.sub(r"[^a-z0-9]+", "-", norm.lower()).strip("-")
+    return slug
+
+
+def load_glossary(out_dir: Path) -> dict[str, Any]:
+    glossary_path = out_dir / "glossary.json"
+    if glossary_path.exists():
+        try:
+            data = json.loads(glossary_path.read_text(encoding="utf-8"))
+            if isinstance(data, dict) and isinstance(data.get("terms"), list):
+                return data
+        except Exception as exc:
+            print(f"  [Glosario warn] No se pudo leer {glossary_path}: {exc}")
+    return {"version": 1, "updatedAt": "", "terms": []}
+
+
+def save_glossary(out_dir: Path, glossary: dict[str, Any]) -> None:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    glossary_path = out_dir / "glossary.json"
+    glossary_path.write_text(
+        json.dumps(glossary, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
 
 
 def update_archive_and_index(
@@ -454,6 +483,84 @@ def main() -> int:
         if target_news_id and target_news_id in news_by_id:
             news_by_id[target_news_id]["chartId"] = chart_id
             charts[chart_id] = cfg
+
+    # 4b. Optional fault-tolerant daily enrichment of Nivel A1 Glosario Vivo
+    try:
+        glossary = load_glossary(args.out_dir)
+        glossary_terms = glossary.setdefault("terms", [])
+        existing_terms: list[str] = []
+        existing_norm: set[str] = set()
+        existing_ids: set[str] = set()
+        for entry in glossary_terms:
+            if not isinstance(entry, dict):
+                continue
+            eid = str(entry.get("id") or "").strip().lower()
+            if eid:
+                existing_ids.add(eid)
+            t_name = str(entry.get("term") or "").strip()
+            if t_name:
+                existing_terms.append(t_name)
+                existing_norm.add(t_name.lower())
+            for alias in entry.get("aliases") or []:
+                a_str = str(alias).strip()
+                if a_str:
+                    existing_terms.append(a_str)
+                    existing_norm.add(a_str.lower())
+
+        time.sleep(5)
+        gl_prompt = build_glossary_terms_prompt(date_full, all_news, existing_terms)
+        gl_res = call_llm_json(client, models, openrouter_key, openrouter_models, gl_prompt, label="glossary_new_terms")
+        raw_new_terms = gl_res.get("terms", [])
+        added_count = 0
+        if isinstance(raw_new_terms, list):
+            for candidate in raw_new_terms:
+                if added_count >= 3:
+                    break
+                if not isinstance(candidate, dict):
+                    continue
+                term_str = str(candidate.get("term") or "").strip()
+                short_def = str(candidate.get("shortDef") or "").strip()
+                explanation = str(candidate.get("explanation") or "").strip()
+                analogy = str(candidate.get("analogy") or "").strip()
+                example = str(candidate.get("example") or "").strip()
+                if not (term_str and short_def and explanation and analogy and example):
+                    continue
+                if term_str.lower() in existing_norm:
+                    continue
+                slug_id = _slugify_ascii(str(candidate.get("id") or term_str))
+                if not slug_id or slug_id in existing_ids:
+                    continue
+                category = str(candidate.get("category") or "Ciencia y Medicina").strip()
+                clean_aliases: list[str] = []
+                for alias in candidate.get("aliases") or []:
+                    a_str = str(alias).strip()
+                    if len(a_str) >= 3 and a_str.lower() != term_str.lower() and a_str.lower() not in existing_norm:
+                        if a_str.lower() not in {x.lower() for x in clean_aliases}:
+                            clean_aliases.append(a_str)
+                glossary_terms.append({
+                    "id": slug_id,
+                    "term": term_str,
+                    "aliases": clean_aliases,
+                    "category": category,
+                    "shortDef": short_def,
+                    "explanation": explanation,
+                    "analogy": analogy,
+                    "example": example,
+                })
+                existing_ids.add(slug_id)
+                existing_norm.add(term_str.lower())
+                for a_str in clean_aliases:
+                    existing_norm.add(a_str.lower())
+                added_count += 1
+
+        if added_count >= 1:
+            glossary["updatedAt"] = date_iso
+            save_glossary(args.out_dir, glossary)
+            print(f"  [Glosario] +{added_count} término(s) nuevo(s) Nivel A1 añadidos (total: {len(glossary_terms)}).")
+        else:
+            print(f"  [Glosario] Sin términos nuevos hoy (total: {len(glossary_terms)}).")
+    except Exception as exc:
+        print(f"  [Glosario warn] No se pudo actualizar el glosario hoy (no bloquea la edición): {exc}")
 
     edition: dict[str, Any] = {
         "meta": {

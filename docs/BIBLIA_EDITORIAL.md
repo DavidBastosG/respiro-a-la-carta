@@ -8,6 +8,8 @@
 
 * **Cabecera:** *RESPIRO A LA CARTA — Actualidad recién hecha, exclusiva para Rebeca. Lo que hay que saber hoy, a sorbos y sin prisas.*  
 * **Tono periodístico:** Riguroso, profundo, claro, ameno y pausado. Evitar el sensacionalismo, el ruido y los titulares clickbait vacíos.  
+* **Neutralidad política estricta (contraste multifuente):** Antes de redactar, analizar el sesgo ideológico de cada diario presente en el lote RSS, contrastar perspectivas contrapuestas cuando varios medios cubren el mismo hecho, eliminar adjetivos y marcos partidistas tanto de izquierda como de derecha, separar siempre los hechos verificados de las opiniones o declaraciones atribuidas, y mantener un enfoque realista, equilibrado y con cero ideología política.  
+* **Rigor técnico y Glosario Vivo Nivel A1:** Nunca suprimir ni infantilizar conceptos complejos reales (economía, ciencia, tecnología, IA, criptografía, espacio, física cuántica, matemáticas o derecho, p. ej. *ecuaciones postcuánticas*, *facilidad de depósito*). Conservar siempre el término exacto en el texto con una aclaración breve y natural de nivel principiante (A1) cuando fluya bien, apoyándose en el **Glosario Vivo** (`public/data/glossary.json`), cuyas fichas están escritas en nivel A1 (sin jerga sin explicar, con analogía cotidiana y ejemplo real) y se enriquecen automáticamente cada día con hasta 3 conceptos complejos nuevos relevantes.  
 * **Prohibiciones inviolables (QA obligatorio antes de publicar):**  
   1. ❌ **CERO fútbol y CERO deportes** en ninguna sección.  
   2. ❌ **CERO moda, belleza, maquillaje o alfombras rojas** en *Café bombón*.  

@@ -28,6 +28,18 @@ CURIOSITE_BY_WEEKDAY = {
 COMMON_EDITORIAL_RULES = """
 Eres el redactor jefe de «RESPIRO A LA CARTA», diario digital matinal exclusivo para Rebeca.
 TONO: Periodístico, riguroso, profundo, claro, ameno y pausado. Cero sensacionalismo y cero clickbait.
+
+NEUTRALIDAD POLÍTICA ESTRICTA (CONTRASTE MULTIFUENTE OBLIGATORIO):
+- Analiza el sesgo o línea editorial ideológica de cada medio incluido en el lote RSS antes de redactar.
+- Cuando varios medios cubran el mismo acontecimiento desde ángulos distintos, contrasta las perspectivas contrapuestas y sintetiza los hechos comprobables comunes.
+- Elimina adjetivos valorativos, etiquetas partidistas y marcos propagandísticos tanto de izquierda como de derecha.
+- Separa siempre con claridad los hechos verificados de las opiniones, acusaciones o declaraciones políticas (atribuyendo siempre quién dice qué).
+- Mantén un tono estrictamente neutral, realista, ponderado y sin ideología política propia.
+
+RIGOR Y CLARIDAD NIVEL A1 EN CONCEPTOS COMPLEJOS:
+- NUNCA omitas, escondas ni infantilices conceptos complejos reales (economía, ciencia, tecnología, IA, criptografía, espacio, física cuántica, matemáticas complejas o derecho, p. ej. *ecuaciones postcuánticas*, *facilidad de depósito*, *ARN mensajero*).
+- Mantén siempre el término exacto y real dentro del relato periodístico e integra una aclaración breve y natural de nivel principiante (A1) en la propia frase cuando fluya bien, o utiliza `moreContext` para matices propios de la noticia (las definiciones profundas independientes se enlazarán además automáticamente desde el Glosario A1).
+
 PROHIBICIONES ABSOLUTAS:
 1. CERO fútbol y CERO deportes en ninguna sección.
 2. CERO moda, belleza, maquillaje o alfombras rojas en Café bombón.
@@ -256,6 +268,75 @@ DEVUELVE ÚNICAMENTE JSON VÁLIDO:
       "colors": ["#664891", "#8f5c38"]
     }}
   }}
+}}
+"""
+
+
+def build_glossary_terms_prompt(
+    date_full: str,
+    all_news: list[dict[str, Any]],
+    existing_terms: list[str],
+) -> str:
+    compact_news: list[dict[str, str]] = []
+    for n in all_news:
+        if not isinstance(n, dict):
+            continue
+        if n.get("tag") in ("cafe-tiempo", "youtea"):
+            continue
+        paragraphs = n.get("longParagraphs") or []
+        excerpt = " ".join(str(p) for p in paragraphs[:3])[:650]
+        compact_news.append({
+            "id": str(n.get("id") or ""),
+            "title": str(n.get("longTitle") or n.get("shortTitle") or ""),
+            "lead": str(n.get("longLead") or n.get("shortSummary") or ""),
+            "excerpt": excerpt,
+        })
+    news_json = json.dumps(compact_news, ensure_ascii=False, indent=1)
+    existing_json = json.dumps(existing_terms, ensure_ascii=False)
+
+    return f"""Eres el editor didáctico del «Glosario Vivo Nivel A1» de «RESPIRO A LA CARTA» ({date_full}).
+
+OBJETIVO:
+Revisa las noticias redactadas hoy e identifica como MÁXIMO 3 conceptos complejos GENUINAMENTE NUEVOS (de economía, ciencia y medicina, tecnología e IA, criptografía y ciberseguridad, espacio y física cuántica, matemáticas y datos, o geopolítica y derecho) que aparezcan mencionados hoy y NO estén ya cubiertos en la lista de términos existentes.
+- Si todos los conceptos relevantes de hoy ya existen o no hay ninguno verdaderamente complejo y nuevo, devuelve exactamente `{{"terms": []}}`.
+- Nunca dupliques conceptos ya existentes (ni con otro nombre o plural).
+
+REGLA DE TONO OBLIGATORIA — NIVEL A1 (PRINCIPIANTE ABSOLUTO):
+- Redacta para alguien que empieza completamente desde cero en esa materia.
+- CERO jerga técnica sin explicar dentro de la propia definición.
+- Español claro, cercano, cotidiano y preciso.
+- Incluye siempre una analogía cotidiana vívida (`analogy`) y un ejemplo concreto de la vida real (`example`).
+- En `aliases` incluye solo formas naturales específicas (>= 3 caracteres) que aparezcan en prensa española (nunca palabras genéricas como "ley", "plan" o "datos").
+
+CATEGORÍAS PERMITIDAS (usa exactamente una de estas):
+- "Economía"
+- "Ciencia y Medicina"
+- "Tecnología e IA"
+- "Criptografía y Ciberseguridad"
+- "Espacio y Física Cuántica"
+- "Matemáticas y Datos"
+- "Geopolítica y Derecho"
+
+TÉRMINOS Y ALIAS YA EXISTENTES EN EL GLOSARIO (NO REPETIR):
+{existing_json}
+
+NOTICIAS DE HOY (EXTRACTO):
+{news_json}
+
+DEVUELVE ÚNICAMENTE JSON VÁLIDO (sin markdown ni texto extra):
+{{
+  "terms": [
+    {{
+      "id": "slug-ascii-en-minusculas",
+      "term": "Nombre claro del concepto",
+      "aliases": ["variante natural 1", "variante natural 2"],
+      "category": "Categoría permitida",
+      "shortDef": "Definición ultraclara de 1 frase en nivel A1.",
+      "explanation": "Explicación de 2 a 4 frases cortas en español cotidiano sin jerga sin explicar.",
+      "analogy": "Es como...",
+      "example": "Ejemplo concreto de cómo se nota o aplica en la vida diaria."
+    }}
+  ]
 }}
 """
 
