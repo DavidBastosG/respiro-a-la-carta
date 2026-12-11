@@ -465,6 +465,19 @@ YOUTEA_CHANNELS: list[dict[str, str]] = [
 ]
 
 
+def _check_short_redirect(resp: Any) -> bool | None:
+    """Return True if Short, False if confirmed full video (/watch), None if inconclusive."""
+    if resp.status_code == 200:
+        return True
+    if resp.status_code in (301, 302, 303, 307, 308):
+        loc = str((getattr(resp, "headers", None) or {}).get("Location") or (getattr(resp, "headers", None) or {}).get("location") or "").lower()
+        if "/shorts/" in loc:
+            return True
+        if "/watch" in loc:
+            return False
+    return None
+
+
 def _is_youtube_short(video_id: str, href: str, title: str, desc: str) -> bool:
     """Return True if a YouTube entry is a Short/Reel rather than a full video."""
     if "/shorts/" in (href or "").lower():
@@ -482,11 +495,11 @@ def _is_youtube_short(video_id: str, href: str, title: str, desc: str) -> bool:
             allow_redirects=False,
             timeout=8,
         )
-        if resp.status_code == 200:
-            return True
-        if resp.status_code in (301, 302, 303, 307, 308):
-            return False
-        if resp.status_code == 405 or resp.status_code >= 400:
+        verdict = _check_short_redirect(resp)
+        if verdict is not None:
+            return verdict
+
+        if resp.status_code == 405 or resp.status_code >= 400 or resp.status_code in (301, 302, 303, 307, 308):
             resp_get = requests.get(
                 shorts_url,
                 headers={"User-Agent": USER_AGENT},
@@ -495,12 +508,21 @@ def _is_youtube_short(video_id: str, href: str, title: str, desc: str) -> bool:
                 timeout=8,
             )
             try:
-                if resp_get.status_code == 200:
-                    return True
-                if resp_get.status_code in (301, 302, 303, 307, 308):
-                    return False
+                verdict = _check_short_redirect(resp_get)
+                if verdict is not None:
+                    return verdict
             finally:
                 resp_get.close()
+
+        # Fallback: YouTube oEmbed returns portrait dimensions (height > width) for Shorts
+        oembed_url = f"https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={video_id}&format=json"
+        oe_resp = requests.get(oembed_url, headers={"User-Agent": USER_AGENT}, timeout=6)
+        if oe_resp.status_code == 200:
+            data = oe_resp.json()
+            w = int(data.get("width") or 0)
+            h = int(data.get("height") or 0)
+            if h > w > 0:
+                return True
     except Exception as exc:
         print(f"  [YouTea Shorts check warn] {video_id}: {exc}")
     return False

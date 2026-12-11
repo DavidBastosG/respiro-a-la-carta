@@ -178,6 +178,19 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             item["origin"] = "cibercafe"
             origin = "cibercafe"
 
+        # Drop YouTube Shorts from YouTea
+        if tag == "youtea":
+            yt = item.get("youtubeVideo") if isinstance(item.get("youtubeVideo"), dict) else {}
+            yt_urls = [str(yt.get("url") or "")] + [
+                str(src.get("url") or "")
+                for src in (item.get("sources") if isinstance(item.get("sources"), list) else [])
+                if isinstance(src, dict)
+            ]
+            yt_text = f"{yt.get('title', '')} {item.get('shortTitle', '')}"
+            if any("/shorts/" in u.lower() for u in yt_urls) or re.search(r"(?:^|\s)#shorts?\b", yt_text, re.IGNORECASE):
+                warnings.append(f"Dropped YouTube Short from YouTea: {item.get('shortTitle', '?')}")
+                continue
+
         # Drop K-afé recommendations for example series Rebeca has already seen
         if tag == "k-afe":
             kafe_titles = f"{item.get('shortTitle', '')} {item.get('longTitle', '')}"
