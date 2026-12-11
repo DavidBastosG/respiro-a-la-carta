@@ -1465,6 +1465,7 @@
     .enterate-te {
       font-style: italic;
       color: var(--accent);
+      padding-right: 0.09em;
     }
   </style>
 </head>
@@ -1487,9 +1488,9 @@
         </div>
 
         <div class="flex items-center gap-2">
-          <button id="archive-open-btn" type="button" aria-label="Abrir hemeroteca de ediciones anteriores" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
+          <button id="archive-open-btn" type="button" aria-label="Abrir Hemerotéca de ediciones anteriores" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
             <span>📅</span>
-            <span>Hemeroteca</span>
+            <span>Hemero<em class="enterate-te">té</em>ca</span>
             <span id="archive-count-badge" class="hidden px-1.5 py-0.5 rounded-full text-[10px] font-bold theme-accent-bg"></span>
           </button>
           <button id="glossary-open-btn" type="button" aria-label="Abrir Entérate" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
@@ -1746,10 +1747,10 @@
     <div class="p-5">
       <div class="flex items-start justify-between gap-3 pb-3 border-b" style="border-color: var(--border-soft);">
         <div>
-          <h2 class="font-display text-xl font-bold flex items-center gap-2"><span>📅</span> Hemeroteca</h2>
+          <h2 class="font-display text-xl font-bold flex items-center gap-2"><span>📅</span> <span>Hemero<em class="enterate-te">té</em>ca</span></h2>
           <p id="archive-summary-text" class="text-xs theme-muted mt-0.5">Elige cualquier día para leer su edición completa (hasta 90 días).</p>
         </div>
-        <button id="archive-close-btn" type="button" aria-label="Cerrar hemeroteca" class="px-2.5 py-1 rounded-full text-xs font-bold theme-card border hover:opacity-80 cursor-pointer">✕</button>
+        <button id="archive-close-btn" type="button" aria-label="Cerrar Hemerotéca" class="px-2.5 py-1 rounded-full text-xs font-bold theme-card border hover:opacity-80 cursor-pointer">✕</button>
       </div>
       <div id="archive-list" class="mt-4 space-y-2 max-h-[60vh] overflow-y-auto pr-1">
         <p class="text-xs theme-muted py-4 text-center">Cargando ediciones disponibles…</p>
