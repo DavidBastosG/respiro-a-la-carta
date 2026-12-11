@@ -1462,6 +1462,17 @@
       color: var(--accent-soft-text);
       outline: none;
     }
+    .enterate-te {
+      font-style: italic;
+      color: var(--accent-soft-text);
+      background-color: var(--accent-soft-bg);
+      padding: 0 0.14em;
+      border-radius: 0.22em;
+    }
+    .theme-accent-soft .enterate-te {
+      background-color: transparent;
+      color: var(--accent);
+    }
   </style>
 </head>
 <body class="font-sans antialiased selection:bg-amber-200 selection:text-stone-900">
@@ -1488,9 +1499,9 @@
             <span>Hemeroteca</span>
             <span id="archive-count-badge" class="hidden px-1.5 py-0.5 rounded-full text-[10px] font-bold theme-accent-bg"></span>
           </button>
-          <button id="glossary-open-btn" type="button" aria-label="Abrir glosario nivel principiante A1" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
+          <button id="glossary-open-btn" type="button" aria-label="Abrir Entérate" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
             <span>📖</span>
-            <span>Glosario</span>
+            <span>En<em class="enterate-te">té</em>rate</span>
           </button>
           <button id="share-site-btn" type="button" aria-label="Compartir el periódico completo" title="Compartir el periódico completo" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
             <span id="share-site-icon" aria-hidden="true">📤</span>
@@ -1553,6 +1564,23 @@
           </button>
         </div>
 
+        <!-- PANEL TÉ MATCHA: Acceso rápido a Curiosité -->
+        <div id="panel-matcha" class="hidden mt-3.5 p-4 rounded-2xl border theme-card shadow-sm fade-in">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h2 class="text-xs font-bold uppercase tracking-wider" style="color: var(--accent);">
+                🍵 Té matcha · Curioso y especial
+              </h2>
+              <p class="text-xs theme-muted mt-0.5">
+                Ciencia, curiosidades, divulgación fascinante y El capricho para días con ganas de descubrir.
+              </p>
+            </div>
+            <button type="button" id="jump-curiosite-btn" class="shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold theme-accent-bg shadow-sm cursor-pointer">
+              🔍 Ir a Curiosité
+            </button>
+          </div>
+        </div>
+
         <!-- PANEL CAFÉ CON LECHE: 3 claves dinámicas -->
         <div id="panel-cafe-con-leche" class="hidden mt-3.5 p-4 rounded-2xl border theme-card shadow-sm fade-in space-y-2">
           <div class="flex items-center justify-between gap-2">
@@ -1588,17 +1616,6 @@
           </div>
         </div>
 
-        <!-- COMANDA ESPECIAL DESTACADA: HORRÓSCOPO SOCIAL -->
-        <button id="horroscopo-nav-btn" type="button" aria-pressed="false" class="horroscopo-nav-btn mt-3.5 w-full px-4 py-3 rounded-2xl transition-all cursor-pointer flex items-center justify-between gap-3 text-left shadow-sm">
-          <span class="flex items-center gap-2.5 min-w-0">
-            <span class="text-lg shrink-0" aria-hidden="true">☕</span>
-            <span class="min-w-0">
-              <span class="block text-xs sm:text-sm font-bold leading-snug">Añadir una taza extra de café</span>
-            </span>
-          </span>
-          <span class="horroscopo-nav-cta text-[11px] font-bold shrink-0 px-2.5 py-1 rounded-full bg-white/65 dark:bg-black/25">Abrir ☾</span>
-        </button>
-
         <!-- OTRAS OPCIONES DE LA CARTA (18 ETIQUETAS + FILTRO) -->
         <details id="carta-guide" class="mt-3.5 rounded-2xl border theme-card overflow-hidden">
           <summary class="flex items-center justify-between px-4 py-2.5 cursor-pointer select-none text-xs sm:text-sm font-semibold">
@@ -1616,6 +1633,17 @@
             <div id="carta-guide-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs"></div>
           </div>
         </details>
+
+        <!-- COMANDA ESPECIAL DESTACADA: HORRÓSCOPO SOCIAL -->
+        <button id="horroscopo-nav-btn" type="button" aria-pressed="false" class="horroscopo-nav-btn mt-3.5 w-full px-4 py-3 rounded-2xl transition-all cursor-pointer flex items-center justify-between gap-3 text-left shadow-sm">
+          <span class="flex items-center gap-2.5 min-w-0">
+            <span class="text-lg shrink-0" aria-hidden="true">☕</span>
+            <span class="min-w-0">
+              <span class="block text-xs sm:text-sm font-bold leading-snug">Añadir una taza extra de café</span>
+            </span>
+          </span>
+          <span class="horroscopo-nav-cta text-[11px] font-bold shrink-0 px-2.5 py-1 rounded-full bg-white/65 dark:bg-black/25">Abrir ☾</span>
+        </button>
       </div>
     </div>
   </header>
@@ -1741,10 +1769,10 @@
     <div class="p-5">
       <div class="flex items-start justify-between gap-3 pb-3 border-b" style="border-color: var(--border-soft);">
         <div>
-          <h2 id="glossary-modal-heading" class="font-display text-xl font-bold flex items-center gap-2"><span>📖</span> Glosario Nivel A1</h2>
-          <p id="glossary-modal-subtitle" class="text-xs theme-muted mt-0.5">Conceptos difíciles explicados en lenguaje sencillo y sin tecnicismos.</p>
+          <h2 id="glossary-modal-heading" class="font-display text-xl font-bold flex items-center gap-2"><span>📖</span> <span>En<em class="enterate-te">té</em>rate</span></h2>
+          <p id="glossary-modal-subtitle" class="text-xs theme-muted mt-0.5">Para digerir en dos sorbos lo que nadie explica bien</p>
         </div>
-        <button id="glossary-close-btn" type="button" aria-label="Cerrar glosario" class="px-2.5 py-1 rounded-full text-xs font-bold theme-card border hover:opacity-80 cursor-pointer">✕</button>
+        <button id="glossary-close-btn" type="button" aria-label="Cerrar Entérate" class="px-2.5 py-1 rounded-full text-xs font-bold theme-card border hover:opacity-80 cursor-pointer">✕</button>
       </div>
       <div id="glossary-modal-body" class="mt-4 max-h-[70vh] overflow-y-auto pr-1">
         <p class="text-xs theme-muted py-4 text-center">Cargando glosario…</p>
@@ -2185,6 +2213,7 @@
       const cibercafeFiltersEl = document.getElementById('cibercafe-filters');
       const articlesContainer = document.getElementById('articles-container');
       const menuStatusText = document.getElementById('menu-status-text');
+      const panelMatcha = document.getElementById('panel-matcha');
       const panelCafeLeche = document.getElementById('panel-cafe-con-leche');
       const panelDesayuno = document.getElementById('panel-desayuno');
       const shieldToggle = document.getElementById('shield-amargo-toggle');
@@ -2575,8 +2604,8 @@
         const subtitle = document.getElementById('glossary-modal-subtitle');
         if (!modal || !body) return;
 
-        if (heading) heading.innerHTML = '<span>📖</span> Glosario Nivel A1';
-        if (subtitle) subtitle.textContent = 'Explicación sencilla, paso a paso y sin tecnicismos.';
+        if (heading) heading.innerHTML = '<span>📖</span> <span>En<em class="enterate-te">té</em>rate</span>';
+        if (subtitle) subtitle.textContent = 'Para digerir en dos sorbos lo que nadie explica bien';
 
         const categoryLabel = escapeHtml(entry.category || 'Concepto clave');
         const isMastered = glossaryMasteredIds.has(entry.id);
@@ -2626,7 +2655,7 @@
 
               <button id="glossary-show-all-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold theme-accent-soft hover:opacity-90 transition-all cursor-pointer">
                 <span>📖</span>
-                <span>Ver glosario</span>
+                <span>Ver En<em class="enterate-te">té</em>rate</span>
               </button>
             </div>
           </div>
@@ -2750,11 +2779,9 @@
         const masteredCount = glossaryTerms.filter((e) => glossaryMasteredIds.has(e.id)).length;
         const activeCount = glossaryTerms.length - masteredCount;
 
-        if (heading) heading.innerHTML = '<span>📖</span> Glosario Nivel A1';
+        if (heading) heading.innerHTML = '<span>📖</span> <span>En<em class="enterate-te">té</em>rate</span>';
         if (subtitle) {
-          subtitle.textContent = glossaryTerms.length
-            ? `${activeCount} activos${masteredCount ? ` · ${masteredCount} ya entendidos` : ''} — explicados sin tecnicismos.`
-            : 'Conceptos difíciles explicados en lenguaje sencillo y sin tecnicismos.';
+          subtitle.textContent = 'Para digerir en dos sorbos lo que nadie explica bien';
         }
 
         const categories = Array.from(new Set(glossaryTerms.map((e) => e.category || 'Otros'))).sort((a, b) => a.localeCompare(b, 'es'));
@@ -2942,14 +2969,6 @@
         if (effectiveFormat === 'short') {
           const usedGlossaryIds = new Set();
           const linkedShortSummary = enrichHtmlWithGlossary(item.shortSummary || '', usedGlossaryIds);
-          const shortGlossaryHintHtml = usedGlossaryIds.size > 0 ? `
-            <div class="pt-0.5">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-medium theme-subtle theme-muted">
-                <span>💡</span>
-                <span>Pulsa las palabras subrayadas para ver su explicación sencilla (Nivel A1)</span>
-              </span>
-            </div>
-          ` : '';
           const compactWeatherHtml = (item.origin === 'km0' && item.madridWeather) ? renderMadridWeatherWidget(item.madridWeather, true) : '';
           const shortImageHtml = item.image ? `
             <figure class="article-figure overflow-hidden rounded-lg border" style="border-color: var(--border-soft); background-color: var(--bg-subtle);">
@@ -2966,7 +2985,6 @@
               ${shortImageHtml}
               ${compactWeatherHtml}
               <p class="text-sm leading-relaxed opacity-90">${linkedShortSummary}</p>
-              ${shortGlossaryHintHtml}
               <div class="pt-1 flex flex-wrap items-center justify-between gap-2">
                 <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-xs font-bold theme-accent-soft hover:opacity-90 transition-all cursor-pointer">
                   📖 Leer artículo completo
@@ -3134,14 +3152,6 @@
 
         const useColumns = paragraphs.length >= 2 && !(item.origin === 'km0' && item.madridWeather);
         const renderedParagraphsHtml = paragraphs.map(renderParagraphBlock).join('');
-        const glossaryHintHtml = usedGlossaryIds.size > 0 ? `
-          <div class="pt-1">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-[11px] font-medium theme-subtle theme-muted">
-              <span>💡</span>
-              <span>Pulsa las palabras subrayadas para ver su explicación sencilla (Nivel A1)</span>
-            </span>
-          </div>
-        ` : '';
 
         return `
           <article id="article-${safeId}" data-article-id="${safeId}" class="newspaper-article p-6 sm:p-8 space-y-4 fade-in">
@@ -3166,7 +3176,6 @@
               ${moreContextHtml}
             </div>
             ${bombonPollHtml}
-            ${glossaryHintHtml}
             ${cardFooterHtml}
           </article>
         `;
@@ -4229,6 +4238,7 @@
             sub.classList.toggle('theme-muted', !active);
           }
         });
+        if (panelMatcha) panelMatcha.classList.add('hidden');
         if (panelCafeLeche) panelCafeLeche.classList.add('hidden');
         if (panelDesayuno) panelDesayuno.classList.remove('hidden');
         syncFocusedChrome();
@@ -4554,6 +4564,7 @@
           }
         });
 
+        if (panelMatcha) panelMatcha.classList.add('hidden');
         if (panelCafeLeche) panelCafeLeche.classList.add('hidden');
         if (panelDesayuno) panelDesayuno.classList.add('hidden');
 
@@ -4594,6 +4605,7 @@
           }
         });
 
+        if (panelMatcha) panelMatcha.classList.toggle('hidden', menu !== 'matcha');
         panelCafeLeche.classList.toggle('hidden', menu !== 'cafe-con-leche');
         panelDesayuno.classList.toggle('hidden', menu !== 'desayuno');
 
@@ -5031,6 +5043,23 @@
           }
           setOrigin(currentOrigin === clicked ? null : clicked);
         });
+      });
+
+      document.getElementById('jump-curiosite-btn').addEventListener('click', () => {
+        if (focusedArticleId) {
+          focusedArticleId = null;
+          clearFocusedArticleUrl();
+        }
+        if (isHorroscopoActive) closeHorroscopoView();
+        activeTagFilters.clear();
+        activeTagFilters.add('curiosite');
+        const matchingOrigins = ORIGIN_META.filter((o) => getVisibleItemsForOrigin(o.id).length > 0);
+        currentOrigin = matchingOrigins.length === 1 ? matchingOrigins[0].id : null;
+        updateOriginTabsVisual();
+        updateFilterIndicator();
+        renderCartaGuide();
+        renderCurrentSection();
+        scrollToMagazineNav();
       });
 
       document.getElementById('jump-especialidad-btn').addEventListener('click', () => {
