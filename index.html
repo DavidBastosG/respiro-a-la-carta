@@ -1492,6 +1492,10 @@
             <span>📖</span>
             <span>Glosario</span>
           </button>
+          <button id="share-site-btn" type="button" aria-label="Compartir el periódico completo" title="Compartir el periódico completo" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
+            <span id="share-site-icon" aria-hidden="true">📤</span>
+            <span id="share-site-label" class="hidden sm:inline">Compartir</span>
+          </button>
           <button id="theme-toggle" type="button" aria-label="Cambiar modo oscuro o claro" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold theme-card border shadow-sm hover:opacity-90 transition-all cursor-pointer">
             <span id="theme-icon">🌙</span>
             <span id="theme-label">Oscuro</span>
@@ -4922,6 +4926,79 @@
       if (glossaryOpenBtn && !glossaryOpenBtn.dataset.glossaryBound) {
         glossaryOpenBtn.dataset.glossaryBound = '1';
         glossaryOpenBtn.addEventListener('click', () => openGlossaryExplorer());
+      }
+
+      const shareSiteBtn = document.getElementById('share-site-btn');
+      if (shareSiteBtn && !shareSiteBtn.dataset.shareBound) {
+        shareSiteBtn.dataset.shareBound = '1';
+        shareSiteBtn.addEventListener('click', async () => {
+          const currentParams = new URLSearchParams(window.location.search);
+          const editionParam = currentParams.get('edition');
+          const isValidEdition = Boolean(editionParam && /^\d{4}-\d{2}-\d{2}$/.test(editionParam));
+          const pastBanner = document.getElementById('past-edition-banner');
+          const isPastEdition = isValidEdition && (
+            (pastBanner && pastBanner.dataset.hasPastEdition === '1') ||
+            !currentParams.has('article')
+          );
+          const baseUrl = `${window.location.origin}${window.location.pathname}`;
+          const fullUrl = isPastEdition
+            ? `${baseUrl}?edition=${encodeURIComponent(editionParam)}`
+            : baseUrl;
+
+          if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+            try {
+              await navigator.share({
+                title: 'RESPIRO A LA CARTA',
+                text: '☕ Te comparto el periódico completo de Respiro a la Carta:',
+                url: fullUrl
+              });
+              return;
+            } catch (err) {
+              if (err && err.name === 'AbortError') return;
+            }
+          }
+
+          let copied = false;
+          if (typeof navigator !== 'undefined' && navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            try {
+              await navigator.clipboard.writeText(fullUrl);
+              copied = true;
+            } catch (e) {
+              copied = false;
+            }
+          }
+          if (!copied) {
+            try {
+              const ta = document.createElement('textarea');
+              ta.value = fullUrl;
+              ta.setAttribute('readonly', '');
+              ta.style.position = 'fixed';
+              ta.style.top = '-9999px';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.focus();
+              ta.select();
+              document.execCommand('copy');
+              document.body.removeChild(ta);
+              copied = true;
+            } catch (e) {}
+          }
+
+          if (copied) {
+            const iconEl = document.getElementById('share-site-icon');
+            const labelEl = document.getElementById('share-site-label');
+            if (shareSiteBtn.__copyTimer) {
+              clearTimeout(shareSiteBtn.__copyTimer);
+            }
+            if (iconEl) iconEl.textContent = '✅';
+            if (labelEl) labelEl.textContent = '¡Copiado!';
+            shareSiteBtn.__copyTimer = setTimeout(() => {
+              if (iconEl) iconEl.textContent = '📤';
+              if (labelEl) labelEl.textContent = 'Compartir';
+              shareSiteBtn.__copyTimer = null;
+            }, 2400);
+          }
+        });
       }
 
       if (window.__RESPIRO_GLOSSARY) {
