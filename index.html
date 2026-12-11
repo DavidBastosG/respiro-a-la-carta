@@ -1963,12 +1963,24 @@
 
       const THREE_KEYS = Array.isArray(EDITION.threeKeys) ? EDITION.threeKeys : [];
       const CHARTS_CONFIG = EDITION.charts && typeof EDITION.charts === 'object' ? EDITION.charts : {};
-      const NEWS_DATA = (Array.isArray(EDITION.news) ? EDITION.news : []).map((item) => {
-        if (item && (item.tag === 'k-afe' || item.tag === 'te-rojo' || item.tag === 'youtea')) {
-          return Object.assign({}, item, { origin: 'cibercafe' });
-        }
-        return item;
-      });
+      const NEWS_DATA = (Array.isArray(EDITION.news) ? EDITION.news : [])
+        .filter((item) => {
+          if (!item) return false;
+          if (item.tag === 'youtea') {
+            const yt = item.youtubeVideo || {};
+            const urls = [yt.url || ''].concat(Array.isArray(item.sources) ? item.sources.map((s) => (s && s.url) || '') : []);
+            if (urls.some((u) => /\/shorts\//i.test(String(u)))) return false;
+            const text = `${yt.title || ''} ${item.shortTitle || ''}`;
+            if (/(?:^|\s)#shorts?\b/i.test(text)) return false;
+          }
+          return true;
+        })
+        .map((item) => {
+          if (item && (item.tag === 'k-afe' || item.tag === 'te-rojo' || item.tag === 'youtea')) {
+            return Object.assign({}, item, { origin: 'cibercafe' });
+          }
+          return item;
+        });
       const ESPECIALIDAD_DATA = (Array.isArray(EDITION.especialidad) ? EDITION.especialidad : []).filter((item) => {
         if (!item) return false;
         const sub = String(item.subcat || '').toLowerCase();
