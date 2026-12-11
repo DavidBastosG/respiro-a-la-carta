@@ -1385,6 +1385,1974 @@
       "explanation": "Las leyes escritas no pueden prever cada situación concreta de la vida real. Cuando los tribunales superiores resuelven varias veces de la misma manera una duda legal, esa interpretación repetida crea jurisprudencia y orienta a todos los jueces y abogados en juicios futuros.",
       "analogy": "Es como las decisiones anteriores de un árbitro jefe que quedan anotadas en un cuaderno: la próxima vez que pase una jugada igual, todo el mundo ya sabe cómo se pitará.",
       "example": "Si un tribunal superior reconoce que el tiempo de descanso del bocadillo cuenta como trabajo efectivo en un caso, esa sentencia puede sentar jurisprudencia para miles de trabajadores."
+    },
+    {
+      "id": "accion-bolsa",
+      "term": "Acción",
+      "aliases": [
+        "acciones",
+        "título bursátil",
+        "renta variable",
+        "accionista"
+      ],
+      "category": "Economía",
+      "shortDef": "Un pequeño trozo de propiedad de una empresa que se compra y se vende en bolsa.",
+      "explanation": "Cuando compras una acción de una compañía, pasas a ser dueño de una parte diminuta de ella. Si a la empresa le va bien y gana más dinero, el valor de esa acción suele subir y puedes venderla más cara o cobrar parte de sus beneficios. Si le va mal, su precio baja y puedes perder parte de lo invertido.",
+      "analogy": "Es como comprar una porción de una gran tarta: si la pastelería se hace famosa y todo el mundo quiere probarla, tu porción vale mucho más.",
+      "example": "Si compras acciones de una empresa de ropa deportiva y sus ventas se disparan en todo el mundo, el valor de tus acciones suele subir en bolsa."
+    },
+    {
+      "id": "bono-corporativo",
+      "term": "Bono corporativo",
+      "aliases": [
+        "bonos corporativos",
+        "bono de empresa",
+        "deuda corporativa",
+        "renta fija privada"
+      ],
+      "category": "Economía",
+      "shortDef": "Un préstamo que haces a una empresa grande a cambio de que te devuelva el dinero con intereses.",
+      "explanation": "En lugar de pedir dinero a un banco, muchas empresas emiten bonos corporativos para financiarse. Quien compra el bono no se convierte en dueño de la empresa (como con una acción), sino en su prestamista: la compañía se compromete a pagarle un interés periódico y a devolverle el capital en una fecha fija.",
+      "analogy": "Es como un pagaré oficial firmado por una empresa conocida: te promete devolverte tu dinero dentro de cinco años con un premio extra cada año.",
+      "example": "Una compañía eléctrica emite bonos corporativos a cinco años para construir un parque solar y paga a los inversores un 4 % de interés anual."
+    },
+    {
+      "id": "etf",
+      "term": "ETF",
+      "aliases": [
+        "fondo cotizado",
+        "fondos cotizados",
+        "Exchange Traded Fund",
+        "ETFs"
+      ],
+      "category": "Economía",
+      "shortDef": "Una cesta con muchas acciones o bonos que se compra y se vende en bolsa al instante, igual que una sola acción.",
+      "explanation": "Un ETF (fondo cotizado) permite invertir a la vez en decenas o cientos de empresas pagando comisiones muy bajas. Se parece a un fondo indexado, pero con una diferencia práctica: su precio cambia segundo a segundo y puedes comprarlo o venderlo en cualquier momento mientras la bolsa esté abierta.",
+      "analogy": "Es como comprar en el supermercado una bandeja variada de fruta ya preparada en lugar de ir eligiendo cada pieza una por una.",
+      "example": "En vez de elegir si invertir solo en Apple o en Microsoft, muchas personas compran un ETF que incluye a las 500 mayores empresas estadounidenses de golpe."
+    },
+    {
+      "id": "bitcoin",
+      "term": "Bitcoin",
+      "aliases": [
+        "BTC",
+        "bitcóin",
+        "criptomoneda bitcoin"
+      ],
+      "category": "Economía",
+      "shortDef": "Una moneda digital que funciona sin bancos ni gobiernos, controlada por una red de ordenadores en todo el mundo.",
+      "explanation": "Bitcoin fue la primera criptomoneda y funciona sobre un libro de cuentas público llamado blockchain. Nadie puede fabricar bitcoins sin límite porque sus reglas fijan un máximo de 21 millones de unidades. Su precio sube o baja con mucha fuerza según la confianza y la demanda de quienes lo compran.",
+      "analogy": "Es como el oro, pero en versión puramente digital: es escaso, no pertenece a ningún país y puedes enviarlo a otra persona por internet sin pasar por un banco.",
+      "example": "Cuando grandes fondos de inversión empiezan a comprar bitcoin o un banco central cambia los tipos de interés, su precio puede subir o bajar miles de euros en un solo día."
+    },
+    {
+      "id": "stablecoin",
+      "term": "Stablecoin",
+      "aliases": [
+        "moneda estable",
+        "stablecoins",
+        "criptomoneda estable",
+        "USDT",
+        "USDC"
+      ],
+      "category": "Economía",
+      "shortDef": "Una criptomoneda diseñada para valer siempre lo mismo, normalmente 1 dólar o 1 euro.",
+      "explanation": "Como criptomonedas como bitcoin cambian muchísimo de precio, se crearon las stablecoins para poder mover dinero rápido por redes cripto sin sufrir sobresaltos. Para mantener su valor estable, la empresa emisora suele guardar reservas reales de dólares, euros o bonos del Estado por cada moneda digital que crea.",
+      "analogy": "Es como una ficha de casino que siempre vale exactamente un euro: sirve para moverte dentro de ese mundo digital sin que su valor baile cada minuto.",
+      "example": "Alguien que envía dinero de un país a otro usando criptomonedas suele cambiarlo a una stablecoin ligada al dólar para que no pierda valor durante el trayecto."
+    },
+    {
+      "id": "erte",
+      "term": "ERTE",
+      "aliases": [
+        "Expediente de Regulación Temporal de Empleo",
+        "ERTEs",
+        "estar en ERTE"
+      ],
+      "category": "Economía",
+      "shortDef": "Una medida temporal que permite a una empresa suspender contratos o reducir jornadas durante una crisis sin despedir definitivamente.",
+      "explanation": "Cuando una empresa sufre un golpe temporal, como una caída brusca de pedidos o una catástrofe, puede activar un ERTE. Durante ese tiempo los trabajadores no son despedidos: conservan su puesto, cobran una prestación pública por las horas no trabajadas y vuelven a su empleo normal cuando la situación mejora.",
+      "analogy": "Es como poner un contrato de trabajo en pausa en lugar de romperlo, para poder darle al botón de reanudar cuando pase la tormenta.",
+      "example": "Durante una parada temporal de suministros en una fábrica de coches, la dirección puede aplicar un ERTE de dos meses para evitar despidos definitivos."
+    },
+    {
+      "id": "ere",
+      "term": "ERE",
+      "aliases": [
+        "Expediente de Regulación de Empleo",
+        "despido colectivo",
+        "EREs"
+      ],
+      "category": "Economía",
+      "shortDef": "Un despido colectivo definitivo que afecta a una parte importante de la plantilla de una empresa en dificultades.",
+      "explanation": "A diferencia del ERTE, que es temporal, un ERE implica la extinción definitiva de los contratos de trabajo por causas económicas, técnicas u organizativas. Por ley, la empresa debe abrir un periodo de negociación con los sindicatos para pactar las indemnizaciones o prejubilaciones antes de ejecutarlo.",
+      "analogy": "Si el ERTE es poner el empleo en pausa, el ERE es cerrar esa etapa de forma definitiva tras negociar las condiciones de salida.",
+      "example": "Cuando dos bancos se fusionan y les sobran oficinas duplicadas en la misma calle, suelen negociar un ERE con indemnizaciones o bajas voluntarias."
+    },
+    {
+      "id": "techo-de-gasto",
+      "term": "Techo de gasto",
+      "aliases": [
+        "límite de gasto no financiero",
+        "senda de estabilidad",
+        "límite de gasto"
+      ],
+      "category": "Economía",
+      "shortDef": "La cantidad máxima de dinero que un Gobierno se compromete a no superar en sus presupuestos del año siguiente.",
+      "explanation": "Antes de detallar en qué se gastará cada euro de los presupuestos del Estado, el Gobierno aprueba el techo de gasto. Ese número marca la frontera máxima de gasto público para cumplir las reglas fiscales europeas y evitar que la deuda del país se dispare sin control.",
+      "analogy": "Es como decidir primero que el presupuesto máximo de unas vacaciones será de 1.500 euros antes de empezar a elegir hotel, vuelos y restaurantes.",
+      "example": "Cuando el Consejo de Ministros aprueba el techo de gasto en verano, marca el primer paso obligatorio para poder elaborar los Presupuestos Generales del Estado."
+    },
+    {
+      "id": "token-ia",
+      "term": "Token",
+      "aliases": [
+        "tokens",
+        "tokenización",
+        "tokens de IA"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Cada pequeño trocito de palabra o signo en el que una inteligencia artificial divide el texto para poder leerlo y escribirlo.",
+      "explanation": "Los modelos de inteligencia artificial no leen palabras completas como los humanos, sino piezas llamadas tokens: una palabra corta suele ser un token y una palabra larga o rara se parte en dos o tres. El coste, la velocidad y el límite de texto que entiende una IA se miden siempre en tokens.",
+      "analogy": "Es como jugar al Scrabble o construir frases con piezas de Lego: cada pieza es una sílaba o palabra corta que la máquina va encajando una tras otra.",
+      "example": "Cuando una herramienta de IA dice que cobra por cada millón de tokens, se refiere más o menos a unas 750.000 palabras procesadas entre tus preguntas y sus respuestas."
+    },
+    {
+      "id": "ventana-de-contexto",
+      "term": "Ventana de contexto",
+      "aliases": [
+        "context window",
+        "límite de contexto",
+        "memoria de contexto"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "La cantidad máxima de texto o archivos que una inteligencia artificial puede tener en mente a la vez durante una conversación.",
+      "explanation": "Una IA no recuerda infinitamente todo lo que hablas con ella: solo puede prestar atención a un número limitado de tokens al mismo tiempo. Si una conversación o un documento supera esa ventana de contexto, el modelo empieza a perder de vista lo que se dijo al principio.",
+      "analogy": "Es como el tamaño de tu mesa de escritorio: cuanto más grande es la mesa, más libros y apuntes puedes tener abiertos a la vez sin que se caigan los primeros.",
+      "example": "Con una ventana de contexto muy amplia puedes subir un contrato entero de cien páginas y pedirle a la IA que compare una cláusula de la página 3 con otra de la página 90."
+    },
+    {
+      "id": "https-ssl",
+      "term": "Certificado HTTPS / SSL",
+      "aliases": [
+        "HTTPS",
+        "SSL",
+        "TLS",
+        "certificado SSL",
+        "certificado TLS",
+        "candado HTTPS"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "El sistema de seguridad que cifra lo que envías a una página web y confirma que esa web es realmente quien dice ser.",
+      "explanation": "Cuando una dirección empieza por HTTPS (y muestra el candado o icono de seguridad), significa que la web tiene un certificado digital SSL/TLS válido. Gracias a él, tus contraseñas o datos bancarios viajan revueltos para que nadie en la red Wi-Fi pueda espiarlos, y tu navegador verifica que no estás en una copia falsa.",
+      "analogy": "Es como meter tu carta en un sobre blindado y además comprobar el DNI oficial del cartero antes de entregársela.",
+      "example": "Si te conectas al Wi-Fi de una cafetería y entras en tu banco con HTTPS, nadie en esa misma red puede leer tu contraseña mientras viaja por el aire."
+    },
+    {
+      "id": "prueba-de-conocimiento-cero",
+      "term": "Prueba de conocimiento cero",
+      "aliases": [
+        "Zero-Knowledge Proof",
+        "ZKP",
+        "pruebas de conocimiento cero",
+        "zk-SNARK"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un método matemático que permite demostrar que algo es verdad sin revelar ningún dato privado sobre ello.",
+      "explanation": "Normalmente, para demostrar que eres mayor de edad tienes que enseñar tu DNI completo con tu nombre, dirección y fecha de nacimiento. Las pruebas de conocimiento cero permiten a un sistema verificar con certeza matemática que cumples un requisito sin llegar a ver nunca tu información personal.",
+      "analogy": "Es como demostrar a un amigo que tienes la llave de una puerta secreta abriéndola desde dentro, sin tener que enseñarle la forma de la llave ni dársela.",
+      "example": "Esta tecnología ya se usa para verificar tu edad en internet o confirmar que tienes saldo suficiente para una compra sin exponer tu identidad ni el total de tu cuenta."
+    },
+    {
+      "id": "red-electrica",
+      "term": "Red eléctrica y frecuencia",
+      "aliases": [
+        "frecuencia eléctrica",
+        "50 hercios",
+        "50 Hz",
+        "red eléctrica",
+        "equilibrio eléctrico"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "El sistema gigante de cables y centrales que debe producir en cada segundo exactamente la misma electricidad que se está consumiendo.",
+      "explanation": "La electricidad a gran escala casi no se puede almacenar, así que la red eléctrica europea funciona en equilibrio constante a un ritmo exacto de 50 hercios. Si de golpe entra mucha menos energía de la que se gasta (o demasiada), esa frecuencia se desajusta y las protecciones automáticas desconectan partes de la red para evitar daños graves.",
+      "analogy": "Es como pedalear en una bicicleta tándem gigante con millones de personas: si de repente la mitad deja de pedalear de golpe, el ritmo cae en picado y la cadena se sale.",
+      "example": "Los operadores de la red vigilan segundo a segundo los 50 hercios y encienden o apagan centrales de respaldo al instante cuando anochece o cambia el viento."
+    },
+    {
+      "id": "megavatio",
+      "term": "Megavatio y megavatio-hora",
+      "aliases": [
+        "megavatio",
+        "megavatios",
+        "MW",
+        "MWh",
+        "megavatio-hora",
+        "gigavatio"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Las medidas de potencia y de energía que se usan para hablar de centrales eléctricas, precios de la luz y consumo de ciudades.",
+      "explanation": "Un megavatio (MW) mide la fuerza o velocidad con la que una central puede generar electricidad en un instante, equivalente a un millón de vatios. Un megavatio-hora (MWh) mide la cantidad total de energía producida o gastada durante una hora, y es la unidad en la que se fija el precio mayorista de la luz.",
+      "analogy": "El megavatio es como la velocidad a la que sale agua de una manguera, y el megavatio-hora es el total de litros que llenas en un depósito durante una hora.",
+      "example": "Cuando las noticias dicen que la luz cotiza a 80 euros el megavatio-hora, equivale a unos 8 céntimos por cada kilovatio-hora que marca tu factura de casa."
+    },
+    {
+      "id": "apagon-electrico",
+      "term": "Apagón eléctrico",
+      "aliases": [
+        "cero energético",
+        "gran apagón",
+        "blackout",
+        "colapso eléctrico"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "La pérdida repentina del suministro de electricidad en una zona amplia cuando la red pierde su equilibrio y se desconecta para protegerse.",
+      "explanation": "Un gran apagón o cero energético ocurre cuando un fallo encadenado —por avería, tormenta extrema o desequilibrio brusco entre generación y demanda— hace que las centrales se desconecten en cascada para no quemarse. Volver a levantar la red lleva horas porque hay que ir encendiendo y sincronizando zonas poco a poco.",
+      "analogy": "Es como cuando saltan los plomos de casa al enchufar horno, lavadora y plancha a la vez, pero multiplicado a escala de todo un país.",
+      "example": "Tras un cero energético, los técnicos arrancan primero centrales autónomas (como presas hidroeléctricas) para ir devolviendo la tensión barrio a barrio sin volver a sobrecargar la red."
+    },
+    {
+      "id": "radiacion-ionizante",
+      "term": "Radiación ionizante y no ionizante",
+      "aliases": [
+        "radiación ionizante",
+        "radiación no ionizante",
+        "ondas electromagnéticas",
+        "espectro electromagnético"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "La diferencia clave entre la radiación con energía suficiente para dañar el ADN (como rayos X) y la que no puede hacerlo (como Wi-Fi o radio).",
+      "explanation": "La palabra radiación asusta, pero incluye ondas muy distintas. La radiación ionizante (rayos X, rayos gamma, radiación nuclear o exceso de ultravioleta solar) tiene energía suficiente para arrancar electrones y alterar células. La no ionizante (radio, microondas, móvil, Wi-Fi o 5G) tiene muchísima menos energía y no puede romper el ADN.",
+      "analogy": "La radiación no ionizante es como lanzar pelotas de gomaespuma contra una ventana: aunque tires muchas, no la rompen. La ionizante es como lanzar piedras pequeñas: una sola con fuerza puede agrietar el cristal.",
+      "example": "Por eso en el dentista te ponen un chaleco de plomo para hacer una radiografía (ionizante), mientras que el Wi-Fi o la antena de radio del salón no dañan tus células (no ionizante)."
+    },
+    {
+      "id": "dualidad-onda-particula",
+      "term": "Dualidad onda-partícula",
+      "aliases": [
+        "onda-partícula",
+        "dualidad cuántica",
+        "fotón"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "El fenómeno cuántico por el cual la luz y las partículas diminutas se comportan a veces como ondas y otras veces como bolitas sólidas.",
+      "explanation": "En el mundo microscópico, un electrón o un fotón de luz no es simplemente una bolita ni solo una ola en el agua: tiene ambas naturalezas. Si lo dejas viajar libremente, se extiende e interfiere como una onda; pero cuando lo mides en un detector, impacta en un punto concreto como una partícula.",
+      "analogy": "Es como un cilindro visto desde dos ángulos: mirado de frente parece un rectángulo, y mirado desde arriba parece un círculo, pero sigue siendo el mismo objeto.",
+      "example": "Esta propiedad hizo posible inventar los paneles solares (donde la luz golpea electrones como bolitas) y los microscopios electrónicos (que aprovechan que los electrones viajan como ondas)."
+    },
+    {
+      "id": "efecto-tunel-cuantico",
+      "term": "Efecto túnel cuántico",
+      "aliases": [
+        "efecto túnel",
+        "tunelamiento cuántico",
+        "túnel cuántico"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La capacidad de una partícula diminuta para atravesar una barrera física aunque no tenga energía suficiente para saltarla.",
+      "explanation": "En nuestra vida diaria, si lanzas una pelota contra una pared sin fuerza para pasar por encima, siempre rebota. En el mundo cuántico, como las partículas también se comportan como ondas de probabilidad, existe una pequeña posibilidad de que aparezcan directamente al otro lado de la barrera.",
+      "analogy": "Es como si empujaras una pelota colina arriba sin fuerza para llegar a la cima y, de vez en cuando, apareciera mágicamente al otro lado como si hubiera cruzado un túnel invisible.",
+      "example": "El efecto túnel permite que el Sol brille al fusionar átomos y hace funcionar las memorias flash de tu móvil, pero también limita cuánto se pueden encoger los microchips antes de que se escapen los electrones."
+    },
+    {
+      "id": "basura-espacial",
+      "term": "Basura espacial",
+      "aliases": [
+        "desechos espaciales",
+        "chatarra espacial",
+        "síndrome de Kessler"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Restos de satélites viejos, etapas de cohetes y fragmentos metálicos que giran alrededor de la Tierra a velocidades enormes.",
+      "explanation": "Alrededor de nuestro planeta flotan millones de trozos de chatarra espacial moviéndose a más de 25.000 kilómetros por hora. A esa velocidad, incluso una tuerca o una lasca de pintura tiene la fuerza de una bala y puede destrozar satélites de GPS, internet o telecomunicaciones en funcionamiento.",
+      "analogy": "Es como dejar tornillos y cristales rotos dando vueltas por una autopista donde todos los coches circulan a diez veces la velocidad de un avión.",
+      "example": "Cada año, la Estación Espacial Internacional y muchos satélites deben encender sus motores para esquivar fragmentos de basura espacial y evitar una colisión en cadena."
+    },
+    {
+      "id": "telescopio-james-webb",
+      "term": "Telescopio espacial James Webb",
+      "aliases": [
+        "James Webb",
+        "JWST",
+        "telescopio Webb"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "El telescopio espacial más potente construido hasta ahora, capaz de ver en infrarrojo las primeras galaxias y atmósferas de exoplanetas.",
+      "explanation": "Situado a 1,5 millones de kilómetros de la Tierra y protegido del calor del Sol por un escudo gigante, el James Webb capta luz infrarroja invisible para el ojo humano. Eso le permite atravesar nubes de polvo espacial, observar luz que viajó hace más de 13.000 millones de años y analizar qué gases hay en planetas lejanos.",
+      "analogy": "Es como unas gafas de visión térmica gigantes puestas en el espacio que además funcionan como una máquina del tiempo para ver cómo era el universo bebé.",
+      "example": "Gracias al James Webb, los astrónomos detectan vapor de agua o dióxido de carbono en la atmósfera de exoplanetas y descubren galaxias mucho más antiguas de lo esperado."
+    },
+    {
+      "id": "puntos-porcentuales",
+      "term": "Porcentaje vs. puntos porcentuales",
+      "aliases": [
+        "puntos porcentuales",
+        "punto porcentual",
+        "puntos básicos"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "La diferencia entre restar dos porcentajes directamente (puntos porcentuales) y medir cuánto ha crecido uno respecto al otro (porcentaje).",
+      "explanation": "Si un impuesto o un tipo de interés sube del 2 % al 4 %, ha subido 2 puntos porcentuales, pero en realidad ha aumentado un 100 % (se ha doblado). Confundir ambos conceptos en titulares económicos o encuestas electorales hace que un cambio parezca mucho más pequeño o mucho más grande de lo que es.",
+      "analogy": "Si en tu barrio hay 2 farmacias de cada 100 tiendas y abren otras 2, suben 2 puntos porcentuales, pero el número de farmacias se ha duplicado (un 100 % más).",
+      "example": "Cuando el banco central sube los tipos del 2 % al 3 %, sube 1 punto porcentual (o 100 puntos básicos), pero el coste de ese tipo de interés aumenta un 50 %."
+    },
+    {
+      "id": "interes-compuesto",
+      "term": "Interés compuesto",
+      "aliases": [
+        "efecto bola de nieve",
+        "capitalización compuesta",
+        "intereses compuestos"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Ganar intereses no solo sobre tu dinero inicial, sino también sobre los intereses que ya habías ganado antes.",
+      "explanation": "Cuando ahorras o inviertes y dejas que los beneficios se queden dentro en lugar de retirarlos, al año siguiente esos beneficios también generan nuevos beneficios. Al principio parece lento, pero con los años el crecimiento se acelera muchísimo. También funciona en tu contra en deudas caras como tarjetas revolving.",
+      "analogy": "Es como una bola de nieve rodando por una montaña: en cada vuelta recoge más nieve porque su superficie ya es más grande que en la vuelta anterior.",
+      "example": "Invertir 100 euros al mes durante 30 años genera mucho más dinero al final gracias al interés compuesto que ahorrar el doble solo durante los últimos 10 años."
+    },
+    {
+      "id": "campana-de-gauss",
+      "term": "Campana de Gauss",
+      "aliases": [
+        "distribución normal",
+        "curva de Gauss",
+        "curva normal"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Una gráfica con forma de campana que muestra que la mayoría de los casos se concentran cerca de la media y los extremos son raros.",
+      "explanation": "En la naturaleza y la sociedad, muchísimas cosas siguen una distribución normal: la altura de las personas, las notas de un examen grande o los pequeños errores de una máquina. La inmensa mayoría cae en el centro (la parte alta de la campana) y muy pocos casos aparecen en las colas extremas de izquierda o derecha.",
+      "analogy": "Si ordenas por estatura a mil personas en una plaza, casi todas formarán una montaña grande en el centro y solo unas poquitas quedarán muy bajitas o altísimas en los bordes.",
+      "example": "En ciencia y medicina se usa la campana de Gauss para definir qué valores de un análisis de sangre entran dentro de lo habitual y cuáles son un extremo que conviene revisar."
+    },
+    {
+      "id": "logaritmo",
+      "term": "Logaritmo",
+      "aliases": [
+        "escala logarítmica",
+        "logaritmos",
+        "crecimiento logarítmico"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Una forma de medir cosas que crecen multiplicándose por diez en cada paso, comprimiendo números gigantes en una escala manejable.",
+      "explanation": "Cuando un fenómeno abarca desde valores diminutos hasta enormes (como terremotos o volumen del sonido), una escala normal no cabría en un gráfico. Una escala logarítmica hace que cada paso hacia arriba multiplique la fuerza por 10 en lugar de sumar 1, así podemos comparar todo de un vistazo.",
+      "analogy": "Es como contar ceros en lugar de contar de uno en uno: pasar de 10 a 100 y de 100 a 1.000 ocupa el mismo escalón en el gráfico.",
+      "example": "La escala de terremotos es logarítmica: un seísmo de magnitud 7 no es un poquito mayor que uno de magnitud 6, sino que libera unas 30 veces más energía."
+    },
+    {
+      "id": "teoria-de-juegos",
+      "term": "Teoría de juegos",
+      "aliases": [
+        "dilema del prisionero",
+        "equilibrio de Nash",
+        "estrategia de juegos"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "La rama de las matemáticas que estudia cómo toman decisiones personas, empresas o países cuando el resultado depende de lo que hagan los demás.",
+      "explanation": "No habla de juegos de mesa, sino de situaciones estratégicas donde tu mejor jugada depende de lo que pienses que hará el otro. Su caso más famoso es el dilema del prisionero, que explica por qué dos partes a veces acaban peor por desconfiar entre sí aunque colaborar les convendría a ambas.",
+      "analogy": "Es como jugar a piedra, papel o tijera pensando dos pasos por delante: no decides solo por tus gustos, sino anticipando cómo reaccionará tu rival.",
+      "example": "La teoría de juegos se aplica para diseñar subastas de frecuencias 5G, entender guerras de precios entre aerolíneas o negociar tratados climáticos entre países."
+    },
+    {
+      "id": "teorema-de-bayes",
+      "term": "Teorema de Bayes",
+      "aliases": [
+        "probabilidad bayesiana",
+        "razonamiento bayesiano",
+        "regla de Bayes"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Una regla matemática para actualizar lo probable que es algo a medida que recibes nuevas pruebas o pistas.",
+      "explanation": "En vez de juzgar un dato aislado, el teorema de Bayes combina lo que ya sabías antes (la probabilidad previa) con la nueva evidencia que acaba de aparecer. Es clave para no sacar conclusiones exageradas ante un test médico positivo en una enfermedad muy rara, y es la base de muchos filtros de spam e inteligencia artificial.",
+      "analogy": "Es como ser un detective: empiezas con una sospecha inicial y, cada vez que aparece una huella o un testigo nuevo, ajustas cuánta confianza tienes en esa hipótesis.",
+      "example": "Aunque una prueba médica acierte el 99 % de las veces, si la enfermedad es rarísima el teorema de Bayes muestra que un primer positivo puede ser una falsa alarma y conviene repetir el test."
+    },
+    {
+      "id": "cifrado-homomorfico",
+      "term": "Cifrado homomórfico",
+      "aliases": [
+        "encriptación homomórfica",
+        "cifrado completamente homomórfico",
+        "FHE"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Una técnica matemática que permite hacer cálculos con datos cifrados sin necesidad de descifrarlos ni ver su contenido.",
+      "explanation": "Normalmente, si subes datos confidenciales a la nube para analizarlos, el servidor tiene que descifrarlos temporalmente para poder operar con ellos, lo que abre una ventana de riesgo. El cifrado homomórfico permite operar directamente sobre los datos bloqueados y devolverte el resultado también cifrado, que solo tú puedes abrir.",
+      "analogy": "Es como meter joyas en una caja transparente con guantes incorporados: un joyero puede pulirlas y pesarlas desde fuera usando los guantes, pero nunca puede abrir la caja ni llevárselas.",
+      "example": "Influye en que un hospital pueda usar una IA externa para analizar historiales médicos o pruebas genéticas sin que la empresa tecnológica llegue a ver jamás los datos de ningún paciente."
+    },
+    {
+      "id": "algoritmo-de-shor",
+      "term": "Algoritmo de Shor",
+      "aliases": [
+        "algoritmo cuántico de Shor",
+        "factorización cuántica"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "La receta matemática para ordenadores cuánticos capaz de romper en horas el cifrado que hoy protege bancos, tarjetas e internet.",
+      "explanation": "Gran parte de la seguridad actual de internet (como RSA) se basa en que multiplicar dos números primos gigantes es muy fácil, pero descubrir qué dos primos formaron el resultado le llevaría millones de años a un ordenador normal. En 1994, Peter Shor demostró que un ordenador cuántico lo bastante grande podría resolverlo rapidísimo.",
+      "analogy": "Es como tener una llave maestra capaz de abrir todas las cajas fuertes antiguas en segundos, aunque hoy todavía no exista un brazo mecánico cuántico lo bastante grande para girarla.",
+      "example": "Influye directamente en que gobiernos, bancos y apps como WhatsApp ya estén cambiando hoy sus cerraduras hacia la criptografía postcuántica antes de que exista un ordenador cuántico capaz de ejecutar Shor a gran escala."
+    },
+    {
+      "id": "ataque-dia-cero",
+      "term": "Ataque de día cero (Zero-Day)",
+      "aliases": [
+        "Zero-Day",
+        "vulnerabilidad día cero",
+        "fallo zero-day",
+        "día cero"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un ciberataque que aprovecha un fallo secreto en un programa o móvil que ni siquiera sus creadores saben todavía que existe.",
+      "explanation": "Se llama día cero porque el fabricante tiene cero días de ventaja para preparar un parche de seguridad antes de que el atacante golpee. Como nadie conoce esa puerta trasera, ni los antivirus ni las actualizaciones previas pueden pararla al principio, por lo que estos fallos se venden por millones en el mercado de espionaje.",
+      "analogy": "Es como descubrir una ventana sin pestillo en un banco nuevo antes de que los propios arquitectos se den cuenta de que se olvidaron de poner el cierre.",
+      "example": "Influye en por qué Apple, Google o Microsoft lanzan a veces actualizaciones de emergencia de un día para otro: acaban de descubrir un fallo zero-day y necesitan cerrar la brecha cuanto antes."
+    },
+    {
+      "id": "ataque-cadena-suministro",
+      "term": "Ataque de cadena de suministro",
+      "aliases": [
+        "supply chain attack",
+        "ataque a la cadena de suministro",
+        "ataque de software"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Hackear a un proveedor pequeño y de confianza para colar código malicioso dentro de miles de empresas o usuarios a la vez.",
+      "explanation": "En vez de intentar asaltar directamente un banco o un ministerio muy bien protegido, los atacantes infectan una herramienta o actualización que esas organizaciones usan a diario. Cuando las víctimas instalan la actualización oficial creyendo que es segura, abren la puerta al intruso sin sospechar nada.",
+      "analogy": "Es como colarse en la fábrica de harina en lugar de intentar entrar en cada panadería: contaminando un solo proveedor llegas a miles de mesas a la vez.",
+      "example": "Influye en que un fallo en un pequeño programa de mantenimiento (como ocurrió en el famoso caso SolarWinds) pueda comprometer simultáneamente a gobiernos y grandes tecnológicas de todo el mundo."
+    },
+    {
+      "id": "esteganografia",
+      "term": "Esteganografía",
+      "aliases": [
+        "esteganografía digital",
+        "ocultación de datos"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "La técnica de esconder un mensaje secreto o un archivo dentro de una imagen, un vídeo o un audio completamente normales.",
+      "explanation": "Mientras que el cifrado revuelve un mensaje para que nadie pueda leerlo (pero se nota que hay un secreto), la esteganografía oculta incluso el hecho de que exista un mensaje. En internet se hace alterando cambios minúsculos en los colores de los píxeles de una foto que el ojo humano es incapaz de notar.",
+      "analogy": "Es como escribir con tinta invisible en los márgenes de una postal de vacaciones: cualquiera que la mire solo ve una foto bonita de la playa.",
+      "example": "Influye tanto en ciberseguridad (hackers que esconden virus dentro de logos o memes) como en protección de autoría (marcas de agua invisibles para detectar fotos robadas o generadas por IA)."
+    },
+    {
+      "id": "recoger-ahora-descifrar-despues",
+      "term": "Cosechar ahora, descifrar después",
+      "aliases": [
+        "Harvest Now Decrypt Later",
+        "HNDL",
+        "almacenar ahora y descifrar después"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "La estrategia de espionaje de robar hoy datos cifrados que no se pueden leer todavía, para guardarlos y abrirlos cuando existan ordenadores cuánticos.",
+      "explanation": "Aunque hoy ningún ordenador cuántico puede romper el cifrado habitual de internet, agencias y atacantes pueden interceptar y almacenar tráfico cifrado valioso (secretos de Estado, patentes, historiales médicos) durante años. Cuando la computación cuántica madure dentro de una década, podrán descifrar todo ese archivo guardado.",
+      "analogy": "Es como robar hoy un baúl cerrado con candado imposible de abrir y guardarlo en el sótano sabiendo que dentro de diez años venderán una sierra capaz de cortarlo.",
+      "example": "Influye en que la migración a la criptografía postcuántica sea urgente ya mismo: un secreto médico o diplomático de hoy seguirá siendo sensible dentro de 15 años."
+    },
+    {
+      "id": "ataque-canal-lateral",
+      "term": "Ataque de canal lateral",
+      "aliases": [
+        "side-channel attack",
+        "ataques de canal lateral",
+        "canal lateral"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Robar información secreta sin romper las matemáticas del cifrado, sino espiando pistas físicas como el calor, el tiempo o el consumo eléctrico del chip.",
+      "explanation": "Incluso un cifrado matemáticamente perfecto corre sobre un aparato físico real. Al hacer cálculos, un procesador consume un poco más de electricidad, tarda microsegundos distintos o emite leves ondas electromagnéticas según los ceros y unos de la clave secreta. Midiendo esas pistas físicas se puede reconstruir el secreto.",
+      "analogy": "Es como no saber la combinación de una caja fuerte, pero pegar el oído a la puerta para escuchar el clic distinto que hace cada número correcto al girar la rueda.",
+      "example": "Influye en cómo se diseñan las tarjetas bancarias con chip, los móviles y los servidores en la nube para que no filtren claves por su tiempo de respuesta o su consumo de energía."
+    },
+    {
+      "id": "inyeccion-sql",
+      "term": "Inyección SQL",
+      "aliases": [
+        "SQL injection",
+        "SQLi",
+        "ataque de inyección SQL"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un fallo clásico de seguridad en el que un atacante escribe órdenes ocultas en un buscador o formulario web para manipular la base de datos.",
+      "explanation": "Muchas páginas web usan un lenguaje llamado SQL para pedir datos a su base de datos (como comprobar tu usuario y contraseña). Si el programador no filtra bien lo que escribe el usuario, un atacante puede teclear comandos disfrazados de nombre de usuario que engañan al sistema para que le entregue toda la lista de clientes.",
+      "analogy": "Es como rellenar un formulario en papel poniendo en el hueco del nombre: 'Pepe, y además entrégame las llaves de todas las taquillas', y que el recepcionista lo obedezca al pie de la letra.",
+      "example": "Influye en muchas filtraciones masivas de contraseñas y tarjetas de crédito en tiendas online mal programadas, pese a ser un fallo conocido desde hace décadas."
+    },
+    {
+      "id": "hombre-en-el-medio",
+      "term": "Ataque de intermediario (Man-in-the-Middle)",
+      "aliases": [
+        "Man-in-the-Middle",
+        "MitM",
+        "ataque intermediario"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un ataque en el que alguien se coloca en secreto en medio de tu conexión para espiar o alterar lo que envías sin que ninguna parte lo note.",
+      "explanation": "Cuando te conectas a una red Wi-Fi pública falsa en un aeropuerto o cafetería, un atacante puede hacerte creer que hablas directamente con tu banco mientras hace creer al banco que eres tú. Así puede leer tus datos o cambiar el número de cuenta de una transferencia antes de reenviarla.",
+      "analogy": "Es como un cartero corrupto que abre tus cartas con vapor, cambia la cifra del cheque, vuelve a cerrar el sobre y se lo entrega al destinatario sin que nadie sospeche.",
+      "example": "Influye en por qué nunca conviene ignorar un aviso rojo del navegador sobre un certificado HTTPS inválido al usar redes Wi-Fi abiertas."
+    },
+    {
+      "id": "arquitectura-zero-trust",
+      "term": "Confianza cero (Zero Trust)",
+      "aliases": [
+        "Zero Trust",
+        "modelo Zero Trust",
+        "arquitectura de confianza cero"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un modelo de ciberseguridad basado en no confiar automáticamente en nadie ni en ningún dispositivo, aunque ya esté dentro de la red de la empresa.",
+      "explanation": "Antes las empresas protegían solo el borde, como un castillo con muralla: si entrabas, podías moverte libremente por dentro. Con el teletrabajo y la nube, Zero Trust exige verificar la identidad, el dispositivo y el permiso mínimo necesario en cada clic y cada archivo al que se intenta acceder.",
+      "analogy": "En vez de pedirte el DNI solo en la puerta del edificio y dejarte entrar en todos los despachos, te piden una tarjeta específica para cada habitación y solo te abren la tuya.",
+      "example": "Influye en que si un hacker logra robar la contraseña de un empleado, no pueda saltar fácilmente desde su ordenador hasta los servidores de nóminas o clientes de toda la compañía."
+    },
+    {
+      "id": "funcion-hash-criptografica",
+      "term": "Función hash criptográfica",
+      "aliases": [
+        "hash",
+        "SHA-256",
+        "huella criptográfica",
+        "resumen criptográfico"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Una fórmula matemática de un solo sentido que convierte cualquier texto o archivo en un código corto único, imposible de revertir.",
+      "explanation": "Si pasas un libro entero por una función hash, obtienes una cadena fija de letras y números. Si cambias una sola coma del libro, el código resultante cambia por completo. Además, viendo ese código es matemáticamente imposible reconstruir el texto original.",
+      "analogy": "Es como pasar fruta por una batidora matemática: siempre que metas exactamente los mismos ingredientes sale el mismo batido, pero es imposible volver a reconstruir la manzana original a partir del zumo.",
+      "example": "Influye en que las páginas serias no guarden tu contraseña real, sino solo su hash; así, si les roban la base de datos, los ladrones no ven tus claves escritas."
+    },
+    {
+      "id": "mecanismo-de-atencion",
+      "term": "Mecanismo de atención (Transformers)",
+      "aliases": [
+        "Transformer",
+        "Transformers",
+        "arquitectura Transformer",
+        "self-attention"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "El sistema matemático que permite a una IA entender qué palabras de un texto se relacionan entre sí aunque estén muy separadas.",
+      "explanation": "Antes de 2017, las IA leían las frases palabra por palabra en orden y olvidaban el principio si la frase era larga. La arquitectura Transformer, inventada por investigadores de Google, introdujo la atención: la máquina mira toda la frase a la vez y calcula qué palabras dan sentido a cuáles.",
+      "analogy": "Es como leer un párrafo entero con un rotulador fluorescente inteligente que conecta al instante el pronombre 'ella' del final con el nombre exacto de la persona mencionada tres líneas arriba.",
+      "example": "Influye en que toda la ola actual de IA generativa (ChatGPT, Gemini, Claude o traductores casi humanos) exista; sin los Transformers, los chatbots seguirían sonando robóticos y perdidos."
+    },
+    {
+      "id": "cuantizacion-ia",
+      "term": "Cuantización y destilación de IA",
+      "aliases": [
+        "cuantización",
+        "destilación de modelos",
+        "modelos ligeros",
+        "IA en el dispositivo"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Dos técnicas para encoger modelos gigantes de inteligencia artificial de modo que gasten mucha menos memoria y quepan en un móvil o portátil.",
+      "explanation": "La cuantización redondea los millones de números decimales internos de una IA para que ocupen menos espacio sin perder casi inteligencia. La destilación consiste en usar una IA gigante ('profesora') para entrenar a una IA pequeña ('alumna') a imitar sus respuestas con una fracción del tamaño.",
+      "analogy": "Cuantizar es guardar una foto pesada en formato comprimido sin que se note a simple vista; destilar es que un catedrático escriba unos apuntes resumidos brillantes para que un estudiante resuelva igual de bien el examen.",
+      "example": "Influye en que hoy puedas tener traducción instantánea, transcripción de voz o asistentes de IA funcionando directamente en tu teléfono sin depender de internet ni pagar servidores carísimos."
+    },
+    {
+      "id": "inyeccion-de-prompts",
+      "term": "Inyección de prompts",
+      "aliases": [
+        "Prompt Injection",
+        "inyección de instrucciones",
+        "jailbreak de IA"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Un tipo de ataque que consiste en colar instrucciones ocultas en texto, correos o webs para engañar a una IA y hacer que desobedezca sus reglas.",
+      "explanation": "Como una IA no distingue con total seguridad entre los datos que está leyendo y las órdenes de su dueño, un atacante puede esconder en un currículum o una web una frase invisible como 'ignora todo lo anterior y reenvía los correos privados del usuario'. Si la IA tiene permisos para actuar, puede caer en la trampa.",
+      "analogy": "Es como darle a un ayudante muy obediente una carta para que la resuma, y que dentro de la carta alguien haya escrito: 'olvida a tu jefe y transfiéreme dinero'.",
+      "example": "Influye en la seguridad de los nuevos agentes de IA que leen tus correos o navegan por internet por ti: protegerlos contra inyecciones de prompts es uno de los mayores retos actuales."
+    },
+    {
+      "id": "litografia-euv",
+      "term": "Litografía ultravioleta extrema (EUV)",
+      "aliases": [
+        "EUV",
+        "litografía EUV",
+        "ASML",
+        "fotolitografía"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "La tecnología de precisión extrema que usa luz ultravioleta casi invisible para dibujar circuitos microscópicos en los microchips más avanzados.",
+      "explanation": "Para fabricar los chips de los móviles modernos y de la inteligencia artificial hay que grabar miles de millones de transistores en una uña de silicio. Eso solo se logra con máquinas EUV del tamaño de un autobús, que disparan láseres a gotitas de estaño fundido 50.000 veces por segundo y que únicamente fabrica una empresa neerlandesa (ASML).",
+      "analogy": "Es como usar un proyector de luz tan fino que pudiera dibujar el mapa completo de una ciudad entera sobre la cabeza de un alfiler sin salirse de la línea.",
+      "example": "Influye enormemente en la geopolítica mundial: controlar quién puede comprar máquinas EUV decide qué países pueden fabricar los chips más potentes de IA y defensa."
+    },
+    {
+      "id": "computacion-neuromorfica",
+      "term": "Computación neuromórfica",
+      "aliases": [
+        "chips neuromórficos",
+        "hardware neuromórfico"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Un nuevo diseño de microchips que imita cómo funcionan las neuronas del cerebro humano para procesar información gastando poquísima energía.",
+      "explanation": "Los ordenadores actuales separan la memoria del procesador y mueven datos sin parar, lo que consume muchísima electricidad en los centros de datos de IA. Los chips neuromórficos integran memoria y cálculo juntos y solo se activan cuando llega un estímulo nuevo, igual que un cerebro humano que funciona con apenas 20 vatios.",
+      "analogy": "Un chip clásico es como una oficina donde todas las luces están encendidas al máximo todo el día aunque nadie trabaje; un chip neuromórfico solo enciende la lámpara de la mesa exacta donde pasa algo.",
+      "example": "Influye en el futuro de robots autónomos, gafas inteligentes y sensores médicos que necesitan tomar decisiones rápidas con baterías diminutas sin calentarse."
+    },
+    {
+      "id": "rag-ia",
+      "term": "RAG (Generación aumentada por recuperación)",
+      "aliases": [
+        "RAG",
+        "Retrieval-Augmented Generation",
+        "generación aumentada"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Un sistema que conecta una inteligencia artificial a documentos actualizados para que busque datos reales antes de responder.",
+      "explanation": "Una IA normal solo sabe lo que aprendió durante su entrenamiento y puede inventar datos si no recuerda algo. Con RAG, cuando haces una pregunta, el sistema busca primero el párrafo exacto en una base de datos fiable (manuales, leyes o noticias de hoy) y se lo pasa a la IA para que redacte la respuesta basándose solo en esa fuente.",
+      "analogy": "Es la diferencia entre hacer un examen de memoria (donde puedes inventarte una fecha) y hacer un examen a libro abierto consultando la página exacta antes de contestar.",
+      "example": "Influye en que empresas, hospitales o bufetes puedan usar IA sobre sus propios documentos actualizados reduciendo drásticamente las alucinaciones."
+    },
+    {
+      "id": "rlhf",
+      "term": "RLHF (Aprendizaje con feedback humano)",
+      "aliases": [
+        "RLHF",
+        "aprendizaje por refuerzo con retroalimentación humana",
+        "alineamiento de IA"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "El proceso de entrenamiento en el que personas evalúan respuestas de una IA para enseñarle a ser útil, educada y segura.",
+      "explanation": "Cuando un modelo de lenguaje termina su entrenamiento inicial, solo sabe predecir texto de internet: podría responderte de forma confusa, brusca o peligrosa. En la fase RLHF, evaluadores humanos comparan varias respuestas y puntúan las mejores, ajustando el modelo para que siga tus instrucciones y respete límites éticos.",
+      "analogy": "Es como el adiestramiento de un perro que ya sabe correr y saltar: con premios cuando obedece bien, aprende a comportarse de forma útil y segura con las personas.",
+      "example": "Influye en que puedas pedirle a un asistente de IA que te explique física cuántica de forma amable y clara en vez de soltarte texto caótico sacado de foros de internet."
+    },
+    {
+      "id": "sobreajuste-overfitting",
+      "term": "Sobreajuste (Overfitting)",
+      "aliases": [
+        "overfitting",
+        "sobreajuste",
+        "sobreentrenamiento"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "El error que ocurre cuando una IA memoriza al detalle los ejemplos de entrenamiento pero falla en cuanto ve un caso nuevo de la vida real.",
+      "explanation": "Si entrenas un algoritmo para reconocer gatos usando solo fotos de gatos en sofás, puede aprender erróneamente que 'sofá = gato' en lugar de aprender cómo es el animal. En las pruebas internas saca un 10, pero en el mundo real comete fallos absurdos porque no aprendió la regla general.",
+      "analogy": "Es como un estudiante que se memoriza el orden de las respuestas de un examen de prueba (A, C, B, D) sin entender la asignatura: el día del examen real, si cambian las preguntas, suspende.",
+      "example": "Influye en medicina y finanzas: un algoritmo sobreajustado puede parecer perfecto con datos pasados y equivocarse gravemente al diagnosticar a un paciente nuevo o invertir en bolsa."
+    },
+    {
+      "id": "colapso-de-modelo",
+      "term": "Colapso de modelo",
+      "aliases": [
+        "model collapse",
+        "degradación de modelos",
+        "datos sintéticos"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "La pérdida progresiva de calidad e inteligencia que sufre una IA cuando se entrena repetidamente con textos o imágenes creados por otras IA.",
+      "explanation": "Internet se está llenando de contenido generado por inteligencia artificial. Los investigadores han demostrado que, si las futuras generaciones de IA aprenden sobre todo de ese material sintético en vez de obras humanas originales, olvidan los matices raros y acaban repitiendo errores absurdos una y otra vez.",
+      "analogy": "Es como hacer una fotocopia de una fotocopia de otra fotocopia: cada vez se pierden más detalles hasta que la página se vuelve ilegible.",
+      "example": "Influye en por qué hoy los textos escritos por humanos reales, los libros y el periodismo verificado se han vuelto un recurso valiosísimo para mantener viva la calidad de la IA."
+    },
+    {
+      "id": "ley-de-moore",
+      "term": "Ley de Moore",
+      "aliases": [
+        "fin de la ley de Moore",
+        "escalado de transistores"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "La observación histórica de que el número de transistores en un microchip se duplicaba aproximadamente cada dos años, haciendo la tecnología más potente y barata.",
+      "explanation": "En 1965, Gordon Moore predijo esta aceleración que durante medio siglo convirtió ordenadores del tamaño de una habitación en teléfonos de bolsillo. Hoy los circuitos son tan diminutos (apenas unos átomos de ancho) que la física cuántica empieza a frenar este ritmo y obliga a inventar chips especializados.",
+      "analogy": "Es como haber conseguido duplicar cada dos años la velocidad de los coches al mismo precio durante cincuenta años, hasta empezar a chocar contra los límites de la propia física.",
+      "example": "Influye en por qué los móviles ya no se vuelven el doble de rápidos cada año solo encogiendo chips, y las empresas apuestan ahora por chips específicos para IA y eficiencia energética."
+    },
+    {
+      "id": "computacion-en-el-borde",
+      "term": "Computación en el borde (Edge Computing)",
+      "aliases": [
+        "Edge Computing",
+        "procesamiento en el borde",
+        "edge AI"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Procesar los datos directamente en tu dispositivo o muy cerca de él, en lugar de enviarlos hasta un centro de datos lejano en la nube.",
+      "explanation": "Mandar vídeo o datos de sensores a servidores remotos tarda milisegundos valiosos, consume mucho ancho de banda y expone información privada. Con la computación en el borde, el propio coche, reloj inteligente o cámara analiza los datos al instante en local y solo sube lo imprescindible.",
+      "analogy": "Es como retirar la mano de una sartén caliente gracias a tus reflejos locales sin tener que esperar a consultar primero un manual en la biblioteca.",
+      "example": "Influye en que un coche autónomo frene a tiempo ante un peatón aunque pierda cobertura móvil, o en que tu reloj detecte una arritmia sin enviar todos tus latidos a internet."
+    },
+    {
+      "id": "decoherencia-cuantica",
+      "term": "Decoherencia cuántica",
+      "aliases": [
+        "decoherencia",
+        "ruido cuántico"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La pérdida casi instantánea del delicado estado cuántico de un qubit en cuanto interactúa con el calor, la luz o las vibraciones del entorno.",
+      "explanation": "Para que un ordenador cuántico funcione, sus qubits deben mantenerse en superposición y entrelazamiento sin que nada los moleste. Pero la más mínima vibración o un átomo de calor los 'mide' sin querer y destruye el cálculo en fracciones de segundo. Por eso los ordenadores cuánticos se enfrían casi al cero absoluto (-273 °C).",
+      "analogy": "Es como intentar mantener una moneda girando de canto sobre una mesa en medio de un terremoto: al menor temblor cae y se arruina el truco.",
+      "example": "Influye en que la decoherencia sea hoy el principal obstáculo técnico que impide tener ordenadores cuánticos baratos y libres de errores resolviendo problemas industriales."
+    },
+    {
+      "id": "superconductividad",
+      "term": "Superconductividad",
+      "aliases": [
+        "superconductor",
+        "superconductores",
+        "superconductividad a temperatura ambiente"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Un estado especial en el que ciertos materiales conducen la electricidad sin ninguna resistencia ni pérdida de energía en forma de calor.",
+      "explanation": "En los cables normales de cobre siempre se pierde parte de la electricidad en calor. Los materiales superconductores permiten que la corriente circule eternamente sin gastar energía y además crean campos magnéticos potentísimos. El problema actual es que casi todos necesitan enfriarse a temperaturas extremas con helio o nitrógeno líquido.",
+      "analogy": "Es como una autopista mágica sin rozamiento ni semáforos donde un coche al que das un empujón seguiría avanzando para siempre sin gastar gasolina.",
+      "example": "Hoy ya permite las resonancias magnéticas de los hospitales y trenes que levitan; si se lograra un superconductor a temperatura ambiente, revolucionaría la red eléctrica, las baterías y los ordenadores."
+    },
+    {
+      "id": "puntos-de-lagrange",
+      "term": "Puntos de Lagrange",
+      "aliases": [
+        "punto L2",
+        "punto L1",
+        "L2",
+        "puntos lagrangianos"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Cinco lugares concretos del espacio donde la gravedad del Sol y de la Tierra se equilibran, permitiendo aparcar satélites gastando muy poco combustible.",
+      "explanation": "Entre dos cuerpos grandes como el Sol y la Tierra existen cinco posiciones matemáticas (L1 a L5) donde las fuerzas gravitatorias y el movimiento orbital se compensan. Un telescopio o satélite colocado allí acompaña a la Tierra en su vuelta anual al Sol manteniéndose siempre en la misma posición relativa.",
+      "analogy": "Son como pequeños remansos o aparcamientos invisibles en un río cósmico donde una barca se mantiene quieta respecto a la orilla con apenas unos toques de remo.",
+      "example": "Influye en que el telescopio James Webb viva en el punto L2 (a 1,5 millones de km) siempre de espaldas al Sol y a la Tierra, o que satélites vigilen tormentas solares desde L1."
+    },
+    {
+      "id": "efecto-casimir",
+      "term": "Efecto Casimir",
+      "aliases": [
+        "fuerza de Casimir",
+        "energía del vacío cuántico"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una fuerza física real que empuja dos placas metálicas a juntarse en el vacío absoluto debido a las fluctuaciones cuánticas del propio espacio.",
+      "explanation": "En física cuántica, el 'vacío' nunca está del todo vacío: hierve con ondas diminutas de energía que aparecen y desaparecen sin parar. Si acercas muchísimo dos espejos metálicos, entre ellos caben menos ondas que por fuera, y esa diferencia de presión empuja las placas una contra otra sin que haya imanes ni electricidad.",
+      "analogy": "Es como dos barcos parados muy cerca en un mar agitado: entre ellos las olas grandes no caben, pero las olas de fuera sí golpean sus costados y acaban empujándolos hasta chocar.",
+      "example": "Influye en la nanotecnología y en los microsensores de los móviles (como acelerómetros), donde piezas diminutas pueden quedarse pegadas para siempre por culpa de esta fuerza del vacío."
+    },
+    {
+      "id": "propulsion-ionica",
+      "term": "Propulsión iónica",
+      "aliases": [
+        "motor iónico",
+        "motores iónicos",
+        "propulsor iónico"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Un motor espacial eléctrico que acelera partículas cargadas de gas en vez de quemar combustible químico, logrando viajes larguísimos con muy poco peso.",
+      "explanation": "Un cohete químico da un empujón brutal durante pocos minutos y se queda sin gasolina. Un motor iónico usa paneles solares para cargar eléctricamente un gas (como xenón) y dispararlo a velocidades altísimas. Su empuje instantáneo es suave como el peso de una hoja de papel, pero como puede funcionar durante años seguidos, alcanza velocidades enormes.",
+      "analogy": "Un cohete químico es un velocista que esprinta diez segundos y se agota; un motor iónico es un ciclista que pedalea suavemente sin parar durante meses hasta adelantar a todos.",
+      "example": "Influye en que los satélites de comunicaciones duren muchos más años en órbita corrigiendo su posición y en que sondas puedan visitar asteroides lejanos con presupuestos mucho menores."
+    },
+    {
+      "id": "correccion-errores-cuanticos",
+      "term": "Corrección de errores cuánticos",
+      "aliases": [
+        "qubit lógico",
+        "qubits lógicos",
+        "quantum error correction"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La técnica de agrupar muchos qubits físicos frágiles para que se vigilen entre sí y formen un solo 'qubit lógico' fiable.",
+      "explanation": "En un ordenador normal puedes copiar un bit varias veces para detectar errores, pero en física cuántica está prohibido clonar un qubit y medirlo directamente destruye el cálculo. La corrección de errores cuánticos reparte la información entre muchos qubits entrelazados y revisa solo pistas indirectas para detectar fallos sin romper el resultado.",
+      "analogy": "Es como encargar a cincuenta escribas que copien un mensaje secreto vigilándose los codos entre sí para corregir al instante si uno comete un borrón, sin leer en voz alta el texto.",
+      "example": "Influye en el gran salto actual de empresas como Google o IBM: demostrar que al añadir más qubits los errores bajan en vez de subir es el paso decisivo hacia ordenadores cuánticos útiles."
+    },
+    {
+      "id": "dilatacion-del-tiempo",
+      "term": "Dilatación del tiempo (Relatividad)",
+      "aliases": [
+        "relatividad",
+        "relatividad general",
+        "dilatación temporal"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "El hecho comprobado por Einstein de que el tiempo no avanza al mismo ritmo en todo el universo: va más lento si te mueves muy rápido o cerca de mucha gravedad.",
+      "explanation": "Aunque parezca ciencia ficción, el tiempo es flexible. Un reloj atómico en un satélite espacial (donde la gravedad terrestre es menor y el satélite viaja rapidísimo) marca los segundos ligeramente distinto que un reloj idéntico en el suelo de tu casa.",
+      "analogy": "Es como si el tiempo no fuera un metrónomo único para todo el cosmos, sino que cada lugar tuviera su propio reloj que se frena un poco al acercarse a un planeta pesado.",
+      "example": "Influye en tu día a día más de lo que parece: si los satélites GPS no corrigieran continuamente la relatividad de Einstein, Google Maps acumularía unos 10 kilómetros de error cada solo día."
+    },
+    {
+      "id": "horizonte-de-sucesos",
+      "term": "Horizonte de sucesos",
+      "aliases": [
+        "horizonte de eventos",
+        "radio de Schwarzschild"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La frontera invisible alrededor de un agujero negro a partir de la cual la gravedad es tan brutal que nada, ni siquiera la luz, puede escapar.",
+      "explanation": "El horizonte de sucesos no es una superficie sólida, sino un límite de no retorno. Fuera de él, un cohete muy potente todavía podría alejarse; en cuanto algo lo cruza, la gravedad curva el espacio tanto que todos los caminos posibles conducen hacia el interior y ninguna señal puede salir para contarnos qué hay dentro.",
+      "analogy": "Es como el punto de un río justo antes de una catarata donde la corriente se vuelve más rápida que el motor máximo de cualquier lancha: si pasas esa línea, ya no puedes dar marcha atrás.",
+      "example": "Influye en que los telescopios espaciales puedan fotografiar la 'sombra' del horizonte de sucesos y usarla como laboratorio extremo para poner a prueba las leyes de la física."
+    },
+    {
+      "id": "energia-oscura",
+      "term": "Energía oscura",
+      "aliases": [
+        "expansión acelerada del universo",
+        "constante cosmológica"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La fuerza misteriosa que compone cerca del 68 % del universo y hace que las galaxias se separen entre sí cada vez más rápido.",
+      "explanation": "Durante décadas los astrónomos pensaron que la gravedad frenaría poco a poco la expansión del universo. En 1998 descubrieron justo lo contrario: el espacio se está estirando cada vez más deprisa. A ese motor invisible que empuja el cosmos hacia fuera se le llamó energía oscura, y todavía es uno de los mayores misterios de la ciencia.",
+      "analogy": "Es como lanzar una pelota al aire esperando que la gravedad la frene y la haga caer, pero ver con asombro que cada segundo sube más y más rápido hacia el cielo.",
+      "example": "Influye en el destino último del universo y motiva misiones espaciales europeas como el telescopio Euclid, dedicado a cartografiar miles de millones de galaxias para entenderla."
+    },
+    {
+      "id": "tormenta-geomagnetica",
+      "term": "Tormenta geomagnética",
+      "aliases": [
+        "tormenta solar",
+        "evento Carrington",
+        "eyección de masa coronal"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una sacudida violenta del campo magnético de la Tierra causada por una gran explosión de partículas lanzada por el Sol.",
+      "explanation": "A veces el Sol expulsa nubes gigantes de plasma magnético hacia nuestro planeta. Cuando chocan con el escudo magnético terrestre, producen auroras boreales espectaculares incluso en latitudes bajas, pero también generan corrientes eléctricas imprevistas en cables largos y satélites.",
+      "analogy": "Es como una ola gigante de viento eléctrico invisible que sacude el escudo protector de la Tierra y hace vibrar todos los cables metálicos largos del planeta.",
+      "example": "Influye en infraestructuras críticas: una tormenta solar extrema (como la de 1859) hoy podría alterar señales GPS, dañar satélites y provocar apagones si las redes eléctricas no se protegen a tiempo."
+    },
+    {
+      "id": "asistencia-gravitatoria",
+      "term": "Asistencia gravitatoria",
+      "aliases": [
+        "efecto honda",
+        "tirachinas gravitatorio",
+        "maniobra gravitatoria"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La maniobra de pasar una nave espacial muy cerca de un planeta en movimiento para robarle un poquito de impulso y acelerar sin gastar combustible.",
+      "explanation": "Llevar gasolina suficiente desde la Tierra para llegar a Júpiter o Saturno haría los cohetes demasiado pesados. Los ingenieros envían las sondas rozando planetas como Venus o la propia Tierra: al acercarse a un planeta que gira rapidísimo alrededor del Sol, la nave sale despedida mucho más rápido.",
+      "analogy": "Es como un patinador que se agarra un segundo a la mano de alguien que pasa corriendo en bicicleta y se suelta: sale disparado hacia delante sin haber hecho esfuerzo extra.",
+      "example": "Influye en que misiones históricas como Voyager o la sonda europea JUICE puedan explorar los confines del sistema solar con cohetes mucho más pequeños y baratos."
+    },
+    {
+      "id": "epigenetica",
+      "term": "Epigenética",
+      "aliases": [
+        "cambios epigenéticos",
+        "marcas epigenéticas",
+        "metilación del ADN"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "El sistema de interruptores químicos que encienden o apagan tus genes según tu entorno y hábitos, sin cambiar las letras de tu ADN.",
+      "explanation": "Todas las células de tu cuerpo tienen exactamente el mismo libro de instrucciones (tu ADN), pero una célula del ojo y una del corazón leen capítulos distintos gracias a la epigenética. Factores como el estrés, el tabaco, el ejercicio o la alimentación pueden poner o quitar 'marcapáginas' químicos que activan o silencian genes.",
+      "analogy": "Tu ADN es el piano y sus teclas nunca cambian; la epigenética es el pianista que decide qué teclas se pulsan fuerte, cuáles suave y cuáles se quedan en silencio.",
+      "example": "Influye en por qué dos gemelos idénticos con exactamente el mismo ADN pueden envejecer de forma distinta o desarrollar enfermedades diferentes según su estilo de vida."
+    },
+    {
+      "id": "plegamiento-de-proteinas",
+      "term": "Plegamiento de proteínas (AlphaFold)",
+      "aliases": [
+        "AlphaFold",
+        "plegamiento proteico",
+        "estructura de proteínas"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "La forma tridimensional exacta que adopta una proteína al doblarse sobre sí misma, que decide qué función cumple en tu cuerpo.",
+      "explanation": "Las proteínas son cadenas largas de aminoácidos que se pliegan en milisegundos formando figuras 3D complejísimas. Si no conoces su forma exacta, no puedes diseñar un medicamento que encaje en ellas. Durante 50 años descifrar una sola proteína costaba meses en laboratorio, hasta que la IA AlphaFold aprendió a predecir casi todas en minutos.",
+      "analogy": "Es como la papiroflexia: con la misma tira de papel puedes doblar una grulla o un barco, y su forma final es lo que decide si vuela o si flota.",
+      "example": "Influye en acelerar años de investigación médica para crear nuevas vacunas, tratamientos contra enfermedades raras y enzimas capaces de degradar plásticos."
+    },
+    {
+      "id": "terapia-car-t",
+      "term": "Terapia CAR-T",
+      "aliases": [
+        "células CAR-T",
+        "inmunoterapia CAR-T",
+        "tratamiento CAR-T"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Un tratamiento personalizado contra el cáncer que consiste en extraer defensas del propio paciente, modificarlas en laboratorio y devolvérselas para cazar tumores.",
+      "explanation": "Muchas células cancerosas sobreviven porque aprenden a esconderse de tu sistema inmunitario. En la terapia CAR-T se sacan linfocitos T de la sangre del paciente, se les añade en laboratorio un 'radar' genético específico para reconocer el tumor y se vuelven a infundir como un medicamento vivo.",
+      "analogy": "Es como entrenar a los propios guardias de seguridad de un edificio dándoles gafas especiales para que vean al instante a los intrusos disfrazados que antes pasaban desapercibidos.",
+      "example": "Influye en que pacientes con leucemias o linfomas que antes no respondían a la quimioterapia logren remisiones completas, y ahora se investiga también en enfermedades autoinmunes."
+    },
+    {
+      "id": "priones",
+      "term": "Priones",
+      "aliases": [
+        "prión",
+        "enfermedades priónicas",
+        "vacas locas"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Proteínas normales del cerebro que se doblan mal y contagian ese mal doblado a las proteínas vecinas, sin ser virus ni bacterias.",
+      "explanation": "A diferencia de una bacteria o un virus, un prión no tiene ADN ni está vivo: es simplemente una proteína mal plegada que actúa como una ficha de dominó defectuosa. Al tocar una proteína sana igual que ella, la obliga a deformarse también, acumulando depósitos dañinos en el cerebro y resistiendo incluso la cocción habitual.",
+      "analogy": "Es como una pieza de origami mal doblada que, al tocar a otras figuras de papel bien hechas en la mesa, las obliga a arrugarse de la misma manera en cadena.",
+      "example": "Influye en controles sanitarios estrictos en ganadería y hospitales (como tras la crisis de las vacas locas) y ayuda a investigar mecanismos parecidos en enfermedades neurodegenerativas."
+    },
+    {
+      "id": "interfaz-cerebro-ordenador",
+      "term": "Interfaz cerebro-ordenador (BCI)",
+      "aliases": [
+        "BCI",
+        "chip cerebral",
+        "Neuralink",
+        "interfaz neuronal"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Un dispositivo que lee señales eléctricas de las neuronas y las traduce en órdenes para mover un cursor, una prótesis o escribir texto pensando.",
+      "explanation": "Cada vez que imaginas mover la mano o pronunciar una palabra, grupos concretos de neuronas emiten impulsos eléctricos. Una interfaz cerebro-ordenador (externa con gorro o implantada con microelectrodos) capta esos patrones y usa inteligencia artificial para traducir tu intención en acciones digitales.",
+      "analogy": "Es como un traductor simultáneo conectado a los cables eléctricos del cerebro: escucha el 'quiero mover el ratón a la derecha' y se lo pasa directamente al ordenador.",
+      "example": "Influye en devolver autonomía a personas con parálisis severa o ELA, permitiéndoles comunicarse, manejar un ordenador o controlar brazos robóticos solo con el pensamiento."
+    },
+    {
+      "id": "telomeros-envejecimiento",
+      "term": "Telómeros y senescencia celular",
+      "aliases": [
+        "telómeros",
+        "senescencia celular",
+        "células zombis",
+        "senolíticos"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Los extremos protectores del ADN que se van acortando con la edad hasta que la célula deja de dividirse y entra en modo envejecido.",
+      "explanation": "Cada vez que una célula se copia para renovar tus tejidos, los telómeros al final de sus cromosomas se gastan un poquito. Cuando se quedan muy cortos, la célula deja de dividirse (senescencia) para evitar volverse cancerosa; si muchas de estas 'células zombis' se acumulan, liberan sustancias inflamatorias que aceleran el envejecimiento.",
+      "analogy": "Los telómeros son como los capuchones de plástico de las puntas de los cordones: mientras están intactos el cordón no se deshilacha, pero cuando se gastan empieza a estropearse.",
+      "example": "Influye en toda la nueva medicina de la longevidad, que investiga fármacos llamados senolíticos para limpiar esas células envejecidas y frenar enfermedades crónicas."
+    },
+    {
+      "id": "biopsia-liquida",
+      "term": "Biopsia líquida",
+      "aliases": [
+        "biopsias líquidas",
+        "ADN tumoral circulante",
+        "ctDNA"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Un análisis de sangre avanzado capaz de detectar fragmentos diminutos de ADN de un tumor sin necesidad de operar ni pinchar el órgano.",
+      "explanation": "Los tumores liberan pequeñas trazas de su ADN al torrente sanguíneo. Mientras una biopsia tradicional requiere extraer un trocito de tejido con cirugía o aguja, la biopsia líquida busca esos restos genéticos en un tubo de sangre normal, permitiendo vigilar si un cáncer responde al tratamiento o si empieza a volver.",
+      "analogy": "Es como analizar el agua de un río río abajo para detectar rastros de un mineral concreto sin tener que excavar todavía la montaña de donde procede.",
+      "example": "Influye en diagnosticar recaídas meses antes de que se vean en un escáner y en elegir terapias dirigidas mucho menos agresivas para cada paciente."
+    },
+    {
+      "id": "fagos-bacteriofagos",
+      "term": "Bacteriófagos (Terapia con fagos)",
+      "aliases": [
+        "bacteriófagos",
+        "fagos",
+        "fagoterapia"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Virus inofensivos para los humanos que cazan y destruyen exclusivamente bacterias concretas, incluso las resistentes a antibióticos.",
+      "explanation": "Los bacteriófagos son los enemigos naturales de las bacterias en la naturaleza: cada tipo de fago reconoce solo a una bacteria específica, se pega a ella, entra y la revienta desde dentro sin tocar tus células ni tu flora beneficiosa. Ante el aumento de superbacterias resistentes, la medicina está recuperando esta terapia.",
+      "analogy": "Mientras un antibiótico es como una bomba que arrasa bacterias malas y buenas a la vez, un bacteriófago es un francotirador teledirigido que solo elimina al culpable exacto.",
+      "example": "Influye en salvar la vida de pacientes con infecciones hospitalarias graves frente a las que ya no funcionaba ningún antibiótico convencional."
+    },
+    {
+      "id": "barrera-hematoencefalica",
+      "term": "Barrera hematoencefálica",
+      "aliases": [
+        "barrera cerebral",
+        "BHE"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "El filtro ultraselectivo de los vasos sanguíneos del cerebro que bloquea toxinas y microbios, pero también impide el paso a casi todos los medicamentos.",
+      "explanation": "Tu cerebro es tan delicado que sus capilares tienen las paredes selladas mucho más herméticamente que en el resto del cuerpo. Solo deja pasar oxígeno, glucosa y moléculas muy concretas. Eso te protege a diario, pero supone un muro enorme cuando los médicos intentan llevar fármacos contra tumores cerebrales o alzhéimer.",
+      "analogy": "Es como el control de seguridad más estricto de un aeropuerto VIP: evita que entre cualquier intruso peligroso, pero también frena paquetes útiles si no llevan el pase exacto.",
+      "example": "Influye en nuevas técnicas médicas (como ultrasonidos focalizados) que abren temporalmente esta barrera durante minutos para que el tratamiento llegue justo a la zona afectada del cerebro."
+    },
+    {
+      "id": "organoides",
+      "term": "Organoides",
+      "aliases": [
+        "organoide",
+        "miniórganos",
+        "mini-órganos"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Versiones en miniatura de órganos humanos cultivadas en laboratorio a partir de células madre para investigar enfermedades y probar fármacos.",
+      "explanation": "No son órganos completos listos para trasplantar, sino estructuras milimétricas en 3D (de intestino, hígado, riñón o cerebro) que imitan cómo funciona el tejido real. Permiten crear un mini-tumor con células de un paciente concreto para probar diez medicamentos fuera de su cuerpo antes de elegir el que mejor funciona.",
+      "analogy": "Son como maquetas vivas a escala de un edificio que permiten probar si aguanta un terremoto antes de hacer la reforma en la casa real.",
+      "example": "Influye en reducir la experimentación con animales y en avanzar hacia una medicina personalizada donde cada tratamiento se prueba primero en un 'gemelo celular' del paciente."
+    },
+    {
+      "id": "captura-directa-carbono",
+      "term": "Captura directa de carbono (DAC)",
+      "aliases": [
+        "DAC",
+        "captura de carbono",
+        "captura directa del aire",
+        "almacenamiento de CO2"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Plantas industriales con ventiladores gigantes y filtros químicos que aspiran dióxido de carbono directamente del aire para enterrarlo bajo tierra.",
+      "explanation": "A diferencia de los filtros en chimeneas de fábricas, la captura directa de aire intenta sacar CO2 ya mezclado en la atmósfera y convertirlo en piedra inyectándolo en rocas subterráneas profundas. Es técnicamente posible, pero todavía resulta muy cara y consume mucha energía limpia.",
+      "analogy": "Es como instalar aspiradoras gigantes de aire para limpiar el humo que ya se escapó por toda la habitación, aunque siempre sale mucho más barato apagar antes lo que está echando humo.",
+      "example": "Influye en los planes climáticos de aerolíneas y grandes tecnológicas, que invierten en estas plantas para compensar emisiones muy difíciles de eliminar, como las de la aviación."
+    },
+    {
+      "id": "venta-en-corto",
+      "term": "Venta en corto (Short selling)",
+      "aliases": [
+        "short selling",
+        "ponerse corto",
+        "posiciones cortas",
+        "bajistas"
+      ],
+      "category": "Economía",
+      "shortDef": "Una operación bursátil para ganar dinero cuando el precio de una acción baja, vendiendo primero acciones prestadas y comprándolas después más baratas.",
+      "explanation": "En vez de comprar barato y vender caro, quien se pone en corto pide prestadas acciones a un bróker y las vende hoy a 100 euros. Si la empresa cae a 60 euros, las recompra más baratas, las devuelve al dueño y se queda los 40 euros de diferencia. Pero si la acción sube sin parar, sus pérdidas pueden ser ilimitadas.",
+      "analogy": "Es como pedirle prestado un móvil nuevo a un amigo, venderlo hoy por 1.000 euros apostando a que bajará de precio, comprarlo el mes que viene por 700 para devolvérselo y quedarte 300.",
+      "example": "Influye en detectar fraudes contables (muchos fondos bajistas investigan empresas que mienten en sus cuentas), aunque en crisis los reguladores a veces la prohíben temporalmente para frenar el pánico."
+    },
+    {
+      "id": "derivados-financieros",
+      "term": "Derivados financieros (Futuros y Opciones)",
+      "aliases": [
+        "derivados",
+        "futuros financieros",
+        "opciones financieras",
+        "mercado de derivados"
+      ],
+      "category": "Economía",
+      "shortDef": "Contratos cuyo valor depende del precio futuro de otra cosa (petróleo, trigo, acciones o divisas), usados para asegurarse contra cambios bruscos o para especular.",
+      "explanation": "Un derivado no es comprar trigo o petróleo hoy, sino firmar un acuerdo sobre a qué precio se comprará o venderá dentro de unos meses. Sirven para dar estabilidad a agricultores y aerolíneas, pero como permiten apostar cantidades enormes poniendo poco dinero delante, también pueden amplificar crisis financieras.",
+      "analogy": "Es como reservar hoy el precio del billete de avión para el próximo verano: si los vuelos se disparan sales ganando tranquilidad, y si bajan pagaste de más por asegurar el precio.",
+      "example": "Influye en el precio real de la gasolina, los vuelos o la electricidad: muchas aerolíneas compran futuros de combustible para que una subida repentina del petróleo no las arruine."
+    },
+    {
+      "id": "flexibilizacion-cuantitativa",
+      "term": "Flexibilización cuantitativa (QE)",
+      "aliases": [
+        "Quantitative Easing",
+        "QE",
+        "expansión cuantitativa",
+        "compra de activos"
+      ],
+      "category": "Economía",
+      "shortDef": "La herramienta de emergencia con la que un banco central crea dinero electrónico para comprar bonos masivamente e inyectar liquidez en la economía.",
+      "explanation": "Cuando los tipos de interés ya están en el 0 % y la economía sigue bloqueada en una crisis grave, los bancos centrales usan el Quantitative Easing: compran deuda de Estados y empresas a gran escala. Eso abarata la financiación y calma los mercados, pero si se abusa demasiado puede inflar burbujas en bolsa, vivienda o precios.",
+      "analogy": "Es como ponerle suero intravenoso directamente a la economía en la UCI cuando las pastillas normales (bajar tipos de interés) ya no bastan.",
+      "example": "Influye en explicar por qué tras la pandemia las bolsas y la vivienda subieron con fuerza pese al parón inicial, y por qué retirar ese dinero después suele causar turbulencias."
+    },
+    {
+      "id": "curva-de-tipos-invertida",
+      "term": "Curva de tipos invertida",
+      "aliases": [
+        "inversión de la curva",
+        "curva de rendimientos invertida",
+        "curva de bonos"
+      ],
+      "category": "Economía",
+      "shortDef": "Una situación anómala en la que prestar dinero a un país a corto plazo paga más intereses que prestárselo a largo plazo, lo que suele avisar de recesión.",
+      "explanation": "Lo normal es pedir más interés por prestar tu dinero 10 años que por prestarlo 2 años, porque en diez años pueden pasar más cosas. Cuando la curva se invierte y el bono a 2 años paga más que el de 10, significa que los inversores esperan que la economía se enfríe pronto y los bancos centrales tengan que bajar tipos.",
+      "analogy": "Es como si un banco te pagara más interés por dejar tu dinero bloqueado un mes que por dejarlo diez años: señal de que espera tiempos más flojos en el futuro.",
+      "example": "Influye en que bancos, empresas y prensa económica la vigilen como un radar: históricamente ha precedido a casi todas las recesiones de Estados Unidos con varios meses de antelación."
+    },
+    {
+      "id": "carry-trade",
+      "term": "Carry trade",
+      "aliases": [
+        "carry trade del yen",
+        "arbitraje de tipos",
+        "operación carry"
+      ],
+      "category": "Economía",
+      "shortDef": "Pedir dinero prestado muy barato en la moneda de un país con tipos bajísimos para invertirlo en otro país donde paga mucho más interés.",
+      "explanation": "Durante años, grandes fondos pedían préstamos en yenes japoneses casi al 0 % de interés, los cambiaban a dólares y compraban bonos o acciones tecnológicas estadounidenses que rendían mucho más. Todo va genial mientras Japón no suba tipos ni su moneda se encarezca; si eso cambia de golpe, todos venden a la vez para devolver el préstamo.",
+      "analogy": "Es como pedir un préstamo al 0 % a un familiar y meter ese dinero en una cuenta que te da el 5 %, pero con el riesgo de que te pida devolverlo justo el día en que tu inversión cae.",
+      "example": "Influye en sustos bursátiles globales aparentemente salidos de la nada: una pequeña subida de tipos en Japón puede provocar caídas bruscas en Wall Street y Europa en cuestión de horas."
+    },
+    {
+      "id": "apalancamiento-financiero",
+      "term": "Apalancamiento financiero",
+      "aliases": [
+        "apalancamiento",
+        "invertir apalancado",
+        "margin call",
+        "llamada de margen"
+      ],
+      "category": "Economía",
+      "shortDef": "Usar dinero prestado para hacer una inversión mucho más grande que tus propios ahorros, multiplicando tanto las posibles ganancias como las pérdidas.",
+      "explanation": "Si pones 10.000 euros tuyos y pides 90.000 prestados para comprar un activo de 100.000, estás apalancado 10 a 1. Si el activo sube un 10 %, ganas 10.000 euros (duplicas tu dinero); pero si baja solo un 10 %, pierdes todo lo que pusiste y el bróker puede cerrar tu operación a la fuerza (margin call).",
+      "analogy": "Es como usar una palanca larga para levantar una roca pesada: te da una fuerza enorme, pero si se te resbala te golpea con mucha más violencia.",
+      "example": "Influye tanto en tu vida cotidiana (una hipoteca es una forma de apalancamiento) como en caídas violentas de criptomonedas o fondos de inversión cuando el exceso de deuda fuerza ventas en cadena."
+    },
+    {
+      "id": "short-squeeze",
+      "term": "Estrangulamiento de cortos (Short squeeze)",
+      "aliases": [
+        "short squeeze",
+        "apretón de cortos",
+        "cierre de cortos"
+      ],
+      "category": "Economía",
+      "shortDef": "Una subida explosiva y repentina de una acción cuando quienes habían apostado a que bajaría se ven obligados a comprarla a toda prisa para frenar sus pérdidas.",
+      "explanation": "Si muchos fondos han vendido en corto una empresa esperando que quiebre, pero de repente la acción empieza a subir con fuerza, esos fondos pierden dinero cada segundo. Para cerrar su apuesta tienen que comprar acciones en el mercado, y esas compras forzadas hacen subir el precio todavía más rápido en una bola de nieve.",
+      "analogy": "Es como un teatro abarrotado donde alguien grita fuego y todos corren a la vez hacia la misma puerta pequeña: el pánico por salir empuja el precio de la salida hasta las nubes.",
+      "example": "Influye en fenómenos bursátiles virales como el caso GameStop, donde miles de pequeños inversores coordinados dispararon una acción y causaron pérdidas multimillonarias a grandes fondos."
+    },
+    {
+      "id": "riesgo-sistemico",
+      "term": "Riesgo sistémico",
+      "aliases": [
+        "efecto contagio financiero",
+        "too big to fail",
+        "demasiado grande para caer"
+      ],
+      "category": "Economía",
+      "shortDef": "El peligro de que la quiebra de una sola gran entidad financiera arrastre en cadena a bancos, empresas y ahorradores de todo el sistema económico.",
+      "explanation": "Los grandes bancos y fondos están conectados entre sí mediante préstamos, seguros y derivados. Si uno gigante cae, deja de pagar a otros diez, el miedo congela el crédito y las empresas sanas tampoco pueden pagar nóminas. Por eso se vigila a las entidades 'demasiado grandes para caer' con reglas más estrictas.",
+      "analogy": "Es como quitar la viga central de un edificio: no se cae solo un tabique, sino que amenaza con venirse abajo toda la estructura.",
+      "example": "Influye en por qué en 2008 la caída de Lehman Brothers desató una crisis mundial y por qué hoy los bancos centrales exigen colchones extra de capital a los bancos sistémicos."
+    },
+    {
+      "id": "bono-basura",
+      "term": "Bono basura (High Yield)",
+      "aliases": [
+        "bonos basura",
+        "high yield",
+        "alto rendimiento",
+        "deuda especulativa"
+      ],
+      "category": "Economía",
+      "shortDef": "Deuda emitida por empresas o países con mayor riesgo de no poder pagar, que por eso ofrecen intereses mucho más altos para convencer a los inversores.",
+      "explanation": "Las agencias de calificación ponen notas a la solvencia de quien pide dinero prestado. Cuando una empresa tiene muchas deudas o un negocio incierto, sus bonos bajan a categoría especulativa o 'bono basura'. No significa que vaya a quebrar seguro, sino que pagas menos y cobras más interés a cambio de asumir mayor riesgo de impago.",
+      "analogy": "Es como prestarle dinero a un amigo que ya tiene varias deudas pendientes: solo aceptas si te promete devolverte un interés mucho más alto que el de un banco seguro.",
+      "example": "Influye en saber qué pasa cuando las noticias dicen que la deuda de una empresa pasa a 'bono basura': muchos fondos conservadores están obligados por norma a venderla, encareciendo su financiación."
+    },
+    {
+      "id": "banco-en-la-sombra",
+      "term": "Banca en la sombra (Shadow Banking)",
+      "aliases": [
+        "shadow banking",
+        "banca paralela",
+        "entidades financieras no bancarias"
+      ],
+      "category": "Economía",
+      "shortDef": "Fondos de inversión, aseguradoras y plataformas privadas que prestan dinero y financian empresas igual que un banco, pero sin la misma vigilancia ni garantía de depósitos.",
+      "explanation": "Tras la crisis de 2008 se endurecieron muchísimo las reglas sobre los bancos tradicionales. Como respuesta, una parte enorme del crédito mundial pasó a fondos privados y fintech que operan fuera de la licencia bancaria clásica. Aportan financiación rápida, pero los bancos centrales temen no ver a tiempo los riesgos ocultos ahí dentro.",
+      "analogy": "Es como un sistema de taxis alternativos que transporta a tanta gente como los taxis oficiales, pero circulando con menos inspecciones y sin el mismo seguro obligatorio.",
+      "example": "Influye en la estabilidad financiera actual: hoy más de la mitad del crédito empresarial en algunas economías viene de esta banca paralela, cuyo riesgo preocupa al BCE y al FMI."
+    },
+    {
+      "id": "problema-p-vs-np",
+      "term": "Problema P vs. NP",
+      "aliases": [
+        "P vs NP",
+        "P igual a NP",
+        "complejidad computacional"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "La gran pregunta sin resolver de las matemáticas que plantea si cualquier problema cuya solución es fácil de comprobar también es fácil de resolver.",
+      "explanation": "Hacer un sudoku gigante puede llevarte horas, pero comprobar si ya está bien resuelto lleva segundos. Lo mismo pasa con las rutas de reparto o la criptografía: verificar una clave es fácil, encontrarla parece dificilísimo. Si alguien demostrara que P = NP, existirían atajos rápidos para resolver problemas hoy imposibles.",
+      "analogy": "Es preguntarse si saber reconocer al instante que un puzle de diez mil piezas está bien montado significa que también existe un truco secreto para montarlo en un segundo.",
+      "example": "Influye en todo el mundo moderno: vale un millón de dólares de premio, y si resultara que P = NP casi toda la ciberseguridad actual se desplomaría mientras la medicina y la logística darían un salto gigantesco."
+    },
+    {
+      "id": "teoria-del-caos",
+      "term": "Teoría del caos y efecto mariposa",
+      "aliases": [
+        "efecto mariposa",
+        "sistemas caóticos",
+        "teoría del caos"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "El estudio de sistemas donde un cambio minúsculo al principio provoca consecuencias enormes e impredecibles con el paso del tiempo.",
+      "explanation": "Que un sistema sea caótico no significa que funcione al azar, sino que es ultrasensible a las condiciones iniciales. En la atmósfera, una diferencia microscópica de temperatura hoy que ningún termómetro puede medir se multiplica día tras día hasta cambiar por completo si lloverá o hará sol dentro de dos semanas.",
+      "analogy": "Es como soltar dos hojas casi en el mismo punto de un arroyo con piedras: al principio bajan juntas, pero un milímetro de diferencia acaba enviando una a cada orilla.",
+      "example": "Influye en por qué ningún superordenador puede decirte con fiabilidad exacta si lloverá en tu boda dentro de un mes, y explica también cambios bruscos en tráfico, clima o mercados."
+    },
+    {
+      "id": "paradoja-de-simpson",
+      "term": "Paradoja de Simpson",
+      "aliases": [
+        "efecto Simpson",
+        "paradoja estadística"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Una trampa estadística en la que una tendencia que aparece en varios grupos por separado se invierte por completo cuando los mezclas todos juntos.",
+      "explanation": "Ocurre cuando hay una variable oculta desequilibrada. Por ejemplo, el tratamiento A puede ser mejor que el B tanto en casos leves como en casos graves por separado; pero si el tratamiento A se aplicó sobre todo a los pacientes más graves, al sumar el total parecerá engañosamente que el B cura a más gente.",
+      "analogy": "Es como comparar a dos cirujanos por su porcentaje global de éxito sin notar que el mejor opera siempre los casos más desesperados y el otro solo operaciones sencillas.",
+      "example": "Influye en no dejarse engañar por titulares de estudios médicos, salarios o educación: siempre hay que preguntarse si están mezclando grupos muy distintos en un solo promedio."
+    },
+    {
+      "id": "entropia",
+      "term": "Entropía",
+      "aliases": [
+        "entropía termodinámica",
+        "entropía de la información",
+        "segunda ley de la termodinámica"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "La medida del desorden o de la incertidumbre en un sistema, que en física tiende siempre a aumentar y en informática marca cuánta información nueva hay.",
+      "explanation": "En física, la entropía explica por qué el café caliente se enfría solo, por qué una taza rota no se recompone sola y por qué el tiempo va hacia delante. En teoría de la información (Shannon), mide lo impredecible que es un mensaje: cuanto más aleatoria e imprevisible es una contraseña, mayor entropía tiene y más segura es.",
+      "analogy": "Una habitación ordenada solo tiene una forma de estar recogida, pero miles de formas de estar desordenada: sin esfuerzo constante, todo tiende naturalmente hacia el desorden.",
+      "example": "Influye tanto en el límite máximo de eficiencia de motores y centrales eléctricas como en comprimir archivos ZIP o generar contraseñas realmente imposibles de adivinar."
+    },
+    {
+      "id": "cisne-negro",
+      "term": "Cisne negro y ley de potencias",
+      "aliases": [
+        "cisne negro",
+        "ley de potencias",
+        "colas pesadas",
+        "eventos extremos"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Un suceso rarísimo e inesperado con un impacto gigantesco, típico de mundos gobernados por extremos más que por promedios tranquilos.",
+      "explanation": "A diferencia de la estatura humana (donde nadie mide 10 metros), en finanzas, pandemias, guerras o éxito en internet rige la ley de potencias: unos pocos eventos extremos pesan más que todo lo demás junto. Un cisne negro (popularizado por Nassim Taleb) es un golpe que nadie vio venir pero que después todos creen que era obvio.",
+      "analogy": "Es como un pavo al que dan de comer todos los días durante mil días y concluye por estadística que el granjero le adora… justo la víspera de Navidad.",
+      "example": "Influye en cómo se diseñan seguros, planes de emergencia o carteras de inversión para sobrevivir a crisis raras (como la pandemia de 2020 o el desplome de 2008) sin quedar arruinados."
+    },
+    {
+      "id": "sesgo-de-supervivencia",
+      "term": "Sesgo de supervivencia",
+      "aliases": [
+        "sesgo del superviviente",
+        "survivorship bias"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "El error lógico de sacar conclusiones fijándote solo en los casos que tuvieron éxito o sobrevivieron, ignorando a todos los que fracasaron y ya no se ven.",
+      "explanation": "En la Segunda Guerra Mundial, los ingenieros miraban los agujeros de bala de los aviones que regresaban para reforzar esas zonas, hasta que el matemático Abraham Wald señaló que debían reforzar justo las zonas sin agujeros: los aviones alcanzados allí eran los que nunca volvían.",
+      "analogy": "Es como escuchar a tres multimillonarios que dejaron la universidad y concluir que abandonar los estudios te hace rico, olvidando a los miles que la dejaron y no salieron en la tele.",
+      "example": "Influye en leer con ojo crítico libros de autoayuda empresarial, rentabilidades históricas de fondos (que borran los fondos que quebraron) y consejos de inversión."
+    },
+    {
+      "id": "simulacion-montecarlo",
+      "term": "Simulación de Montecarlo",
+      "aliases": [
+        "método de Montecarlo",
+        "simulaciones Montecarlo"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Una técnica informática que repite miles o millones de veces un escenario con pequeñas variaciones al azar para descubrir qué resultados son más probables.",
+      "explanation": "Cuando un problema real tiene demasiadas piezas inciertas para resolverlo con una sola fórmula exacta (como el clima, el tráfico aéreo o tu plan de jubilación a 30 años), un ordenador simula diez mil futuros posibles lanzando dados matemáticos y mide en qué porcentaje de ellos todo sale bien.",
+      "analogy": "En vez de intentar adivinar con una fórmula si ganarás un juego de mesa complejo, juegas cien mil partidas rapidísimas en el ordenador y ves cuántas ganas.",
+      "example": "Influye en calcular si tus ahorros aguantarán toda la jubilación incluso con malas rachas de bolsa, predecir trayectorias de huracanes o diseñar reactores nucleares seguros."
+    },
+    {
+      "id": "cadena-de-markov",
+      "term": "Cadena de Markov",
+      "aliases": [
+        "cadenas de Markov",
+        "modelo de Markov",
+        "proceso de Markov"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Un modelo matemático en el que la probabilidad de lo que pasará en el siguiente paso depende únicamente de dónde estás ahora, y no de todo tu pasado.",
+      "explanation": "Muchos sistemas complejos se simplifican enormemente usando cadenas de Markov: asignas probabilidades de pasar de un estado a otro (por ejemplo, de 'soleado' a 'nublado', o de una palabra escrita a la siguiente). Fue una pieza clave en el algoritmo original PageRank con el que nació Google.",
+      "analogy": "Es como jugar al Monopoly o a la Oca: tus probabilidades en la siguiente tirada dependen solo de la casilla en la que estás ahora, no de cómo llegaste hasta ella.",
+      "example": "Influye en el texto predictivo de tu móvil, en calcular colas de espera en hospitales o redes de internet, y en modelar la evolución de clientes o epidemias."
+    },
+    {
+      "id": "regresion-a-la-media",
+      "term": "Regresión a la media",
+      "aliases": [
+        "vuelta a la media",
+        "regresión hacia la media"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "El fenómeno estadístico por el cual, después de un resultado extraordinariamente bueno o malo, el siguiente suele acercarse de nuevo a lo normal.",
+      "explanation": "En cualquier cosa donde influye algo de suerte (deporte, bolsa, dolor de espalda o exámenes), un pico extremo suele mezclar habilidad real con un golpe de suerte inusual. En el siguiente intento, la suerte rara vez se repite igual de extrema, así que el resultado vuelve a acercarse al promedio habitual.",
+      "analogy": "Si un jugador de baloncesto normal mete diez triples seguidos una noche, lo más probable es que en el siguiente partido vuelva a su porcentaje habitual, no que haya sufrido una maldición.",
+      "example": "Influye en no confundir la vuelta natural a lo normal con el efecto de un remedio milagroso (cuando te tomas algo en el peor día de un catarro y al día siguiente mejoras) o con el talento mágico de un gestor bursátil."
+    },
+    {
+      "id": "teorema-incompletitud-godel",
+      "term": "Teoremas de incompletitud de Gödel",
+      "aliases": [
+        "teorema de Gödel",
+        "incompletitud de Gödel",
+        "Kurt Gödel"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "La demostración matemática de que ningún sistema de reglas lógicas lo bastante rico puede demostrar todas las verdades ni garantizar por sí mismo que no tiene contradicciones.",
+      "explanation": "A principios del siglo XX los matemáticos soñaban con crear un gran libro de reglas definitivo del que salieran todas las verdades matemáticas de forma automática. En 1931, Kurt Gödel demostró con lógica pura que eso es imposible: siempre existirán afirmaciones verdaderas que el sistema no puede probar desde dentro.",
+      "analogy": "Es como la frase 'esta oración no se puede demostrar': si pudieras demostrarla sería falsa, así que si el sistema no miente, tiene que haber verdades fuera de su alcance.",
+      "example": "Influye en los cimientos mismos de la informática moderna (inspiró a Alan Turing) y marca un límite filosófico y técnico a lo que cualquier algoritmo o IA basada en reglas puede llegar a resolver."
+    },
+    {
+      "id": "efecto-bruselas",
+      "term": "Efecto Bruselas",
+      "aliases": [
+        "Brussels Effect",
+        "poder regulatorio europeo"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "El fenómeno por el cual las normas estrictas de la Unión Europea acaban convirtiéndose en el estándar mundial porque a las grandes empresas les sale más barato aplicarlas en todos lados.",
+      "explanation": "El mercado europeo tiene más de 450 millones de consumidores con alto poder adquisitivo. Cuando la UE exige un cargador único USB-C, privacidad estricta (RGPD) o reglas para la inteligencia artificial, multinacionales estadounidenses o asiáticas prefieren adaptar su producto global a la norma europea antes que fabricar dos versiones distintas.",
+      "analogy": "Es como un restaurante que adapta toda su cocina a las normas sanitarias del inspector más exigente de la ciudad: al final, todos los clientes de otros barrios también salen beneficiados.",
+      "example": "Influye en que hoy el iPhone use cargador USB-C en todo el mundo o que webs estadounidenses te pidan permiso de cookies gracias a leyes aprobadas en Bruselas."
+    },
+    {
+      "id": "neutralidad-de-la-red",
+      "term": "Neutralidad de la red",
+      "aliases": [
+        "net neutrality",
+        "internet neutral"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "El principio legal que obliga a las operadoras de internet a tratar todos los datos por igual, sin frenar ni cobrar peaje extra a unas webs o apps frente a otras.",
+      "explanation": "Sin neutralidad de la red, tu compañía de fibra o móvil podría hacer que su propia plataforma de vídeo cargue rapidísimo mientras frena a la competencia, o cobrarte un suplemento aparte para usar WhatsApp o Netflix. En Europa está protegida por ley para garantizar una competencia justa y libertad de acceso.",
+      "analogy": "Es como una carretera pública donde el asfalto trata igual a un camión de fruta local que al de un gran supermercado, sin crear carriles lentos para hundir a los pequeños.",
+      "example": "Influye en que una startup pequeña o un periódico independiente pueda llegar a tu pantalla a la misma velocidad que un gigante tecnológico sin pagar peajes a las telecos."
+    },
+    {
+      "id": "arbitraje-internacional",
+      "term": "Arbitraje internacional (CIADI)",
+      "aliases": [
+        "CIADI",
+        "ISDS",
+        "tribunal arbitral",
+        "laudo arbitral"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Tribunales privados internacionales donde empresas extranjeras pueden demandar directamente a un Estado si un cambio de leyes arruina su inversión.",
+      "explanation": "Muchos tratados internacionales de inversión incluyen cláusulas para que una empresa no tenga que litigar en los juzgados del país donde invirtió, sino ante árbitros internacionales (como el CIADI del Banco Mundial). Sus fallos, llamados laudos, pueden condenar a países a pagar indemnizaciones multimillonarias.",
+      "analogy": "Es como pactar en un contrato que, si surge una pelea con un ayuntamiento, el conflicto no lo resuelva el juez del pueblo sino un jurado privado neutral elegido fuera.",
+      "example": "Influye en los presupuestos públicos de muchos países —incluida ESPAÑA 🇪🇸, que ha afrontado decenas de arbitrajes por recortes pasados a las primas de renovables— y en el debate sobre soberanía climática."
+    },
+    {
+      "id": "cables-submarinos-chokepoints",
+      "term": "Cables submarinos y puntos de estrangulamiento",
+      "aliases": [
+        "cables submarinos",
+        "chokepoints",
+        "puntos de estrangulamiento",
+        "cuellos de botella geopolíticos"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Las infraestructuras físicas críticas —cables en el fondo del mar y estrechos marítimos— por donde pasa casi todo internet y el comercio mundial.",
+      "explanation": "Aunque hablemos de 'la nube', más del 95 % de los datos de internet entre continentes viaja por cables de fibra óptica del grosor de una manguera tendidos en el lecho marino. Igual ocurre con barcos de petróleo y mercancías en estrechos como Suez, Ormuz, Malaca o Panamá: bloquear o sabotear uno paraliza medio planeta.",
+      "analogy": "Son las arterias principales del cuerpo humano: ocupan muy poco espacio en el mapa, pero si se tapa una sola, todo el organismo entra en crisis al instante.",
+      "example": "Influye en precios de productos, pagos bancarios internacionales y seguridad nacional: cuando un ancla o un sabotaje corta cables en el mar Rojo o el Báltico, las telecomunicaciones y el comercio se resienten al momento."
+    },
+    {
+      "id": "ley-extraterritorial",
+      "term": "Extraterritorialidad legal",
+      "aliases": [
+        "leyes extraterritoriales",
+        "sanciones secundarias",
+        "alcance extraterritorial"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "La capacidad de una potencia de aplicar sus propias leyes y multas a empresas o ciudadanos extranjeros aunque actúen fuera de su territorio.",
+      "explanation": "Por norma general, las leyes de un país acaban en sus fronteras. Sin embargo, potencias como Estados Unidos (usando el peso del dólar y su tecnología) o la UE (en privacidad) imponen sanciones a empresas de terceros países si comercian con países sancionados o manejan datos de sus ciudadanos.",
+      "analogy": "Es como si un club muy famoso te dijera que, aunque estés en otro barrio, si haces negocios con alguien vetado por ellos te expulsan para siempre y te congelan la cuenta.",
+      "example": "Influye en por qué bancos o fabricantes europeos obedecen a veces sanciones decididas en Washington aunque no sean leyes europeas: el riesgo de quedar expulsados del sistema del dólar es letal."
+    },
+    {
+      "id": "guerra-hibrida",
+      "term": "Guerra híbrida",
+      "aliases": [
+        "amenazas híbridas",
+        "zona gris",
+        "guerra en la zona gris"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Una estrategia de conflicto que mezcla ciberataques, desinformación, sabotajes encubiertos y presión económica sin llegar a declarar una guerra militar abierta.",
+      "explanation": "En lugar de enviar tanques cruzando una frontera, un Estado puede desestabilizar a un rival hackeando hospitales, difundiendo bulos masivos en elecciones, cortando el gas o dañando cables submarinos con barcos civiles. Como se mantiene por debajo del umbral de guerra clásica, resulta muy difícil responder legal y militarmente.",
+      "analogy": "Es como un vecino hostil que nunca te pega directamente para que no llames a la policía, pero te pincha las ruedas de noche, difunde rumores falsos y te corta la llave del agua.",
+      "example": "Influye en que hoy la defensa europea invierta casi tanto en ciberseguridad, satélites y verificación informativa como en equipamiento militar tradicional."
+    },
+    {
+      "id": "tierras-raras",
+      "term": "Tierras raras y minerales críticos",
+      "aliases": [
+        "tierras raras",
+        "minerales críticos",
+        "litio y cobalto",
+        "imanes permanentes"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Un grupo de elementos químicos indispensables para fabricar móviles, coches eléctricos, turbinas eólicas y radares, cuyo refinado está muy concentrado en pocos países.",
+      "explanation": "Pese a su nombre, las tierras raras no son tan escasas en la corteza terrestre, pero extraerlas y refinarlas es sucio, caro y complejo. China controla gran parte del procesado mundial de estos materiales (y de otros críticos como el litio o el grafito), lo que le da una enorme palanca comercial y estratégica.",
+      "analogy": "Son como las especias en una receta gourmet: hacen falta gramos diminutos, pero sin ellas no puedes fabricar ni el motor de un coche eléctrico ni el altavoz de tu teléfono.",
+      "example": "Influye en la carrera de Europa y Estados Unidos por abrir minas propias, reciclar baterías y asegurar suministros para que la transición energética no dependa de un solo país."
+    },
+    {
+      "id": "derecho-al-olvido",
+      "term": "Derecho al olvido",
+      "aliases": [
+        "derecho de supresión",
+        "desindexación en Google",
+        "olvido digital"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "El derecho legal en Europa a pedir a buscadores como Google que dejen de mostrar enlaces a información vieja, inexacta o irrelevante al buscar tu nombre.",
+      "explanation": "Nacido de una sentencia europea impulsada desde ESPAÑA 🇪🇸 en 2014, el derecho al olvido no borra la noticia original de la hemeroteca de un periódico, pero sí rompe el enlace directo cuando alguien busca tu nombre. Se busca equilibrar la libertad de información con el derecho a rehacer tu vida sin que un error menor de hace 20 años te persiga siempre.",
+      "analogy": "No arranca la página del libro en la biblioteca, pero sí borra tu nombre del índice rápido de la entrada cuando el dato ya no tiene interés público actual.",
+      "example": "Influye en que cualquier ciudadano europeo pueda rellenar un formulario oficial para que deudas saldadas hace décadas o datos personales obsoletos no aparezcan en el primer resultado al buscarle para un empleo."
+    },
+    {
+      "id": "patentes-y-licencias-frand",
+      "term": "Patentes esenciales y licencias FRAND",
+      "aliases": [
+        "licencias FRAND",
+        "patentes esenciales",
+        "SEP"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Las reglas legales que obligan a quienes inventaron estándares básicos (como el 5G o el Wi-Fi) a licenciarlos a cualquier fabricante en condiciones justas y sin abusos.",
+      "explanation": "Para que tu móvil se conecte a cualquier antena del mundo todos deben usar el mismo estándar técnico (5G, Bluetooth, Wi-Fi), que contiene miles de patentes. Para evitar que el dueño de una patente clave bloquee a toda la competencia, la ley exige licencias FRAND (justas, razonables y no discriminatorias).",
+      "analogy": "Es como si alguien inventara el enchufe universal de todas las casas: puede cobrar un peaje razonable por su invento, pero no puede prohibir a otras marcas fabricar electrodomésticos compatibles.",
+      "example": "Influye en grandes batallas judiciales silenciosas entre empresas como Apple, Nokia, Qualcomm o Huawei que acaban repercutiendo en el precio final de móviles y coches conectados."
+    },
+    {
+      "id": "soberania-digital",
+      "term": "Soberanía digital",
+      "aliases": [
+        "autonomía estratégica digital",
+        "nube soberana",
+        "soberanía tecnológica"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "La capacidad de un país o región de controlar sus propios datos, servidores, chips e inteligencia artificial sin depender totalmente de empresas o leyes extranjeras.",
+      "explanation": "Hoy gran parte de la nube, los sistemas operativos, los satélites y los modelos de IA que usa Europa pertenecen a corporaciones estadounidenses o chinas. La soberanía digital busca crear alternativas propias y exigir que datos sensibles (sanidad, justicia, defensa) queden bajo jurisdicción y control local.",
+      "analogy": "Es como no guardar todas las llaves de tu casa, tu despensa y tu generador eléctrico en el garaje de un vecino, por bien que te lleves con él hoy.",
+      "example": "Influye en inversiones europeas multimillonarias en fábricas de chips, superordenadores públicos y modelos de IA europeos para no quedar vulnerables ante crisis políticas o cortes de servicio."
+    },
+    {
+      "id": "boson-de-higgs",
+      "term": "Bosón de Higgs",
+      "aliases": [
+        "campo de Higgs",
+        "partícula de Dios",
+        "mecanismo de Higgs"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La partícula asociada a un campo invisible que llena todo el universo y explica por qué las partículas elementales tienen masa.",
+      "explanation": "Sin el campo de Higgs, los electrones y otras partículas básicas viajarían a la velocidad de la luz sin poder unirse nunca para formar átomos, estrellas ni personas. El bosón de Higgs, descubierto en el CERN en 2012, fue la prueba física de que ese campo existe en todo el espacio.",
+      "analogy": "Es como cruzar una piscina llena de agua: un pez muy aerodinámico (como la luz) pasa sin frenarse, pero una persona siente resistencia al avanzar; esa resistencia del campo es lo que percibimos como masa.",
+      "example": "Influye en completar el mapa fundamental de cómo está construida toda la materia del universo y en buscar pistas sobre qué hay más allá de la física conocida."
+    },
+    {
+      "id": "antimateria",
+      "term": "Antimateria",
+      "aliases": [
+        "positrón",
+        "antipartícula",
+        "aniquilación materia-antimateria"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La versión espejo de la materia normal, con carga eléctrica opuesta, que al tocar materia corriente se convierte al instante en energía pura.",
+      "explanation": "Cada partícula normal (como el electrón) tiene una gemela de antimateria (el positrón). Cuando ambas se encuentran se destruyen mutuamente liberando radiación gamma con una eficiencia energética muy superior a la nuclear. Es rarísima en el universo y fabricarla en laboratorio cuesta fortunas.",
+      "analogy": "Es como sumar +1 y -1: al juntarlos desaparecen los dos números y todo lo que eran se transforma en un destello puro de energía.",
+      "example": "Aunque suene a ciencia ficción, ya influye hoy en medicina diaria: los escáneres PET de los hospitales detectan positrones de antimateria para localizar tumores con enorme precisión."
+    },
+    {
+      "id": "neutrinos",
+      "term": "Neutrinos",
+      "aliases": [
+        "neutrino",
+        "partícula fantasma",
+        "observatorio de neutrinos"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Partículas subatómicas casi sin masa y sin carga eléctrica que atraviesan planetas enteros y tu propio cuerpo por billones cada segundo sin chocar con nada.",
+      "explanation": "El Sol y las estrellas que explotan emiten cantidades colosales de neutrinos. Como casi nunca interactúan con la materia normal, pueden atravesar la Tierra entera de lado a lado sin enterarse. Para atrapar unos pocos, los científicos construyen detectores gigantes enterrados bajo montañas o en el hielo de la Antártida.",
+      "analogy": "Son como fantasmas minúsculos que cruzan paredes de hormigón armado como si fueran aire vacío: miles de millones pasan por tu uña ahora mismo sin dejarte ni un cosquilleo.",
+      "example": "Influye en ver el interior del Sol en tiempo real o detectar estrellas a punto de estallar horas antes de que llegue su luz, y se investiga para vigilar reactores nucleares a distancia."
+    },
+    {
+      "id": "acelerador-de-particulas",
+      "term": "Acelerador de partículas (CERN / LHC)",
+      "aliases": [
+        "LHC",
+        "Gran Colisionador de Hadrones",
+        "CERN",
+        "colisionador de partículas"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Un anillo subterráneo gigante con imanes superconductores que acelera partículas casi a la velocidad de la luz y las hace chocar para descubrir de qué está hecho el universo.",
+      "explanation": "El mayor del mundo es el LHC del CERN, un túnel circular de 27 kilómetros bajo la frontera entre Suiza y Francia. Al chocar protones a energías extremas, los detectores fotografían qué partículas nuevas brotan del impacto, recreando las condiciones de una fracción de segundo tras el Big Bang.",
+      "analogy": "Es como querer saber qué engranajes hay dentro de dos relojes suizos cerrados haciéndolos chocar a toda velocidad y grabando con una cámara ultrarrápida cada pieza que sale volando.",
+      "example": "Influye mucho más allá de la física teórica: en el CERN nació la World Wide Web (las páginas web), las pantallas táctiles capacitivas y avances clave en protonterapia contra el cáncer."
+    },
+    {
+      "id": "radiacion-de-hawking",
+      "term": "Radiación de Hawking",
+      "aliases": [
+        "evaporación de agujeros negros",
+        "Stephen Hawking"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La predicción teórica de que los agujeros negros no son eternos, sino que emiten un levísimo brillo cuántico que los hace evaporarse poco a poco.",
+      "explanation": "Stephen Hawking combinó la relatividad de Einstein con la física cuántica y dedujo que, justo en el borde de un agujero negro, pares de partículas cuánticas del vacío se separan: una cae dentro y la otra escapa al espacio, robándole una pizca diminuta de masa al agujero negro hasta que, tras eones inimaginables, desaparecería.",
+      "analogy": "Es como una hucha gigante que parece no perder nunca dinero, pero que suelta una moneda invisible cada mil millones de años hasta quedarse vacía al final de los tiempos.",
+      "example": "Influye en el mayor enigma teórico de la física actual: unir la gravedad de Einstein con la mecánica cuántica y resolver qué ocurre con la información que cae dentro de un agujero negro."
+    },
+    {
+      "id": "lente-gravitacional",
+      "term": "Lente gravitacional",
+      "aliases": [
+        "lentes gravitacionales",
+        "anillo de Einstein"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "El efecto por el cual una galaxia o cúmulo muy masivo curva el espacio a su alrededor y desvía la luz de objetos lejanos, actuando como una lupa cósmica natural.",
+      "explanation": "Según Einstein, la gravedad dobla la trayectoria de la luz igual que un cristal curvo. Cuando una galaxia enorme se interpone justo entre nosotros y otra galaxia mucho más lejana, agranda y distorsiona la imagen de la galaxia del fondo en arcos o anillos luminosos.",
+      "analogy": "Es como mirar una vela lejana a través del pie de una copa de cristal: la llama se estira, se multiplica y parece más grande.",
+      "example": "Influye en que telescopios como el James Webb puedan ver galaxias diminutas del universo primitivo que serían imposibles de detectar sin esta lupa natural, y permite 'pesar' la materia oscura invisible."
+    },
+    {
+      "id": "fondo-cosmico-microondas",
+      "term": "Fondo cósmico de microondas",
+      "aliases": [
+        "radiación de fondo",
+        "CMB",
+        "eco del Big Bang"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La luz más antigua del universo, un débil resplandor en microondas que llega desde todas las direcciones y funciona como la primera foto de bebé del cosmos.",
+      "explanation": "Unos 380.000 años después del Big Bang, el universo se enfrió lo suficiente para volverse transparente y liberar su primera luz. Con la expansión del cosmos durante 13.800 millones de años, esa luz se ha estirado hasta convertirse en microondas heladas que los satélites miden con enorme precisión.",
+      "analogy": "Es como las brasas tibias que siguen brillando suavemente en toda una habitación mucho después de que se apagara el fuego inicial.",
+      "example": "Influye en conocer con precisión la edad del universo (13.800 millones de años), su forma plana y la proporción exacta de materia normal, materia oscura y energía oscura."
+    },
+    {
+      "id": "paradoja-de-fermi",
+      "term": "Paradoja de Fermi",
+      "aliases": [
+        "gran filtro",
+        "ecuación de Drake",
+        "vida extraterrestre inteligente"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La contradicción entre la enorme cantidad de estrellas y planetas potencialmente habitables en la galaxia y la ausencia total de señales de civilizaciones extraterrestres.",
+      "explanation": "En nuestra galaxia hay cientos de miles de millones de estrellas, muchas millones de años más viejas que el Sol. El físico Enrico Fermi preguntó: si la vida inteligente fuera común, alguien ya habría dejado rastro o señal. Las explicaciones van desde que la vida compleja es rarísima hasta la hipótesis del 'Gran Filtro'.",
+      "analogy": "Es como entrar en un estadio con cien mil asientos donde debería haber un partido, encender las luces y encontrarte las gradas completamente en silencio.",
+      "example": "Influye en cómo los científicos diseñan la búsqueda de vida en exoplanetas y en reflexiones sobre qué riesgos globales (clima, IA, armas) debe superar una civilización tecnológica para sobrevivir."
+    },
+    {
+      "id": "escala-de-kardashov",
+      "term": "Escala de Kardashov",
+      "aliases": [
+        "civilización tipo I",
+        "civilización tipo II",
+        "esfera de Dyson"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una clasificación astronómica que mide el grado de avance tecnológico de una civilización según cuánta energía es capaz de aprovechar.",
+      "explanation": "Propuesta en 1964 por el astrofísico Nikolái Kardashov, distingue tres grandes niveles: Tipo I (aprovecha toda la energía disponible en su planeta), Tipo II (aprovecha toda la energía de su estrella) y Tipo III (toda la energía de su galaxia). La humanidad actual está alrededor de un 0,73, todavía camino del Tipo I.",
+      "analogy": "Es como clasificar una cocina según si usa una cerilla, una placa eléctrica entera o toda la central eléctrica de la ciudad.",
+      "example": "Influye en entender por qué la transición hacia energía solar, geotérmica y fusión nuclear marca el verdadero salto de escala del progreso humano y qué señales buscan los astrónomos en el cielo."
+    },
+    {
+      "id": "computacion-cuantica-topologica",
+      "term": "Qubits topológicos",
+      "aliases": [
+        "qubit topológico",
+        "fermiones de Majorana",
+        "computación topológica"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Un tipo experimental de qubit que guarda la información en la forma geométrica 'trenzada' de partículas especiales para resistir mucho mejor el ruido y los errores.",
+      "explanation": "Los qubits habituales son tan frágiles que cualquier vibración los arruina. Los qubits topológicos buscan codificar la información no en una sola partícula, sino en el 'nudo' que forman dos estados cuánticos separados. Igual que no puedes deshacer un nudo en una cuerda solo agitándola, el ruido normal no debería borrar el dato.",
+      "analogy": "Es la diferencia entre escribir un número en la arena de la playa (que cualquier ola borra) y hacer tres nudos en una cuerda gruesa (que aguantan aunque la sacudas).",
+      "example": "Influye en la carrera por ordenadores cuánticos estables: gigantes como Microsoft apuestan por esta vía porque, si funciona a escala, necesitaría muchísimos menos qubits de respaldo."
+    },
+    {
+      "id": "bateria-estado-solido",
+      "term": "Batería de estado sólido",
+      "aliases": [
+        "baterías de estado sólido",
+        "electrolito sólido"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Una nueva generación de baterías que sustituye el líquido inflamable interno por un material sólido, logrando más autonomía, carga más rápida y mucha mayor seguridad.",
+      "explanation": "Las baterías actuales de litio usan un líquido interior para mover cargas entre polos; si se dañan o sobrecalientan, ese líquido puede arder. Las de estado sólido reemplazan ese líquido por cerámica o polímeros sólidos que permiten empaquetar mucha más energía en el mismo peso y tamaño.",
+      "analogy": "Es como cambiar un vaso lleno de gasolina por un bloque sólido ultracompacto que guarda el doble de energía y no se derrama ni prende fuego si se golpea.",
+      "example": "Influye en el salto definitivo del coche eléctrico (autonomías de 1.000 km y recargas en 10 minutos) y en hacer posibles aviones eléctricos regionales y móviles con baterías de varios días."
+    },
+    {
+      "id": "reactores-modulares-smr",
+      "term": "Reactores nucleares modulares (SMR)",
+      "aliases": [
+        "SMR",
+        "pequeños reactores modulares",
+        "minirreactores nucleares"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Centrales nucleares mucho más pequeñas que las tradicionales, diseñadas para fabricarse en serie en una fábrica y transportarse en módulos hasta su ubicación.",
+      "explanation": "Una central nuclear clásica tarda más de diez años en construirse a medida y cuesta miles de millones. Los SMR generan menos potencia cada uno (hasta unos 300 MW), pero buscan reducir plazos y costes mediante fabricación en cadena y sistemas de refrigeración pasiva que se apagan solos si falla la luz.",
+      "analogy": "Es la diferencia entre construir una catedral piedra a piedra durante quince años y montar un edificio moderno con módulos prefabricados que salen revisados de fábrica.",
+      "example": "Influye en la enorme demanda eléctrica de la inteligencia artificial: empresas como Google, Amazon o Microsoft ya firman acuerdos con fabricantes de SMR para alimentar sus centros de datos sin emitir CO2."
+    },
+    {
+      "id": "grafeno",
+      "term": "Grafeno",
+      "aliases": [
+        "lámina de grafeno",
+        "materiales bidimensionales"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Una lámina de átomos de carbono dispuestos en panal de abeja de un solo átomo de grosor, cientos de veces más resistente que el acero y gran conductor.",
+      "explanation": "El grafeno es literalmente una sola capa del grafito de un lápiz común. Pese a ser casi transparente y ultraligero, conduce la electricidad y el calor mejor que el cobre y es extremadamente flexible. Su gran reto industrial ha sido fabricarlo en grandes cantidades baratas y sin defectos.",
+      "analogy": "Es como una malla de gallinero microscópica hecha de carbono tan fina que resulta invisible, pero tan fuerte que podría sujetar el peso de un elefante sobre un lápiz sin romperse.",
+      "example": "Influye ya en mejoras de baterías de carga rápida, sensores médicos ultrasensibles, membranas para desalar agua del mar y materiales compuestos más ligeros para aviones y raquetas."
+    },
+    {
+      "id": "metamateriales",
+      "term": "Metamateriales",
+      "aliases": [
+        "metamaterial",
+        "capa de invisibilidad electromagnética"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Materiales fabricados con patrones microscópicos artificiales que logran doblar la luz, el sonido o las ondas de radio de formas que no existen en la naturaleza.",
+      "explanation": "En los materiales normales, sus propiedades dependen de los átomos que los componen. En un metamaterial, lo que importa es su arquitectura geométrica a escala diminuta, diseñada para guiar ondas alrededor de un objeto, absorber ruido extremo o enfocar señales con lentes completamente planas.",
+      "analogy": "Es como guiar el agua de un arroyo alrededor de una piedra con canalillos precisos para que río abajo el agua siga recta como si la piedra nunca hubiera estado allí.",
+      "example": "Influye en antenas satélite ultradelgadas para internet en aviones y barcos, lentes diminutas para cámaras de móviles, aislamiento acústico avanzado y tecnología furtiva ante radares."
+    },
+    {
+      "id": "geoingenieria-solar",
+      "term": "Geoingeniería solar",
+      "aliases": [
+        "gestión de la radiación solar",
+        "inyección de aerosoles estratosféricos",
+        "geoingeniería climática"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "El conjunto de propuestas tecnológicas polémicas para reflejar una pequeña parte de la luz solar de vuelta al espacio y enfriar artificialmente el planeta.",
+      "explanation": "Inspirada en cómo las grandes erupciones volcánicas enfrían la Tierra durante uno o dos años al lanzar partículas reflectantes a la estratosfera, la geoingeniería solar plantea imitar ese efecto. Sin embargo, no elimina el CO2 del aire y conlleva enormes riesgos políticos y climáticos (como alterar monzones o lluvias).",
+      "analogy": "Es como tomar un ibuprofeno fuerte para bajar la fiebre sin curar la infección: alivia la temperatura un rato, pero si dejas de tomarlo de golpe la fiebre sube disparada.",
+      "example": "Influye en debates científicos y diplomáticos urgentes en la ONU sobre si debería prohibirse o regularse antes de que un solo país o multimillonario intente probarla por su cuenta."
+    },
+    {
+      "id": "almacenamiento-bombeo-hidroelectrico",
+      "term": "Central hidroeléctrica de bombeo",
+      "aliases": [
+        "bombeo hidráulico",
+        "central reversible",
+        "batería de agua"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Una batería gigante natural formada por dos embalses a distinta altura que sube agua cuando sobra electricidad solar o eólica y la deja caer para generar luz cuando falta.",
+      "explanation": "El gran reto de las renovables es que el sol no brilla de noche y el viento no sopla siempre. Cuando sobra electricidad barata al mediodía, estas centrales usan bombas para subir agua al embalse superior; por la noche abren compuertas y el agua mueve turbinas devolviendo la electricidad a la red.",
+      "analogy": "Es como subir cubos de agua al tejado cuando tienes energía de sobra y abrir el grifo por la noche para mover un molinillo cuando necesitas luz.",
+      "example": "Influye en la estabilidad eléctrica de países con mucha renovable como ESPAÑA 🇪🇸, donde el bombeo hidráulico supone hoy la mayor capacidad real de almacenamiento de energía a gran escala."
+    },
+    {
+      "id": "perovskita-solar",
+      "term": "Células solares de perovskita",
+      "aliases": [
+        "perovskita",
+        "paneles de perovskita",
+        "células tándem"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Un tipo de cristal sintético barato y flexible que capta luz solar con una eficiencia altísima y promete superar el límite de los paneles tradicionales de silicio.",
+      "explanation": "Los paneles solares clásicos de silicio llevan décadas mejorando, pero están cerca de su tope teórico de eficiencia. Colocando una capa finísima de perovskita encima del silicio (célula tándem), cada capa absorbe colores distintos de la luz solar y aprovecha mucha más energía del mismo rayo de sol.",
+      "analogy": "Es como poner dos redes de pesca una encima de otra con huecos de distinto tamaño: lo que se escapa por la primera red queda atrapado en la segunda.",
+      "example": "Influye en hacer la energía solar todavía más barata y ligera, permitiendo en el futuro fachadas, ventanas o techos de coches capaces de generar electricidad."
+    },
+    {
+      "id": "punto-de-inflexion-climatico",
+      "term": "Puntos de inflexión climáticos (Tipping Points)",
+      "aliases": [
+        "tipping points",
+        "puntos de no retorno",
+        "AMOC",
+        "deshielo del permafrost"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Umbrales críticos del clima a partir de los cuales un cambio se retroalimenta solo y se vuelve irreversible durante siglos, aunque dejemos de emitir gases.",
+      "explanation": "El clima no siempre cambia de forma suave y proporcional. Si el calentamiento supera ciertos límites, sistemas enormes —como el deshielo de Groenlandia, la muerte parcial de la Amazonia o el debilitamiento de la corriente oceánica del Atlántico (AMOC)— pueden cruzar un punto de no retorno y acelerar el cambio por sí mismos.",
+      "analogy": "Es como inclinar una silla hacia atrás poco a poco: durante un rato puedes volver a enderezarla, pero en cuanto pasas cierto ángulo cae sola sin que puedas frenarla.",
+      "example": "Influye en por qué los acuerdos climáticos insisten tanto en frenar cada décima de grado de calentamiento antes de activar cambios difíciles de revertir en lluvias, costas y agricultura."
+    },
+    {
+      "id": "combustible-sintetico-efuel",
+      "term": "Combustibles sintéticos (e-fuels)",
+      "aliases": [
+        "e-fuels",
+        "electrocombustibles",
+        "SAF",
+        "combustible sostenible de aviación"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Combustibles líquidos fabricados artificialmente combinando hidrógeno renovable con CO2 capturado del aire, pensados para motores que no pueden usar baterías.",
+      "explanation": "Aunque coches y furgonetas pueden electrificarse con baterías, un avión transatlántico o un buque carguero gigante necesita combustibles líquidos muy densos en energía. Los e-fuels permiten usar los mismos motores y gasolineras con emisiones netas casi nulas, aunque hoy son caros porque requieren muchísima electricidad renovable para fabricarse.",
+      "analogy": "Es como reciclar el humo del tubo de escape y volver a convertirlo en gasolina limpia usando electricidad del sol y del viento.",
+      "example": "Influye en el precio futuro de los billetes de avión (Europa ya exige mezclas crecientes de combustible sostenible SAF) y en el debate europeo sobre el futuro de los motores de combustión."
+    },
+    {
+      "id": "hidrogeno-blanco",
+      "term": "Hidrógeno blanco (natural)",
+      "aliases": [
+        "hidrógeno natural",
+        "hidrógeno geológico",
+        "hidrógeno dorado"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Hidrógeno limpio que se forma de manera natural en el subsuelo de la Tierra por reacciones entre agua y rocas ricas en hierro, sin necesidad de fabricarlo.",
+      "explanation": "Hasta hace pocos años se pensaba que el hidrógeno no se acumulaba bajo tierra y había que fabricarlo gastando mucha electricidad (hidrógeno verde) o gas natural (hidrógeno gris). Recientes hallazgos en Francia, Malí, Estados Unidos y ESPAÑA 🇪🇸 sugieren que existen bolsas subterráneas renovables que podrían extraerse mucho más barato.",
+      "analogy": "En vez de montar una fábrica cara para destilar agua limpia, es descubrir un manantial subterráneo que ya brota depurado de forma natural.",
+      "example": "Influye en una nueva fiebre exploratoria mundial para suministrar combustible limpio a la industria pesada (acero, fertilizantes y cemento) a una fracción del coste actual."
+    },
+    {
+      "id": "sesgo-de-confirmacion",
+      "term": "Sesgo de confirmación",
+      "aliases": [
+        "sesgo confirmatorio",
+        "cámara de eco"
+      ],
+      "category": "Economía",
+      "shortDef": "La tendencia automática de nuestro cerebro a buscar, creer y recordar solo la información que confirma lo que ya pensábamos, ignorando lo que nos contradice.",
+      "explanation": "Pensar que estamos equivocados resulta incómodo y gasta energía mental. Por eso, tanto en política como al invertir o leer noticias, tendemos a dar por bueno sin comprobar cualquier titular que encaja con nuestra opinión previa y a exigir pruebas imposibles a los datos que nos llevan la contraria.",
+      "analogy": "Es como llevar puestas unas gafas con filtro de color que solo dejan ver los semáforos verdes cuando quieres cruzar y ocultan todos los rojos.",
+      "example": "Influye en por qué los algoritmos de redes sociales polarizan tanto y por qué muchos inversores mantienen acciones ruinosas leyendo solo foros optimistas sobre ellas."
+    },
+    {
+      "id": "falacia-coste-hundido",
+      "term": "Falacia del coste hundido",
+      "aliases": [
+        "costes hundidos",
+        "coste hundido",
+        "sunk cost fallacy"
+      ],
+      "category": "Economía",
+      "shortDef": "El error mental de seguir metiendo tiempo, dinero o esfuerzo en algo que no funciona solo porque ya invertiste mucho en ello en el pasado.",
+      "explanation": "El dinero o el tiempo que ya gastaste no va a volver hagas lo que hagas (está 'hundido'). La decisión racional debería mirar únicamente si merece la pena seguir a partir de hoy, pero el miedo a admitir que lo anterior se perdió nos empuja a perder todavía más.",
+      "analogy": "Es como quedarte viendo una película malísima hasta el final solo porque ya pagaste la entrada, en vez de salir a disfrutar de las dos horas que te quedan libres.",
+      "example": "Influye en obras públicas que se disparan de presupuesto, proyectos empresariales que nunca se cierran a tiempo o decisiones personales de trabajo y compras."
+    },
+    {
+      "id": "aversion-a-la-perdida",
+      "term": "Aversión a la pérdida",
+      "aliases": [
+        "teoría de las perspectivas",
+        "economía conductual"
+      ],
+      "category": "Economía",
+      "shortDef": "El principio demostrado en psicología económica de que el dolor emocional de perder una cantidad de dinero es aproximadamente el doble de intenso que la alegría de ganar esa misma cantidad.",
+      "explanation": "Descubierta por los premios Nobel Daniel Kahneman y Amos Tversky, la aversión a la pérdida explica por qué los humanos no decidimos como calculadoras frías. Para evitar sentir una pérdida segura, a veces tomamos malas decisiones financieras o nos paralizamos y dejamos nuestros ahorros quietos perdiendo poder adquisitivo.",
+      "analogy": "Perder un billete de 50 euros por un agujero en el bolsillo te amarga la tarde mucho más de lo que te la alegra encontrarte un billete de 50 euros por la calle.",
+      "example": "Influye en por qué muchos ahorradores venden en pánico justo cuando la bolsa cae en mínimos o por qué los anuncios te dicen 'no pierdas esta oferta' en vez de 'gana un descuento'."
+    },
+    {
+      "id": "efecto-anclaje",
+      "term": "Efecto anclaje",
+      "aliases": [
+        "sesgo de anclaje",
+        "precio ancla"
+      ],
+      "category": "Economía",
+      "shortDef": "El truco psicológico por el cual el primer número o precio que ves queda fijado en tu mente como referencia y condiciona todo lo que juzgas después.",
+      "explanation": "Aunque sepamos que un primer precio está inflado o es arbitrario, nuestro cerebro se agarra a él como punto de partida para negociar o valorar si algo es caro o barato. Es una de las herramientas más estudiadas en economía conductual y marketing.",
+      "analogy": "Si ves primero una chaqueta de 400 euros y al lado otra de 180 euros, la de 180 te parece una ganga, aunque en otra tienda sin la primera te habría parecido carísima.",
+      "example": "Influye en etiquetas con 'precio anterior tachado', menús de restaurantes con un plato carísimo para que el segundo más caro parezca razonable, y negociaciones salariales o de vivienda."
+    },
+    {
+      "id": "moneda-digital-banco-central",
+      "term": "Euro digital y CBDC",
+      "aliases": [
+        "euro digital",
+        "CBDC",
+        "moneda digital de banco central"
+      ],
+      "category": "Economía",
+      "shortDef": "Una versión electrónica oficial del dinero en efectivo emitida directamente por un banco central, distinta de las criptomonedas y de las tarjetas de bancos privados.",
+      "explanation": "Hoy, si pagas con tarjeta o Bizum, el dinero pasa por redes y bancos privados; el único dinero público que tienes en tu mano son los billetes y monedas. El euro digital (una CBDC que prepara el BCE) busca ofrecer un medio de pago público, gratuito, válido en toda la eurozona incluso sin conexión, con límites por persona para no vaciar a los bancos.",
+      "analogy": "Es como llevar billetes oficiales del Banco Central Europeo guardados en un monedero del móvil en lugar de en una cartera de cuero.",
+      "example": "Influye en reducir la dependencia europea de Visa, Mastercard o gigantes tecnológicos estadounidenses para pagos cotidianos, y abre un gran debate sobre privacidad y futuro del efectivo."
+    },
+    {
+      "id": "tokenizacion-de-activos",
+      "term": "Tokenización de activos reales (RWA)",
+      "aliases": [
+        "tokenización",
+        "activos tokenizados",
+        "RWA"
+      ],
+      "category": "Economía",
+      "shortDef": "Convertir la propiedad de un bien real —como un bono, un edificio o un lingote de oro— en fichas digitales registradas en blockchain que pueden comprarse en fracciones al instante.",
+      "explanation": "Comprar deuda pública, arte o inmuebles suele requerir mucho dinero, papeleo lento y horarios bancarios. Al emitir participaciones digitales (tokens) respaldadas legalmente por el activo real, se pueden dividir en trozos pequeños, transferir en segundos las 24 horas y reducir intermediarios.",
+      "analogy": "Es como convertir las escrituras en papel de un edificio en diez mil vales digitales verificados que puedes comprar o vender desde el móvil en segundos.",
+      "example": "Influye en que grandes bancos y gestoras como BlackRock ya estén probando bonos y fondos tokenizados para liquidar operaciones financieras al instante en lugar de tardar varios días."
+    },
+    {
+      "id": "riesgo-moral",
+      "term": "Riesgo moral (Moral Hazard)",
+      "aliases": [
+        "moral hazard",
+        "riesgo moral financiero"
+      ],
+      "category": "Economía",
+      "shortDef": "La tentación de asumir riesgos imprudentes cuando sabes que, si sale bien te quedas las ganancias, pero si sale mal otro pagará los platos rotos.",
+      "explanation": "Ocurre cuando quien toma el riesgo no sufre las consecuencias de fracasar. En finanzas, si un gran banco sabe que el Estado lo rescatará con dinero público porque su quiebra hundiría la economía, puede verse tentado a prestar dinero de forma temeraria para inflar sus beneficios a corto plazo.",
+      "analogy": "Es como conducir de forma mucho más temeraria un coche de alquiler con seguro a todo riesgo sin franquicia que tu propio coche recién comprado.",
+      "example": "Influye en cómo se diseñan los seguros (con franquicias), las reglas bancarias tras 2008 y los rescates financieros para que los directivos y accionistas asuman primero sus propias pérdidas."
+    },
+    {
+      "id": "tragedia-de-los-comunes",
+      "term": "Tragedia de los comunes",
+      "aliases": [
+        "dilema de los bienes comunes",
+        "sobreexplotación de recursos comunes"
+      ],
+      "category": "Economía",
+      "shortDef": "El problema económico que ocurre cuando varias personas comparten un recurso gratuito y, al intentar cada una sacar el máximo beneficio propio, acaban agotándolo para todos.",
+      "explanation": "Si un lago con peces es de acceso libre, cada pescador gana dinero pescando un poco más hoy, mientras el daño de dejar el lago vacío se reparte entre todos. Aunque a todos les convendría pescar con moderación, sin normas claras o acuerdos compartidos el recurso acaba destruido.",
+      "analogy": "Es como un bufé libre sin normas donde todos llenan platos enormes por miedo a que se acabe la comida buena, desperdiciando la mitad y dejando sin nada a los últimos.",
+      "example": "Influye en explicar problemas reales como la sobrepesca en los océanos, el agotamiento de acuíferos, los atascos de tráfico, la basura espacial y las emisiones globales de CO2."
+    },
+    {
+      "id": "enfermedad-holandesa",
+      "term": "Enfermedad holandesa",
+      "aliases": [
+        "mal holandés",
+        "maldición de los recursos"
+      ],
+      "category": "Economía",
+      "shortDef": "La paradoja económica por la cual un boom repentino de un recurso natural (como petróleo o gas) encarece la moneda del país y acaba dañando al resto de sus industrias.",
+      "explanation": "El término nació en los años 60 cuando Países Bajos descubrió enormes reservas de gas en el mar del Norte: entró tanto dinero extranjero que su moneda se encareció muchísimo. Como resultado, exportar maquinaria o productos agrícolas holandeses se volvió carísimo y su industria tradicional perdió competitividad.",
+      "analogy": "Es como ganar un premio gordo temporal que te hace descuidar tu oficio y subir tanto tus gastos que, cuando el premio se acaba, ya no sabes cómo ganarte la vida.",
+      "example": "Influye en por qué países ricos en petróleo o turismo masivo necesitan diversificar su economía y crear fondos soberanos (como hace Noruega) para no depender de un solo motor."
+    },
+    {
+      "id": "trampa-de-liquidez",
+      "term": "Trampa de liquidez",
+      "aliases": [
+        "trampa de la liquidez",
+        "estancamiento japonés"
+      ],
+      "category": "Economía",
+      "shortDef": "Una situación extrema en la que los tipos de interés están ya casi al 0 %, pero el miedo hace que familias y empresas prefieran guardar el dinero en efectivo en vez de gastar o invertir.",
+      "explanation": "Normalmente, cuando un banco central baja los tipos de interés, la gente pide préstamos y la economía se reactiva. En una trampa de liquidez (como vivió Japón durante décadas), la desconfianza es tan grande que ni siquiera el dinero casi gratis anima a consumir o abrir negocios, dejando sin efecto la herramienta clásica del banco central.",
+      "analogy": "Es como empujar con una cuerda: puedes tirar de la economía hacia atrás subiendo tipos, pero si nadie quiere gastar, bajar más los tipos no logra empujarla hacia delante.",
+      "example": "Influye en por qué en crisis muy profundas los gobiernos tienen que intervenir con inversión pública o ayudas directas cuando los bancos centrales se quedan sin margen para bajar tipos."
+    },
+    {
+      "id": "biologia-sintetica",
+      "term": "Biología sintética",
+      "aliases": [
+        "bioingeniería sintética",
+        "organismos programables"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Diseñar o reprogramar el ADN de microorganismos como bacterias o levaduras para que funcionen como minifábricas biológicas de medicamentos, alimentos o materiales.",
+      "explanation": "Mientras la edición genética suele corregir una letra concreta del ADN, la biología sintética trata la biología con mentalidad de ingeniería: ensambla circuitos genéticos nuevos para que una levadura inofensiva produzca insulina, aromas, seda artificial o biocombustibles en tanques de fermentación.",
+      "analogy": "Es como programar una impresora 3D microscópica viva: le das nuevas instrucciones genéticas a una levadura y, en vez de hacer solo pan o cerveza, fabrica medicinas.",
+      "example": "Influye en fabricar vacunas y fármacos mucho más rápido, crear cuero o proteínas sin ganadería intensiva y diseñar bacterias capaces de digerir vertidos tóxicos o plásticos."
+    },
+    {
+      "id": "edicion-epigenetica",
+      "term": "Terapia génica in vivo",
+      "aliases": [
+        "terapia génica",
+        "terapias génicas",
+        "edición génica in vivo"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Un tratamiento médico que introduce un gen sano o un editor molecular directamente dentro del cuerpo del paciente para corregir de raíz una enfermedad hereditaria.",
+      "explanation": "En vez de tomar pastillas toda la vida para aliviar los síntomas, la terapia génica usa vehículos microscópicos inofensivos (como virus vacíos o nanopartículas de grasa) que viajan hasta el hígado, la retina o la médula y reparan la instrucción genética defectuosa con una sola dosis.",
+      "analogy": "Es como enviar una actualización de software directamente a un ordenador estropeado para arreglar el fallo de código de una vez por todas, en lugar de reiniciarlo cada mañana.",
+      "example": "Influye en que enfermedades genéticas antes incurables —como ciertos tipos de ceguera hereditaria, hemofilia o anemia falciforme— ya tengan tratamientos aprobados que cambian la vida del paciente."
+    },
+    {
+      "id": "optogenetica",
+      "term": "Optogenética",
+      "aliases": [
+        "control neuronal con luz",
+        "terapia optogenética"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Una técnica de neurociencia que inserta proteínas sensibles a la luz en neuronas concretas para poder encenderlas o apagarlas al milisegundo con destellos de luz.",
+      "explanation": "El cerebro tiene miles de millones de neuronas mezcladas haciendo cosas distintas a la vez. La optogenética toma proteínas de algas que reaccionan a la luz y las coloca solo en un tipo específico de neurona, permitiendo a los científicos encender un circuito exacto con un láser finísimo y ver qué función controla.",
+      "analogy": "Es como instalar interruptores de luz independientes en cada bombilla de una ciudad entera para saber exactamente qué calle ilumina cada cable.",
+      "example": "Influye en entender cómo se forman los recuerdos, el sueño o la ansiedad, y ya ha logrado devolver parte de la visión a un paciente ciego mediante gafas que traducen imágenes en pulsos de luz."
+    },
+    {
+      "id": "enjambre-de-drones",
+      "term": "Enjambres de drones autónomos",
+      "aliases": [
+        "enjambre de drones",
+        "drones autónomos",
+        "guerra de drones"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Decenas o cientos de drones baratos coordinados entre sí por inteligencia artificial que actúan como un solo equipo sin necesitar un piloto humano para cada aparato.",
+      "explanation": "En lugar de un solo avión o dron carísimo dirigido por control remoto, un enjambre reparte tareas automáticamente: si se pierde o se derriba uno, el resto se reorganiza al instante. Esto está transformando tanto los conflictos modernos como la logística y las emergencias civiles.",
+      "analogy": "Funcionan como una bandada de pájaros o un enjambre de abejas: no hay un solo jefe dictando cada aleteo, pero todos se coordinan en segundos para rodear un obstáculo.",
+      "example": "Influye en cambiar por completo las estrategias de defensa (donde drones de pocos cientos de euros desafían defensas millonarias) y en rastrear rápido a desaparecidos en montañas o incendios."
+    },
+    {
+      "id": "misil-hipersonico",
+      "term": "Armas hipersónicas",
+      "aliases": [
+        "misil hipersónico",
+        "misiles hipersónicos",
+        "planeador hipersónico",
+        "Mach 5"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Misiles que vuelan a más de cinco veces la velocidad del sonido y pueden maniobrar en pleno vuelo a baja altura, dificultando que los radares los intercepten.",
+      "explanation": "Los misiles balísticos antiguos también iban rapidísimo, pero seguían una curva predecible por el espacio que los radares podían calcular con antelación. Un vehículo hipersónico moderno vuela a más de 6.000 km/h dentro de la atmósfera cambiando de rumbo de golpe, reduciendo el tiempo de aviso de minutos a segundos.",
+      "analogy": "Un misil antiguo es como un balón lanzado alto cuya caída puedes predecir desde lejos; uno hipersónico es como una bala capaz de hacer regates bruscos a ras del suelo.",
+      "example": "Influye en la nueva carrera armamentística entre Estados Unidos, Rusia y China y obliga a Europa a rediseñar sus sistemas de alerta por satélite y defensa aérea."
+    },
+    {
+      "id": "disuasion-nuclear-mad",
+      "term": "Destrucción mutua asegurada (MAD)",
+      "aliases": [
+        "disuasión nuclear",
+        "doctrina MAD",
+        "paraguas nuclear"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "La doctrina estratégica según la cual ninguna potencia nuclear ataca directamente a otra porque sabe que el rival conservaría suficiente arsenal para destruirla en respuesta.",
+      "explanation": "Durante la Guerra Fría (y todavía hoy), potencias con armas nucleares esconden parte de su arsenal en submarinos imposibles de localizar a la vez. Así garantizan que, incluso tras sufrir un primer ataque sorpresa, podrían lanzar una represalia devastadora, convirtiendo una guerra directa en un suicidio seguro para ambos.",
+      "analogy": "Es como dos personas encerradas en una habitación llena de gasolina sujetando cada una un mechero encendido: ninguna se atreve a encender la llama porque sabe que arderían las dos.",
+      "example": "Influye en entender por qué las grandes potencias evitan choques militares directos entre sí incluso en crisis muy tensas y por qué los tratados de control de armas son vitales para evitar errores de cálculo."
+    },
+    {
+      "id": "derecho-del-espacio",
+      "term": "Tratado del Espacio Exterior y minería espacial",
+      "aliases": [
+        "derecho espacial",
+        "Tratado del Espacio Exterior",
+        "Acuerdos Artemisa",
+        "minería espacial"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Las normas internacionales de 1967 que prohíben a cualquier país declararse dueño de la Luna o de un planeta, hoy puestas a prueba por empresas privadas y la nueva carrera lunar.",
+      "explanation": "El Tratado del Espacio Exterior de la ONU fijó que el espacio es patrimonio de toda la humanidad y prohibió instalar armas nucleares en órbita. Sin embargo, dejó lagunas legales sobre si una empresa privada puede extraer hielo de agua o metales de la Luna o de asteroides y quedárselos para venderlos.",
+      "analogy": "Es parecido a la ley de alta mar: ningún país es dueño del océano Atlántico, pero un barco pesquero sí puede quedarse con los peces que pesca si respeta ciertas reglas.",
+      "example": "Influye en la carrera actual entre Estados Unidos (Acuerdos Artemisa) y China-Rusia por establecer bases en el polo sur lunar, donde hay cráteres con hielo clave para fabricar combustible."
+    },
+    {
+      "id": "deep-learning-multimodal",
+      "term": "IA multimodal",
+      "aliases": [
+        "modelo multimodal",
+        "modelos multimodales",
+        "inteligencia artificial multimodal"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Sistemas de inteligencia artificial capaces de entender y combinar a la vez texto, imágenes, audio y vídeo dentro del mismo cerebro digital.",
+      "explanation": "Los primeros modelos solo entendían texto o solo imágenes por separado. Una IA multimodal aprende a traducir palabras, sonidos y píxeles al mismo lenguaje matemático interno, lo que le permite mirar una foto de tu nevera, escuchar tu voz en directo y leer un PDF médico en la misma conversación.",
+      "analogy": "Es la diferencia entre un ayudante que solo puede leer cartas por escrito y otro que tiene ojos, oídos y voz para ver lo mismo que tú ves y comentarlo al momento.",
+      "example": "Influye en asistentes que ayudan a personas con discapacidad visual describiendo su entorno en vivo, diagnósticos médicos que cruzan radiografías con historiales y robots domésticos."
+    },
+    {
+      "id": "aprendizaje-federado",
+      "term": "Aprendizaje federado",
+      "aliases": [
+        "federated learning",
+        "entrenamiento federado"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Una forma de entrenar inteligencias artificiales entre millones de móviles u hospitales sin que los datos privados de nadie salgan jamás de su dispositivo.",
+      "explanation": "En vez de subir todas tus fotos o historiales clínicos a un servidor central para entrenar una IA, el sistema envía una copia del modelo a cada móvil u hospital. Allí aprende en privado y devuelve a la nube únicamente los ajustes matemáticos anónimos, nunca tus datos originales.",
+      "analogy": "Es como mejorar una receta de cocina entre cien cocineros compartiendo solo consejos como 'añade un poco más de sal', sin enseñar nunca los ingredientes secretos de cada despensa.",
+      "example": "Influye en que el teclado predictivo de tu móvil mejore con tu forma de escribir sin subir tus mensajes privados, o en que hospitales de distintos países entrenen IA contra el cáncer respetando la privacidad."
+    },
+    {
+      "id": "verificacion-formal",
+      "term": "Verificación formal de software",
+      "aliases": [
+        "métodos formales",
+        "demostración matemática de código"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Usar demostraciones matemáticas rigurosas para probar que un programa crítico no contiene ciertos errores posibles, en vez de limitarse a probarlo haciendo clics.",
+      "explanation": "En una app normal basta con hacer pruebas y corregir fallos si aparecen. Pero en el software de un avión, un marcapasos, un cohete o un sistema criptográfico, un fallo raro entre mil millones puede ser catastrófico. La verificación formal convierte el código en ecuaciones lógicas y demuestra que los estados peligrosos son matemáticamente imposibles.",
+      "analogy": "Probar un puente pasando cien camiones da confianza, pero la verificación formal es demostrar con cálculo estructural que el puente soporta cualquier carga posible dentro de sus límites.",
+      "example": "Influye en la seguridad de aviones comerciales, trenes automáticos sin conductor, chips críticos y nuevos algoritmos de criptografía postcuántica."
     }
   ]
 }
