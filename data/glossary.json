@@ -1,0 +1,1390 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11",
+  "terms": [
+    {
+      "id": "bce",
+      "term": "BCE",
+      "aliases": [
+        "Banco Central Europeo",
+        "el BCE",
+        "Eurobanco"
+      ],
+      "category": "Economía",
+      "shortDef": "El gran banco que cuida el euro y decide cuánto cuesta pedir dinero prestado en Europa.",
+      "explanation": "El Banco Central Europeo es la institución que controla el euro, la moneda que usan veinte países europeos. Su trabajo principal es evitar que los precios suban demasiado rápido o bajen demasiado. Para lograrlo, decide si hace más caro o más barato pedir préstamos.",
+      "analogy": "Es como el termostato de una casa: si la economía se calienta demasiado y los precios se disparan, enfría el ambiente; si se enfría mucho y nadie gasta, sube la calefacción.",
+      "example": "Cuando escuchas en las noticias que el BCE baja los tipos, significa que dentro de unos meses las hipotecas y los préstamos de los bancos suelen volverse un poco más baratos."
+    },
+    {
+      "id": "facilidad-de-deposito",
+      "term": "Facilidad de depósito",
+      "aliases": [
+        "tipo de depósito",
+        "tasa de depósito",
+        "facilidad de depósito del BCE"
+      ],
+      "category": "Economía",
+      "shortDef": "El premio o interés que paga el Banco Central Europeo a los bancos por guardar allí su dinero.",
+      "explanation": "Cuando a los bancos normales les sobra dinero al final del día, pueden guardarlo durante la noche en el Banco Central Europeo. La facilidad de depósito es el porcentaje de dinero extra que reciben por dejarlo ahí seguro. Este número marca la referencia de cuánto pagan los bancos por tus ahorros.",
+      "analogy": "Es como la hucha gigante de los bancos: si esa hucha da mucho premio por guardar dinero, los bancos prefieren ahorrar antes que prestarlo barato.",
+      "example": "Si el Banco Central Europeo deja la facilidad de depósito en el 3 %, los bancos suelen ofrecer cuentas remuneradas o depósitos para clientes cerca de esa cifra."
+    },
+    {
+      "id": "tipos-de-interes",
+      "term": "Tipos de interés",
+      "aliases": [
+        "tipo de interés",
+        "tasas de interés",
+        "tasa de interés",
+        "tipos oficiales"
+      ],
+      "category": "Economía",
+      "shortDef": "El precio que se paga por pedir dinero prestado, o el premio que recibes por ahorrarlo.",
+      "explanation": "Cuando pides dinero a un banco, no devuelves solo la cantidad exacta que te dieron, sino un poco más por el favor de prestártelo. Ese porcentaje extra son los tipos de interés. Si están altos, pedir un préstamo sale más caro, pero ahorrar en el banco da más dinero.",
+      "analogy": "Es como el alquiler de un coche, pero con dinero: pagas una pequeña tarifa por usar durante un tiempo un dinero que todavía no es tuyo.",
+      "example": "Si pides 10.000 euros para comprar un coche y el interés es alto, cada mes pagarás una cuota mayor que cuando los tipos estaban bajos."
+    },
+    {
+      "id": "inflacion",
+      "term": "Inflación",
+      "aliases": [
+        "inflación interanual",
+        "tasa de inflación",
+        "escalada inflacionista",
+        "inflacionista"
+      ],
+      "category": "Economía",
+      "shortDef": "La subida general y continuada de los precios, que hace que tu dinero alcance para comprar menos cosas.",
+      "explanation": "La inflación ocurre cuando casi todo en las tiendas cuesta más que hace un año: la comida, la luz, el transporte o la ropa. Aunque tú sigas teniendo el mismo billete de 20 euros en el bolsillo, con ese billete ahora llenas menos la bolsa de la compra.",
+      "analogy": "Es como si los billetes encogieran poco a poco al lavarlos: siguen siendo los mismos papeles, pero cada vez tapan menos gastos.",
+      "example": "Si hace dos años comprabas el café a 1,50 euros y hoy el mismo café cuesta 1,90 euros, eso es inflación en tu día a día."
+    },
+    {
+      "id": "inflacion-subyacente",
+      "term": "Inflación subyacente",
+      "aliases": [
+        "tasa subyacente",
+        "IPC subyacente"
+      ],
+      "category": "Economía",
+      "shortDef": "La subida de precios quitando los alimentos frescos y la energía, que cambian mucho de golpe.",
+      "explanation": "La gasolina, la luz o las frutas cambian de precio muy rápido por el clima o por conflictos en otros países. Para saber si los precios de verdad están subiendo de fondo en toda la economía, los expertos miran la inflación subyacente, que ignora esos productos tan nerviosos.",
+      "analogy": "Es como medir si hace más calor en una ciudad mirando la temperatura media de la semana y no un día suelto en el que cayó una tormenta.",
+      "example": "Aunque baje la gasolina este mes, si la inflación subyacente sigue alta significa que los restaurantes, los hoteles y los servicios siguen encareciéndose."
+    },
+    {
+      "id": "deflacion",
+      "term": "Deflación",
+      "aliases": [
+        "deflacionario",
+        "deflacionaria",
+        "espiral deflacionista"
+      ],
+      "category": "Economía",
+      "shortDef": "La bajada general y prolongada de los precios, que puede frenar la economía.",
+      "explanation": "Aunque a primera vista parezca bueno que todo sea más barato, la deflación suele ser un problema. Si la gente piensa que las cosas estarán todavía más baratas el mes que viene, retrasa sus compras. Al vender menos, las empresas ganan menos y pueden verse obligadas a recortar sueldos o despedir.",
+      "analogy": "Es como esperar siempre a las rebajas de las rebajas: nadie entra en la tienda hoy y el dueño acaba teniendo que cerrar.",
+      "example": "Si una familia pospone comprar una lavadora porque cada mes baja más de precio, la fábrica vende menos y acaba reduciendo su producción."
+    },
+    {
+      "id": "pib",
+      "term": "PIB",
+      "aliases": [
+        "Producto Interior Bruto",
+        "el PIB",
+        "crecimiento del PIB"
+      ],
+      "category": "Economía",
+      "shortDef": "La suma total de todo lo que produce y vende un país durante un año.",
+      "explanation": "El Producto Interior Bruto mide el tamaño de la economía de un país. Cuenta el valor de todos los coches fabricados, los cafés servidos, los cortes de pelo y los servicios vendidos dentro de sus fronteras en un periodo de tiempo. Si el PIB sube, el país está generando más actividad y empleo.",
+      "analogy": "Es como la nota final que suma todo lo que ha ganado una familia entera trabajando a lo largo del año.",
+      "example": "Cuando las noticias dicen que el PIB ha crecido un 2 %, significa que el país ha producido y vendido un 2 % más que el año anterior."
+    },
+    {
+      "id": "prima-de-riesgo",
+      "term": "Prima de riesgo",
+      "aliases": [
+        "diferencial de deuda",
+        "prima de riesgo país"
+      ],
+      "category": "Economía",
+      "shortDef": "El dinero extra que paga un país por pedir prestado en comparación con el país más seguro de su zona.",
+      "explanation": "Cuando un país necesita dinero, pide préstamos a inversores de todo el mundo. Si los inversores confían mucho en que devolverá el dinero, le cobran pocos intereses; si tienen dudas, le cobran más. La prima de riesgo es la diferencia entre lo que paga ese país y lo que paga Alemania, que se toma como referencia segura en Europa.",
+      "analogy": "Es como el seguro de un coche: a un conductor con historial impecable le cobran poco, pero si alguien ha tenido varios golpes le piden un extra por el riesgo.",
+      "example": "Si la prima de riesgo sube de golpe en los telediarios, significa que a ese país le cuesta más caro financiarse porque los mercados están nerviosos."
+    },
+    {
+      "id": "bono-soberano",
+      "term": "Bono soberano",
+      "aliases": [
+        "bonos soberanos",
+        "bono del Estado",
+        "bonos del Estado",
+        "letras del Tesoro",
+        "deuda soberana"
+      ],
+      "category": "Economía",
+      "shortDef": "Un papel oficial con el que le prestas dinero a un país a cambio de recuperarlo con intereses.",
+      "explanation": "Los gobiernos necesitan dinero para pagar hospitales, carreteras o pensiones. Para conseguirlo, emiten bonos soberanos: tú les prestas una cantidad hoy y ellos se comprometen por escrito a devolvértela en una fecha concreta, sumando un interés acordado.",
+      "analogy": "Es como un pagaré firmado por un país entero: tú dejas el dinero ahora y el Estado te promete devolvértelo con un pequeño premio al cabo de unos años.",
+      "example": "Muchas personas ahorradoras compran bonos del Estado a diez años o letras a doce meses porque buscan una inversión sencilla y bastante segura."
+    },
+    {
+      "id": "deficit-publico",
+      "term": "Déficit público",
+      "aliases": [
+        "déficit fiscal",
+        "déficit del Estado",
+        "déficit presupuestario"
+      ],
+      "category": "Economía",
+      "shortDef": "La diferencia cuando un Estado gasta en un año más dinero del que recauda con impuestos.",
+      "explanation": "Cada año el Gobierno recibe dinero, sobre todo de impuestos, y lo gasta en sanidad, educación, carreteras y ayudas. Si al terminar el año ha gastado más de lo que ha entrado, ese agujero se llama déficit público y hay que cubrirlo pidiendo dinero prestado.",
+      "analogy": "Es como una familia que gana 2.000 euros al mes pero gasta 2.200: esos 200 euros que faltan cada mes son su déficit.",
+      "example": "En un año con una crisis fuerte, el Estado recauda menos impuestos y paga más ayudas, así que el déficit público suele aumentar."
+    },
+    {
+      "id": "deuda-publica",
+      "term": "Deuda pública",
+      "aliases": [
+        "deuda del Estado",
+        "deuda estatal",
+        "endeudamiento público"
+      ],
+      "category": "Economía",
+      "shortDef": "Todo el dinero acumulado que un país debe devolver a quienes le han prestado durante años.",
+      "explanation": "Mientras el déficit es lo que falta en un solo año, la deuda pública es la suma total de todos los préstamos que el Estado todavía no ha devuelto a lo largo del tiempo. Cuanto mayor es esta deuda, más dinero tiene que dedicar cada año el país solo a pagar intereses.",
+      "analogy": "Si el déficit es lo que te pasas del presupuesto este mes, la deuda pública es todo lo que llevas acumulado pendiente de pagar en tu tarjeta de crédito.",
+      "example": "Cuando un país tiene una deuda pública igual al 100 % de su PIB, significa que debe el equivalente a todo lo que produce en un año entero."
+    },
+    {
+      "id": "aranceles",
+      "term": "Aranceles",
+      "aliases": [
+        "arancel",
+        "guerra arancelaria",
+        "tarifas arancelarias",
+        "arancelario"
+      ],
+      "category": "Economía",
+      "shortDef": "Impuestos que cobra un país a los productos que vienen del extranjero al cruzar la frontera.",
+      "explanation": "Un arancel es un peaje que encarece los productos fabricados fuera del país. Los gobiernos los ponen para proteger a sus propias fábricas frente a la competencia extranjera o para presionar a otros países en una disputa comercial. Al final, suele hacer que el producto cueste más al consumidor.",
+      "analogy": "Es como cobrar una entrada especial a los vendedores de otro pueblo para que sus manzanas no sean mucho más baratas que las del mercado local.",
+      "example": "Si un país pone un arancel del 25 % a los coches importados, un coche extranjero de 20.000 euros pasa a costar 25.000 al cruzar la frontera."
+    },
+    {
+      "id": "euribor",
+      "term": "Euríbor",
+      "aliases": [
+        "Euribor",
+        "el Euríbor",
+        "Euríbor a 12 meses"
+      ],
+      "category": "Economía",
+      "shortDef": "El número de referencia que determina si sube o baja la cuota de la mayoría de las hipotecas variables.",
+      "explanation": "El Euríbor es el interés medio al que los grandes bancos europeos se prestan dinero entre ellos. Aunque tú no participes en esos préstamos entre bancos, la mayoría de las hipotecas variables usan ese número como base para recalcular cuánto pagas cada año.",
+      "analogy": "Es como el precio al por mayor de la harina: si sube para los panaderos, al poco tiempo acaba subiendo también la barra de pan en la tienda.",
+      "example": "Cuando toca revisar tu hipoteca variable y el Euríbor está más bajo que el año pasado, tu cuota mensual baja automáticamente."
+    },
+    {
+      "id": "mede",
+      "term": "MEDE",
+      "aliases": [
+        "Mecanismo Europeo de Estabilidad",
+        "fondo de rescate europeo"
+      ],
+      "category": "Economía",
+      "shortDef": "El fondo común de emergencia que tienen los países del euro para ayudar a un socio en apuros graves.",
+      "explanation": "El Mecanismo Europeo de Estabilidad es una gran hucha creada por los países que comparten el euro. Si uno de ellos sufre una crisis económica muy fuerte y nadie quiere prestarle dinero a un precio razonable, el MEDE puede prestarle fondos de emergencia a cambio de que ordene sus cuentas.",
+      "analogy": "Es como un bote común entre hermanos para emergencias médicas: nadie quiere usarlo, pero da tranquilidad saber que está ahí si alguien se cae.",
+      "example": "Durante la crisis financiera europea de hace más de una década, este mecanismo sirvió para evitar que varios países y bancos quebraran."
+    },
+    {
+      "id": "rescate-bancario",
+      "term": "Rescate bancario",
+      "aliases": [
+        "rescate financiero",
+        "rescate de bancos",
+        "inyección pública a la banca"
+      ],
+      "category": "Economía",
+      "shortDef": "La ayuda con dinero público o europeo para salvar a un banco que está a punto de quebrar.",
+      "explanation": "Si un banco muy grande se queda sin dinero y cierra de golpe, millones de personas y empresas podrían perder sus ahorros y se paralizaría toda la economía. En un rescate bancario, el Estado o las instituciones europeas ponen dinero para mantenerlo a flote y evitar un efecto dominó.",
+      "analogy": "Es como llamar a los bomberos para apagar el incendio de un edificio grande antes de que el fuego se extienda a toda la manzana.",
+      "example": "Cuando un banco acumula demasiados préstamos que nadie le devuelve, el Estado puede intervenirlo, cambiar a sus directivos e inyectar fondos para proteger a los clientes."
+    },
+    {
+      "id": "recesion",
+      "term": "Recesión",
+      "aliases": [
+        "recesión económica",
+        "recesión técnica",
+        "entrar en recesión"
+      ],
+      "category": "Economía",
+      "shortDef": "Un frenazo serio de la economía en el que un país produce y vende menos durante varios meses seguidos.",
+      "explanation": "Se habla de recesión cuando la actividad económica de un país encoge durante al menos seis meses seguidos. En esos periodos, las empresas venden menos, invierten con más miedo, cuesta más encontrar trabajo y las familias recortan gastos por precaución.",
+      "analogy": "Es como cuando un ciclista pasa de pedalear en llano a subir una cuesta empinada con viento en contra: pierde velocidad y todo cuesta el doble.",
+      "example": "Si durante dos trimestres seguidos caen las ventas de coches, el consumo en tiendas y la creación de empleo, los economistas declaran una recesión."
+    },
+    {
+      "id": "estanflacion",
+      "term": "Estanflación",
+      "aliases": [
+        "escenario de estanflación",
+        "riesgo de estanflación"
+      ],
+      "category": "Economía",
+      "shortDef": "La combinación difícil de economía estancada con precios que siguen subiendo a la vez.",
+      "explanation": "Normalmente, cuando la economía va mal y la gente compra menos, los precios dejan de subir. La estanflación es la mezcla de las dos malas noticias juntas: el país no crece, hay más paro y, al mismo tiempo, la cesta de la compra y la energía siguen encareciéndose.",
+      "analogy": "Es como tener un coche que no avanza porque el motor falla, pero que aun así sigue quemando gasolina a toda velocidad.",
+      "example": "En los años setenta, cuando se disparó el precio del petróleo, muchos países sufrieron estanflación: todo costaba más caro mientras las fábricas reducían turnos."
+    },
+    {
+      "id": "pvpc",
+      "term": "PVPC",
+      "aliases": [
+        "tarifa regulada de la luz",
+        "Precio Voluntario para el Pequeño Consumidor",
+        "mercado regulado"
+      ],
+      "category": "Economía",
+      "shortDef": "La tarifa oficial de la electricidad cuyo precio cambia cada hora según el mercado.",
+      "explanation": "El PVPC es el contrato de luz supervisado por el Gobierno para hogares y pequeños negocios. A diferencia de una tarifa fija, aquí la electricidad cuesta distinta cantidad según la hora del día: suele ser más barata de madrugada o al mediodía con mucho sol, y más cara al anochecer.",
+      "analogy": "Es como comprar fruta en el mercado del día en lugar de pagar una suscripción fija: si hay mucha cosecha sale muy barata, y si escasea sube.",
+      "example": "Quienes tienen tarifa PVPC suelen poner la lavadora al mediodía o los fines de semana porque esas horas la electricidad sale más económica."
+    },
+    {
+      "id": "ipc",
+      "term": "IPC",
+      "aliases": [
+        "Índice de Precios de Consumo",
+        "el IPC",
+        "dato del IPC"
+      ],
+      "category": "Economía",
+      "shortDef": "El termómetro oficial que mide cuánto sube o baja el coste de la vida cada mes.",
+      "explanation": "El Índice de Precios de Consumo calcula el precio de una gran cesta imaginaria con cientos de cosas que compra una familia normal: pan, leche, alquiler, transporte, ropa o ocio. Comparando cuánto cuesta esa misma cesta mes a mes, sabemos exactamente cuánta inflación hay.",
+      "analogy": "Es como guardar el ticket del supermercado de hace un año y volver hoy a comprar exactamente los mismos productos para ver la diferencia total.",
+      "example": "Las pensiones públicas y muchos contratos de alquiler usan el dato del IPC para actualizar cuánto suben cada año."
+    },
+    {
+      "id": "liquidez",
+      "term": "Liquidez",
+      "aliases": [
+        "falta de liquidez",
+        "problemas de liquidez",
+        "dinero líquido"
+      ],
+      "category": "Economía",
+      "shortDef": "La facilidad con la que puedes convertir algo que tienes en dinero disponible para gastar hoy mismo.",
+      "explanation": "El dinero en tu cuenta corriente tiene liquidez total porque puedes usarlo en segundos. En cambio, una casa tiene poca liquidez: aunque valga mucho dinero, tardarías meses en venderla para pagar una factura urgente. Las empresas necesitan liquidez para pagar nóminas a tiempo.",
+      "analogy": "Es la diferencia entre tener agua en un vaso lista para beber o tener un bloque de hielo congelado: ambos son agua, pero uno no te quita la sed ahora mismo.",
+      "example": "Una tienda puede tener el almacén lleno de ropa valiosa y aun así tener un problema de liquidez si hoy no tiene dinero en caja para pagar el alquiler."
+    },
+    {
+      "id": "bolsa-de-valores",
+      "term": "Bolsa de valores",
+      "aliases": [
+        "la bolsa",
+        "mercados bursátiles",
+        "mercado bursátil",
+        "Ibex 35",
+        "Wall Street"
+      ],
+      "category": "Economía",
+      "shortDef": "Un gran mercado donde las personas compran y venden pequeños trozos de empresas.",
+      "explanation": "En la bolsa de valores, grandes empresas dividen su propiedad en millones de participaciones llamadas acciones. Cualquier persona puede comprar una parte pequeña de una empresa para beneficiarse si le va bien, o venderla en cuestión de segundos cuando lo desee.",
+      "analogy": "Es como una lonja gigante de pescado, pero en lugar de cajas de merluza se compran y venden pedacitos de empresas, y los precios cambian cada segundo según el interés de la gente.",
+      "example": "Si una empresa tecnológica presenta un teléfono muy exitoso, mucha gente quiere comprar sus acciones y su precio sube en la bolsa."
+    },
+    {
+      "id": "dividendo",
+      "term": "Dividendo",
+      "aliases": [
+        "dividendos",
+        "reparto de dividendos",
+        "rentabilidad por dividendo"
+      ],
+      "category": "Economía",
+      "shortDef": "La parte de los beneficios que una empresa reparte en efectivo entre quienes tienen sus acciones.",
+      "explanation": "Cuando una empresa gana dinero al final del año, puede guardar una parte para crecer y repartir otra parte entre sus dueños, que son los accionistas. Ese pago periódico se llama dividendo y llega directamente a la cuenta del inversor sin tener que vender sus acciones.",
+      "analogy": "Es como recoger las manzanas de un árbol cada temporada sin necesidad de talar ni vender el árbol.",
+      "example": "Si tienes acciones de una empresa eléctrica que paga dividendo dos veces al año, recibirás un ingreso en tu cuenta cada seis meses por ser socio."
+    },
+    {
+      "id": "fondo-indexado",
+      "term": "Fondo indexado",
+      "aliases": [
+        "fondos indexados",
+        "gestión pasiva",
+        "ETF indexado"
+      ],
+      "category": "Economía",
+      "shortDef": "Una cesta automática que invierte a la vez en cientos de grandes empresas con comisiones muy bajas.",
+      "explanation": "En lugar de intentar adivinar qué empresa concreta va a triunfar, un fondo indexado copia una lista ya hecha de las mayores compañías de un país o del mundo. Así repartes tu dinero entre cientos de negocios distintos a la vez, con menos riesgo que apostarlo todo a uno solo.",
+      "analogy": "Es como comprar una caja variada con un poco de todas las frutas de la tienda en lugar de jugártela a elegir solo una sandía.",
+      "example": "Al invertir en un fondo indexado al índice americano S&P 500, con una sola compra pasas a ser un poquito dueño de las 500 mayores empresas de Estados Unidos."
+    },
+    {
+      "id": "balanza-comercial",
+      "term": "Balanza comercial",
+      "aliases": [
+        "déficit comercial",
+        "superávit comercial",
+        "saldo comercial"
+      ],
+      "category": "Economía",
+      "shortDef": "La comparación entre todo lo que un país vende al extranjero y todo lo que compra fuera.",
+      "explanation": "Los países venden productos al exterior, como aceite, coches o ropa, y compran otros fuera, como petróleo o teléfonos. Si un país vende más de lo que compra, tiene superávit comercial; si compra fuera más de lo que consigue vender, tiene déficit comercial.",
+      "analogy": "Es como la libreta de una tienda de barrio: anotas cuánto dinero entra por lo que vendes y cuánto sale por lo que compras a los proveedores.",
+      "example": "Un país que importa casi toda su energía suele tener una balanza comercial negativa cuando el precio del gas y del petróleo sube mucho."
+    },
+    {
+      "id": "arn-mensajero",
+      "term": "ARN mensajero",
+      "aliases": [
+        "ARNm",
+        "vacunas de ARN mensajero",
+        "tecnología ARNm"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Una nota con instrucciones temporales que enseña a tus células a defenderse de una enfermedad.",
+      "explanation": "El ARN mensajero es una molécula natural que lleva recados dentro del cuerpo. Las vacunas modernas usan una copia segura de este mensajero para decirles a tus células cómo fabricar una pieza inofensiva de un virus. Así tu sistema de defensas aprende a reconocerlo y destruirlo, y luego la nota se borra sola.",
+      "analogy": "Es como enviarle a un cocinero una receta en papel biodegradable: prepara el plato de práctica para aprender cómo hacerlo y después el papel se deshace sin dejar rastro.",
+      "example": "Las vacunas más conocidas contra la COVID-19 usaron ARN mensajero, y hoy se investiga esta misma técnica para ayudar al cuerpo a combatir algunos tipos de cáncer."
+    },
+    {
+      "id": "umbral-epidemico",
+      "term": "Umbral epidémico",
+      "aliases": [
+        "tasa epidémica",
+        "nivel epidémico"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "El número de contagios a partir del cual los médicos declaran que una enfermedad ya es una epidemia.",
+      "explanation": "Durante todo el año hay casos sueltos de gripe o catarros, algo completamente normal. Las autoridades sanitarias fijan una línea llamada umbral epidémico: cuando los contagios por cada cien mil habitantes superan esa cifra, se activan medidas de refuerzo en hospitales y centros de salud.",
+      "analogy": "Es como la marca roja en la pared de un río: mientras el agua esté por debajo todo sigue normal, pero si la supera hay que activar la alerta por crecida.",
+      "example": "Cada invierno, cuando los casos de gripe cruzan el umbral epidémico, los hospitales refuerzan las urgencias y recomiendan mascarilla a personas vulnerables."
+    },
+    {
+      "id": "ensayo-clinico",
+      "term": "Ensayo clínico",
+      "aliases": [
+        "ensayos clínicos",
+        "estudio clínico",
+        "fase clínica"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "La prueba científica controlada con personas voluntarias para comprobar si un medicamento es seguro y funciona.",
+      "explanation": "Antes de que una pastilla o vacuna llegue a la farmacia, debe pasar varias fases de pruebas con voluntarios bajo vigilancia médica estricta. Primero se comprueba que no haga daño y después se compara con un tratamiento actual o sin efecto para confirmar que de verdad cura o mejora la enfermedad.",
+      "analogy": "Es como probar un coche nuevo primero en un circuito cerrado y luego en carretera controlada antes de venderlo a millones de conductores.",
+      "example": "Cuando lees que un fármaco contra el alzhéimer está en fase tres de ensayo clínico, significa que ya se está probando en miles de pacientes antes de pedir permiso para venderlo."
+    },
+    {
+      "id": "resistencia-antimicrobiana",
+      "term": "Resistencia antimicrobiana",
+      "aliases": [
+        "resistencia a los antibióticos",
+        "superbacterias",
+        "bacterias resistentes"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Cuando las bacterias aprenden a sobrevivir a los antibióticos que antes las eliminaban fácilmente.",
+      "explanation": "Si usamos antibióticos cuando no hacen falta, por ejemplo para un simple resfriado causado por un virus, o dejamos el tratamiento a medias, las bacterias más fuertes sobreviven y se multiplican. Con el tiempo, esas bacterias ya no mueren con las medicinas habituales y las infecciones simples se vuelven peligrosas.",
+      "analogy": "Es como usar siempre el mismo candado débil frente a un ladrón: a fuerza de practicar con él, aprende a abrirlo sin esfuerzo.",
+      "example": "Por eso los médicos insisten en no tomar antibióticos sin receta y en terminar siempre todos los días de tratamiento indicados."
+    },
+    {
+      "id": "crispr",
+      "term": "CRISPR",
+      "aliases": [
+        "tijeras genéticas",
+        "tecnología CRISPR",
+        "CRISPR-Cas9"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Una herramienta biológica que funciona como unas tijeras microscópicas para corregir errores en el ADN.",
+      "explanation": "CRISPR es un sistema copiado de las bacterias que permite a los científicos buscar una letra equivocada en el libro de instrucciones de un ser vivo, cortarla con enorme precisión y sustituirla por la correcta. Ha revolucionado la medicina y la agricultura porque es mucho más rápido y barato que técnicas antiguas.",
+      "analogy": "Es como usar la función de buscar y reemplazar en un documento de texto para corregir una falta de ortografía en un libro de mil páginas.",
+      "example": "Ya existen terapias aprobadas con CRISPR capaces de corregir enfermedades hereditarias de la sangre modificando las células del propio paciente."
+    },
+    {
+      "id": "edicion-genetica",
+      "term": "Edición genética",
+      "aliases": [
+        "edición génica",
+        "terapia génica",
+        "modificación genética"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "El conjunto de técnicas médicas y científicas para añadir, quitar o corregir partes del ADN.",
+      "explanation": "Todas las células de tu cuerpo siguen instrucciones escritas en tu ADN. A veces una sola instrucción defectuosa provoca una enfermedad grave desde el nacimiento. La edición genética permite reparar ese fallo directamente en la raíz, igual que se repara un cable roto en vez de cambiar toda la casa.",
+      "analogy": "Es como cambiar una sola pieza defectuosa dentro de un reloj en lugar de tirar el reloj entero.",
+      "example": "Gracias a la edición genética, se desarrollan plantas que resisten mejor la sequía y tratamientos para enfermedades raras que antes no tenían cura."
+    },
+    {
+      "id": "genoma",
+      "term": "Genoma",
+      "aliases": [
+        "genoma humano",
+        "secuenciación del genoma",
+        "mapa genético"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "El manual completo de instrucciones biológicas que define cómo está construido y cómo funciona un ser vivo.",
+      "explanation": "El genoma reúne toda la información genética de una persona, un animal o una planta. Contiene datos heredados de tus padres que influyen en el color de tus ojos, tu estatura o la probabilidad de padecer ciertas enfermedades. Leerlo entero hoy cuesta mucho menos que hace veinte años.",
+      "analogy": "Es como la enciclopedia completa con todos los planos arquitectónicos de un edificio, guardada en miniatura dentro de cada célula.",
+      "example": "Analizando el genoma de un tumor, los oncólogos pueden elegir el medicamento exacto que mejor atacará ese cáncer concreto."
+    },
+    {
+      "id": "inmunoterapia",
+      "term": "Inmunoterapia",
+      "aliases": [
+        "tratamiento de inmunoterapia",
+        "terapia inmunológica"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Un tratamiento médico que entrena y refuerza tus propias defensas para que ataquen una enfermedad.",
+      "explanation": "A diferencia de otros tratamientos que atacan directamente a las células enfermas desde fuera, la inmunoterapia ayuda a tu sistema inmunitario a despertar y hacer su trabajo. Es muy útil contra ciertos tumores que logran disfrazarse para pasar desapercibidos ante las defensas del cuerpo.",
+      "analogy": "En vez de contratar un ejército extranjero, es como quitarle la venda de los ojos a tu propia policía para que vea al intruso y lo detenga.",
+      "example": "En muchos tipos de melanoma o cáncer de pulmón, la inmunoterapia ha logrado alargar mucho la vida de los pacientes con menos efectos secundarios que la quimioterapia clásica."
+    },
+    {
+      "id": "efecto-leidenfrost",
+      "term": "Efecto Leidenfrost",
+      "aliases": [
+        "fenómeno Leidenfrost"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "El fenómeno por el cual una gota de agua patina sobre una superficie muy caliente en lugar de evaporarse al instante.",
+      "explanation": "Cuando una gota de agua toca una sartén extremadamente caliente, la parte de abajo de la gota se convierte de golpe en vapor. Esa fina capa de vapor actúa como un colchón de aire que separa la gota del metal caliente, haciendo que baile y tarde mucho más en desaparecer.",
+      "analogy": "Es como un disco de hockey de aire: el colchón de vapor levanta la gota y la deja deslizarse casi sin tocar la mesa.",
+      "example": "Seguro que lo has visto en casa al salpicar unas gotas de agua en una sartén muy caliente y ver cómo corren formando bolitas en vez de chisporrotear quietas."
+    },
+    {
+      "id": "fotosintesis-artificial",
+      "term": "Fotosíntesis artificial",
+      "aliases": [
+        "hojas artificiales",
+        "fotosíntesis sintética"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Una tecnología inspirada en las plantas para crear combustible limpio usando solo luz del sol, agua y aire.",
+      "explanation": "Las plantas fabrican su propio alimento absorbiendo luz solar, agua y dióxido de carbono del aire. La fotosíntesis artificial imita ese proceso en el laboratorio con materiales especiales para fabricar combustibles limpios como hidrógeno o metanol, ayudando además a limpiar el aire.",
+      "analogy": "Es como fabricar paneles que imitan a las hojas de un árbol, pero en lugar de producir azúcar producen energía almacenable.",
+      "example": "Varios laboratorios ya han creado pequeñas hojas artificiales flotantes que, puestas al sol sobre agua, generan gas combustible limpio para el transporte."
+    },
+    {
+      "id": "cambio-climatico",
+      "term": "Cambio climático",
+      "aliases": [
+        "calentamiento global",
+        "crisis climática",
+        "emergencia climática"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "La alteración a largo plazo del clima de la Tierra, acelerada por la contaminación humana.",
+      "explanation": "Al quemar carbón, petróleo y gas para mover coches, fábricas y calefacciones, liberamos gases que atrapan el calor en la atmósfera. Esto hace que la temperatura media del planeta suba y que los fenómenos extremos, como olas de calor, sequías o lluvias torrenciales, sean más frecuentes e intensos.",
+      "analogy": "Es como añadir poco a poco una manta más cada noche sobre la cama: al principio casi no lo notas, pero acaba haciendo un calor sofocante.",
+      "example": "Los veranos cada vez más largos y calurosos y los inviernos con menos nieve en las montañas son señales visibles del cambio climático."
+    },
+    {
+      "id": "efecto-invernadero",
+      "term": "Efecto invernadero",
+      "aliases": [
+        "gases de efecto invernadero",
+        "emisiones de GEI"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "El proceso por el cual ciertos gases de la atmósfera retienen parte del calor del sol en la Tierra.",
+      "explanation": "De forma natural, el efecto invernadero es bueno y necesario: sin él, la Tierra sería una bola de hielo inhabitable. El problema actual es que estamos enviando demasiados gases de este tipo al cielo, haciendo que el planeta retenga demasiado calor y se sobrecaliente.",
+      "analogy": "Es exactamente lo que pasa dentro de un coche aparcado al sol con las ventanillas cerradas: la luz entra fácil, pero el calor queda atrapado dentro.",
+      "example": "Cuando se habla de reducir emisiones de dióxido de carbono o metano, el objetivo es frenar este exceso de efecto invernadero."
+    },
+    {
+      "id": "hidrogeno-verde",
+      "term": "Hidrógeno verde",
+      "aliases": [
+        "hidrógeno renovable",
+        "combustible de hidrógeno verde"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "Un combustible limpio obtenido separando el agua con electricidad de fuentes renovables como el sol o el viento.",
+      "explanation": "El hidrógeno es un gas que puede almacenar mucha energía y al quemarse solo libera vapor de agua, sin humo contaminante. Se llama verde cuando para producirlo se usa electricidad limpia de molinos de viento o placas solares, en lugar de gas natural o carbón.",
+      "analogy": "Es como cargar una gran batería portátil usando solo energía solar, pero guardando esa energía en forma de gas dentro de depósitos.",
+      "example": "El hidrógeno verde se perfila como una solución clave para mover barcos, aviones o fábricas de acero donde las baterías eléctricas normales pesan demasiado."
+    },
+    {
+      "id": "energia-geotermica",
+      "term": "Energía geotérmica",
+      "aliases": [
+        "geotermia",
+        "central geotérmica",
+        "calefacción geotérmica"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "La electricidad o calefacción que se obtiene aprovechando el calor natural que hay bajo tierra.",
+      "explanation": "A medida que excavas hacia el interior de la Tierra, las rocas y el agua subterránea están cada vez más calientes. La energía geotérmica extrae ese calor natural para calentar edificios o mover turbinas que producen electricidad las veinticuatro horas del día, haga sol o no.",
+      "analogy": "Es como usar una gran caldera natural que la propia Tierra mantiene encendida gratis debajo de nuestros pies.",
+      "example": "En países volcánicos como Islandia casi todas las casas se calientan con energía geotérmica, y también se instala en edificios modernos para ahorrar en calefacción y aire acondicionado."
+    },
+    {
+      "id": "fision-nuclear",
+      "term": "Fisión nuclear",
+      "aliases": [
+        "centrales de fisión",
+        "energía nuclear de fisión",
+        "reactor de fisión"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "La forma actual de producir energía nuclear partiendo átomos grandes por la mitad.",
+      "explanation": "Todas las centrales nucleares que funcionan hoy en el mundo usan la fisión. Consiste en golpear átomos pesados, como los de uranio, para partirlos en trozos más pequeños. Esa ruptura libera muchísimo calor con el que se produce electricidad sin emitir gases de efecto invernadero, aunque genera residuos radiactivos que hay que guardar con mucho cuidado.",
+      "analogy": "Es como romper una piñata llena de energía: al partirla en dos se libera de golpe todo lo que llevaba dentro.",
+      "example": "Una sola pastilla pequeña de combustible en una central de fisión nuclear puede generar tanta electricidad como una tonelada entera de carbón."
+    },
+    {
+      "id": "fusion-nuclear",
+      "term": "Fusión nuclear",
+      "aliases": [
+        "reactor de fusión",
+        "energía de fusión",
+        "sol artificial"
+      ],
+      "category": "Ciencia y Medicina",
+      "shortDef": "La energía del futuro que intenta unir átomos pequeños como hace el Sol para producir electricidad limpia.",
+      "explanation": "Al revés que la fisión, la fusión nuclear une dos átomos muy ligeros para formar uno nuevo, liberando una cantidad enorme de energía sin generar residuos radiactivos duraderos. Conseguirlo en la Tierra es dificilísimo porque requiere temperaturas millones de grados más altas que el centro del Sol.",
+      "analogy": "Es como intentar encender un pequeño sol dentro de una botella magnética para que nunca toque las paredes y no las derrita.",
+      "example": "Proyectos internacionales como ITER, en Francia, trabajan desde hace años para demostrar que la fusión nuclear podrá dar electricidad comercial en las próximas décadas."
+    },
+    {
+      "id": "inteligencia-artificial-generativa",
+      "term": "Inteligencia artificial generativa",
+      "aliases": [
+        "IA generativa",
+        "inteligencia artificial creativa"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Programas capaces de crear contenido nuevo como textos, fotos, música o vídeos a partir de una petición.",
+      "explanation": "Durante años los ordenadores solo servían para ordenar datos o reconocer cosas, como detectar si una foto tenía un gato. La inteligencia artificial generativa da un paso más: después de estudiar millones de ejemplos, es capaz de inventar textos, dibujos o canciones originales siguiendo tus instrucciones.",
+      "analogy": "Es como un aprendiz que ha leído toda una biblioteca y ha visto miles de cuadros, y ahora puede escribir un cuento nuevo o pintar un dibujo al estilo que le pidas.",
+      "example": "Cuando le pides a un asistente que te redacte un correo educado o que cree una invitación de cumpleaños ilustrada, estás usando IA generativa."
+    },
+    {
+      "id": "modelo-de-lenguaje",
+      "term": "Modelo de lenguaje",
+      "aliases": [
+        "LLM",
+        "gran modelo de lenguaje",
+        "modelos de lenguaje"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "El cerebro de texto detrás de los chats de inteligencia artificial que predice cómo responderte de forma natural.",
+      "explanation": "Un modelo de lenguaje es un programa entrenado con enormes cantidades de libros, artículos y páginas web para entender cómo se combinan las palabras. Cuando le haces una pregunta, calcula palabra por palabra cuál es la continuación más útil y coherente para responderte.",
+      "analogy": "Es como el autocompletado del teclado de tu móvil, pero multiplicado por millones: en vez de sugerir solo la siguiente palabra, construye respuestas enteras con sentido.",
+      "example": "Herramientas como ChatGPT, Gemini o Claude funcionan gracias a grandes modelos de lenguaje capaces de resumir documentos o traducir idiomas."
+    },
+    {
+      "id": "algoritmo",
+      "term": "Algoritmo",
+      "aliases": [
+        "algoritmos",
+        "algoritmo de recomendación"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Una lista ordenada de pasos que sigue un ordenador para resolver un problema o tomar una decisión.",
+      "explanation": "Aunque suene muy técnico, un algoritmo es simplemente una serie de reglas claras paso a paso. En internet, los algoritmos deciden qué vídeos aparecen primero en tus redes sociales, qué ruta es más rápida en el mapa o qué noticias pueden interesarte más según lo que has visto antes.",
+      "analogy": "Es exactamente igual que una receta de cocina: si sigues los pasos en orden, obtienes siempre el resultado esperado.",
+      "example": "Cuando ves un vídeo de recetas y al día siguiente tu red social solo te enseña cocineros, es porque su algoritmo ha aprendido tus gustos."
+    },
+    {
+      "id": "red-neuronal",
+      "term": "Red neuronal",
+      "aliases": [
+        "redes neuronales",
+        "red neuronal artificial",
+        "aprendizaje profundo"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Un sistema informático inspirado en el cerebro humano que aprende a reconocer patrones a base de ejemplos.",
+      "explanation": "En lugar de programar a mano cada regla, los ingenieros conectan miles o millones de pequeñas unidades matemáticas en capas, parecidas a las neuronas. Si le enseñas a la red millones de fotos de perros y gatos, ella sola ajusta sus conexiones hasta distinguirlos casi sin fallar.",
+      "analogy": "Es como un niño pequeño que aprende a reconocer qué es un perro viendo muchos distintos por la calle, sin que nadie le dé una lista matemática de medidas de orejas.",
+      "example": "El sistema de tu móvil que desbloquea la pantalla al mirar tu cara o que entiende tu voz cuando dictas un mensaje usa redes neuronales."
+    },
+    {
+      "id": "entrenamiento-de-ia",
+      "term": "Entrenamiento de IA",
+      "aliases": [
+        "entrenar una IA",
+        "entrenamiento de modelos",
+        "fase de entrenamiento"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "El proceso en el que una inteligencia artificial practica con millones de datos hasta aprender su tarea.",
+      "explanation": "Una inteligencia artificial nueva no sabe nada al principio. Durante el entrenamiento, potentes ordenadores le muestran millones de ejemplos, comprueban cuánto se equivoca y ajustan sus números internos una y otra vez hasta que acierta con precisión. Este proceso consume mucha electricidad y tiempo.",
+      "analogy": "Es como aprender a tocar el piano practicando miles de horas: al principio fallas muchas notas, te corriges cada vez y al final tocas la pieza con soltura.",
+      "example": "Para que una IA detecte señales de tráfico en un coche autónomo, primero pasa meses entrenando con millones de horas de vídeo de carreteras reales."
+    },
+    {
+      "id": "alucinacion-de-ia",
+      "term": "Alucinación de IA",
+      "aliases": [
+        "alucinaciones de IA",
+        "alucinar de la IA",
+        "alucinación artificial"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Cuando una inteligencia artificial se inventa un dato falso pero lo cuenta con total seguridad.",
+      "explanation": "Como los chats de inteligencia artificial están diseñados para escribir frases que suenen muy bien, a veces cuando no saben una respuesta real rellenan el hueco inventándose una fecha, un libro o una noticia que nunca existió. No mienten a propósito: simplemente priorizan sonar convincentes.",
+      "analogy": "Es como un alumno que no ha estudiado una pregunta del examen y escribe una respuesta larguísima y muy bien redactada, pero completamente inventada.",
+      "example": "Si pides a una IA una lista de leyes sobre un tema muy concreto, conviene comprobar las fuentes porque podría citar un artículo legal que no existe."
+    },
+    {
+      "id": "microchip",
+      "term": "Microchip",
+      "aliases": [
+        "microchips",
+        "chips electrónicos",
+        "procesador",
+        "crisis de los chips"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Una pieza diminuta que actúa como el cerebro electrónico de móviles, coches y electrodomésticos.",
+      "explanation": "Un microchip es una placa diminuta, a menudo más pequeña que una uña, que guarda en su interior millones o miles de millones de interruptores microscópicos. Encendiéndose y apagándose a velocidades increíbles, permite hacer cálculos, mostrar imágenes o controlar los frenos de un coche.",
+      "analogy": "Es como una ciudad entera llena de semáforos diminutos que coordinan el tráfico de la electricidad en el espacio de una lenteja.",
+      "example": "Hoy llevan microchips desde tu teléfono y tu tarjeta bancaria hasta la lavadora, los semáforos y los coches modernos."
+    },
+    {
+      "id": "semiconductor",
+      "term": "Semiconductor",
+      "aliases": [
+        "semiconductores",
+        "industria de los semiconductores"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "El material especial, casi siempre silicio, con el que se fabrican los microchips porque deja controlar la electricidad.",
+      "explanation": "Algunos materiales, como el cobre, dejan pasar la electricidad siempre; otros, como el plástico, la bloquean siempre. Un semiconductor puede hacer las dos cosas según se le ordene, lo que permite construir los millones de interruptores que hacen funcionar cualquier aparato electrónico moderno.",
+      "analogy": "Es como una puerta automática que puedes abrir o cerrar en milésimas de segundo, en lugar de una pared cerrada o un pasillo siempre abierto.",
+      "example": "Cuando las noticias hablan de la disputa mundial por los semiconductores, se refieren a la carrera entre países por fabricar los chips más avanzados."
+    },
+    {
+      "id": "nanometro",
+      "term": "Nanómetro",
+      "aliases": [
+        "nanómetros",
+        "escala nanométrica",
+        "chips de 3 nanómetros"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Una unidad de medida tan diminuta que un cabello humano es casi cien mil veces más grueso.",
+      "explanation": "Un nanómetro es la milmillonésima parte de un metro, imposible de ver incluso con un microscopio normal. En tecnología se usa para medir lo pequeños que son los componentes dentro de un microchip: cuanto más pequeños son, más potencia cabe en el mismo espacio y menos batería gasta el aparato.",
+      "analogy": "La diferencia entre un metro y un nanómetro es parecida a la diferencia entre el tamaño de la Tierra entera y una pequeña canica.",
+      "example": "Cuando una empresa anuncia un procesador de 2 o 3 nanómetros, significa que ha logrado apretar miles de millones de piezas diminutas para que tu móvil vaya más rápido y se caliente menos."
+    },
+    {
+      "id": "computacion-en-la-nube",
+      "term": "Computación en la nube",
+      "aliases": [
+        "la nube",
+        "cloud computing",
+        "servicios en la nube"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Guardar tus archivos o usar programas potentes en ordenadores ajenos conectados por internet en lugar del tuyo.",
+      "explanation": "Cuando subes fotos a la nube o ves una serie sin descargarla, esos datos no están flotando en el cielo: están guardados en gigantescos ordenadores situados en edificios seguros en algún lugar del mundo. Así puedes acceder a tus cosas desde cualquier móvil u ordenador con internet.",
+      "analogy": "Es como usar la electricidad de la red pública enchufando un cable a la pared en lugar de tener tu propio generador ruidoso en casa.",
+      "example": "Si pierdes el teléfono pero tenías tus fotos guardadas en la nube, basta con iniciar sesión en un móvil nuevo para recuperarlas todas al instante."
+    },
+    {
+      "id": "centro-de-datos",
+      "term": "Centro de datos",
+      "aliases": [
+        "centros de datos",
+        "data center",
+        "granja de servidores"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Un gran edificio lleno de miles de ordenadores encendidos día y noche que hacen funcionar internet y la nube.",
+      "explanation": "Cada correo que envías, cada vídeo que ves y cada consulta que haces a una inteligencia artificial pasa por un centro de datos. Son naves industriales enormes repletas de armarios con ordenadores muy potentes que necesitan muchísima electricidad y sistemas de refrigeración para no sobrecalentarse.",
+      "analogy": "Es la trastienda física e invisible de internet, como la gran biblioteca real donde están todos los libros que tú lees desde tu pantalla.",
+      "example": "Muchas noticias debaten hoy dónde construir nuevos centros de datos porque generan inversión, pero también consumen mucha energía y agua para enfriarse."
+    },
+    {
+      "id": "codigo-abierto",
+      "term": "Código abierto",
+      "aliases": [
+        "open source",
+        "software libre",
+        "de código abierto"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Programas cuyas instrucciones son públicas para que cualquiera pueda verlas, mejorarlas y compartirlas.",
+      "explanation": "Normalmente, las empresas guardan en secreto cómo están hechos sus programas. En el código abierto, los creadores publican las recetas informáticas para que programadores de todo el mundo puedan revisarlas, corregir fallos de seguridad y adaptarlas a nuevas necesidades de forma transparente.",
+      "analogy": "Es como un recetario de cocina comunitario donde todo el mundo puede leer los ingredientes exactos y proponer mejoras, frente a una salsa secreta de marca.",
+      "example": "Gran parte de internet, el sistema Android de muchos móviles y el navegador Firefox se apoyan en proyectos de código abierto."
+    },
+    {
+      "id": "api",
+      "term": "API",
+      "aliases": [
+        "interfaz de programación",
+        "APIs",
+        "conectar por API"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Un puente informático que permite que dos aplicaciones distintas se hablen y compartan datos entre sí.",
+      "explanation": "Cuando una aplicación de viajes te muestra el tiempo que hará en tu destino o te deja pagar con tu banco, no ha inventado ella el mapa ni el sistema bancario. Usa una API para pedir esa información de forma segura y ordenada a otro programa que ya sabe hacerlo.",
+      "analogy": "Es como el camarero de un restaurante: tú le dices qué quieres, él lleva el pedido a la cocina y te trae el plato sin que tú tengas que entrar entre los fogones.",
+      "example": "Cuando ves un mapa interactivo dentro de la aplicación de un restaurante para saber cómo llegar, esa aplicación está usando la API de mapas."
+    },
+    {
+      "id": "blockchain",
+      "term": "Blockchain",
+      "aliases": [
+        "cadena de bloques",
+        "tecnología blockchain"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Un libro de cuentas digital compartido entre miles de ordenadores que resulta casi imposible de falsificar.",
+      "explanation": "La cadena de bloques guarda registros en paquetes ordenados uno detrás de otro y reparte copias idénticas en miles de ordenadores distintos. Si alguien intentara hacer trampas cambiando un dato antiguo en un ordenador, todos los demás detectarían al instante que no coincide y rechazarían el cambio.",
+      "analogy": "Es como un cuaderno de apuntes escrito con bolígrafo permanente del que todos los vecinos de un pueblo tienen una fotocopia actualizada al segundo.",
+      "example": "Es la tecnología en la que se basan criptomonedas como bitcoin, y también se usa para rastrear el origen real de alimentos o medicamentos."
+    },
+    {
+      "id": "realidad-aumentada",
+      "term": "Realidad aumentada",
+      "aliases": [
+        "gafas de realidad aumentada",
+        "realidad mixta",
+        "imágenes superpuestas"
+      ],
+      "category": "Tecnología e IA",
+      "shortDef": "Tecnología que superpone imágenes, textos o flechas digitales sobre el mundo real que estás viendo.",
+      "explanation": "A diferencia de la realidad virtual, que te encierra por completo en un mundo inventado, la realidad aumentada te deja seguir viendo tu habitación o la calle, pero añade información digital encima a través de la cámara del móvil o unas gafas especiales.",
+      "analogy": "Es como llevar unas gafas mágicas que pintan etiquetas e indicaciones flotantes sobre los objetos reales que tienes delante.",
+      "example": "Cuando usas la aplicación de una tienda de muebles para ver con la cámara del móvil cómo quedaría un sofá nuevo en tu salón real, estás usando realidad aumentada."
+    },
+    {
+      "id": "criptografia-postcuantica",
+      "term": "Criptografía postcuántica",
+      "aliases": [
+        "ecuaciones postcuánticas",
+        "cifrado postcuántico",
+        "algoritmos postcuánticos"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Candados digitales nuevos pensados para resistir a los futuros ordenadores cuánticos.",
+      "explanation": "Hoy en día, tus contraseñas y compras por internet se protegen con problemas matemáticos que un ordenador normal tardaría millones de años en resolver. Los futuros ordenadores cuánticos podrán resolver algunos de esos problemas muy rápido. La criptografía postcuántica crea problemas matemáticos nuevos que ni siquiera un ordenador cuántico sabrá romper.",
+      "analogy": "Es como cambiar la cerradura normal de tu puerta por una cerradura de diseño completamente nuevo antes de que exista una llave maestra capaz de abrir la antigua.",
+      "example": "Cuando pagas con tarjeta en internet o entras en tu banco, estos nuevos sistemas asegurarán que nadie pueda leer tus datos aunque en el futuro tenga un superordenador cuántico."
+    },
+    {
+      "id": "cifrado-de-extremo-a-extremo",
+      "term": "Cifrado de extremo a extremo",
+      "aliases": [
+        "encriptación de extremo a extremo",
+        "mensajes cifrados",
+        "cifrado extremo a extremo"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un sistema que revuelve tus mensajes para que solo tú y la persona que los recibe podáis leerlos.",
+      "explanation": "Cuando envías un mensaje con cifrado de extremo a extremo, tu teléfono lo transforma en un código secreto antes de salir y solo el teléfono del destinatario tiene la clave para volver a hacerlo legible. Ni la empresa de la aplicación ni nadie que intercepte el mensaje por el camino puede leer su contenido.",
+      "analogy": "Es como meter una carta dentro de una caja fuerte con candado que solo se abre con la llave que tiene tu amigo en su casa; el cartero la entrega, pero nunca ve qué hay dentro.",
+      "example": "Aplicaciones de mensajería como WhatsApp o Signal usan cifrado de extremo a extremo para proteger tus conversaciones y llamadas privadas."
+    },
+    {
+      "id": "clave-publica-y-privada",
+      "term": "Clave pública y privada",
+      "aliases": [
+        "criptografía asimétrica",
+        "clave pública",
+        "clave privada"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un par de llaves digitales: una la puedes repartir a todo el mundo para recibir mensajes y la otra secreta solo la tienes tú para abrirlos.",
+      "explanation": "En internet necesitas comunicarte de forma segura con personas o bancos a los que nunca has conocido en persona. Este sistema crea dos claves matemáticas enlazadas: cualquiera puede usar tu clave pública para cerrar un mensaje dirigido a ti, pero únicamente tu clave privada, guardada en secreto, puede abrirlo.",
+      "analogy": "Es como un buzón de correos: todo el mundo conoce tu dirección y puede echar una carta por la ranura, pero solo tú tienes la llave para abrir la puerta y leerla.",
+      "example": "Cada vez que ves el candado cerrado junto a la dirección de una página web en tu navegador, se están usando claves públicas y privadas para proteger tus datos."
+    },
+    {
+      "id": "ransomware",
+      "term": "Ransomware",
+      "aliases": [
+        "secuestro de datos",
+        "virus de rescate",
+        "ataque ransomware"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un programa malicioso que bloquea los archivos de un ordenador o empresa y pide dinero para devolverlos.",
+      "explanation": "Un ransomware entra en un ordenador casi siempre a través de un correo engañoso o un programa sin actualizar. Una vez dentro, cierra con un candado digital todos los documentos, fotos o bases de datos y muestra un mensaje exigiendo un pago para entregar la clave que los desbloquea.",
+      "analogy": "Es como un ladrón que entra en tu oficina, mete todos tus archivadores en una habitación, cambia la cerradura y te pide dinero por la llave nueva.",
+      "example": "Cuando lees en las noticias que un hospital o un ayuntamiento se ha quedado sin sistema informático por un ciberataque, casi siempre se trata de un ransomware."
+    },
+    {
+      "id": "phishing",
+      "term": "Phishing",
+      "aliases": [
+        "suplantación de identidad",
+        "estafa phishing",
+        "smishing"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un engaño por correo, mensaje o llamada donde un estafador se hace pasar por tu banco o una empresa conocida para robarte claves.",
+      "explanation": "Los delincuentes envían mensajes que imitan el logotipo y el tono de un banco, una empresa de paquetería o Hacienda. Suelen meter prisa diciendo que tu cuenta será bloqueada o que tienes un paquete retenido para que pulses un enlace falso y escribas ahí tu contraseña o tu tarjeta.",
+      "analogy": "Es como echar un anzuelo con un cebo muy apetecible al agua esperando a que alguien muerda sin fijarse en el hilo.",
+      "example": "Un SMS que dice que tu tarjeta ha sido suspendida y te pide entrar en un enlace raro para reactivarla es un caso clásico de phishing."
+    },
+    {
+      "id": "ataque-ddos",
+      "term": "Ataque DDoS",
+      "aliases": [
+        "denegación de servicio",
+        "ataque de denegación de servicio",
+        "ataques DDoS"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un atasco digital provocado a propósito enviando millones de visitas falsas a una web hasta dejarla fuera de servicio.",
+      "explanation": "En un ataque DDoS, los atacantes usan miles de ordenadores infectados para pedir información a la vez a una misma página web. La web se satura tanto intentando responder a todos que los usuarios reales ya no pueden entrar, aunque normalmente no roban datos sino que solo bloquean el servicio.",
+      "analogy": "Es como si mil personas llamaran a la vez sin parar al teléfono de una pizzería sin pedir nada: la línea se colapsa y ningún cliente de verdad puede encargar su cena.",
+      "example": "Cuando la web de un ministerio o de un banco deja de cargar durante unas horas en plena protesta digital, suele deberse a un ataque DDoS."
+    },
+    {
+      "id": "brecha-de-datos",
+      "term": "Brecha de datos",
+      "aliases": [
+        "filtración de datos",
+        "fuga de datos",
+        "robo de datos"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un fallo de seguridad que permite que personas sin permiso vean, copien o roben información privada de una empresa.",
+      "explanation": "Las empresas guardan nombres, correos, teléfonos o datos bancarios de sus clientes. Si sufren una brecha de datos por un descuido técnico o un ataque informático, esa información queda expuesta y puede acabar vendiéndose en internet o usándose para intentos de estafa.",
+      "analogy": "Es como dejarse abierta la puerta trasera del archivo de una clínica y que alguien entre a fotocopiar las fichas de todos los pacientes.",
+      "example": "Cuando recibes un correo de una tienda online avisándote de que cambies tu contraseña porque han sufrido un acceso no autorizado, te están informando de una brecha de datos."
+    },
+    {
+      "id": "autenticacion-en-dos-pasos",
+      "term": "Autenticación en dos pasos",
+      "aliases": [
+        "verificación en dos pasos",
+        "doble factor",
+        "autenticación de dos factores",
+        "2FA"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Una protección extra que, además de tu contraseña, te pide un código temporal en tu móvil para entrar en una cuenta.",
+      "explanation": "Las contraseñas se pueden adivinar o robar. Con la autenticación en dos pasos, aunque alguien consiga tu contraseña, no podrá entrar en tu cuenta porque necesita también confirmar el acceso con un código que cambia cada minuto en tu teléfono o con tu huella digital.",
+      "analogy": "Es como ponerle a tu puerta principal dos cerraduras distintas: aunque alguien copie una llave, no puede abrir sin la segunda.",
+      "example": "Cuando compras por internet y tu banco te pide confirmar el pago desde la aplicación del móvil antes de cobrarlo, estás usando autenticación en dos pasos."
+    },
+    {
+      "id": "firma-digital",
+      "term": "Firma digital",
+      "aliases": [
+        "firma electrónica",
+        "certificado digital",
+        "certificado electrónico"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un sello matemático seguro que demuestra que un documento electrónico lo has firmado tú y que nadie lo ha cambiado después.",
+      "explanation": "Una firma digital no es simplemente pegar la foto de tu garabato en un archivo. Es un código criptográfico único ligado a tu identidad oficial que sella el documento: si alguien cambia aunque sea una sola coma después de firmarlo, la firma deja de ser válida al instante.",
+      "analogy": "Es como un sello de lacre mágico: demuestra quién cerró el sobre y se rompe automáticamente si alguien intenta alterar una sola palabra del interior.",
+      "example": "Gracias al certificado digital o a la firma electrónica puedes presentar la declaración de la renta o pedir un padrón municipal desde casa sin ir a ninguna ventanilla."
+    },
+    {
+      "id": "vpn",
+      "term": "VPN",
+      "aliases": [
+        "red privada virtual",
+        "conexión VPN"
+      ],
+      "category": "Criptografía y Ciberseguridad",
+      "shortDef": "Un túnel privado dentro de internet que protege tu conexión y oculta desde qué lugar te conectas.",
+      "explanation": "Cuando navegas por una red wifi pública, como la de una cafetería o un aeropuerto, otras personas en la misma red podrían espiar lo que haces. Una VPN envuelve tu conexión en un túnel cifrado y la hace pasar por otro servidor seguro, protegiendo tu privacidad.",
+      "analogy": "Es como viajar por una autopista concurrida dentro de un coche con cristales totalmente tintados que entra por un túnel privado para que nadie vea a dónde vas.",
+      "example": "Muchas empresas piden a sus empleados encender una VPN cuando teletrabajan para entrar en los archivos de la oficina con la misma seguridad que si estuvieran allí."
+    },
+    {
+      "id": "computacion-cuantica",
+      "term": "Computación cuántica",
+      "aliases": [
+        "ordenador cuántico",
+        "ordenadores cuánticos",
+        "computadora cuántica",
+        "informática cuántica"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Un nuevo tipo de superordenador que usa las leyes del mundo atómico para resolver cálculos imposibles hoy.",
+      "explanation": "Los ordenadores normales prueban las soluciones a un problema difícil una detrás de otra, aunque sea muy rápido. Un ordenador cuántico aprovecha propiedades extrañas de las partículas diminutas para explorar millones de caminos a la vez, lo que ayudará a diseñar medicinas y materiales nuevos.",
+      "analogy": "Para salir de un laberinto gigante, un ordenador normal prueba un pasillo tras otro hasta acertar; un ordenador cuántico es como verter agua que recorre todos los pasillos a la vez.",
+      "example": "Todavía son máquinas experimentales muy delicadas y frías, pero farmacéuticas y laboratorios ya investigan con ellas para simular moléculas complejas."
+    },
+    {
+      "id": "qubit",
+      "term": "Qubit",
+      "aliases": [
+        "qubits",
+        "cúbit",
+        "cúbits",
+        "bit cuántico"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La unidad básica de información de un ordenador cuántico, capaz de combinar cero y uno a la vez.",
+      "explanation": "En tu móvil o tu portátil toda la información se guarda en bits, que son como interruptores que solo pueden estar apagados (cero) o encendidos (uno). Un qubit es la versión cuántica: mientras calcula, puede estar en una mezcla de ambos estados a la vez, multiplicando enormemente su capacidad.",
+      "analogy": "Un bit normal es como una moneda quieta sobre la mesa mostrando cara o cruz; un qubit es como esa moneda girando rápido en el aire antes de caer.",
+      "example": "Cada pocos meses las empresas tecnológicas anuncian chips con más qubits estables para acercarse a ordenadores cuánticos útiles fuera del laboratorio."
+    },
+    {
+      "id": "superposicion-cuantica",
+      "term": "Superposición cuántica",
+      "aliases": [
+        "superposición de estados",
+        "estado de superposición"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "La extraña propiedad de las partículas diminutas de existir en varios estados posibles al mismo tiempo hasta que las medimos.",
+      "explanation": "En nuestro mundo cotidiano, una puerta está abierta o cerrada, nunca las dos cosas a la vez. Pero a escala de átomos y electrones la naturaleza funciona distinto: una partícula puede combinar varias posibilidades simultáneamente, y solo elige una concreta en el instante en que la observamos o medimos.",
+      "analogy": "Es como una canción que suena mezclando varias notas a la vez en el aire, hasta que eliges escuchar una sola cuerda concreta.",
+      "example": "La superposición cuántica es el secreto que permite a los qubits de un ordenador cuántico procesar muchísimas combinaciones en paralelo."
+    },
+    {
+      "id": "entrelazamiento-cuantico",
+      "term": "Entrelazamiento cuántico",
+      "aliases": [
+        "partículas entrelazadas",
+        "vínculo cuántico"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una conexión invisible entre dos partículas que hace que lo que le pasa a una se refleje al instante en la otra, estén donde estén.",
+      "explanation": "Cuando dos partículas diminutas se entrelazan, pasan a comportarse como una sola pareja inseparable aunque luego las separes a kilómetros de distancia. Si mides el estado de una, sabes de inmediato el estado de la otra. Este fenómeno real ya se usa para crear comunicaciones ultrasigilosas.",
+      "analogy": "Es como tener un par de guantes en dos cajas cerradas separadas en dos países distintos: en cuanto abres una caja y ves el guante izquierdo, sabes al instante que la otra tiene el derecho.",
+      "example": "Científicos chinos y europeos ya han enviado señales con fotones entrelazados desde satélites para probar redes de comunicación imposibles de espiar sin dejar huella."
+    },
+    {
+      "id": "orbita-geoestacionaria",
+      "term": "Órbita geoestacionaria",
+      "aliases": [
+        "satélite geoestacionario",
+        "satélites geoestacionarios"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una altura exacta en el espacio donde un satélite gira al mismo ritmo que la Tierra y parece quedarse quieto en el cielo.",
+      "explanation": "Si colocas un satélite a unos 36.000 kilómetros sobre el ecuador, tarda exactamente veinticuatro horas en dar una vuelta completa, justo lo mismo que tarda la Tierra en girar sobre sí misma. Por eso desde el suelo parece colgado siempre en el mismo punto fijo del cielo.",
+      "analogy": "Es como caminar en círculo alrededor de una persona exactamente a la misma velocidad a la que ella gira sobre sí misma: siempre la tendrás justo enfrente.",
+      "example": "Los satélites meteorológicos que sacan fotos continuas de las nubes sobre Europa y las antenas parabólicas de televisión apuntan a satélites en órbita geoestacionaria."
+    },
+    {
+      "id": "exoplaneta",
+      "term": "Exoplaneta",
+      "aliases": [
+        "exoplanetas",
+        "planeta extrasolar",
+        "planetas extrasolares"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Cualquier planeta que gira alrededor de otra estrella lejana fuera de nuestro sistema solar.",
+      "explanation": "Hasta hace unas décadas solo conocíamos los planetas que giran alrededor de nuestro Sol. Hoy, gracias a telescopios espaciales muy potentes, los astrónomos han descubierto miles de exoplanetas girando en torno a otras estrellas de la galaxia, algunos parecidos en tamaño a la Tierra.",
+      "analogy": "Si nuestro sistema solar es nuestra casa y nuestro patio, los exoplanetas son los mundos que hay en los patios de todos los demás vecinos de la galaxia.",
+      "example": "El telescopio espacial James Webb analiza la atmósfera de algunos exoplanetas lejanos buscando señales de agua o gases compatibles con la vida."
+    },
+    {
+      "id": "agujero-negro",
+      "term": "Agujero negro",
+      "aliases": [
+        "agujeros negros",
+        "horizonte de sucesos",
+        "agujero negro supermasivo"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una región del espacio con tanta gravedad concentrada que nada que se acerque demasiado puede escapar, ni siquiera la luz.",
+      "explanation": "Cuando una estrella gigantesca agota su combustible y muere, toda su masa puede aplastarse en un espacio diminuto. Eso crea una atracción gravitatoria tan brutal que atrapa todo lo que cae dentro. No son agujeros vacíos, sino objetos increíblemente pesados y densos.",
+      "analogy": "Es como una catarata gigantesca en un río: si remas cerca del borde, la corriente es tan fuerte que ninguna barca del mundo tiene fuerza para dar la vuelta.",
+      "example": "En el centro de nuestra propia galaxia, la Vía Láctea, existe un agujero negro supermasivo llamado Sagitario A*, aunque está tan lejos que no supone ningún peligro para nosotros."
+    },
+    {
+      "id": "materia-oscura",
+      "term": "Materia oscura",
+      "aliases": [
+        "energía y materia oscura",
+        "halo de materia oscura"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una sustancia invisible que no emite luz pero que representa la mayor parte de la masa del universo.",
+      "explanation": "Los astrónomos observan que las galaxias giran tan rápido que las estrellas deberían salir disparadas hacia afuera, pero algo invisible las mantiene unidas con su gravedad. A ese pegamento cósmico que todavía no hemos podido ver directamente pero cuyos efectos medimos lo llamamos materia oscura.",
+      "analogy": "Es como el viento: no puedes ver el aire con tus ojos, pero sabes con seguridad que está ahí porque ves cómo mueve las hojas de los árboles.",
+      "example": "Grandes telescopios europeos como Euclid cartografían millones de galaxias para descubrir qué es exactamente la materia oscura."
+    },
+    {
+      "id": "onda-gravitacional",
+      "term": "Onda gravitacional",
+      "aliases": [
+        "ondas gravitacionales",
+        "ondulaciones del espacio-tiempo"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una vibración invisible del propio espacio producida cuando chocan objetos cósmicos gigantescos.",
+      "explanation": "Albert Einstein predijo hace un siglo que el espacio no es rígido, sino elástico. Cuando dos agujeros negros chocan a millones de años luz, sacuden el tejido del espacio y envían ondas que viajan por el universo y estiran y encogen ligeramente todo a su paso de forma imperceptible para nosotros.",
+      "analogy": "Es exactamente igual que las ondas circulares que se forman en la superficie de un estanque tranquilo cuando tiras una piedra al agua.",
+      "example": "Observatorios gigantes con láseres en Estados Unidos y Europa detectan estas ondas para escuchar choques cósmicos que no podríamos ver con telescopios de luz."
+    },
+    {
+      "id": "sonda-espacial",
+      "term": "Sonda espacial",
+      "aliases": [
+        "sondas espaciales",
+        "nave no tripulada",
+        "misión espacial no tripulada"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Un robot explorador sin astronautas que enviamos al espacio para estudiar planetas, lunas o asteroides.",
+      "explanation": "Como enviar personas muy lejos en el espacio es carísimo y muy peligroso, las agencias espaciales lanzan sondas automáticas cargadas de cámaras, antenas y sensores. Viajan durante años guiadas desde la Tierra y envían fotos y mediciones científicas valiosísimas.",
+      "analogy": "Es como un dron explorador con cámara y laboratorio portátil que mandamos de excursión a lugares donde ningún humano puede ir todavía.",
+      "example": "La sonda Voyager 1, lanzada hace casi cincuenta años, sigue enviando señales desde más allá de los planetas de nuestro sistema solar."
+    },
+    {
+      "id": "viento-solar",
+      "term": "Viento solar",
+      "aliases": [
+        "tormenta solar",
+        "tormentas solares",
+        "eyección de masa coronal"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una corriente continua de partículas cargadas que el Sol expulsa hacia el espacio en todas direcciones.",
+      "explanation": "El Sol no solo nos envía luz y calor, sino también ráfagas de partículas eléctricas que viajan a enorme velocidad. El campo magnético de la Tierra nos protege como un escudo, pero cuando el Sol lanza una tormenta solar muy fuerte puede afectar a satélites, señales GPS y redes eléctricas.",
+      "analogy": "Es como el vapor caliente que sopla sin parar de una olla hirviendo, chocando contra el paraguas invisible que protege a nuestro planeta.",
+      "example": "Cuando el viento solar choca con la atmósfera cerca de los polos, crea el espectáculo luminoso de las auroras boreales, que a veces se ven incluso desde latitudes más bajas."
+    },
+    {
+      "id": "ano-luz",
+      "term": "Año luz",
+      "aliases": [
+        "años luz",
+        "velocidad de la luz"
+      ],
+      "category": "Espacio y Física Cuántica",
+      "shortDef": "Una medida de distancia enorme, no de tiempo: es lo lejos que viaja la luz durante un año entero.",
+      "explanation": "Aunque lleve la palabra año, el año luz mide distancias en el universo porque los kilómetros se quedan ridículamente pequeños. La luz es lo más rápido que existe y recorre trescientos mil kilómetros cada segundo; en un año entero recorre casi diez billones de kilómetros.",
+      "analogy": "Es parecido a cuando decimos que un pueblo está a dos horas de coche: usamos una palabra de tiempo para explicar una distancia.",
+      "example": "La estrella más cercana a nosotros después del Sol está a unos cuatro años luz, lo que significa que la luz que vemos hoy de ella salió de allí hace cuatro años."
+    },
+    {
+      "id": "crecimiento-exponencial",
+      "term": "Crecimiento exponencial",
+      "aliases": [
+        "crece exponencialmente",
+        "curva exponencial",
+        "ritmo exponencial"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Un aumento que al principio parece lento pero se dispara rapidísimo porque cada vez se multiplica sobre lo que ya había.",
+      "explanation": "En un crecimiento normal sumas siempre lo mismo, como dos euros cada día. En un crecimiento exponencial multiplicas, por ejemplo doblando la cantidad cada día: uno, dos, cuatro, ocho, dieciséis... Al principio casi no se nota, pero en pocos pasos alcanza cifras gigantescas.",
+      "analogy": "Es como una bola de nieve rodando cuesta abajo: cuanto más grande se hace, más nieve recoge en cada vuelta y más rápido crece.",
+      "example": "Un vídeo viral en redes sociales o el inicio de una gripe contagiosa suelen mostrar crecimiento exponencial: una persona se lo pasa a dos, esas dos a cuatro, y en pocos días llega a millones."
+    },
+    {
+      "id": "probabilidad-condicional",
+      "term": "Probabilidad condicional",
+      "aliases": [
+        "probabilidad condicionada",
+        "riesgo condicionado"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "La posibilidad de que ocurra algo teniendo en cuenta una pista o hecho que ya sabemos que pasó.",
+      "explanation": "La probabilidad de que llueva un día cualquiera del año puede ser baja, pero si miras por la ventana y ves el cielo completamente negro, esa probabilidad cambia mucho. La probabilidad condicional recalcula tus opciones usando la nueva información disponible.",
+      "analogy": "No es lo mismo apostar si alguien lleva paraguas un día cualquiera que apostarlo sabiendo ya que está cayendo un chaparrón.",
+      "example": "Los médicos usan la probabilidad condicional al interpretar una prueba médica: un resultado positivo significa distinto riesgo según si el paciente ya tenía síntomas o no."
+    },
+    {
+      "id": "desviacion-tipica",
+      "term": "Desviación típica",
+      "aliases": [
+        "desviación estándar",
+        "dispersión estadística"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Un número que indica si los datos están todos muy juntitos cerca de la media o muy repartidos y desiguales.",
+      "explanation": "Dos grupos pueden tener exactamente la misma media y ser muy distintos. Si la desviación típica es pequeña, casi todos los valores se parecen mucho; si es grande, hay valores muy altos mezclados con otros muy bajos.",
+      "analogy": "Es como comparar el clima de Canarias, donde casi todo el año hace unos 22 grados, con una ciudad de interior donde pasas de 0 grados en invierno a 40 en verano aunque la media anual sea parecida.",
+      "example": "En finanzas, una inversión con mucha desviación típica significa que su precio sube y baja con saltos bruscos, mientras que una baja indica un comportamiento más tranquilo."
+    },
+    {
+      "id": "correlacion-y-causalidad",
+      "term": "Correlación y causalidad",
+      "aliases": [
+        "correlación no implica causalidad",
+        "relación causal",
+        "correlación estadística"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "La diferencia entre que dos cosas ocurran a la vez por coincidencia y que una sea realmente la causa de la otra.",
+      "explanation": "Correlación significa que dos datos suben o bajan juntos; causalidad significa que uno provoca el otro. Muchas noticias confunden ambas cosas, pero que dos sucesos coincidan en el tiempo no demuestra que uno cause el otro: a menudo hay un tercer factor detrás de los dos.",
+      "analogy": "En verano suben a la vez las ventas de helados y los ahogamientos en playas, pero comer helado no provoca ahogamientos: la causa real de ambos es el calor.",
+      "example": "Si un estudio muestra que quienes beben café viven más años, conviene mirar si el café es la causa o si simplemente esas personas tenían otros hábitos saludables."
+    },
+    {
+      "id": "margen-de-error",
+      "term": "Margen de error",
+      "aliases": [
+        "error muestral",
+        "horquilla electoral"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "El pequeño baile arriba o abajo que tiene cualquier encuesta porque no se pregunta a todo el país, sino a una muestra.",
+      "explanation": "Como es imposible encuestar a millones de personas cada semana, se pregunta a un grupo representativo de unas mil personas. El margen de error indica cuánto puede variar el resultado real respecto al dato de la encuesta: si un partido saca el 30 % con un margen de más o menos 3 %, su apoyo real está entre el 27 % y el 33 %.",
+      "analogy": "Es como probar una cucharada de una sopa bien removida para saber si tiene sal: te da una idea muy buena, aunque siempre con un pequeño margen de imprecisión.",
+      "example": "Cuando dos partidos aparecen empatados a dos puntos en una encuesta electoral con un margen de error de tres puntos, en realidad es un empate técnico y cualquiera podría ir delante."
+    },
+    {
+      "id": "big-data",
+      "term": "Big data",
+      "aliases": [
+        "macrodatos",
+        "análisis de macrodatos",
+        "datos masivos"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "El análisis de cantidades gigantescas de información que ningún humano ni ordenador normal podría revisar a mano.",
+      "explanation": "Cada segundo generamos montañas de datos con los móviles, tarjetas de transporte, sensores de tráfico, compras y redes sociales. El big data consiste en usar programas potentes para ordenar todo ese volumen inmenso y descubrir patrones útiles que a simple vista serían invisibles.",
+      "analogy": "Es como intentar encontrar tendencias leyendo no una libreta, sino todos los periódicos publicados en el mundo entero al mismo tiempo.",
+      "example": "Las ciudades usan big data de teléfonos y semáforos para saber a qué hora exacta reforzar el autobús o dónde se forman los peores atascos."
+    },
+    {
+      "id": "sesgo-estadistico",
+      "term": "Sesgo estadístico",
+      "aliases": [
+        "sesgo de selección",
+        "sesgo en los datos",
+        "datos sesgados"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Un fallo al recoger o analizar datos que inclina el resultado hacia un lado y lo aleja de la realidad.",
+      "explanation": "Si quieres saber qué opina toda una ciudad sobre el transporte público pero solo preguntas a personas que están en un aparcamiento de coches, tu resultado estará distorsionado. Un sesgo estadístico ocurre cuando la muestra no representa bien al conjunto real.",
+      "analogy": "Es como intentar calcular la altura media de toda la población midiendo solo a los jugadores de un equipo de baloncesto.",
+      "example": "Si una encuesta online solo la responden jóvenes muy activos en internet, tendrá un sesgo estadístico porque dejará fuera la opinión de mucha gente mayor."
+    },
+    {
+      "id": "media-y-mediana",
+      "term": "Media y mediana",
+      "aliases": [
+        "salario mediano",
+        "salario medio",
+        "renta mediana",
+        "valor mediano"
+      ],
+      "category": "Matemáticas y Datos",
+      "shortDef": "Dos formas distintas de resumir un grupo de números: la media reparte el total a partes iguales y la mediana busca el valor justo del medio.",
+      "explanation": "La media se calcula sumando todo y dividiendo entre el número de personas, pero se engaña muy fácil si hay un dato gigantesco. La mediana ordena a todos de menor a mayor y señala exactamente al que queda en el centro, por eso refleja mejor la realidad de una persona normal.",
+      "analogy": "Si en un bar con nueve clientes normales entra un multimillonario, el dinero medio por persona se dispara a millones, pero la mediana sigue mostrando el dinero de un cliente corriente.",
+      "example": "En las noticias de sueldos, el salario mediano suele ser más bajo y realista que el salario medio porque unos pocos sueldos altísimos tiran de la media hacia arriba."
+    },
+    {
+      "id": "frontex",
+      "term": "Frontex",
+      "aliases": [
+        "Agencia Europea de la Guardia de Fronteras y Costas",
+        "guardia de fronteras europea"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "La agencia de la Unión Europea encargada de ayudar a los países miembros a vigilar y controlar sus fronteras exteriores.",
+      "explanation": "Como dentro de gran parte de Europa se puede viajar sin controles fronterizos entre países, las fronteras externas que dan al mar o a otros continentes cobran mucha importancia. Frontex coordina barcos, aviones, agentes y datos para apoyar a los países europeos en el control migratorio y la seguridad.",
+      "analogy": "Es como el equipo de seguridad común que vigila las puertas exteriores de una urbanización compartida por muchos vecinos.",
+      "example": "Cuando aumenta la llegada de pateras al Mediterráneo o a Canarias, los gobiernos suelen pedir refuerzo de medios y vigilancia aérea a Frontex."
+    },
+    {
+      "id": "otan",
+      "term": "OTAN",
+      "aliases": [
+        "Alianza Atlántica",
+        "la OTAN",
+        "Organización del Tratado del Atlántico Norte"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Una alianza militar de países de Europa y Norteamérica que prometen defenderse juntos si atacan a uno de ellos.",
+      "explanation": "La Organización del Tratado del Atlántico Norte reúne a más de treinta países, incluidos Estados Unidos, Canadá y la mayoría de Europa. Su regla más famosa, el artículo 5, dice que un ataque armado contra un solo país miembro se considera un ataque contra todos, para disuadir guerras.",
+      "analogy": "Es como un pacto de protección mutua en el patio: si alguien intenta agredir a uno del grupo, sabe que tendrá que enfrentarse a todos los demás a la vez.",
+      "example": "Cuando Suecia y Finlandia entraron en la OTAN, lo hicieron para contar con ese paraguas de defensa colectiva ante la tensión en el este de Europa."
+    },
+    {
+      "id": "consejo-europeo",
+      "term": "Consejo Europeo",
+      "aliases": [
+        "cumbre europea",
+        "líderes europeos",
+        "cumbres del Consejo Europeo"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "La reunión de los presidentes y primeros ministros de todos los países de la Unión Europea para marcar el rumbo político.",
+      "explanation": "El Consejo Europeo no redacta las leyes detalladas del día a día, pero fija las grandes prioridades políticas de toda la Unión: decisiones sobre guerras, energía, economía o ampliación a nuevos países. Se reúnen varias veces al año en cumbres muy seguidas por la prensa.",
+      "analogy": "Es como la junta de propietarios de una gran comunidad de vecinos que decide las grandes obras y el presupuesto general, dejando la gestión diaria al administrador.",
+      "example": "Cuando ves en televisión la foto de los veintisiete presidentes reunidos en Bruselas negociando ayudas o sanciones, estás viendo una cumbre del Consejo Europeo."
+    },
+    {
+      "id": "comision-europea",
+      "term": "Comisión Europea",
+      "aliases": [
+        "Ejecutivo comunitario",
+        "Ejecutivo europeo",
+        "Comisión de la UE"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "El gobierno práctico de la Unión Europea que propone leyes nuevas, gestiona los fondos y vigila que todos cumplan las normas.",
+      "explanation": "La Comisión Europea está formada por un comisario de cada país miembro, dirigidos por una presidencia. Es quien prepara las propuestas de leyes europeas, reparte el presupuesto común y puede multar a países o grandes empresas si incumplen las reglas del mercado europeo.",
+      "analogy": "Es como la dirección diaria de una empresa: prepara los proyectos, administra el dinero y comprueba que todos los departamentos cumplan el reglamento.",
+      "example": "La norma que obligó a todos los teléfonos móviles nuevos a usar el mismo cargador universal nació de una propuesta de la Comisión Europea."
+    },
+    {
+      "id": "parlamento-europeo",
+      "term": "Parlamento Europeo",
+      "aliases": [
+        "Eurocámara",
+        "eurodiputados",
+        "Europarlamento"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "La asamblea de representantes que elegimos los ciudadanos europeos con nuestro voto cada cinco años.",
+      "explanation": "El Parlamento Europeo es la voz directa de los ciudadanos dentro de la Unión Europea. Sus diputados debaten, modifican y aprueban las leyes propuestas por la Comisión junto con los gobiernos de los países, y también aprueban el presupuesto europeo y controlan que se gaste bien.",
+      "analogy": "Es como el congreso de un país, pero a escala de todo el continente europeo, donde cada país tiene un número de asientos según su población.",
+      "example": "Cada cinco años recibes una carta para votar en las elecciones europeas y elegir qué eurodiputados te representarán en el Parlamento Europeo."
+    },
+    {
+      "id": "veto-en-la-onu",
+      "term": "Veto en la ONU",
+      "aliases": [
+        "derecho de veto",
+        "veto en el Consejo de Seguridad",
+        "vetar una resolución"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "El poder especial que tienen cinco grandes potencias para bloquear por sí solas cualquier decisión importante de Naciones Unidas.",
+      "explanation": "Dentro del Consejo de Seguridad de la ONU, cinco países permanentes —Estados Unidos, Rusia, China, Francia y Reino Unido— tienen derecho de veto. Aunque casi todos los demás países voten a favor de una resolución de paz o de una sanción, si uno solo de esos cinco dice que no, la propuesta queda bloqueada.",
+      "analogy": "Es como una reunión de quince personas donde cinco tienen un botón rojo: aunque catorce estén de acuerdo, basta que uno pulse su botón para cancelar el acuerdo.",
+      "example": "Muchas resoluciones pidiendo un alto el fuego en conflictos internacionales no salen adelante porque alguna de las cinco potencias ejerce su veto en la ONU."
+    },
+    {
+      "id": "tribunal-supremo",
+      "term": "Tribunal Supremo",
+      "aliases": [
+        "el Supremo",
+        "Alto Tribunal",
+        "sentencia del Supremo"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "El tribunal más alto de la justicia ordinaria, encargado de revisar casos importantes y unificar cómo se aplican las leyes.",
+      "explanation": "Cuando una persona o empresa no está de acuerdo con la sentencia de un juez y la recurre hasta el final, el asunto puede llegar al Tribunal Supremo. Sus decisiones son definitivas en la justicia normal y sirven de guía para que jueces de todo el país interpreten la ley de la misma forma.",
+      "analogy": "Es como el árbitro jefe de toda una liga deportiva: cuando hay dudas sobre cómo aplicar una regla, su criterio marca la norma para todos los demás árbitros.",
+      "example": "Muchas decisiones clave sobre hipotecas, cláusulas abusivas de bancos o derechos laborales se resuelven definitivamente mediante sentencias del Tribunal Supremo."
+    },
+    {
+      "id": "cgpj",
+      "term": "CGPJ",
+      "aliases": [
+        "Consejo General del Poder Judicial",
+        "órgano de gobierno de los jueces",
+        "vocales del CGPJ"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "El órgano que gobierna a los jueces: decide ascensos, nombramientos y sanciones, pero no juzga delitos.",
+      "explanation": "El Consejo General del Poder Judicial no dicta sentencias ni mete a nadie en la cárcel. Su función es administrar la carrera judicial, nombrar a los magistrados de los altos tribunales y defender la independencia de los jueces frente a presiones políticas o externas.",
+      "analogy": "Es como el departamento de recursos humanos y dirección de un gran hospital: organiza a los médicos y decide quién dirige cada planta, pero no opera a los pacientes.",
+      "example": "A menudo es noticia cuando los partidos políticos discuten en el Parlamento cómo renovar a los miembros del CGPJ al terminar su mandato."
+    },
+    {
+      "id": "recurso-de-amparo",
+      "term": "Recurso de amparo",
+      "aliases": [
+        "amparo constitucional",
+        "pedir amparo"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "La última petición de ayuda ante el Tribunal Constitucional cuando crees que se ha vulnerado uno de tus derechos fundamentales.",
+      "explanation": "Si una persona siente que una sentencia judicial o una decisión del Estado ha pisoteado un derecho básico protegido por la Constitución —como la libertad de expresión, la igualdad o el derecho a un juicio justo— y ya ha agotado todos los tribunales normales, puede presentar un recurso de amparo.",
+      "analogy": "Es como acudir al defensor supremo de las reglas básicas de un club cuando sientes que ninguna instancia anterior ha respetado tus derechos esenciales.",
+      "example": "Una persona despedida por motivos discriminatorios cuyos recursos fueron rechazados por jueces anteriores puede presentar un recurso de amparo para pedir protección constitucional."
+    },
+    {
+      "id": "decreto-ley",
+      "term": "Decreto ley",
+      "aliases": [
+        "real decreto ley",
+        "decreto-ley",
+        "aprobar por decreto"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Una ley de urgencia que aprueba el Gobierno de forma inmediata y que el Parlamento debe confirmar después.",
+      "explanation": "Aprobar una ley normal en el Parlamento suele llevar meses de debates y trámites. Cuando surge una emergencia real, como una catástrofe natural o una crisis económica súbita, el Gobierno puede aprobar un decreto ley que entra en vigor al día siguiente, aunque el Congreso tiene un mes para validarlo o anularlo.",
+      "analogy": "Es como cuando un capitán toma una decisión rápida en medio de una tormenta para salvar el barco y después rinde cuentas ante toda la tripulación.",
+      "example": "Las ayudas urgentes tras una inundación grave o las rebajas temporales del impuesto de la luz suelen aprobarse mediante decreto ley."
+    },
+    {
+      "id": "mocion-de-censura",
+      "term": "Moción de censura",
+      "aliases": [
+        "mociones de censura",
+        "censura parlamentaria"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Una votación en el Parlamento para retirar al presidente del Gobierno y sustituirlo por otro candidato sin esperar a elecciones.",
+      "explanation": "Si la oposición cree que el presidente ya no cuenta con el apoyo de la mayoría del Parlamento, puede presentar una moción de censura proponiendo un candidato alternativo. Si la mayoría absoluta de los diputados vota a favor, el presidente actual deja el cargo y el nuevo candidato toma posesión de inmediato.",
+      "analogy": "Es como una votación extraordinaria de los socios de un club para cambiar al presidente actual por otro a mitad de mandato sin esperar a la fecha habitual de elecciones.",
+      "example": "En un sistema parlamentario, una moción de censura exitosa cambia el Gobierno entero en cuestión de días tras un intenso debate televisado."
+    },
+    {
+      "id": "sancion-economica",
+      "term": "Sanción económica",
+      "aliases": [
+        "sanciones económicas",
+        "sanciones internacionales",
+        "embargo económico"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Castigos comerciales o financieros que unos países imponen a otro para presionarlo sin recurrir a la guerra.",
+      "explanation": "Cuando un país invade a otro o vulnera gravemente derechos humanos, otros gobiernos pueden prohibirle comprar tecnología, bloquear sus ventas de petróleo o congelar las cuentas bancarias de sus dirigentes en el extranjero. El objetivo es asfixiar su economía para forzar un cambio de conducta.",
+      "analogy": "Es como dejar de comprar en la tienda de un vecino problemático y bloquearle la tarjeta en el banco del barrio para presionarlo sin llegar a las manos.",
+      "example": "Tras la invasión de Ucrania, la Unión Europea y Estados Unidos aprobaron varios paquetes de sanciones económicas contra bancos, empresas y altos cargos rusos."
+    },
+    {
+      "id": "tratado-bilateral",
+      "term": "Tratado bilateral",
+      "aliases": [
+        "acuerdo bilateral",
+        "tratados bilaterales",
+        "pacto bilateral"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "Un acuerdo oficial firmado únicamente entre dos países para colaborar en un tema concreto.",
+      "explanation": "A diferencia de los acuerdos multilaterales donde firman decenas de naciones, un tratado bilateral es un contrato directo entre dos Estados. Puede servir para eliminar aranceles entre ambos, evitar que sus ciudadanos paguen impuestos dos veces o cooperar en policía y educación.",
+      "analogy": "Es como un contrato privado firmado mano a mano entre dos vecinos para compartir un camino, en lugar de una norma para todo el pueblo.",
+      "example": "Dos países pueden firmar un tratado bilateral para que los títulos universitarios o los permisos de conducir de uno sean válidos automáticamente en el otro."
+    },
+    {
+      "id": "extradicion",
+      "term": "Extradición",
+      "aliases": [
+        "extraditar",
+        "orden de extradición",
+        "euroorden"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "El procedimiento legal por el cual un país entrega a una persona acusada o condenada a otro país que la reclama para juzgarla.",
+      "explanation": "Si alguien comete un delito grave en un país y huye al extranjero para evitar a la justicia, el país afectado puede pedir su extradición. Un juez del país donde se encuentra revisa si existe acuerdo entre ambos Estados y si se respetan sus derechos antes de autorizar el traslado.",
+      "analogy": "Es como un acuerdo entre dos colegios vecinos para devolver a un alumno que rompió una ventana y salió corriendo a esconderse en el patio del otro centro.",
+      "example": "Cuando la policía detiene en un aeropuerto a un prófugo buscado por otro país, se abre un proceso judicial de extradición para decidir si se le envía allí."
+    },
+    {
+      "id": "jurisprudencia",
+      "term": "Jurisprudencia",
+      "aliases": [
+        "sentar jurisprudencia",
+        "crear jurisprudencia",
+        "doctrina jurisprudencial"
+      ],
+      "category": "Geopolítica y Derecho",
+      "shortDef": "El conjunto de sentencias repetidas de los tribunales más altos que sirve de guía para resolver casos parecidos en el futuro.",
+      "explanation": "Las leyes escritas no pueden prever cada situación concreta de la vida real. Cuando los tribunales superiores resuelven varias veces de la misma manera una duda legal, esa interpretación repetida crea jurisprudencia y orienta a todos los jueces y abogados en juicios futuros.",
+      "analogy": "Es como las decisiones anteriores de un árbitro jefe que quedan anotadas en un cuaderno: la próxima vez que pase una jugada igual, todo el mundo ya sabe cómo se pitará.",
+      "example": "Si un tribunal superior reconoce que el tiempo de descanso del bocadillo cuenta como trabajo efectivo en un caso, esa sentencia puede sentar jurisprudencia para miles de trabajadores."
+    }
+  ]
+}
