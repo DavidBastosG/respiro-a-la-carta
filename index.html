@@ -1038,6 +1038,170 @@
       transition: box-shadow 0.4s ease;
     }
 
+    /* ===================================================================== */
+    /* HORRÓSCOPO SOCIAL — ESTÉTICA MÍSTICA DE REVISTA EN VIOLETAS SUAVES    */
+    /* ===================================================================== */
+    .horroscopo-nav-btn {
+      background-color: #f3ecfc;
+      border: 1px solid #d5c1ef;
+      color: #553482;
+    }
+    .horroscopo-nav-btn:hover {
+      background-color: #eadcf9;
+    }
+    .horroscopo-nav-btn.horroscopo-nav-active {
+      background-color: #6b4c9a;
+      border-color: #6b4c9a;
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(107, 76, 154, 0.25);
+    }
+    html.dark .horroscopo-nav-btn {
+      background-color: #281e3a;
+      border-color: #4c3a6e;
+      color: #dfd0f7;
+    }
+    html.dark .horroscopo-nav-btn:hover {
+      background-color: #34274c;
+    }
+    html.dark .horroscopo-nav-btn.horroscopo-nav-active {
+      background-color: #8c6bc0;
+      border-color: #8c6bc0;
+      color: #ffffff;
+    }
+
+    .horroscopo-shell {
+      --hor-bg: #faf7fd;
+      --hor-card: #ffffff;
+      --hor-soft: #f2eafb;
+      --hor-border: #dfd2f2;
+      --hor-ink: #2a1b3d;
+      --hor-muted: #685284;
+      --hor-accent: #7550a3;
+      --hor-accent-hover: #5d3c87;
+      --hor-pill-bg: #eee3fb;
+      --hor-pill-text: #553482;
+      background-color: var(--hor-bg);
+      border-color: var(--hor-border);
+      color: var(--hor-ink);
+    }
+    html.dark .horroscopo-shell {
+      --hor-bg: #161121;
+      --hor-card: #1f182e;
+      --hor-soft: #29203d;
+      --hor-border: #3f315c;
+      --hor-ink: #f1ebfa;
+      --hor-muted: #b8a4d4;
+      --hor-accent: #a583d4;
+      --hor-accent-hover: #b99ae3;
+      --hor-pill-bg: #32244c;
+      --hor-pill-text: #e4d5fb;
+    }
+    .horroscopo-rule {
+      border-bottom: 2px double var(--hor-border);
+    }
+    .horroscopo-title {
+      color: var(--hor-ink);
+    }
+    .horroscopo-ink {
+      color: var(--hor-ink);
+    }
+    .horroscopo-muted {
+      color: var(--hor-muted);
+    }
+    .horroscopo-accent-text {
+      color: var(--hor-accent);
+    }
+    .horroscopo-card {
+      background-color: var(--hor-card);
+      border-color: var(--hor-border);
+      color: var(--hor-ink);
+    }
+    .horroscopo-soft-box {
+      background-color: var(--hor-soft);
+      color: var(--hor-ink);
+    }
+    .horroscopo-border {
+      border-color: var(--hor-border);
+    }
+    .horroscopo-border-t {
+      border-color: var(--hor-border);
+    }
+    .horroscopo-pill-soft {
+      background-color: var(--hor-pill-bg);
+      color: var(--hor-pill-text);
+    }
+    .horroscopo-pill-solid {
+      background-color: var(--hor-accent);
+      color: #ffffff;
+    }
+    .horroscopo-progress-track {
+      background-color: var(--hor-border);
+    }
+    .horroscopo-progress-fill {
+      background-color: var(--hor-accent);
+    }
+    .horroscopo-primary-btn {
+      background-color: var(--hor-accent);
+      color: #ffffff;
+      transition: background-color 0.2s ease, opacity 0.2s ease;
+    }
+    .horroscopo-primary-btn:hover {
+      background-color: var(--hor-accent-hover);
+    }
+    .horroscopo-choice-btn {
+      background-color: var(--hor-card);
+      border-color: var(--hor-border);
+      color: var(--hor-ink);
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+    .horroscopo-choice-btn:hover,
+    .horroscopo-choice-btn:focus-visible {
+      background-color: var(--hor-soft);
+      border-color: var(--hor-accent);
+      outline: none;
+    }
+    .horroscopo-catalog-btn {
+      background-color: var(--hor-soft);
+      border-color: var(--hor-border);
+      color: var(--hor-ink);
+    }
+    .horroscopo-catalog-btn:hover {
+      border-color: var(--hor-accent);
+    }
+    .horroscopo-catalog-active {
+      background-color: var(--hor-pill-bg);
+      border-color: var(--hor-accent);
+      box-shadow: 0 0 0 1px var(--hor-accent);
+    }
+    .horroscopo-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 10px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #d8c6f2 0%, #9b7ac7 50%, #7550a3 100%);
+      outline: none;
+    }
+    .horroscopo-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 9999px;
+      background: var(--hor-accent);
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(42, 27, 61, 0.25);
+      cursor: pointer;
+    }
+    .horroscopo-slider::-moz-range-thumb {
+      width: 28px;
+      height: 28px;
+      border-radius: 9999px;
+      background: var(--hor-accent);
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(42, 27, 61, 0.25);
+      cursor: pointer;
+    }
+
     /* Tipografía periodística para artículos extensos */
     .newspaper-masthead-rule {
       border-top: 3px double var(--border-soft);
@@ -1477,6 +1641,14 @@
           <span class="tab-count text-[11px] px-1.5 py-0.5 rounded-full bg-black/10 dark:bg-white/10" data-count-for="cibercafe">0</span>
         </button>
 
+        <span class="w-px h-5 mx-1 shrink-0" style="background-color: var(--border-soft);" aria-hidden="true"></span>
+
+        <!-- 7. Comanda especial: Horróscopo social -->
+        <button id="horroscopo-nav-btn" type="button" aria-pressed="false" class="horroscopo-nav-btn shrink-0 px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center gap-1.5">
+          <span aria-hidden="true">☕</span>
+          <span>Añadir una taza extra de café</span>
+        </button>
+
       </div>
     </div>
   </nav>
@@ -1497,6 +1669,7 @@
         </button>
       </div>
     </div>
+    <section id="horroscopo-view" class="hidden" aria-label="Horróscopo social"></section>
   </main>
 
   <!-- PIE DE PÁGINA -->
@@ -1730,6 +1903,7 @@
   <!-- ===================================================================== -->
   <!-- MOTOR CONGELADO DE LA WEB (NO MODIFICAR EN EJECUCIONES DIARIAS)       -->
   <!-- ===================================================================== -->
+  <script src="horroscopo.js?v=1"></script>
   <script>
     window.__bootRespiroApp = function (DAILY_EDITION) {
       const SPAIN_SEASONS = {
@@ -2004,6 +2178,7 @@
             }
             updateFilterIndicator();
             renderCartaGuide();
+            if (typeof closeHorroscopoView === 'function') closeHorroscopoView();
             renderCurrentSection();
           });
         });
@@ -3463,6 +3638,7 @@
             activeTagFilters.clear();
             updateFilterIndicator();
             renderCartaGuide();
+            if (typeof closeHorroscopoView === 'function') closeHorroscopoView();
             renderCurrentSection();
           });
         }
@@ -3559,6 +3735,7 @@
         panelCafeLeche.classList.toggle('hidden', menu !== 'cafe-con-leche');
         panelDesayuno.classList.toggle('hidden', menu !== 'desayuno');
 
+        if (typeof closeHorroscopoView === 'function') closeHorroscopoView();
         cibercafeSubFilter = 'all';
         currentOrigin = 'nacional';
         updateOriginTabsVisual();
@@ -3584,13 +3761,17 @@
           if (tab.dataset.origin === 'cibercafe') {
             tab.classList.toggle('hidden', !showCiber);
           }
-          const active = currentOrigin !== null && tab.dataset.origin === currentOrigin;
+          const active = !isHorroscopoActive && currentOrigin !== null && tab.dataset.origin === currentOrigin;
           tab.classList.toggle('theme-accent-bg', active);
           tab.classList.toggle('shadow-sm', active);
           tab.classList.toggle('theme-card', !active);
           tab.classList.toggle('border', !active);
           tab.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
+        if (horroscopoNavBtn) {
+          horroscopoNavBtn.classList.toggle('horroscopo-nav-active', isHorroscopoActive);
+          horroscopoNavBtn.setAttribute('aria-pressed', isHorroscopoActive ? 'true' : 'false');
+        }
         if (typeof updateOriginScrollFades === 'function') {
           requestAnimationFrame(updateOriginScrollFades);
         }
@@ -3599,10 +3780,51 @@
       const ORIGIN_ORDER = ORIGIN_META.map((o) => o.id);
       const newspaperSheet = document.getElementById('newspaper-sheet');
       const newspaperMain = document.getElementById('newspaper-main');
+      const horroscopoView = document.getElementById('horroscopo-view');
+      const horroscopoNavBtn = document.getElementById('horroscopo-nav-btn');
       const sheetBottomCorners = document.getElementById('sheet-bottom-corners');
       const cornerPrevBtn = document.getElementById('corner-turn-prev');
       const cornerNextBtn = document.getElementById('corner-turn-next');
       let isTurningPage = false;
+      let isHorroscopoActive = false;
+      let horroscopoMounted = false;
+
+      function openHorroscopoView() {
+        if (!horroscopoView || !newspaperSheet) return;
+        isHorroscopoActive = true;
+        newspaperSheet.classList.add('hidden');
+        horroscopoView.classList.remove('hidden');
+        updateOriginTabsVisual();
+        if (window.RespiroHorroscopo) {
+          if (!horroscopoMounted) {
+            window.RespiroHorroscopo.mount(horroscopoView, () => {
+              closeHorroscopoView();
+              scrollToMagazineNav();
+            });
+            horroscopoMounted = true;
+          } else {
+            window.RespiroHorroscopo.open();
+          }
+        }
+        if (horroscopoNavBtn && originScroller) {
+          horroscopoNavBtn.scrollIntoView({ behavior: 'auto', inline: 'center', block: 'nearest' });
+        }
+        scrollToMagazineNav();
+      }
+
+      function closeHorroscopoView() {
+        if (!isHorroscopoActive) return;
+        isHorroscopoActive = false;
+        if (horroscopoView) horroscopoView.classList.add('hidden');
+        if (newspaperSheet) newspaperSheet.classList.remove('hidden');
+        updateOriginTabsVisual();
+      }
+
+      if (horroscopoNavBtn) {
+        horroscopoNavBtn.addEventListener('click', () => {
+          openHorroscopoView();
+        });
+      }
 
       function scrollToMagazineNav() {
         const headerEl = document.querySelector('header');
@@ -3854,7 +4076,7 @@
         let ignoreSwipe = false;
 
         newspaperMain.addEventListener('touchstart', (e) => {
-          if (e.touches.length !== 1) {
+          if (isHorroscopoActive || e.touches.length !== 1) {
             ignoreSwipe = true;
             return;
           }
@@ -3902,11 +4124,29 @@
       document.querySelectorAll('.origin-tab').forEach((t) => {
         t.addEventListener('click', () => {
           const clicked = t.dataset.origin;
+          if (isHorroscopoActive) {
+            closeHorroscopoView();
+            currentOrigin = clicked;
+            updateOriginTabsVisual();
+            renderCurrentSection();
+            scrollToMagazineNav();
+            return;
+          }
           setOrigin(currentOrigin === clicked ? null : clicked);
         });
       });
 
-      document.getElementById('jump-especialidad-btn').addEventListener('click', () => setOrigin('especialidad'));
+      document.getElementById('jump-especialidad-btn').addEventListener('click', () => {
+        if (isHorroscopoActive) {
+          closeHorroscopoView();
+          currentOrigin = 'especialidad';
+          updateOriginTabsVisual();
+          renderCurrentSection();
+          scrollToMagazineNav();
+          return;
+        }
+        setOrigin('especialidad');
+      });
 
       shieldToggle.addEventListener('change', () => {
         shieldAmargo = shieldToggle.checked;
@@ -3918,6 +4158,7 @@
         activeTagFilters.clear();
         updateFilterIndicator();
         renderCartaGuide();
+        closeHorroscopoView();
         renderCurrentSection();
       });
 
