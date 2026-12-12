@@ -1,0 +1,1640 @@
+{
+  "meta": {
+    "dateFull": "Sábado, 12 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "otono",
+    "seasonIcon": "🍂",
+    "seasonLabel": "Novedades de otoño"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Repunta la criminalidad en Madrid hasta un 3,2 %, mientras el Ayuntamiento aprueba 530 viviendas en Ermita del Santo, da luz verde en comisión a la cruz de 20 metros en plaza de Lima y retira diez autobuses de hidrógeno."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "Carles Puigdemont regresa a Cataluña tras nueve años en Bélgica mientras Gobierno y PP chocan por las sanciones a Venezuela, PP y Vox negocian el futuro Ejecutivo y Sito Miñanco vuelve a prisión."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "Rusia y Ucrania respaldan treguas navideñas entre ataques a Zaporiyia y Kiev, Gadi Eisenkot asume el Gobierno de Israel y una brecha de datos en Ryanair y Jet2 afecta a 575.000 pasajeros."
+    }
+  ],
+  "charts": {
+    "chartVotosCruzLima": {
+      "title": "📊 Votación en comisión de la cruz de plaza de Lima",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " votos",
+      "labels": [
+        "Apoyos",
+        "En contra",
+        "Abstenciones"
+      ],
+      "values": [
+        10,
+        6,
+        3
+      ],
+      "colors": [
+        "#664891",
+        "#b85450",
+        "#8f5c38"
+      ]
+    },
+    "chartBrechaAerolineas": {
+      "title": "📊 Pasajeros afectados por la brecha de datos",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " pasajeros",
+      "labels": [
+        "Ryanair",
+        "Jet2"
+      ],
+      "values": [
+        500000,
+        75000
+      ],
+      "colors": [
+        "#2b6cb0",
+        "#d97706"
+      ]
+    },
+    "chartCriminalidadMadrid": {
+      "title": "📊 Repunte de la criminalidad en Madrid",
+      "type": "bar",
+      "horizontal": false,
+      "unit": " %",
+      "labels": [
+        "Enero - septiembre",
+        "Último balance"
+      ],
+      "values": [
+        1.7,
+        3.2
+      ],
+      "colors": [
+        "#8f5c38",
+        "#b85450"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Aumentan los homicidios, las estafas y las agresiones sexuales en Madrid pese a la caída de los robos",
+      "shortSummary": "Los datos de criminalidad en Madrid muestran un repunte general de entre el 1,7 % entre enero y septiembre y el 3,2 % en el último balance, impulsado por estafas, reyertas, homicidios y agresiones sexuales, mientras descienden los robos y las autoridades difieren sobre el calendario de respuesta en Tetuán.",
+      "longTitle": "La criminalidad cambia de perfil en Madrid: bajan los robos pero crecen los delitos violentos y las estafas",
+      "longLead": "Los últimos balances policiales reflejan un descenso de los hurtos tradicionales frente a un aumento de las estafas, las agresiones sexuales y los homicidios, con la mitad de estos concentrados en la capital.",
+      "longParagraphs": [
+        "Los balances de seguridad difundidos sobre la Comunidad de Madrid y la capital confirman un cambio en la composición del delito durante 2026. Mientras las cifras globales registran un incremento de entre el 1,7 % en el acumulado regional de enero a septiembre y el 3,2 % en el cómputo analizado en Madrid, los delitos contra el patrimonio más habituales, como los robos, mantienen una tendencia a la baja.",
+        "<h4 class=\"article-subhead\">Diferentes lecturas sobre la evolución a largo plazo</h4>El contraste entre los datos inmediatos y la serie histórica marca las posturas institucionales. Desde la Delegación del Gobierno en la región subrayan que la perspectiva de los últimos ocho años sigue siendo favorable, con una reducción de cinco infracciones penales por cada mil habitantes, y destacan la eficacia policial frente a los robos convencionales. Por su parte, criminólogos consultados señalan que el debate ya no gira únicamente en torno al volumen total de incidentes, sino a la mayor vulnerabilidad ciudadana ante delitos de mayor gravedad o de carácter digital, como las estafas.",
+        "<h4 class=\"article-subhead\">Tensión vecinal en Tetuán y calendario de reuniones</h4>La preocupación por las reyertas y los homicidios, de los que aproximadamente la mitad se han producido en el municipio de Madrid, ha reactivado las demandas vecinales en distritos como Tetuán tras varios asesinatos recientes. La Federación Regional de Asociaciones Vecinales de Madrid (FRAVM) ha solicitado adelantar una reunión urgente para abordar la presencia de drogas y armas en la zona. Sin embargo, el Ayuntamiento de Madrid ha optado por aplazar ese encuentro con la Delegación del Gobierno hasta después de enero, con el objetivo de trabajar sobre los datos anuales ya cerrados y con la nueva estructura administrativa que resulte tras ese periodo."
+      ],
+      "beginnerBox": {
+        "title": "Cómo se mide la criminalidad en España",
+        "text": "La tasa de criminalidad calcula cuántos delitos se registran por cada mil habitantes en un territorio y periodo concretos. Sirve para comparar ciudades de distinto tamaño sin que la población total distorsione el resultado. En Madrid, la seguridad ciudadana depende de la coordinación entre la Policía Nacional y la Guardia Civil —dirigidas por la Delegación del Gobierno— y la Policía Municipal del Ayuntamiento."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Infracciones penales y cibercriminalidad:</strong> En los balances del Ministerio del Interior se distinguen los delitos convencionales (robos, agresiones, homicidios) de la cibercriminalidad, categoría en la que se agrupan las estafas informáticas y fraudes por internet que explican buena parte de los repuntes estadísticos recientes.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Los delitos suben un 3,2 % en Madrid por el aumento de las estafas, los homicidios y las agresiones sexuales",
+          "url": "https://www.elmundo.es/madrid/2026/12/12/6b1c389fe9cf4ade5b8b45bb.html"
+        },
+        {
+          "name": "20minutos Madrid — Los delitos suben en Madrid en 2026 con más reyertas y homicidios mientras se reducen los robos",
+          "url": "https://www.20minutos.es/madrid/los-delitos-suben-madrid-con-mas-reyertas-homicidios-mitad-capital-mientras-se-reducen-los-robos_7072279_0.html"
+        },
+        {
+          "name": "20minutos Madrid — El Ayuntamiento abordará con la próxima Delegación la alerta vecinal tras los asesinatos en Tetuán",
+          "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-abordara-2027-con-nueva-delegacion-alerta-vecinal-por-drogas-armas-tras-los-asesinatos-tetuan_7071854_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970135796551.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid",
+      "chartId": "chartCriminalidadMadrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Luz verde definitiva a la urbanización de Ermita del Santo con 530 nuevas viviendas en Latina",
+      "shortSummary": "El Ayuntamiento de Madrid ha aprobado de forma definitiva el proyecto de urbanización de Ermita del Santo, en el distrito de Latina, tras el aval judicial previo. El plan prevé 530 viviendas —159 con protección— y un corredor verde peatonal hacia Madrid Río, entre críticas vecinales y ecologistas.",
+      "longTitle": "Madrid desbloquea la transformación de Ermita del Santo entre el diseño de un corredor verde y las críticas vecinales",
+      "longLead": "Tras la sentencia judicial que respaldó el planeamiento, el Consistorio da el paso final para conectar este ámbito de Latina con Madrid Río mediante zonas peatonales y torres residenciales.",
+      "longParagraphs": [
+        "El Ayuntamiento de Madrid ha aprobado definitivamente el proyecto de urbanización para el desarrollo de Ermita del Santo, en el distrito de Latina, una vez superado el trámite judicial que desestimó los recursos contra la operación. El ámbito proyectado contempla la construcción de 530 viviendas distribuidas en edificios con orientación norte-sur para optimizar la iluminación natural y equipados con cubiertas verdes vegetales en sus azoteas.",
+        "<h4 class=\"article-subhead\">Conexión peatonal y proporción de vivienda protegida</h4>Según los documentos municipales, el diseño busca abrir el barrio hacia Madrid Río a través de un corredor verde y paseos exclusivamente peatonales que enlazarán los parques existentes con las nuevas edificaciones. Del total de pisos previstos, 159 contarán con algún régimen de protección pública, lo que equivale aproximadamente al 30 % del desarrollo residencial.",
+        "<h4 class=\"article-subhead\">Posturas enfrentadas sobre el modelo urbano</h4>El equipo de gobierno municipal defiende la actuación como una recuperación de suelo infrautilizado que integrará espacios verdes y vivienda en una zona consolidada de la ciudad. Por el contrario, asociaciones vecinales y colectivos ecologistas mantienen su rechazo al proyecto al considerar que responde prioritariamente a los intereses económicos de los propietarios privados del suelo y de las promotoras, y sostienen que las dotaciones y el volumen edificable no se ajustan a las necesidades del distrito."
+      ],
+      "beginnerBox": {
+        "title": "Qué es un proyecto de urbanización y la vivienda protegida",
+        "text": "Aprobar un proyecto de urbanización es el paso administrativo que autoriza a empezar las obras de calles, aceras, tuberías y parques antes de levantar los edificios. La vivienda protegida es aquella cuyo precio de venta o alquiler está limitado por ley para facilitar el acceso a hogares con ingresos medios o bajos."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Cubiertas verdes y corredor peatonal:</strong> Las cubiertas verdes son azoteas recubiertas de vegetación que ayudan a aislar térmicamente los edificios y retener agua de lluvia. En este plan, se combinan con un eje sin tráfico de vehículos pensado para unir la trama urbana de Latina con el parque lineal de Madrid Río.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — La transformación de Ermita del Santo, en imágenes: torres con azoteas verdes y un corredor peatonal",
+          "url": "https://www.20minutos.es/madrid/transformacion-ermita-santo-torres-con-azoteas-verdes-un-corredor-peatonal-vistas-ciudad_7071872_1.html"
+        },
+        {
+          "name": "20minutos Madrid — La Ermita del Santo creará un corredor verde para unir sus parques con Madrid Río",
+          "url": "https://www.20minutos.es/madrid/ermita-santo-creara-un-corredor-verde-para-unir-sus-parques-las-nuevas-viviendas-con-madrid-rio-traves-paseos-peatonales_7071756_0.html"
+        },
+        {
+          "name": "elDiario.es Madrid — El Ayuntamiento aprueba la urbanización de la Ermita del Santo tras la sentencia que lo avala",
+          "url": "https://www.eldiario.es/madrid/somos/gobierno-almeida-aprueba-definitivamente-pelotazo-ermita-santo-sentencia-avala_1_13727036.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1acaf89ba132-13099810.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Aprobada en comisión la cruz de 20 metros en la plaza de Lima con rebajas técnicas y división de votos",
+      "shortSummary": "La Comisión de Calidad del Paisaje Urbano ha aprobado instalar en la plaza de Lima una cruz de acero de 20 metros en recuerdo de la visita del papa León XIV. El órgano técnico rebajó cinco metros la altura inicial, eliminó las luces previstas y salió adelante con diez apoyos, seis votos en contra y tres abstenciones.",
+      "longTitle": "La cruz conmemorativa de la plaza de Lima pasa el filtro técnico tras reducir su altura y suprimir la iluminación",
+      "longLead": "El monumento promovido por el Ayuntamiento de Madrid para recordar la vigilia papal del pasado mayo modifica su diseño original tras las objeciones técnicas y evidencia la falta de unanimidad política.",
+      "longParagraphs": [
+        "La Comisión de Calidad del Paisaje Urbano del Ayuntamiento de Madrid ha dado su visto bueno a la instalación de una estructura conmemorativa en la plaza de Lima, en el paseo de la Castellana, dedicada a recordar la vigilia que presidió el papa León XIV el pasado 6 de mayo. El proyecto, presupuestado en torno a los 700.000 euros de fondos públicos, recibió diez votos favorables frente a seis en contra y tres abstenciones.",
+        "<h4 class=\"article-subhead\">Cambios en el diseño por criterio técnico</h4>El dictamen de la comisión introduce modificaciones sustanciales respecto al planteamiento inicial del Consistorio. Los técnicos solicitaron reducir la altura de la cruz de acero de 25 a unos 20 metros, suprimir el sistema de iluminación nocturna previsto y ajustar los materiales constructivos para abaratar su coste y facilitar las tareas futuras de mantenimiento en un entorno viario de gran tráfico.",
+        "<h4 class=\"article-subhead\">Debate sobre el uso del espacio público</h4>Desde el gobierno municipal, encabezado por el alcalde José Luis Martínez-Almeida y la vicealcaldesa, sostienen que existe respaldo ciudadano para erigir lo que definen como un recuerdo permanente de una cita multitudinaria en la Castellana. Por el contrario, los grupos y vocales críticos cuestionan tanto el gasto de dinero público como la idoneidad de levantar un símbolo religioso permanente de gran escala en una plaza pública."
+      ],
+      "beginnerBox": {
+        "title": "Qué hace la Comisión de Calidad del Paisaje Urbano",
+        "text": "Es un órgano asesor del Ayuntamiento de Madrid integrado por representantes municipales y expertos en arquitectura y urbanismo. Su función es evaluar cómo encajan los monumentos, fachadas o grandes instalaciones en el entorno visual de la ciudad antes de autorizar su colocación definitiva."
+      },
+      "whoIsWho": [
+        {
+          "name": "José Luis Martínez-Almeida",
+          "role": "Alcalde de Madrid",
+          "desc": "Regidor de la capital desde 2019 por el Partido Popular, cuyo equipo municipal impulsa la instalación del monumento en la plaza de Lima.",
+          "wiki": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_Mart%C3%ADnez-Almeida"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Una cruz de acero de 20 metros recordará la visita del Papa León XIV en la plaza de Lima",
+          "url": "https://www.abc.es/espana/madrid/cruz-acero-metros-recordara-visita-leon-xiv-20261211155549-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — La cruz proyectada para recordar la visita del Papa rebaja su altura a 20 metros y eliminarán las luces",
+          "url": "https://www.20minutos.es/madrid/cruz-proyectada-junto-bernabeu-para-recordar-visita-papa-madrid-rebaja-su-altura-20-metros-eliminaran-las-luces_7072505_0.html"
+        },
+        {
+          "name": "elDiario.es Madrid — La cruz gigante en la Castellana sale aprobada en comisión pese a obtener 6 votos en contra",
+          "url": "https://www.eldiario.es/madrid/somos/cruz-gigante-almeida-quiere-instalar-castellana-sale-aprobada-comision-pese-obtener-6-votos_1_13729871.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1512821734-RbUbyHfYl0Hc2LbtDarEzpM-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid",
+      "chartId": "chartVotosCruzLima"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Detenido en Usera el presunto líder de una red asiática de tráfico de personas que operaba vía Barajas",
+      "shortSummary": "La Policía Nacional ha detenido en Madrid a Joe Jang, señalado como responsable de una red dedicada a introducir ciudadanos chinos y vietnamitas en Estados Unidos y Reino Unido usando España como escala. Cobraba hasta 30.000 euros por persona y empleaba documentación falsa y uniformes aeroportuarios.",
+      "longTitle": "Cae en Usera la red que utilizaba el aeropuerto de Barajas como puente para el tráfico de migrantes asiáticos",
+      "longLead": "Agentes de Extranjería y Fronteras interceptaron el flujo constante de viajeros con pasaportes falsificados hasta localizar al presunto cabecilla, que llegaba a disfrazarse de empleado de aerolínea.",
+      "longParagraphs": [
+        "La Brigada Central de Extranjería y Fronteras de la Policía Nacional ha desarticulado en Madrid la estructura operativa atribuida a Joe Jang, conocido en el ámbito policial con el alias de 'Cabeza de Serpiente'. El detenido residía en el distrito madrileño de Usera y está acusado de dirigir una organización dedicada al tráfico ilícito de personas procedentes principalmente de Vietnam y China.",
+        "<h4 class=\"article-subhead\">España como escala hacia Estados Unidos y Reino Unido</h4>La investigación se inició tras detectarse un goteo inusual y reiterado de ciudadanos asiáticos que aterrizaban en el aeropuerto Adolfo Suárez Madrid-Barajas y en otras terminales españolas con documentación falsa correspondiente a terceros países de Asia. Según las pesquisas policiales, España funcionaba como punto de tránsito intermedio dentro de rutas diseñadas para introducir a los viajeros de forma irregular en Estados Unidos y el Reino Unido.",
+        "<h4 class=\"article-subhead\">Tarifas de 30.000 euros y suplantación en aeropuertos</h4>De acuerdo con la reconstrucción de los investigadores, la red exigía alrededor de 30.000 euros por cada persona trasladada. Para eludir los controles en las terminales y facilitar los embarques o el paso por las zonas restringidas, el presunto cabecilla llegaba a vestirse con un uniforme de empleado de la aerolínea Iberia, un detalle que permitió a los agentes estrechar el cerco hasta proceder a su arresto."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Tráfico ilícito de migrantes frente a trata de seres humanos:</strong> En el código penal español, el tráfico ilícito de migrantes consiste en facilitar la entrada o el tránsito irregular de personas a través de fronteras a cambio de un beneficio económico. Se diferencia jurídicamente de la trata, que implica además captar o trasladar a la víctima mediante engaño o violencia para someterla a explotación posterior.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — La caída de Joe Jang, el 'cabeza de serpiente' de Usera que traficaba con inmigrantes disfrazado de empleado de Iberia",
+          "url": "https://www.elmundo.es/madrid/2026/12/11/6b1c3f11e4d4d857078b458a.html"
+        },
+        {
+          "name": "ABC Madrid — Cae Jang Joe, Cabeza de Serpiente, el mayor traficante de personas de Asia",
+          "url": "https://www.abc.es/espana/madrid/vuelta-operacion-inmigrantes-asiaticos-20261212011433-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970132188710.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Educación mantiene las instrucciones de neutralidad en los centros y limita el diálogo sindical a la Mesa Sectorial",
+      "shortSummary": "La Consejería de Educación de la Comunidad de Madrid hará permanentes las instrucciones de neutralidad en colegios e institutos más allá de la huelga docente. Mientras el consejero Zarzalejo restringe las reuniones a la Mesa Sectorial, los sindicatos exigen negociar directamente con el Comité de Huelga.",
+      "longTitle": "El conflicto educativo en Madrid se enquista en torno al foro de negociación y las normas de neutralidad",
+      "longLead": "La Consejería dirigida por Emilio Zarzalejo confirma que mantendrá de forma estable los criterios de neutralidad en las aulas, una medida que la oposición tacha de censura hacia el profesorado.",
+      "longParagraphs": [
+        "El conflicto abierto en la enseñanza pública de la Comunidad de Madrid suma un nuevo punto de fricción tanto en el plano sindical como en el normativo. La Consejería de Educación ha anunciado que las instrucciones de neutralidad enviadas a colegios e institutos dejarán de ser una medida coyuntural ligada a las protestas actuales para aplicarse de manera permanente en los centros sostenidos con fondos públicos.",
+        "<h4 class=\"article-subhead\">Mesa Sectorial frente a Comité de Huelga</h4>En el plano laboral, el titular del departamento, Emilio Zarzalejo, ha reiterado su disposición a reunirse con los representantes del profesorado, pero únicamente en el marco ordinario de la Mesa Sectorial y con los sindicatos que cuentan con representación oficial en ella. Las organizaciones convocantes de las movilizaciones replican que, para desbloquear la situación, el Ejecutivo autonómico debe sentarse a negociar directamente con el Comité de Huelga, que es el órgano específico constituido durante un paro laboral.",
+        "<h4 class=\"article-subhead\">Cruce de acusaciones políticas</h4>La decisión de perpetuar las directrices sobre neutralidad en los centros escolares ha generado rechazo entre los grupos de la oposición en la Asamblea de Madrid, que interpretan la medida como un mecanismo de presión, control y censura dirigido contra los docentes que secundan las reivindicaciones. Desde la Consejería, en cambio, se defiende la medida como una garantía de imparcialidad institucional dentro de las aulas."
+      ],
+      "beginnerBox": {
+        "title": "Diferencia entre Mesa Sectorial y Comité de Huelga",
+        "text": "La Mesa Sectorial es el foro permanente donde la administración y los sindicatos más votados negocian las condiciones habituales del profesorado. El Comité de Huelga, en cambio, es un grupo temporal formado solo por quienes convocan una protesta concreta para intentar llegar a un acuerdo que ponga fin a los paros."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — Zarzalejo se reunirá con los profesores, pero solo en la Mesa Sectorial y con sindicatos representados",
+          "url": "https://www.20minutos.es/madrid/zarzalejo-se-reunira-con-los-profesores-madrid-pero-solo-mesa-sectorial-con-sindicatos-representados-estoy-expectante_7071936_0.html"
+        },
+        {
+          "name": "20minutos Madrid — Zarzalejo mantendrá de forma permanente las instrucciones de neutralidad en colegios e institutos",
+          "url": "https://www.20minutos.es/madrid/zarzalejo-mantendra-forma-permanente-las-instrucciones-neutralidad-los-colegios-institutos-mas-alla-huelga_7071741_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1ae3083e3b72-41665918.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-espresso",
+      "shortTitle": "La juez pide a la Comunidad de Madrid identificar a quienes negociaron la compra de un ático de 6,3 millones",
+      "shortSummary": "El Juzgado de Instrucción número 8 de Madrid ha emitido una providencia solicitando a la Comunidad de Madrid la identidad de las personas que gestionaron la compra de un ático valorado en 6,3 millones de euros en el distrito de Chamberí, atendiendo a nuevas diligencias en la causa.",
+      "longTitle": "La investigación por la compra del ático de Chamberí requiere a la Comunidad identificar a los negociadores",
+      "longLead": "La titular del Juzgado de Instrucción número 8 da curso a nuevas diligencias para esclarecer qué cargos o técnicos intervinieron en la operación inmobiliaria de 6,3 millones de euros.",
+      "longParagraphs": [
+        "La investigación judicial abierta en torno a la adquisición de un inmueble en el céntrico distrito de Chamberí ha dado un nuevo paso procesal. La titular del Juzgado de Instrucción número 8 de Madrid ha dictado una providencia en la que requiere a la Comunidad de Madrid que identifique con precisión a las personas que participaron directamente en la negociación y compra del ático, operación cifrada en 6,3 millones de euros.",
+        "<h4 class=\"article-subhead\">Diligencias para trazar la cadena de decisión</h4>La resolución judicial atiende así a la solicitud de diligencias planteada dentro del procedimiento para determinar qué responsables administrativos o políticos intervinieron en las conversaciones previas, la valoración económica y la formalización del contrato por parte de la administración regional.",
+        "<h4 class=\"article-subhead\">Fase inicial de la instrucción</h4>Con este requerimiento de documentación e identidades, el juzgado busca reconstruir el expediente completo de la compraventa antes de decidir si cita a declarar en calidad de testigos o investigados a quienes tramitaron la operación."
+      ],
+      "beginnerBox": {
+        "title": "Qué significa una providencia en un juzgado de instrucción",
+        "text": "Un juzgado de instrucción es el órgano encargado de investigar si unos hechos pueden constituir delito antes de celebrar un juicio. Una providencia es una orden breve y directa del juez para impulsar esa investigación, por ejemplo pidiendo documentos o nombres a una administración pública."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — La juez pide a la Comunidad de Madrid identificar a quienes negociaron la compra del ático",
+          "url": "https://www.abc.es/espana/madrid/juez-pide-comunidad-madrid-identificar-negociaron-compra-20261211123458-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/FachadaAtico-R1j6PJwnszIyQUwvhAqmv7J-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-7",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "La EMT retira diez autobuses de hidrógeno tras una nueva incidencia y prioriza la flota eléctrica y el biometano",
+      "shortSummary": "El Ayuntamiento de Madrid ha apartado del servicio diez autobuses de hidrógeno de la Empresa Municipal de Transportes tras una tercera incidencia técnica atribuida al proveedor. Ante los contratiempos, la compañía municipal amplía presupuesto y refuerza su apuesta por vehículos eléctricos y por el biometano.",
+      "longTitle": "Los problemas técnicos en los autobuses de hidrógeno reorientan la transición energética de la EMT hacia lo eléctrico",
+      "longLead": "Una nueva avería obliga a detener diez unidades del proyecto pionero anunciado por el Consistorio, que concentra ahora sus inversiones en la electrificación y el uso de biometano.",
+      "longParagraphs": [
+        "La Empresa Municipal de Transportes (EMT) de Madrid ha vuelto a retirar de la circulación diez autobuses propulsados por hidrógeno debido a una nueva incidencia técnica que el equipo de gobierno municipal atribuye al fabricante o proveedor de los vehículos. Se trata del tercer contratiempo registrado en una flota que el Ayuntamiento había presentado inicialmente como un proyecto singular en Europa.",
+        "<h4 class=\"article-subhead\">Giro operativo hacia electricidad y biometano</h4>Mientras se resuelven los fallos en las unidades de pila de combustible, la dirección de la EMT y el Ayuntamiento de Madrid han incrementado la dotación presupuestaria de la empresa pública para consolidar la transición energética por otras vías. La estrategia municipal descansa ahora principalmente en la ampliación de la flota de autobuses eléctricos de batería y en la expansión del biometano como combustible principal en las cocheras.",
+        "<h4 class=\"article-subhead\">El reto de la fiabilidad en el transporte diario</h4>La retirada temporal de vehículos pone de relieve las dificultades técnicas y de suministro que aún afronta el hidrógeno en el transporte urbano intensivo frente a tecnologías más maduras en las líneas de la capital, donde la regularidad del servicio diario condiciona la planificación de las rutas."
+      ],
+      "beginnerBox": {
+        "title": "Hidrógeno frente a electricidad y biometano en los autobuses",
+        "text": "Un autobús eléctrico funciona con grandes baterías que se recargan en la cochera. Uno de hidrógeno genera su propia electricidad a bordo mediante una reacción química con gas hidrógeno, lo que requiere depósitos y surtidores muy complejos. El biometano es un gas renovable obtenido a partir de residuos orgánicos que puede usarse en motores de gas ya existentes."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — Almeida tropieza tres veces con los buses de hidrógeno y fía ahora la apuesta verde de EMT a los vehículos eléctricos",
+          "url": "https://www.eldiario.es/madrid/somos/almeida-tropieza-tres-veces-buses-hidrogeno-fia-ahora-apuesta-verde-emt-vehiculos-electricos_1_13723312.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/d3d76b50-828e-41a5-9a0e-73e3037d87b0_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Sábado frío y soleado en Madrid, con 1 °C de mínima, 13 °C de máxima y nieblas desde el domingo",
+      "shortSummary": "Madrid arranca el sábado con 1 °C, sensación térmica de -2 °C y cielo mayormente despejado, sin alertas activas de la AEMET. La máxima alcanzará los 13 °C sin lluvias ni apenas viento. A partir del domingo regresarán las nieblas y el frío persistirá con probables precipitaciones desde el miércoles.",
+      "longTitle": "Tiempo en Madrid: sábado despejado de contraste térmico antes de la llegada de nieblas y lluvias a mitad de semana",
+      "longLead": "La jornada comienza con ambiente invernal intenso a primera hora, pero el sol permitirá alcanzar los 13 °C en las horas centrales sin avisos meteorológicos.",
+      "longParagraphs": [
+        "El sábado transcurrirá en Madrid bajo un cielo mayormente despejado y con una atmósfera muy estable: viento flojo de apenas 3 km/h y probabilidad nula de lluvia (0 mm). Sin embargo, el contraste térmico será notable, pasando de 1 °C al amanecer —con sensación térmica de -2 °C que recomienda abrigo completo a primera hora— hasta una máxima agradable de 13 °C por la tarde, sin alertas activas (nivel verde de la AEMET).",
+        "Para los próximos días conviene prever bancos de niebla entre el domingo 13 y el martes 15, con mínimas cercanas a 0 °C o -1 °C y un descenso progresivo de las máximas hasta los 7 °C del martes. A partir del miércoles 16 cambiará el patrón con ambiente muy frío (máxima de 4 °C) y regreso de las lluvias débiles entre el miércoles y el viernes 18."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "1°C",
+        "nowIcon": "🌤️",
+        "nowCondition": "Mayormente despejado",
+        "feelsLike": "-2°C",
+        "maxTemp": "13°C",
+        "minTemp": "1°C",
+        "rain": "0 mm",
+        "wind": "3 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Dom 13",
+            "icon": "🌫️",
+            "max": "12°",
+            "min": "0°",
+            "rain": "0%"
+          },
+          {
+            "day": "Lun 14",
+            "icon": "🌫️",
+            "max": "11°",
+            "min": "0°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mar 15",
+            "icon": "🌫️",
+            "max": "7°",
+            "min": "-1°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mié 16",
+            "icon": "🌦️",
+            "max": "4°",
+            "min": "0°",
+            "rain": "16%"
+          },
+          {
+            "day": "Jue 17",
+            "icon": "🌦️",
+            "max": "9°",
+            "min": "4°",
+            "rain": "33%"
+          },
+          {
+            "day": "Vie 18",
+            "icon": "🌦️",
+            "max": "12°",
+            "min": "5°",
+            "rain": "25%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-amargo",
+      "shortTitle": "El pacto por el gallego y el reparto del vicevaledor tensan la relación entre BNG y PSdeG",
+      "shortSummary": "Las discrepancias en torno al pacto por la lengua gallega y al reparto del cargo de vicevaledor do Pobo han abierto una brecha entre el BNG y el PSdeG, llevando la relación política entre ambas formaciones de la oposición parlamentaria en Galicia a su momento más tenso.",
+      "longTitle": "La brecha entre BNG y PSdeG se agrava por el pacto lingüístico del gallego y el nombramiento del vicevaledor",
+      "longLead": "Las diferencias estratégicas en dos asuntos centrales de la agenda parlamentaria gallega han enfriado el entendimiento entre las dos principales fuerzas de la oposición.",
+      "longParagraphs": [
+        "La relación entre el Bloque Nacionalista Galego (BNG) y el Partido dos Socialistas de Galicia (PSdeG) atraviesa su etapa de mayor fricción en el Parlamento autonómico. Dos cuestiones de calado institucional y cultural —la negociación de un acuerdo sobre la situación y el uso del idioma gallego y el reparto del puesto de vicevaledor do Pobo— han distanciado las posturas de ambas formaciones.",
+        "<h4 class=\"article-subhead\">Choque en la política lingüística y los órganos estatutarios</h4>El entendimiento en materia lingüística requiere consensuar medidas sobre enseñanza, administración y proyección social del gallego, un terreno en el que los enfoques de nacionalistas y socialistas han chocado con fuerza en las últimas jornadas. A ese desacuerdo se suma la pugna por las cuotas de representación en instituciones vinculadas al Parlamento de Galicia.",
+        "La designación del vicevaledor do Pobo, cargo adjunto al comisionado parlamentario encargado de supervisar a la Administración autonómica, suele resolverse mediante equilibrios entre los grupos de la Cámara. Las diferencias sobre a quién corresponde ocupar esa responsabilidad han terminado por evidenciar un distanciamiento que condiciona la coordinación opositora en la comunidad."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo funciona el Valedor do Pobo?",
+        "text": "Es el equivalente gallego al Defensor del Pueblo: una institución independiente elegida por el Parlamento de Galicia que tramita quejas ciudadanas frente a posibles errores o vulneraciones de derechos por parte de las administraciones públicas. El vicevaledor actúa como adjunto en esta labor."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Por qué importan estos nombramientos estatutarios?</strong> Aunque no forman parte del Gobierno autonómico, los altos comisionados parlamentarios requieren acuerdos amplios entre partidos para garantizar su legitimidad institucional y su capacidad de control sobre la Xunta y los ayuntamientos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — La relación más tensa entre BNG y PSdeG",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/11/relacion-tensa-bng-psdeg/00031797004301207263316.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/RC1xyjecirpOnM3ptAN0kkrQ8kE=/768x/2025/04/14/00121744648982402131648/Foto/s_20250408_114830000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Aduanas alerta del auge del narcotráfico en Galicia y del relevo hacia redes balcánicas sin rostro",
+      "shortSummary": "El jefe de Aduanas en Galicia, Jaime Gayá, advierte de que las organizaciones criminales mantienen una elevada capacidad para introducir cinco toneladas de cocaína pese a la caída de capos históricos como Sito Miñanco, mientras las mafias de los Balcanes ganan peso con estructuras opacas.",
+      "longTitle": "De los clanes históricos a las mafias balcánicas: Aduanas advierte de la facilidad para introducir grandes alijos en Galicia",
+      "longLead": "Cuatro décadas después del auge del contrabando de tabaco, los especialistas alertan de que el narcotráfico sigue creciendo en la costa gallega bajo modelos criminales mucho más fragmentados.",
+      "longParagraphs": [
+        "La presión policial y judicial que acabó desarticulando a los grandes capos gallegos de finales del siglo XX no ha frenado la llegada de droga a través del Atlántico. Así lo ha señalado el jefe de Aduanas en Galicia, Jaime Gayá, quien resume la inquietud de los cuerpos especializados al afirmar que los narcotraficantes han demostrado que, con una buena organización logística, resulta sencillo introducir cargamentos de hasta cinco toneladas de cocaína.",
+        "<h4 class=\"article-subhead\">Cuatro décadas de transformación criminal</h4>La trayectoria de figuras históricas como Sito Miñanco permite trazar cuarenta años de evolución del negocio ilícito en la comunidad: desde las redes familiares dedicadas al contrabando de tabaco en las rías hasta la consolidación de grandes alijos de estupefacientes procedentes de Sudamérica.",
+        "<h4 class=\"article-subhead\">La irrupción de los cárteles de los Balcanes</h4>En la actualidad, los investigadores observan un relevo hacia los denominados «narcos sin rostro». La entrada de mafias originarias de los Balcanes ha sustituido el protagonismo personalista de los antiguos clanes locales por células internacionales compartimentadas, capaces de operar con discreción tecnológica y financiera y de multiplicar la escala de los envíos pese a las incautaciones."
+      ],
+      "beginnerBox": {
+        "title": "¿Cuál es la diferencia entre contrabando y narcotráfico transnacional?",
+        "text": "El contrabando tradicional consistía en introducir mercancías legales —como tabaco— eludiendo impuestos y aranceles. El narcotráfico actual mueve sustancias prohibidas mediante redes globales que combinan productores sudamericanos, transportistas marítimos y organizaciones europeas especializadas en la distribución y el blanqueo de capitales."
+      },
+      "whoIsWho": [
+        {
+          "name": "Sito Miñanco",
+          "role": "Narcotraficante histórico gallego",
+          "desc": "Uno de los principales exponentes de los clanes de las Rías Baixas que pasaron del contrabando de tabaco al tráfico de cocaína desde la década de 1980.",
+          "wiki": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
+        }
+      ],
+      "moreContext": "<p><strong>¿Qué hace Vigilancia Aduanera en Galicia?</strong> Es el brazo operativo de la Agencia Tributaria especializado en patrullar las aguas costeras y el espacio marítimo para interceptar embarcaciones nodriza, planeadoras o contenedores contaminados con droga antes de su descarga en tierra.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Entrevista a Jaime Gayá, jefe de Aduanas",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/12/demostrado-buena-organizacion-facil-meter-5-toneladas/0003_202612G12P5991.htm"
+        },
+        {
+          "name": "La Voz de Galicia — De los capos gallegos a los narcos sin rostro",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/11/capos-gallegos-narcos-rostro/00031797010246697713886.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/WaVW07LfluXCeLoFzZG8KSd15Gs=/768x/2026/12/11/00121797017762193612498/Foto/h_20261211_132415000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Portugal retrasa a 2034 la alta velocidad entre Braga y la frontera gallega hacia Vigo",
+      "shortSummary": "El Gobierno portugués ha aplazado de 2032 a 2034 la entrada en servicio de la línea de alta velocidad ferroviaria entre Braga y la frontera gallega, dejando para una fase posterior otro tramo hacia Vigo, aunque saca ya a información pública el primer sector norte.",
+      "longTitle": "Lisboa aplaza dos años el tren rápido hasta la frontera gallega y pospone el enlace definitivo con Vigo",
+      "longLead": "El calendario ferroviario entre el norte de Portugal y Galicia sufre un nuevo ajuste, aunque el Ejecutivo luso activa los trámites administrativos del primer tramo de la línea.",
+      "longParagraphs": [
+        "La conexión ferroviaria de alta velocidad entre Oporto y Vigo tardará más de lo previsto en completarse. El Gobierno de Portugal ha retrasado de 2032 a 2034 la puesta en servicio del trazado comprendido entre Braga y la frontera española, y ha dejado otro de los tramos necesarios para culminar el enlace completo con la ciudad olívica para una etapa posterior.",
+        "<h4 class=\"article-subhead\">Primer paso en información pública</h4>Pese al reajuste en las fechas de inauguración, el Ejecutivo portugués ha dado un paso administrativo al sacar a información pública el primer tramo de esta línea norte. Este trámite abre el periodo formal para analizar el trazado proyectado y recoger aportaciones de las administraciones y ciudadanos afectados.",
+        "De acuerdo con las previsiones manejadas para la infraestructura, cuando concluya la primera fase en 2034 el tiempo de viaje en tren entre Oporto y Vigo quedará reducido a una hora, un recorte sustancial para la movilidad laboral, empresarial y turística de la eurorregión Galicia-Norte de Portugal."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué es clave el corredor ferroviario Vigo-Oporto?",
+        "text": "Galicia y el norte de Portugal forman una eurorregión con intenso tráfico diario de mercancías y viajeros. Modernizar la vía férrea a estándares de alta velocidad busca ofrecer una alternativa competitiva al coche y al camión en un eje económico compartido por millones de habitantes."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué implica sacar una obra a información pública?</strong> Significa que el proyecto técnico y su evaluación de impacto se hacen públicos durante un plazo legal para que ayuntamientos, entidades y particulares puedan presentar alegaciones antes de licitar la construcción.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Portugal retrasa a 2034 la alta velocidad hacia Vigo",
+          "url": "https://www.lavozdegalicia.es/noticia/vigo/vigo/2026/12/11/portugal-retrasa-2032-2034-puesta-servicio-alta-velocidad-braga-frontera-deja-tramo-conexion-vigo-2040/00031797001933266371314.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/EkwvSptyXH8uEqHgQzqBaZUl4kM=/768x/2026/12/11/00121797003962290324296/Foto/j_20230104_124430000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "Ourense lidera el alza de abortos en España y Primaria refuerza la educación sexual en aulas",
+      "shortSummary": "Ourense encabeza el incremento de interrupciones voluntarias del embarazo en España tras contabilizar 520 casos en 2025, casi uno por cada tres nacimientos. Ante esta evolución, Enfermería de Atención Primaria acude a los centros educativos para reforzar la prevención y advertir sobre la pérdida de percepción del riesgo.",
+      "longTitle": "Ourense registra el mayor aumento de interrupciones del embarazo del país mientras Atención Primaria interviene en las aulas",
+      "longLead": "Las cifras de 2025 muestran una proporción cercana a una interrupción por cada tres partos en la provincia, lo que ha impulsado programas preventivos dirigidos a adolescentes.",
+      "longParagraphs": [
+        "La provincia de Ourense ha pasado a situarse como el territorio español donde más crecen las interrupciones voluntarias del embarazo. Según los datos correspondientes a 2025, se registraron 520 procedimientos en la provincia, una magnitud que equivale prácticamente a una interrupción por cada tres nacimientos contabilizados en el mismo periodo.",
+        "<h4 class=\"article-subhead\">Preocupación sanitaria por la percepción del riesgo</h4>Ante esta tendencia, la subdirectora de Enfermería de Atención Primaria, Verónica Civeira, advierte de que se está perdiendo la percepción del riesgo de embarazo en todas las franjas de edad. La responsable sanitaria señala que el acceso temprano a las redes sociales y a la pornografía distorsiona la comprensión de la sexualidad entre los más jóvenes, motivo por el que equipos de Atención Primaria están entrando en las aulas escolares para ofrecer información y prevención.",
+        "<h4 class=\"article-subhead\">El marco legal vigente en España</h4>El sistema sanitario español garantiza el acceso a la interrupción voluntaria del embarazo mediante una combinación de plazos temporales y causas médicas. La normativa contempla la libre decisión de la mujer durante el primer trimestre de gestación y establece supuestos específicos en semanas posteriores ante riesgos graves para la salud materna o patologías severas en el feto."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es la Atención Primaria?</strong> Es el primer nivel asistencial de la sanidad pública —centros de salud, médicos de familia, pediatras y personal de enfermería— encargado tanto de atender problemas cotidianos como de desarrollar programas de prevención y educación sanitaria en la comunidad.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Región — Ourense, la provincia donde más aumenta el aborto",
+          "url": "https://www.laregion.es/comarca-de-ourense/ourense-provincia-espana-aumentan-casos_1_20261212-4528696.html"
+        },
+        {
+          "name": "La Región — Entrevista a Verónica Civeira, Atención Primaria",
+          "url": "https://www.laregion.es/comarca-de-ourense/veronica-civeira-subdirectora-enfermeria-atencion_1_20261212-4528708.html"
+        },
+        {
+          "name": "La Región — Supuestos y límites temporales en España",
+          "url": "https://www.laregion.es/salud/supuestos-permite-abortar-legalmente-espana-embarazo-mujeres_1_20261212-4528723.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/2da1d7cf-34e4-4230-a0d2-e8a41e61be0f_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía La Región"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Segismundo García anuncia que dejará la administración de Sargadelos por desacuerdos normativos",
+      "shortSummary": "Segismundo García ha anunciado que dejará el puesto de administrador único de Sargadelos al considerar que no quiere ni puede cumplir la normativa que se le exige, denunciando que dicha regulación no se aplica por igual a todas las empresas y que daña la marca.",
+      "longTitle": "Nuevo pulso en Sargadelos: Segismundo García renuncia a seguir como administrador único",
+      "longLead": "El máximo responsable de la emblemática firma cerámica de A Mariña cuestiona las exigencias regulatorias impuestas a la compañía y atribuye a ese conflicto un perjuicio económico y reputacional.",
+      "longParagraphs": [
+        "La histórica firma cerámica Sargadelos afronta un nuevo episodio de incertidumbre directiva en su planta de A Mariña lucense. Su administrador único, Segismundo García, ha comunicado su decisión de abandonar el cargo al asegurar que ni quiere ni puede cumplir con la normativa que se le impone desde las administraciones competentes.",
+        "<h4 class=\"article-subhead\">Críticas al trato regulatorio</h4>En su argumentación, el empresario sostiene que las exigencias legales aplicadas a la factoría no se exigen con el mismo criterio al resto de empresas. García afirma además que este escenario normativo ha provocado un grave quebranto tanto en las cuentas económicas como en la imagen pública de la marca gallega.",
+        "La salida anunciada abre un interrogante sobre el relevo en la gestión de una compañía que constituye un referente industrial y cultural de primer orden en la provincia de Lugo y en el conjunto de Galicia."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es un administrador único?</strong> Es la figura mercantil que concentra en una sola persona la representación legal y la toma de decisiones ejecutivas de una empresa, asumiendo también la responsabilidad directa ante las inspecciones administrativas, fiscales o laborales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Progreso — El nuevo órdago de Segismundo García desde Sargadelos",
+          "url": "https://www.elprogreso.es/a-marina/nuevo-ordago-segismundo-garcia-sargadelos/202612120500002020112.html"
+        }
+      ],
+      "image": "https://www.elprogreso.es/media/elprogreso/images/2026/12/11/2026121120095380922.jpg",
+      "imageCaption": "Imagen vía El Progreso"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Coruña Marítima conservará silos con ascensor en Calvo Sotelo y grúas en Centenario",
+      "shortSummary": "El proyecto ganador de Coruña Marítima, firmado por Bjarke Ingels, WSP Spain y Díaz y Díaz Arquitectos, conservará elementos industriales clave del puerto coruñés, como silos dotados de ascensor en Calvo Sotelo y grúas en Centenario, adaptando además la dársena para la entrada de transatlánticos.",
+      "longTitle": "Así integrará Coruña Marítima el patrimonio portuario: silos con ascensor y grúas históricas en los muelles",
+      "longLead": "El equipo vencedor del concurso para reordenar la fachada marítima de A Coruña detalla cómo convivirá la memoria industrial del puerto con los nuevos usos ciudadanos y el tráfico de cruceros.",
+      "longParagraphs": [
+        "La transformación de la fachada portuaria de A Coruña bajo el proyecto Coruña Marítima mantendrá visibles varias huellas de su pasado industrial. La propuesta ganadora —elaborada por el estudio de Bjarke Ingels, WSP Spain y Díaz y Díaz Arquitectos— prevé conservar los silos del muelle de Calvo Sotelo, que incorporarán un ascensor para su reutilización, así como las grúas situadas en el muelle del Centenario.",
+        "<h4 class=\"article-subhead\">Un diseño específico para la geografía coruñesa</h4>Según explica el arquitecto Lucas Díaz, integrante del equipo adjudicatario, el proyecto se ha concebido como un modelo «no exportable», pensado a medida para las condiciones singulares de la ciudad. Ese enfoque obligó a responder a numerosos interrogantes técnicos desde la fase inicial del diseño.",
+        "Entre las decisiones más recientes incorporadas al planeamiento figura la ordenación de la entrada de transatlánticos en el puerto, buscando compatibilizar la apertura de los antiguos muelles interiores a la vida urbana con el mantenimiento de la actividad de cruceros."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Bjarke Ingels",
+          "role": "Arquitecto danés",
+          "desc": "Fundador del estudio internacional BIG, coautor junto a WSP Spain y Díaz y Díaz Arquitectos de la propuesta ganadora para la reordenación portuaria de A Coruña.",
+          "wiki": "https://es.wikipedia.org/wiki/Bjarke_Ingels"
+        }
+      ],
+      "moreContext": "<p><strong>¿Qué supone reordenar una fachada portuaria?</strong> Muchas ciudades atlánticas están recuperando muelles que quedaron obsoletos tras trasladarse la carga pesada a puertos exteriores, transformando esas plataformas de hormigón en paseos, equipamientos culturales y espacios públicos abiertos al mar.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Opinión A Coruña — El patrimonio que pervivirá en Coruña Marítima",
+          "url": "https://www.laopinioncoruna.es/coruna/2026/12/12/primeros-detalles-proyecto-ganador-coruna-maritima-lonja-silos-calvo-sotelo-137351486.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/9a6c09fb-a490-4fdf-9c86-af6a8af5fefc_16-9-aspect-ratio_default_0_x640y224.jpg",
+      "imageCaption": "Imagen vía La Opinión A Coruña"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Carles Puigdemont regresa a Cataluña tras nueve años en Bélgica",
+      "shortSummary": "El expresidente de la Generalitat vuelve este sábado a Barcelona tras aplicarse la ley de amnistía y cerrarse su causa judicial por el 1-O. Será recibido en el Parlament y visitará Amer en un contexto político en el que vivienda, inmigración y servicios públicos centran las prioridades ciudadanas.",
+      "longTitle": "Puigdemont regresa a Cataluña nueve años después con la amnistía aplicada y un mapa político transformado",
+      "longLead": "El líder de Junts pone fin a su estancia en Bélgica en una jornada institucional en el Parlament y un acto público, mientras los análisis coinciden en que el debate territorial ha perdido peso frente a la gestión cotidiana.",
+      "longParagraphs": [
+        "El expresidente de la Generalitat Carles Puigdemont emprende este sábado su regreso a Cataluña desde Waterloo tras más de nueve años en el extranjero. El retorno se produce después de que quedara archivada su causa judicial por el referéndum del 1 de octubre de 2017 en aplicación de la ley de amnistía —la norma que extingue la responsabilidad penal de los hechos vinculados al proceso independentista—. Su agenda contempla la llegada en vuelo desde Bruselas a Barcelona, un recibimiento institucional en el Parlament antes del último pleno del periodo de sesiones y un desplazamiento posterior a la localidad gerundense de Amer.",
+        "<h4 class=\"article-subhead\">Un escenario social distinto al de 2017</h4>Varios medios destacan que la Cataluña a la que vuelve el dirigente de Junts presenta preocupaciones ciudadanas diferentes a las de la última década. Las crónicas de El País, El Mundo y elDiario.es coinciden en señalar que la cuestión independentista ha cedido protagonismo frente a problemas materiales como el acceso a la vivienda, el funcionamiento de la red ferroviaria de Rodalies, la gestión de la inmigración y el estado de los servicios públicos.",
+        "En el plano parlamentario, el equilibrio de fuerzas también ha cambiado respecto a los años de mayor movilización soberanista. Según los análisis publicados, las formaciones independentistas se encuentran actualmente en minoría en la Cámara catalana y mantienen vetos cruzados, como el distanciamiento con Aliança Catalana, lo que dificulta una mayoría articulada en torno a un nuevo proceso de secesión.",
+        "<h4 class=\"article-subhead\">Repercusión política y datos patrimoniales</h4>Desde el entorno de Junts se plantea el acto popular de bienvenida como un impulso político frente a las previsiones demoscópicas adversas, mientras que el presidente de la Generalitat, Salvador Illa, ha cerrado recientemente un viaje oficial a Estados Unidos defendiendo la continuidad de la acción exterior catalana ante el cambio de ciclo político en Madrid. Paralelamente, ABC recoge la declaración patrimonial de Puigdemont, cifrada en una vivienda valorada en 325.000 euros, 120.000 euros en cuentas bancarias y una hipoteca pendiente de 100.000 euros."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la ley de amnistía aplicada en este caso?",
+        "text": "Una amnistía es una ley aprobada por el Parlamento que borra la responsabilidad penal de determinados delitos cometidos en un periodo concreto. A diferencia del indulto (que perdona una condena individual tras una sentencia), la amnistía cierra por completo los procedimientos judiciales abiertos o pendientes relacionados con los hechos incluidos en la norma, en este caso vinculados al referéndum de 2017."
+      },
+      "whoIsWho": [
+        {
+          "name": "Carles Puigdemont",
+          "role": "Expresidente de la Generalitat y líder de Junts",
+          "desc": "Dirigió el Gobierno catalán durante el referéndum del 1 de octubre de 2017 y residió en Bélgica durante nueve años antes de regresar amnistiado.",
+          "wiki": "https://es.wikipedia.org/wiki/Carles_Puigdemont"
+        },
+        {
+          "name": "Salvador Illa",
+          "role": "Presidente de la Generalitat de Cataluña",
+          "desc": "Dirigente del PSC que preside el Ejecutivo catalán desde agosto de 2024 y defiende mantener la proyección internacional de Cataluña.",
+          "wiki": "https://es.wikipedia.org/wiki/Salvador_Illa"
+        }
+      ],
+      "moreContext": "<p><strong>Antecedente de 2024:</strong> En agosto de 2024, Puigdemont ya protagonizó una aparición fugaz en Barcelona coincidiendo con la investidura de Salvador Illa antes de volver a abandonar España sin acudir al Parlament. La diferencia principal en diciembre de 2026 es que la causa judicial por el 1-O ya ha quedado cerrada formalmente.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — El regreso de Puigdemont cierra el ciclo del 'procés'",
+          "url": "https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html"
+        },
+        {
+          "name": "El Mundo — Puigdemont aterriza en una Cataluña distinta",
+          "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1af17fe4d4d88b198b45ba.html"
+        },
+        {
+          "name": "La Vanguardia — Regreso de Puigdemont a Catalunya, en directo",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706432/llegada-carles-puigdemont-barcelona-catalunya-amnistia-actos-reacciones-ultima-hora-hoy-en-directo.html"
+        },
+        {
+          "name": "El Periódico — Agenda y horarios de la vuelta del expresident",
+          "url": "https://www.elperiodico.com/es/politica/20261212/puigdemont-hora-llega-barcelona-sabado-actos-junts-parlament-137288562?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "ABC — El patrimonio de Carles Puigdemont",
+          "url": "https://www.abc.es/espana/cataluna/patrimonio-carles-puigdemont-casa-325000-euros-120000-20261212070000-nt.html"
+        },
+        {
+          "name": "elDiario.es — Puigdemont emprende su regreso tras nueve años",
+          "url": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/N6ODK7SZ4FHBLORWXPJ54W5JQM.jpg?auth=72dc8897c083781ad02920b670df8f12f234b8624fae624ea152d7d744b36f0b",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Choque entre el Gobierno en funciones y el PP por las sanciones de la UE a Venezuela",
+      "shortSummary": "El Ejecutivo solicita a Bruselas aplazar la votación sobre el levantamiento de sanciones a Delcy Rodríguez tras exigir el PP que España ejerza su veto. Moncloa invoca las limitaciones de un Gobierno en funciones, mientras los populares reprochan falta de firmeza y envían representación a Caracas.",
+      "longTitle": "El traspaso de poderes en España tensa la agenda europea por las sanciones a Venezuela y el reparto presupuestario",
+      "longLead": "El PP reclama vetar la retirada de sanciones a Delcy Rodríguez y el Ejecutivo pide posponer la decisión en Bruselas amparándose en su condición de Gobierno en funciones.",
+      "longParagraphs": [
+        "La transición tras las elecciones del 29 de noviembre ha trasladado la confrontación política española a la agenda de la Unión Europea. El Partido Popular ha exigido al Ejecutivo en funciones que vote en contra de levantar las sanciones europeas que pesan sobre la presidenta encargada de Venezuela, Delcy Rodríguez, en la reunión prevista para este lunes entre los 27 Estados miembros. Para reforzar su postura ante la oposición venezolana, la diputada popular Cayetana Álvarez de Toledo ha viajado a Venezuela.",
+        "<h4 class=\"article-subhead\">Respuesta de Moncloa y debate jurídico</h4>Ante la presión popular, el Gobierno ha rechazado modificar su posición y ha solicitado formalmente a las instituciones europeas aplazar la votación hasta que se constituya el próximo Ejecutivo. Desde Moncloa argumentan que, conforme a la Ley del Gobierno de 1997, un Gabinete en funciones debe limitarse al despacho ordinario de los asuntos públicos y abstenerse de adoptar decisiones estratégicas que condicionen al siguiente Ejecutivo.",
+        "Sin embargo, distintos medios ofrecen lecturas contrapuestas sobre este argumento y sus consecuencias en Bruselas. El Mundo recuerda que el actual presidente en funciones invocó la misma ley para no participar en el reparto presupuestario europeo pese a haber asistido en funciones a cuatro cumbres comunitarias anteriores, y subraya que el Ejecutivo había retado al líder popular a asumir el coste de romper la unanimidad europea.",
+        "<h4 class=\"article-subhead\">Inquietud en las instituciones comunitarias</h4>Por su parte, El País y La Vanguardia señalan que la exigencia de mantener las sanciones específicas sobre Delcy Rodríguez ha generado confusión en Bruselas porque la regla de unanimidad —que exige el acuerdo de todos los países de la UE en política exterior— podría hacer decaer o bloquear el resto del paquete de medidas sancionadoras contra otros dirigentes venezolanos, paralizando temporalmente decisiones comunitarias pendientes del relevo en Madrid."
+      ],
+      "beginnerBox": {
+        "title": "Gobierno en funciones y unanimidad en la UE",
+        "text": "Un Gobierno está en funciones desde que se celebran elecciones hasta que toma posesión el nuevo Ejecutivo; la ley española limita sus competencias para que no tome decisiones de calado que aten al futuro Gobierno. En la Unión Europea, además, la política exterior suele regirse por la unanimidad: si un solo país de los 27 veta una decisión, la propuesta entera queda bloqueada."
+      },
+      "whoIsWho": [
+        {
+          "name": "Delcy Rodríguez",
+          "role": "Presidenta encargada de Venezuela",
+          "desc": "Dirigente venezolana incluida en la lista de sanciones individuales de la Unión Europea cuya posible revisión se debate en el Consejo de la UE.",
+          "wiki": "https://es.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez"
+        },
+        {
+          "name": "Cayetana Álvarez de Toledo",
+          "role": "Diputada del Partido Popular",
+          "desc": "Representante parlamentaria del PP que ha viajado a Venezuela para expresar el respaldo de su partido a la oposición venezolana.",
+          "wiki": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo"
+        }
+      ],
+      "moreContext": "<p><strong>Qué es la Ley del Gobierno de 1997:</strong> La Ley 50/1997 regula en su artículo 21 las facultades del Ejecutivo cesante. Establece que debe facilitar el normal desarrollo del proceso de formación del nuevo Gobierno y el traspaso de poderes, sin aprobar proyectos de ley ni ejercer delegaciones legislativas, salvo casos de urgencia o razones de interés general debidamente acreditadas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Confusión en Bruselas por las sanciones a Delcy Rodríguez",
+          "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html"
+        },
+        {
+          "name": "El Mundo — Choque por las sanciones y la votación en la UE",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html"
+        },
+        {
+          "name": "El Mundo — Debate por la ley de 1997 y las cumbres europeas",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html"
+        },
+        {
+          "name": "La Vanguardia — El traspaso de poderes amenaza la agenda de la UE",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706399/traspaso-poderes-espana-amenaza-paralizar-agenda-ue.html"
+        },
+        {
+          "name": "La Vanguardia — Álvarez de Toledo viaja a Venezuela",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706709/alvarez-toledo-llega-venezuela-mostrar-respaldo-feijoo-oposicion-venezolana.html"
+        },
+        {
+          "name": "elDiario.es — El Gobierno pide posponer las sanciones a Venezuela",
+          "url": "https://www.eldiario.es/politica/feijoo-pide-sanchez-vete-plan-europeo-levantar-sanciones-delcy-rodriguez_1_13730079.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/NEUUKIIFXZKQVJ5H765WCSNKYQ.jpg?auth=37a3336bc114a9b6097b0aeb7885080dcf39e4cd90efbb8482128962e2657487",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "PP y Vox negocian el encaje del futuro Gobierno entre roces por la política exterior y la discreción",
+      "shortSummary": "Las conversaciones para formar un nuevo Ejecutivo tras el 29-N afrontan debates sobre el reparto de cargos, el papel de Europa y la contratación de trabajadores extranjeros. Mientras Vox sopesa opciones de vicepresidencia y visibilidad internacional, el PP reclama discreción en las negociaciones.",
+      "longTitle": "La política exterior y el reparto de poder marcan el arranque de las negociaciones entre PP y Vox",
+      "longLead": "Ambas formaciones exploran fórmulas de coalición o apoyo parlamentario en medio de diferencias sobre la agenda europea, la inmigración laboral y la comunicación pública de los contactos.",
+      "longParagraphs": [
+        "Tras los resultados electorales del 29 de noviembre, el Partido Popular y Vox han iniciado los tanteos para definir la estructura de un eventual Gobierno de coalición o de investidura. Según publica El País, la dirección de Vox analiza distintas alternativas para integrarse en el Consejo de Ministros sin sufrir desgaste político, entre ellas asumir una vicepresidencia sin cartera —un cargo de coordinación política sin gestión directa de un ministerio concreto— o solicitar las competencias del Ministerio de Defensa.",
+        "<h4 class=\"article-subhead\">Europa e inmigración en el centro del debate</h4>La Vanguardia y elDiario.es coinciden en que la política exterior y las alianzas comunitarias han irrumpido como un elemento relevante de la negociación. Vox aspira a que sus posiciones sobre el funcionamiento de la Unión Europea tengan peso en el próximo Ejecutivo y pone en valor sus vínculos con dirigentes europeos como Giorgia Meloni o Marine Le Pen, mientras que desde las filas populares se apela a la necesidad de proyectar estabilidad institucional y consenso europeo.",
+        "A estos puntos se suman discrepancias previas en materia socioeconómica y laboral. Según recoge elDiario.es, las críticas de Vox a las organizaciones empresariales por la contratación de trabajadores inmigrantes supusieron un primer foco de fricción con el PP, al tiempo que ambas formaciones se reclaman mutuamente mantener las conversaciones fuera del foco mediático sin haber logrado hasta ahora contener las filtraciones."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una vicepresidencia sin cartera?",
+        "text": "En un Gobierno, un ministro con cartera dirige un departamento concreto con presupuesto y funcionarios propios (como Sanidad o Educación). Un vicepresidente sin cartera no gestiona un ministerio específico, sino que asume funciones políticas, de representación o de coordinación entre distintos ministerios."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Opciones de encaje en el futuro Gobierno",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html"
+        },
+        {
+          "name": "La Vanguardia — Vox busca peso en las ideas sobre Europa",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706433/vox-juega-fuerte.html"
+        },
+        {
+          "name": "elDiario.es — La política exterior irrumpe en la negociación",
+          "url": "https://www.eldiario.es/politica/control-politica-exterior-irrumpe-negociacion-pp-vox-gobierno_1_13730307.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/NU6HMUTZKNDPRH4LLU477QQCKE.jpg?auth=18d327f42255014094530cccef7c6e1ed86f544d0d89109f250c07e001ac7d63",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La Junta Electoral Central rechaza los recursos de PP y Vox tras el 29-N y desbloquea las actas",
+      "shortSummary": "El órgano arbitral ha desestimado las impugnaciones presentadas en Melilla y una docena de recursos de Vox sobre el voto exterior en varias provincias. La resolución valida los escrutinios oficiales y permite a los diputados electos recoger sus credenciales parlamentarias.",
+      "longTitle": "La Junta Electoral Central valida los resultados del 29-N y da vía libre a la recogida de actas de diputado",
+      "longLead": "El organismo rechaza las reclamaciones sobre Melilla y el voto CERA en doce provincias, despejando el trámite administrativo previo a la constitución de las Cortes.",
+      "longParagraphs": [
+        "La Junta Electoral Central (JEC) —el máximo órgano de la administración electoral española encargado de velar por la transparencia y legalidad de los comicios— ha desestimado los recursos presentados por el Partido Popular y por Vox contra el resultado de las elecciones generales del 29 de noviembre en la circunscripción de Melilla.",
+        "<h4 class=\"article-subhead\">Resolución sobre el voto exterior</h4>De forma paralela, según informa El Mundo, el organismo arbitral ha rechazado una docena de impugnaciones registradas por Vox en otras tantas provincias que cuestionaban el recuento del voto CERA, siglas correspondientes al Censo de los Electores Residentes-Ausentes, es decir, los ciudadanos españoles que viven de manera permanente en el extranjero y ejercen su derecho al sufragio por correo o en urna consular.",
+        "Con la resolución de estos expedientes, los resultados proclamados por las juntas provinciales quedan ratificados en vía administrativa. Este paso permite que los candidatos electos acudan a recoger sus actas de diputado, requisito indispensable para presentar sus credenciales en el Congreso antes de la sesión constitutiva de la nueva legislatura."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué es el voto CERA y qué función tiene la JEC:</strong> El voto CERA agrupa las papeletas emitidas por los españoles inscritos como residentes permanentes en el extranjero, cuyo recuento se realiza días después de la jornada electoral en las juntas provinciales. La Junta Electoral Central, integrada por magistrados del Tribunal Supremo y catedráticos de Derecho o Ciencias Políticas, resuelve en última instancia administrativa las dudas y reclamaciones sobre ese escrutinio.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La JEC rechaza los recursos del 29-N",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/04/17964105963172.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "La Policía identifica cinco altos cargos marroquíes en la frontera de Ceuta y rastrea redes migratorias",
+      "shortSummary": "Informes de la Policía Nacional señalan la presencia de mandos con capacidad de coordinación policial marroquí junto al perímetro de Ceuta y siguen la pista a un presunto dinamizador de grupos digitales vinculado tanto a los incidentes de julio en la ciudad autónoma como a la ruta canaria.",
+      "longTitle": "La Policía investiga la presencia de mandos marroquíes en la frontera de Ceuta y el rastro digital de redes migratorias",
+      "longLead": "Oficios de Información y Extranjería analizan los episodios de presión fronteriza del pasado julio y detectan actividad coordinada en canales digitales hacia Canarias y Brasil.",
+      "longParagraphs": [
+        "La Policía Nacional mantiene abiertas dos líneas de análisis sobre los episodios de presión migratoria registrados en el entorno fronterizo de Ceuta. Según un oficio de la Comisaría General de Información citado por El Mundo, los agentes han identificado a otros cinco altos cargos marroquíes en la zona limítrofe, incluido el responsable de los servicios de Información, subrayando el informe que todos ellos ostentan rangos con capacidad de decisión y coordinación en materia de orden público.",
+        "<h4 class=\"article-subhead\">Seguimiento de grupos digitales</h4>En paralelo, una investigación de la Comisaría General de Extranjería y Fronteras (Cenif) publicada por ABC sigue la pista desde Marruecos a un presunto dinamizador de grupos vinculados a los asaltos al perímetro ceutí de los días 30 y 31 de julio.",
+        "De acuerdo con los datos policiales, el mismo perfil aparece activo en chats asociados a la ruta migratoria hacia las islas Canarias y a la vía aérea o marítima procedente de Brasil. Los investigadores analizan si estas comunicaciones responden a un patrón de captación de información y coordinación de desplazamientos irregulares entre distintas rutas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Unidades especializadas de la Policía Nacional:</strong> La Comisaría General de Información se encarga de la inteligencia policial sobre amenazas a la seguridad y el orden público, mientras que la Comisaría General de Extranjería y Fronteras investiga las redes de inmigración irregular, el tráfico de personas y la vigilancia de los puestos fronterizos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Identificados cinco altos cargos marroquíes en Ceuta",
+          "url": "https://www.elmundo.es/espana/2026/12/11/6b1be34be4d4d8b1648b45b8.html"
+        },
+        {
+          "name": "ABC — Rastro a un dinamizador entre Ceuta y la ruta canaria",
+          "url": "https://www.abc.es/espana/policia-sigue-pista-marruecos-dinamizador-invasion-ceuta-20261212012240-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969918579632.png",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Sito Miñanco vuelve a prisión tras ser sorprendido en el río Miño durante la operación Némina",
+      "shortSummary": "El histórico narcotraficante gallego ha reingresado en la cárcel tras ser detenido a pie de obra en una descarga de droga en el río Miño. Pese a contar con condenas previas y procesos pendientes, los investigadores documentaron su implicación directa en un nuevo alijo.",
+      "longTitle": "Detenido Sito Miñanco en el río Miño durante una operación contra un nuevo alijo de droga",
+      "longLead": "La operación Némina sitúa de nuevo al narcotraficante de Cambados directamente sobre el terreno durante una descarga fluvial, lo que motiva su regreso a prisión.",
+      "longParagraphs": [
+        "El histórico narcotraficante José Ramón Prado Bugallo, conocido como Sito Miñanco, ha vuelto a ingresar en prisión tras ser detenido en el marco de la denominada operación Némina en Galicia. Según relata El Confidencial, los agentes sorprendieron al vecino de Cambados metido en las aguas del río Miño participando de forma directa en las labores de descarga de un nuevo alijo.",
+        "<h4 class=\"article-subhead\">Implicación directa pese a sus causas abiertas</h4>Los investigadores destacan que, tras haber pasado buena parte de su vida en centros penitenciarios y pese a mantener condenas y procedimientos judiciales pendientes, Miñanco mantenía una presencia física constante en la logística de las operaciones para supervisar sobre el terreno la entrada de estupefacientes.",
+        "La intervención policial en el cauce fronterizo del Miño puso fin a la operación en curso y permitió su detención inmediata, pasando de una actitud inicial desafiante a la resignación tras confirmarse su retorno a la cárcel, según detalla la crónica del diario digital."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Sito Miñanco",
+          "role": "Narcotraficante gallego",
+          "desc": "Histórico dirigente del narcotráfico en Galicia desde la década de 1980, condenado en varias causas por tráfico de drogas y blanqueo.",
+          "wiki": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Detención de Sito Miñanco en la operación Némina",
+          "url": "https://www.elconfidencial.com/espana/galicia/2026-12-12/detencion-sito-minanco-operacion-nemina-droga-galicia_4481674/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/Qrlj7u-1yiadez-50k1HKom-vKo=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fcee%2Fe66%2F5a4%2Fceee665a4019fdbeb9dc58f5bb8731c2.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "División entre docentes y sindicatos por la supresión del requisito del valenciano en oposiciones",
+      "shortSummary": "La Plataforma de Docentes por la Libertad Lingüística respalda la eliminación de la exigencia del valenciano en oposiciones educativas, que afectaba hasta al 74% de plazas en Secundaria. Sindicatos de ámbito nacionalista como STEPV critican la medida al considerar que reduce la protección de la lengua propia.",
+      "longTitle": "El fin del requisito del valenciano en oposiciones docentes enfrenta a asociaciones de profesores y sindicatos",
+      "longLead": "Mientras los defensores de la supresión argumentan que el criterio anterior excluía a aspirantes cualificados, los sindicatos críticos advierten del impacto sobre la enseñanza en valenciano.",
+      "longParagraphs": [
+        "La supresión del requisito obligatorio de conocimiento de valenciano en las oposiciones de acceso a la función pública docente ha reabierto el debate en la Comunidad Valenciana entre distintas organizaciones del sector educativo. Según publica ABC, la medida afecta a un porcentaje amplio de convocatorias, que alcanzaba hasta el 74% de las plazas en Educación Secundaria y otros departamentos docentes.",
+        "<h4 class=\"article-subhead\">Argumentos enfrentados en la comunidad educativa</h4>La Plataforma de Docentes por la Libertad Lingüística ha expresado su respaldo a la eliminación de esta exigencia obligatoria, sosteniendo que el requisito lingüístico previo impedía acceder a plazas públicas a profesionales cualificados en sus respectivas especialidades académicas.",
+        "En sentido contrario, organizaciones sindicales del ámbito nacionalista y de defensa de la lengua propia, como el Sindicat de Treballadors i Treballadores de l'Ensenyament del País Valencià (STEPV), han criticado la reforma al considerar que debilita el uso y la presencia del valenciano dentro de los centros públicos de enseñanza."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Requisito frente a mérito en oposiciones:</strong> En el empleo público de comunidades con lengua cooficial, la acreditación del idioma puede configurarse como un requisito excluyente (obligatorio para poder optar a la plaza) o como un mérito (no impide presentarse, pero suma puntos adicionales en la fase de concurso).</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Posturas sobre el requisito del valenciano en oposiciones",
+          "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/docentes-respaldan-fin-requisito-valenciano-oposiciones-excluia-20261212175004-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/profesora-requisito-linguistico-valenciano-RFxVKfbTQk84Gjjr4D0B6DP-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "te-verde",
+      "shortTitle": "El Hospital de Ciudad Real incorpora la danza como terapia para jóvenes en salud mental",
+      "shortSummary": "El centro hospitalario manchego introduce sesiones de danza y expresión corporal en las unidades de Salud Mental Infanto-Juvenil. La iniciativa busca ofrecer a los pacientes ingresados un cauce de expresión emocional complementario cuando resulta difícil verbalizar el malestar.",
+      "longTitle": "El Hospital General de Ciudad Real integra la danza en el tratamiento de jóvenes hospitalizados por salud mental",
+      "longLead": "El programa terapéutico utiliza el movimiento y la expresión corporal como herramientas de apoyo clínico en las unidades infanto-juveniles del centro.",
+      "longParagraphs": [
+        "El Hospital General Universitario de Ciudad Real ha puesto en marcha un programa terapéutico que incorpora la danza y la expresión corporal dentro de la atención clínica a pacientes jóvenes. La iniciativa se desarrolla en las unidades de Salud Mental Infanto-Juvenil del centro hospitalario castellanomanchego.",
+        "<h4 class=\"article-subhead\">Comunicación a través del movimiento</h4>Según explica ABC, el proyecto parte de la base clínica de que el movimiento físico puede actuar como un canal de comunicación complementario al tratamiento médico y psicológico convencional, especialmente útil en adolescentes y jóvenes que encuentran dificultades para expresar con palabras sus emociones durante un ingreso.",
+        "Mediante ejercicios guiados de expresión corporal, los profesionales buscan mejorar el bienestar general de los pacientes hospitalizados, favorecer la regulación emocional y facilitar la relación terapéutica dentro de un entorno hospitalario adaptado a las necesidades de la población infanto-juvenil."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué son las terapias expresivas en psiquiatría:</strong> Son intervenciones no farmacológicas —como la danzaterapia, la musicoterapia o la arteterapia— aplicadas por profesionales sanitarios junto a la psicoterapia y la medicación para ayudar al paciente a canalizar emociones, reducir la ansiedad y mejorar la conciencia corporal.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Danza como terapia juvenil en Ciudad Real",
+          "url": "https://www.abc.es/espana/castilla-la-mancha/hospital-ciudad-real-incorpora-danza-terapia-jovenes-20261212093559-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/hospi-CIU-RLI85VLIkTUxvqR4jMwZUsI-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Rusia y Ucrania respaldan treguas navideñas mientras golpean Zaporiyia y Kiev",
+      "shortSummary": "Rusia y Ucrania respaldan la propuesta de Donald Trump de celebrar dos treguas navideñas y un intercambio de 3.400 prisioneros. Sin embargo, los anuncios diplomáticos coincidieron el viernes con un ataque ruso contra un autobús en Zaporiyia, que dejó veinte civiles muertos, y la explosión de un coche bomba en Kiev.",
+      "longTitle": "La vía diplomática hacia unas treguas navideñas en Ucrania convive con ataques letales en Zaporiyia y un coche bomba en Kiev",
+      "longLead": "Moscú y Kiev han mostrado su respaldo a una pausa temporal de los combates durante las fiestas y a un amplio canje de prisioneros impulsado desde Washington, en una jornada marcada sobre el terreno por nuevas víctimas civiles y un atentado en la capital ucraniana.",
+      "longParagraphs": [
+        "El presidente estadounidense, Donald Trump, anunció el viernes la propuesta de establecer dos altos el fuego temporales con motivo de la Navidad y el Año Nuevo entre Rusia y Ucrania, acompañados de un intercambio de 3.400 prisioneros. Tras mantener conversaciones telefónicas por separado con Vladímir Putin y Volodímir Zelenski, el mandatario calificó el diálogo con el Kremlin de «muy productivo», mientras tanto Moscú como Kiev señalaron su disposición a respaldar la pausa humanitaria.",
+        "<h4 class=\"article-subhead\">Violencia en el frente y sabotaje urbano</h4>La distancia entre las declaraciones diplomáticas y la realidad militar quedó patente ese mismo viernes. Según informaron medios internacionales, un ataque ruso contra un autobús en la región de Zaporiyia provocó la muerte de veinte civiles. De forma paralela, en el centro de Kiev, la detonación de un coche bomba causó al menos cuatro fallecidos, entre ellos un general ucraniano, según confirmaron autoridades locales y la Fiscalía.",
+        "El alcalde de Kiev, Vitali Klitschko, precisó que la explosión en la capital no guardaba relación con un bombardeo aéreo convencional, lo que ha llevado a las autoridades ucranianas a investigar el suceso como un posible acto de sabotaje interno. Analistas citados por la prensa estadounidense subrayan que este tipo de atentados en plena retaguardia introduce una nueva capa de incertidumbre sobre la seguridad urbana mientras se negocian treguas puntuales.",
+        "<h4 class=\"article-subhead\">El equilibrio tras los anuncios</h4>Las informaciones contrastadas entre medios europeos y anglosajones coinciden en que un alto el fuego estacional no equivale a un acuerdo de paz duradero ni resuelve el control territorial de las regiones ocupadas. Para Washington, la prioridad inmediata pasa por consolidar gestos verificables como el canje de prisioneros; para Kiev, cualquier pausa debe evitar que las fuerzas rusas utilicen el respiro para reagrupar unidades en el frente oriental."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una tregua humanitaria frente a un tratado de paz",
+        "text": "Una tregua temporal es una pausa pactada y limitada en el tiempo —por ejemplo, unos días en Navidad— para detener los disparos, evacuar civiles o intercambiar prisioneros. No pone fin a la guerra ni decide quién conserva cada territorio, a diferencia de un tratado de paz definitivo."
+      },
+      "whoIsWho": [
+        {
+          "name": "Volodímir Zelenski",
+          "role": "Presidente de Ucrania",
+          "desc": "Lidera el Gobierno de Kiev desde 2019 y coordina la respuesta militar y diplomática frente a la invasión rusa.",
+          "wiki": "https://es.wikipedia.org/wiki/Volod%C3%ADmir_Zelenski"
+        },
+        {
+          "name": "Vladímir Putin",
+          "role": "Presidente de Rusia",
+          "desc": "Jefe de Estado ruso desde hace más de dos décadas y principal responsable de la estrategia militar del Kremlin en Ucrania.",
+          "wiki": "https://es.wikipedia.org/wiki/Vlad%C3%ADmir_Putin",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Impulsor de las conversaciones separadas con Moscú y Kiev para pactar pausas navideñas y un canje masivo de prisioneros.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump"
+        }
+      ],
+      "moreContext": "<p><strong>Guerra asimétrica en la retaguardia:</strong> Un ataque con coche bomba en la capital ucraniana responde a tácticas de sabotaje encubierto dirigidas contra mandos específicos lejos de la línea del frente, a diferencia de los ataques masivos con drones y misiles.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Trump anuncia dos treguas navideñas y un intercambio de prisioneros",
+          "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html"
+        },
+        {
+          "name": "BBC World — Ukraine and Russia signal support for ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times — Trump and Putin Announce Holiday Cease-Fire",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+        },
+        {
+          "name": "ABC — Un general ucraniano muere en un coche bomba en Kiev",
+          "url": "https://www.abc.es/internacional/cuatro-muertos-explosion-coche-centro-kiev-20261211121431-nt.html"
+        },
+        {
+          "name": "The New York Times — Car Bomb Attack Unnerves Ukraine’s Capital",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970125931696.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Eisenkot asume el poder en un Israel dividido mientras Netanyahu agita la oposición",
+      "shortSummary": "El exjefe militar Gadi Eisenkot ha asumido el cargo de primer ministro en un Israel políticamente dividido, mientras Benjamín Netanyahu moviliza a la oposición en Tel Aviv. El nuevo Ejecutivo promete frenar la violencia de colonos en Cisjordania, aunque rechaza un Estado palestino y afronta presiones sobre el servicio militar.",
+      "longTitle": "Relevo tenso en Israel: Eisenkot llama a la concordia nacional entre alertas sobre Cisjordania y la ofensiva de Netanyahu",
+      "longLead": "El nuevo primer ministro israelí estrena mandato con mensajes de unidad interna y cooperación con Estados Unidos, al tiempo que enfrenta la oposición frontal de su antecesor y el escepticismo sobre cualquier cambio sustancial para la población palestina.",
+      "longParagraphs": [
+        "Gadi Eisenkot, exjefe del Estado Mayor del Ejército israelí, ha iniciado su etapa como primer ministro apelando a la concordia nacional en un país profundamente polarizado. En su primera jornada en el cargo, mantuvo una conversación con el presidente estadounidense Donald Trump y rindió homenaje a su hijo fallecido en la guerra de Gaza, un gesto simbólico que marcó el tono institucional del relevo.",
+        "<h4 class=\"article-subhead\">Choque de bloques y el factor ultraortodoxo</h4>Lejos de aceptar una transición tranquila, el exprimer ministro Benjamín Netanyahu convocó protestas en Tel Aviv con el objetivo declarado de regresar al poder. Según análisis recogidos por medios británicos y españoles, la estabilidad de la nueva mayoría parlamentaria en la Knesset depende en buena medida del encaje de los partidos jaredíes —ultraortodoxos—, cuya prioridad histórica es mantener la exención del servicio militar obligatorio para sus jóvenes estudiantes religiosos.",
+        "<h4 class=\"article-subhead\">Qué cambia y qué permanece en Cisjordania</h4>En política territorial, las distintas crónicas internacionales reflejan un consenso claro sobre los límites del nuevo Gobierno. Eisenkot ha prometido reforzar la aplicación de la ley para contener la violencia de colonos israelíes en Cisjordania y plantea que la Autoridad Palestina gestione servicios civiles de su población. Sin embargo, al igual que su predecesor, descarta el reconocimiento de un Estado palestino y defiende que Israel conserve el control total de seguridad sobre el territorio, por lo que observadores señalan que las expectativas de mejora para los palestinos siguen siendo muy limitadas."
+      ],
+      "beginnerBox": {
+        "title": "Cómo funciona la Knesset y quiénes son los jaredíes",
+        "text": "Israel tiene un sistema parlamentario llamado Knesset (120 escaños) donde ningún partido suele gobernar en solitario. Eso da un enorme poder de negociación a los partidos minoritarios, como los jaredíes (judíos ultraortodoxos), que exigen exenciones de la mili obligatoria a cambio de apoyar un gobierno."
+      },
+      "whoIsWho": [
+        {
+          "name": "Gadi Eisenkot",
+          "role": "Primer ministro de Israel",
+          "desc": "Exjefe de las Fuerzas de Defensa de Israel que encabeza el nuevo Ejecutivo tras un pacto parlamentario.",
+          "wiki": "https://es.wikipedia.org/wiki/Gadi_Eisenkot"
+        },
+        {
+          "name": "Benjamín Netanyahu",
+          "role": "Líder de la oposición y exprimer ministro",
+          "desc": "Figura central de la política israelí contemporánea, impulsa movilizaciones callejeras tras salir del Gobierno.",
+          "wiki": "https://es.wikipedia.org/wiki/Benjam%C3%ADn_Netanyahu",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/330px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>Control civil frente a control de seguridad:</strong> La propuesta de que la Autoridad Palestina administre asuntos cotidianos mientras el Ejército israelí retiene el control militar en Cisjordania mantiene el statu quo de ocupación sin soberanía estatal palestina.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Poco pueden esperar de Eisenkot los palestinos",
+          "url": "https://elpais.com/internacional/2026-12-12/que-le-espera-a-palestina-con-el-nuevo-gobierno-israeli.html"
+        },
+        {
+          "name": "El Mundo — Eisenkot estrena el poder en un Israel fracturado",
+          "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3283e85ececd0b8b4588.html"
+        },
+        {
+          "name": "ABC — El viraje de los ultraortodoxos para librarse de la mili",
+          "url": "https://www.abc.es/internacional/netanyahu-eisenkot-viraje-ultraortodoxos-librarse-mili-20261212011422-nt.html"
+        },
+        {
+          "name": "France 24 — Eisenkot propone reducir la violencia de colonos",
+          "url": "https://www.france24.com/es/video/20261212-eisenkot-nuevo-premier-israel%C3%AD-propone-reducir-la-violencia-de-colonos-en-cisjordania"
+        },
+        {
+          "name": "BBC Mundo — Derrocado y en la oposición, Netanyahu ya trama su regreso",
+          "url": "https://www.bbc.com/mundo/articles/cmjeqgeyx5l7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/DOQYE5EZP5FNVLW24KSFBZCVM4.jpg?auth=5356883bb804c6c206879f5a76f43f30cdea287c3f83119ecb3f87e7263543b5",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "El Senado estadounidense aprueba una prórroga presupuestaria para evitar el cierre federal",
+      "shortSummary": "El Senado de Estados Unidos ha aprobado un proyecto de ley presupuestaria que garantiza la financiación de las agencias federales hasta el 19 de marzo y evita un cierre administrativo. La norma, ya respaldada por la Cámara de Representantes, pasa ahora a la firma del presidente Donald Trump.",
+      "longTitle": "Luz verde en el Capitolio: Estados Unidos esquiva el cierre de su Administración hasta marzo",
+      "longLead": "El acuerdo legislativo en el Senado desbloquea los fondos de las agencias federales por tres meses y aplaza la pugna fiscal hasta el momento en que el Partido Demócrata tome el control de ambas cámaras.",
+      "longParagraphs": [
+        "Con el reloj legislativo al límite, el Senado de Estados Unidos dio el visto bueno definitivo a la ley de gastos temporales que ya había superado la votación en la Cámara de Representantes. La medida remite el texto al escritorio de Donald Trump para su promulgación y desactiva el riesgo inmediato de una parálisis en los servicios públicos federales.",
+        "<h4 class=\"article-subhead\">Un puente político hasta primavera</h4>De acuerdo con la información difundida por cadenas internacionales, la prórroga extiende el presupuesto actual de los departamentos federales hasta el próximo 19 de marzo. Ese calendario resulta clave en la aritmética de Washington: coincidirá con la etapa en la que los demócratas asuman el control tanto de la Cámara de Representantes como del Senado tras las elecciones de medio mandato.",
+        "La aprobación de estas prórrogas temporales —conocidas en la jerga del Congreso como resoluciones continuas— permite ganar tiempo a ambos partidos cuando no existe consenso sobre las partidas anuales completas. No obstante, traslada para dentro de tres meses las negociaciones de fondo sobre recortes, gasto social y prioridades de defensa entre la Casa Blanca y el nuevo Congreso."
+      ],
+      "beginnerBox": {
+        "title": "Qué es un cierre del gobierno (government shutdown) en EE. UU.",
+        "text": "En Estados Unidos, si el Congreso y el presidente no aprueban a tiempo el presupuesto federal, la ley prohíbe gastar dinero público no esencial. Miles de funcionarios dejan de cobrar temporalmente y se cierran parques, museos y trámites administrativos hasta que se pacta una nueva ley de financiación."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Resolución continua (Continuing Resolution):</strong> Es una ley de emergencia que congela temporalmente el presupuesto del año anterior para mantener abiertas las agencias federales mientras los partidos siguen negociando las cuentas definitivas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera — US Senate passes bill to avert government shutdown",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "Canadá financia a Stellantis para mantener inactiva una planta frente a los aranceles",
+      "shortSummary": "Los gobiernos de Canadá y de la provincia de Ontario pagarán cientos de millones de dólares al fabricante automovilístico Stellantis para mantener inactiva una planta de montaje y conservar a su plantilla durante los próximos tres años, en una estrategia para resistir los aranceles impuestos por la Administración Trump.",
+      "longTitle": "Hibernación industrial subsidiada: Canadá paga para salvar una fábrica de coches durante tres años",
+      "longLead": "Ottawa y Ontario acuerdan una inyección millonaria excepcional para que Stellantis no cierre definitivamente una factoría ni despida a sus trabajadores mientras duren las barreras comerciales estadounidenses.",
+      "longParagraphs": [
+        "Las autoridades federales de Canadá y el ejecutivo regional de Ontario han sellado un pacto económico poco habitual con el grupo automovilístico Stellantis. Ambas administraciones aportarán cientos de millones de dólares para mantener en estado de conservación —en inglés, mothballing— una planta industrial y sostener los vínculos con sus operarios durante un periodo de tres años.",
+        "<h4 class=\"article-subhead\">Esperar al cambio de ciclo político</h4>Según relata The New York Times, el cálculo detrás de esta intervención pública consiste en evitar la deslocalización irreversible de las líneas de montaje hacia Estados Unidos bajo la presión de los aranceles comerciales. El horizonte de tres años coincide con el tiempo restante del mandato presidencial de Donald Trump, apostando a que un eventual relevo en la Casa Blanca suavice las barreras aduaneras.",
+        "<h4 class=\"article-subhead\">El dilema de las cadenas integradas</h4>Durante décadas, la industria del automóvil norteamericana funcionó como un único mercado integrado en el que piezas y motores cruzaban varias veces las fronteras de Canadá, Estados Unidos y México antes de convertirse en un vehículo terminado. El giro proteccionista ha encarecido ese modelo y ha llevado a gobiernos aliados a recurrir a subvenciones defensivas para no perder tejido industrial ni empleo cualificado."
+      ],
+      "beginnerBox": {
+        "title": "Cómo afectan los aranceles a una fábrica extranjera",
+        "text": "Un arancel es un impuesto que cobra un país a los productos que entran desde el extranjero. Si Estados Unidos impone aranceles altos a los coches fabricados en Canadá, venderlos allí deja de ser rentable y las empresas se ven tentadas de cerrar la planta canadiense y trasladar la producción al sur de la frontera."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Hibernación industrial (mothballing):</strong> Consiste en detener la producción de una fábrica manteniendo la maquinaria intacta y a la plantilla ligada mediante ayudas públicas para poder reactivarla rápidamente sin reconstruirla desde cero.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "The New York Times — Canada Pays Carmaker to Mothball Plant",
+          "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html"
+        }
+      ],
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-autos-tgfb/11int-canada-autos-tgfb-mediumSquareAt3X.jpg",
+      "imageCaption": "Imagen vía The New York Times"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "BepiColombo despliega con éxito dos sondas espaciales en órbita de Mercurio",
+      "shortSummary": "La misión conjunta europea y japonesa BepiColombo ha completado con éxito la separación y encendido de sus dos sondas científicas en torno a Mercurio. Tras años de viaje orbital, ambas naves estudiarán el campo magnético, la composición superficial y los misterios internos del planeta más cercano al Sol.",
+      "longTitle": "Hito espacial en Mercurio: Europa y Japón activan sus dos exploradores robóticos junto al Sol",
+      "longLead": "Las primeras señales recibidas en Tierra confirman que los dos módulos científicos de la misión BepiColombo se han separado sin incidentes y comienzan a operar en el entorno más extremo del sistema solar interior.",
+      "longParagraphs": [
+        "La exploración planetaria ha vivido un momento histórico con la confirmación de las primeras señales emitidas por las dos naves de la misión BepiColombo tras separarse en las inmediaciones de Mercurio. El proyecto, fruto de la colaboración entre la Agencia Espacial Europea (ESA) y la agencia japonesa JAXA, abre una etapa de observación sin precedentes sobre el planeta más pequeño e inexplorado de la vecindad solar.",
+        "<h4 class=\"article-subhead\">Dos miradas complementarias</h4>A diferencia de misiones anteriores que solo enviaron un satélite, BepiColombo divide el trabajo entre dos observatorios especializados. La sonda europea se centrará en cartografiar la superficie llena de cráteres, analizar la composición mineral de la corteza y buscar hielo de agua en el fondo de polos permanentemente en sombra. Por su parte, la nave japonesa estudiará la débil magnetosfera que rodea al planeta y su interacción con el viento solar.",
+        "Alcanzar una órbita estable alrededor de Mercurio supone uno de los mayores desafíos de la ingeniería aeroespacial. Debido a la enorme fuerza de gravedad del Sol, cualquier nave que se dirige hacia el interior del sistema solar acelera de forma desbocada; para frenar sin agotar todo su combustible, BepiColombo tuvo que ejecutar durante años complejas maniobras de asistencia gravitatoria pasando cerca de la Tierra, Venus y el propio Mercurio."
+      ],
+      "beginnerBox": {
+        "title": "Por qué cuesta más llegar a Mercurio que a planetas más lejanos",
+        "text": "Aunque Mercurio está relativamente cerca de la Tierra, el Sol tira de las naves hacia su centro con una gravedad inmensa. Para no pasar de largo a toda velocidad, la sonda debe usar la gravedad de otros planetas como si fueran frenos naturales —llamados asistencias gravitatorias— durante varios años."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Magnetosfera de Mercurio:</strong> Es una burbuja protectora generada por el núcleo metálico del planeta que desvía las partículas cargadas que expulsa el Sol. Entender por qué Mercurio conserva un campo magnético débil ayuda a comprender la evolución de los planetas rocosos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — BepiColombo despliega dos sondas en Mercurio",
+          "url": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/Z6HG2UKBOBEB5GRJMHTTRY7NHI.jpg?auth=825a23b79787b084fd0690fed17e6c0bb9d503bd52f59083433cf95172932aa3",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Ryanair y Jet2 sufren una brecha de datos que afecta a 575.000 pasajeros",
+      "shortSummary": "Las aerolíneas de bajo coste Ryanair y Jet2 han sufrido una brecha de seguridad que ha expuesto datos personales limitados de alrededor de 575.000 pasajeros. Ryanair estima unos 500.000 clientes afectados y Jet2 sitúa la cifra en 75.000 viajeros, mientras ambas compañías analizan el alcance técnico de la intrusión.",
+      "longTitle": "Alerta en la aviación europea tras exponerse los datos de más de medio millón de clientes de Ryanair y Jet2",
+      "longLead": "Dos de las principales aerolíneas europeas de vuelos vacacionales investigan una filtración masiva que ha dejado al descubierto información de contacto y registro de cientos de miles de usuarios.",
+      "longParagraphs": [
+        "El sector turístico europeo ha registrado un nuevo incidente de ciberseguridad tras confirmarse una brecha de datos simultánea que golpea a 575.000 viajeros de Ryanair y Jet2. Según los datos facilitados por ambas operadoras a la prensa británica, cerca de 500.000 pasajeros corresponden a la base de clientes de Ryanair y otros 75.000 pertenecen a Jet2.",
+        "<h4 class=\"article-subhead\">Qué información ha quedado expuesta</h4>Jet2 ha precisado en un comunicado que los archivos comprometidos contienen «datos personales limitados» de sus clientes, una fórmula que habitualmente engloba nombres, direcciones de correo electrónico o detalles básicos de reserva sin incluir contraseñas bancarias completas. No obstante, los especialistas en privacidad recuerdan que incluso los registros parciales tienen alto valor en el mercado ilegal digital.",
+        "El principal riesgo secundario para los viajeros incluidos en una brecha de datos reside en las campañas posteriores de suplantación de identidad. Conociendo el nombre real y la aerolínea utilizada por la víctima, los ciberdelincuentes pueden enviar correos electrónicos falsos sumamente creíbles solicitando pagos urgentes por supuestos cambios de vuelo o actualización de tarjetas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Brecha de datos y phishing dirigido:</strong> Cuando se filtran datos básicos de clientes (como nombre y correo electrónico), el peligro inmediato no suele ser un robo directo del banco, sino el <em>phishing</em> personalizado: mensajes fraudulentos que imitan a la aerolínea usando tu información real para engañarte.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+      "imageCaption": "Imagen vía BBC World",
+      "chartId": "chartBrechaAerolineas"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "El enigma oceanográfico de por qué casi no existen insectos en mar abierto",
+      "shortSummary": "Los insectos suman más de un millón de especies descritas en tierra firme y agua dulce, pero desaparecen casi por completo en mar abierto. La biología marina explica este enigma mediante una combinación de barreras fisiológicas para regular la sal, ausencia de plantas con flor y competencia directa con los crustáceos.",
+      "longTitle": "Siete décimas partes del planeta sin mosquitos ni escarabajos: por qué los insectos no conquistaron el océano",
+      "longLead": "Aunque representan el grupo animal más exitoso de los continentes y los ríos, el mundo marino sigue siendo territorio prohibido para la inmensa mayoría de los insectos.",
+      "longParagraphs": [
+        "En cualquier bosque, pradera o charca de agua dulce resulta imposible caminar unos metros sin cruzarse con hormigas, escarabajos, moscas o libélulas. Sin embargo, basta internarse unos kilómetros en alta mar para que ese bullicio desaparezca por completo. A pesar de que los océanos cubren más del setenta por ciento de la superficie terrestre, apenas unas pocas especies de insectos —como los diminutos zapateros marinos del género Halobates, que patinan sobre la película superficial— logran sobrevivir lejos de la costa.",
+        "<h4 class=\"article-subhead\">Un equilibrio difícil con la sal y la falta de flores</h4>Según explican los estudios de biología marina, no existe una única causa que explique esta ausencia, sino un muro evolutivo levantado por varios factores simultáneos. En primer lugar, los insectos evolucionaron en tierra firme respirando oxígeno aéreo a través de tubos microscópicos llamados tráqueas y apoyándose en un estrecho vínculo con las plantas con flor para alimentarse y refugiarse; en mar abierto no hay árboles, néctar ni polen. Además, vivir sumergidos en agua salada les obligaría a gastar muchísima energía en expulsar el exceso de sales de su organismo.",
+        "<h4 class=\"article-subhead\">El trono ya estaba ocupado por sus primos</h4>El otro gran obstáculo tiene nombre propio: los crustáceos. Desde el punto de vista evolutivo, insectos y crustáceos son parientes cercanos dentro del gran grupo de los artrópodos. Cuando los insectos aparecieron y se diversificaron sobre los continentes, los océanos ya estaban repletos de cangrejos, camarones, copépodos y kril perfectamente adaptados a respirar bajo el agua con branquias y a resistir la presión marina. La plaza ecológica ya tenía dueño, y los insectos nunca encontraron una rendija evolutiva rentable para volver al agua salada."
+      ],
+      "beginnerBox": {
+        "title": "Qué es la osmorregulación en el mar",
+        "text": "Es la capacidad de un ser vivo para equilibrar la cantidad de agua y sal dentro de su cuerpo. Como el agua del océano es mucho más salada que los fluidos internos de un insecto terrestre, el mar tiende a deshidratar sus células si no poseen órganos especializados para filtrar la sal, como sí tienen los peces y los crustáceos."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Muy Interesante — Por qué casi no hay insectos en el mar",
+          "url": "https://muyinteresante.okdiario.com/naturaleza/por-que-no-hay-insectos-mar.html"
+        }
+      ],
+      "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/a26120908-por-que-no-hay-insectos-mar-portada-og.jpg",
+      "imageCaption": "Imagen vía Muy Interesante"
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "k-afe",
+      "shortTitle": "El bosque secreto (Stranger): el thriller judicial coreano que atrapa sin artificios",
+      "shortSummary": "Si te apasionan las tramas judiciales y los rompecabezas psicológicos con giros medidos al milímetro, El bosque secreto (Stranger) en Netflix es una apuesta sólida. Protagonizada por un fiscal incapaz de sentir empatía tras una cirugía cerebral, la serie desentraña una red de corrupción entre fiscalía, policía y poder político.",
+      "longTitle": "Para el radar del fin de semana: por qué merece la pena ver El bosque secreto (Stranger) en Netflix",
+      "longLead": "Lejos de los tópicos melodramáticos, este drama judicial surcoreano construye un duelo intelectual implacable sobre cómo funciona el poder en las instituciones públicas.",
+      "longParagraphs": [
+        "Si buscas una ficción coreana distinta centrada en la estrategia, la deducción lógica y las tensiones de despacho, El bosque secreto (título internacional: Stranger) figura entre las obras mejor valoradas de la televisión surcoreana reciente y está disponible al completo con sus dos temporadas en Netflix. La historia arranca con el asesinato aparentemente rutinario de un empresario que pronto destapa sobornos en la cúpula de la fiscalía de Seúl.",
+        "<h4 class=\"article-subhead\">Un protagonista gobernado por la lógica pura</h4>El gran acierto de la serie reside en su pareja protagonista. Hwang Si-mok es un fiscal brillante y solitario que, tras una operación cerebral en su infancia, perdió la capacidad de procesar emociones como el miedo, la ira o la simpatía. Esa frialdad lo convierte en alguien prácticamente incorruptible frente a las presiones de sus superiores, pero también en un enigma humano para quienes le rodean. Su contrapunto es Han Yeo-jin, una inspectora de policía observadora, tenaz y profundamente empática.",
+        "<h4 class=\"article-subhead\">Intriga institucional de cocción lenta</h4>Más que apoyarse en persecuciones o violencia gratuita, el guion brilla en los interrogatorios, la lectura de gestos, las filtraciones interesadas y los choques legales entre cuerpos policiales y fiscales. Cada capítulo aporta piezas reales que obligan al espectador a revisar sus sospechas sobre quién dice la verdad, convirtiéndola en una recomendación idónea para disfrutar con calma y atención al detalle."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "The Jinx (El gafe): la investigación real que terminó con una confesión inesperada",
+      "shortSummary": "Disponible en Max, la serie documental The Jinx (El gafe) reconstruye una de las investigaciones periodísticas más impactantes del género true crime. Dirigida por Andrew Jarecki, examina durante seis episodios la trayectoria del millonario inmobiliario Robert Durst y su presunta vinculación con tres desapariciones y asesinatos sin resolver durante décadas.",
+      "longTitle": "True crime de referencia en Max: The Jinx y el caso que reabrió tres misterios criminales",
+      "longLead": "Con ritmo de investigación clásica y acceso directo al principal sospechoso, esta miniserie documental demostró hasta dónde puede llegar el periodismo de investigación frente a los vacíos judiciales.",
+      "longParagraphs": [
+        "Dentro del catálogo de investigación criminal real en plataformas, The Jinx: La vida y muertes de Robert Durst —disponible en Max— ocupa un lugar singular porque sus consecuencias trascendieron la pantalla. Lo que comenzó como el interés del cineasta Andrew Jarecki por un excéntrico heredero de una de las mayores fortunas inmobiliarias de Nueva York acabó convirtiéndose en una pesquisa de siete años que aportó pruebas determinantes a la fiscalía.",
+        "<h4 class=\"article-subhead\">Tres casos conectados por un mismo nombre</h4>A lo largo de seis episodios iniciales de ritmo pausado y montaje minucioso, la serie repasa la desaparición de Kathie McCormack en 1982, el asesinato de la escritora Susan Berman en Los Ángeles en el año 2000 y la muerte de un vecino en Texas en 2001. Lejos de limitarse a narrar los hechos desde fuera, el propio Robert Durst aceptó sentarse frente a las cámaras durante más de veinte horas de entrevistas para ofrecer su versión.",
+        "<h4 class=\"article-subhead\">El valor de los archivos y las pruebas físicas</h4>El documental destaca por su rigor al mostrar documentos judiciales, análisis caligráficos, cintas de audio de época y testimonios de fiscales y familiares que nunca dejaron de buscar respuestas. Sin recurrir al morbo fácil, logra mantener la tensión hasta un desenlace real tan insólito que obligó a reactivar el proceso judicial en el mundo real."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Del escenario a la pantalla: cómo cantantes y actores toman el control de su relato",
+      "shortSummary": "Cada vez más estrellas internacionales de la música y el cine apuestan por estrenar películas de concierto y documentales íntimos de gira para contar su historia sin intermediarios. Este fenómeno redefine la relación entre artistas, creadores y público, abriendo el debate sobre dónde termina la cercanía real y empieza el guion.",
+      "longTitle": "Entre el diario íntimo y el espectáculo total: la nueva era de los artistas que dirigen su propia narrativa",
+      "longLead": "Cantantes, intérpretes y grandes creadores culturales sustituyen las entrevistas promocionales clásicas por producciones propias en cines y plataformas para mostrarse al público bajo sus propias reglas.",
+      "longParagraphs": [
+        "Durante décadas, la conversación entre las grandes figuras de la música o la interpretación y sus seguidores pasaba obligatoriamente por programas de entrevistas nocturnos y revistas especializadas. Hoy, ese esquema ha dado un giro visible: desde superestrellas globales del pop como Taylor Swift o Beyoncé hasta artistas españoles e internacionales que ruedan entre bastidores sus procesos de composición, los creadores prefieren producir sus propias películas de concierto y diarios audiovisuales.",
+        "<h4 class=\"article-subhead\">Cercanía calculada frente a vulnerabilidad real</h4>Para el público, este formato ofrece la sensación atractiva de colarse en los ensayos, escuchar cómo nace una canción en el estudio o descubrir las dudas previas a salir al escenario. Al mismo tiempo, críticos culturales y seguidores debaten hasta qué punto estas piezas son retratos honestos de la persona detrás del foco o relatos cuidadosamente editados por el propio equipo del artista para proteger su privacidad y reforzar su marca creativa.",
+        "<h4 class=\"article-subhead\">Un modelo rentable fuera del circuito tradicional</h4>Más allá de lo artístico, el movimiento responde a una lógica práctica: al distribuir directamente sus proyectos en salas de cine o mediante acuerdos exclusivos en plataformas, los músicos y actores conservan los derechos creativos y multiplican el alcance de giras que solo unos pocos miles de personas podrían ver en directo. La gran pregunta para quienes disfrutan de su obra sigue abierta: qué nos conecta más con un artista, su trabajo sobre el escenario o las cámaras tras el telón."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": []
+    },
+    {
+      "id": "cib-yt-PrCMEyrg0lc",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "PrCMEyrg0lc",
+        "title": "VLOGMAS 10 || Mi adicción a las compras es clara😅🛒.",
+        "channelName": "Marta Rodriguez Gomez",
+        "handle": "@Martarodrigzg",
+        "url": "https://www.youtube.com/watch?v=PrCMEyrg0lc",
+        "publishedMadrid": "11/12 a las 22:44"
+      },
+      "shortTitle": "Marta Rodriguez Gomez (@Martarodrigzg): «VLOGMAS 10 || Mi adicción a las compras es clara😅🛒.»",
+      "shortSummary": "Nuevo vídeo subido el 11/12 a las 22:44 por Marta Rodriguez Gomez (@Martarodrigzg). Bienvenidas a un nuevo capítulo de mis diarios de Navidad. Un diciembre más compartiendo con vosotras pequeños momentos de mi día a día, romantizando la rutina y disfrutando de la época más mágica del año. Preparad vuestro cafecito,…",
+      "longTitle": "Nuevo vídeo en YouTube de Marta Rodriguez Gomez (@Martarodrigzg): «VLOGMAS 10 || Mi adicción a las compras es clara😅🛒.»",
+      "longLead": "Marta Rodriguez Gomez (@Martarodrigzg) ha publicado nuevo vídeo el 11/12 a las 22:44.",
+      "longParagraphs": [
+        "Bienvenidas a un nuevo capítulo de mis diarios de Navidad. Un diciembre más compartiendo con vosotras pequeños momentos de mi día a día, romantizando la rutina y disfrutando de la época más mágica del año. Preparad vuestro cafecito,…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Marta Rodriguez Gomez (@Martarodrigzg)",
+          "url": "https://www.youtube.com/watch?v=PrCMEyrg0lc"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-nCqc65DnWdA",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "nCqc65DnWdA",
+        "title": "EXPERTO en DIETA de RECORTE vs CONCURSO del RECORTEVERSO HARDCORE 🏆✅",
+        "channelName": "Joelus2.0",
+        "handle": "@Joelus2.0",
+        "url": "https://www.youtube.com/watch?v=nCqc65DnWdA",
+        "publishedMadrid": "11/12 a las 16:57"
+      },
+      "shortTitle": "Joelus2.0 (@Joelus2.0): «EXPERTO en DIETA de RECORTE vs CONCURSO del RECORTEVERSO HARDCORE 🏆✅»",
+      "shortSummary": "Nuevo vídeo subido el 11/12 a las 16:57 por Joelus2.0 (@Joelus2.0). 👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…",
+      "longTitle": "Nuevo vídeo en YouTube de Joelus2.0 (@Joelus2.0): «EXPERTO en DIETA de RECORTE vs CONCURSO del RECORTEVERSO HARDCORE 🏆✅»",
+      "longLead": "Joelus2.0 (@Joelus2.0) ha publicado nuevo vídeo el 11/12 a las 16:57.",
+      "longParagraphs": [
+        "👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Joelus2.0 (@Joelus2.0)",
+          "url": "https://www.youtube.com/watch?v=nCqc65DnWdA"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-O6eXc0MzDYY",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "O6eXc0MzDYY",
+        "title": "ISLA🏝️ ENTRA MANUEL y EXPLOTA TODO 😂 LUCÍA vs MARINA🔥ÚLTIMA TENTACIÓN🔥#2",
+        "channelName": "Joelus",
+        "handle": "@Joelus",
+        "url": "https://www.youtube.com/watch?v=O6eXc0MzDYY",
+        "publishedMadrid": "11/12 a las 16:41"
+      },
+      "shortTitle": "Joelus (@Joelus): «ISLA🏝️ ENTRA MANUEL y EXPLOTA TODO 😂 LUCÍA vs MARINA🔥ÚLTIMA TENTACIÓN🔥#2»",
+      "shortSummary": "Nuevo vídeo subido el 11/12 a las 16:41 por Joelus (@Joelus). 👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…",
+      "longTitle": "Nuevo vídeo en YouTube de Joelus (@Joelus): «ISLA🏝️ ENTRA MANUEL y EXPLOTA TODO 😂 LUCÍA vs MARINA🔥ÚLTIMA TENTACIÓN🔥#2»",
+      "longLead": "Joelus (@Joelus) ha publicado nuevo vídeo el 11/12 a las 16:41.",
+      "longParagraphs": [
+        "👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Joelus (@Joelus)",
+          "url": "https://www.youtube.com/watch?v=O6eXc0MzDYY"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-s2xAc1RuHvs",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "s2xAc1RuHvs",
+        "title": "DESTRIPANDO 2 CALENDARIOS DE ADVIENTO 😱 ¿Merecen la pena o es una ESTAFA?",
+        "channelName": "Dianina XL",
+        "handle": "@DianinaXLChannel",
+        "url": "https://www.youtube.com/watch?v=s2xAc1RuHvs",
+        "publishedMadrid": "10/12 a las 21:57"
+      },
+      "shortTitle": "Dianina XL (@DianinaXLChannel): «DESTRIPANDO 2 CALENDARIOS DE ADVIENTO 😱 ¿Merecen la pena o es una ESTAFA?»",
+      "shortSummary": "Nuevo vídeo subido el 10/12 a las 21:57 por Dianina XL (@DianinaXLChannel). 🛒 MIS FAVORITOS DE AMAZON 💜 👉 https://amzn.eu/d/0bC5k37m ¡Mari, no me seas penca! 😂 Si tienes que comprar algo en Amazon, entra desde mi enlace de afiliada, aunque no sea de mis listas. ¡Una forma estupenda de apoyar el canal sin gastar…",
+      "longTitle": "Nuevo vídeo en YouTube de Dianina XL (@DianinaXLChannel): «DESTRIPANDO 2 CALENDARIOS DE ADVIENTO 😱 ¿Merecen la pena o es una ESTAFA?»",
+      "longLead": "Dianina XL (@DianinaXLChannel) ha publicado nuevo vídeo el 10/12 a las 21:57.",
+      "longParagraphs": [
+        "🛒 MIS FAVORITOS DE AMAZON 💜 👉 https://amzn.eu/d/0bC5k37m ¡Mari, no me seas penca! 😂 Si tienes que comprar algo en Amazon, entra desde mi enlace de afiliada, aunque no sea de mis listas. ¡Una forma estupenda de apoyar el canal sin gastar…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Dianina XL (@DianinaXLChannel)",
+          "url": "https://www.youtube.com/watch?v=s2xAc1RuHvs"
+        }
+      ]
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Estreno de hoy viernes con diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto al final de la semana.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona de la noche a la mañana al quedar en el punto de mira del Estado.",
+      "why": "Una de las películas europeas más premiadas de 2026, con tensión dramática sostenida y actuaciones milimétricas ideales para ver en VOSE.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller dramático dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda y desarrollo personal cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga psicológica contemporánea de ritmo muy cuidado que engancha desde el primer minuto y se disfruta al máximo en versión original.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "El nuevo drama histórico de Pawel Pawlikowski («Cold War», «Ida»), que cierra su trilogía de la Guerra Fría tomando como punto de partida la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Señalada por la crítica como una de las grandes películas de 2026; su contención emocional y su cuidada puesta en escena se disfrutan especialmente en VOSE y butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los conflictos de sus personajes.",
+      "why": "Una de las propuestas autorales más celebradas de este final de año, ideal para ver en versión original subtitulada y saborear cada réplica del guion.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Salen las lobas",
+      "synopsis": "Drama social español dirigido por Claudia Estrada y protagonizado por Luna, una joven que ingresa en un centro de internamiento tras ser acusada por su padre y descubre en la música y en sus compañeras una familia elegida.",
+      "why": "Cine español cercano, honesto y muy bien valorado por su autenticidad emocional, perfecto para una sesión tranquila de tarde.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Burundanga",
+      "synopsis": "Comedia española dirigida por José Corbacho y protagonizada por Adriana Torrebejano y Carol Rovira: una joven recurre al «suero de la verdad» para saber si su pareja la quiere, destapando una cadena de secretos disparatados.",
+      "why": "Adaptación ágil del gran éxito teatral madrileño, ideal para una noche ligera de risas inteligentes sin pretensiones.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · Laser Ultra",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Noche de paz 2",
+      "synopsis": "Secuela de acción y comedia gamberra dirigida por Tommy Wirkola con David Harbour y Kristen Bell, en la que un peculiar Papá Noel vuelve a entrar en acción para proteger un centro comercial frente a una red criminal.",
+      "why": "Entretenimiento adulto desenfadado y con buen ritmo, ideal para aprovechar las salas 4DX o Laser Ultra de Ciudad de la Imagen.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida real de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que hicieron posible su obra antes de su olvido final.",
+      "why": "Una joya visual y musical con un diseño sonoro extraordinario para disfrutar sin prisas en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, empoderamiento y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en sus últimas semanas de cartelera antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un adolescente con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que está agotando entradas en plena Gran Vía; perfecta para desconectar a carcajadas.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver entradas ↗",
+      "url": "https://teatromadrid.com/"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios imposibles y una cuidada estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Mercado Navideño Fantasía en Pinto",
+      "synopsis": "Desde hoy viernes 11 hasta el domingo 13 de diciembre, el centro de Pinto estrena su programación con el Mercado Navideño Fantasía, un recorrido al aire libre entre puestos artesanales, acróbatas, música coral y el Tren Fantasía.",
+      "why": "Una excursión cercana en Cercanías para cambiar de aires este fin de semana y pasear sin prisas por un mercado distinto en la recta final del otoño.",
+      "place": "Centro urbano de Pinto (Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Ver programación del mercado ↗",
+      "url": "https://madridsecreto.co/talleres-villancicos-acrobatas-tren-navideno-mercado-fantasia-pinto-madrid/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil se reúnen a lo largo del Paseo de Recoletos en una cita cultural al aire libre centrada en el diseño hecho a mano.",
+      "why": "Plan tranquilo de paseo otoñal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales sin aglomeraciones de centro comercial.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo y pausado de otoño, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "🍂 Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Jornada de cultura urbana, café y música en Dr. Martens Fuencarral",
+      "synopsis": "Este sábado 12 de diciembre, la tienda de Dr. Martens en el número 37 de la calle Fuencarral organiza una jornada especial de puertas abiertas centrada en la creatividad, el café de especialidad y la música en directo en horario diurno.",
+      "why": "Un plan diferente de sábado por la tarde en pleno centro, con buen café de especialidad, ambiente cultural relajado y cero alcohol.",
+      "place": "C/ de Fuencarral, 37 (Centro, Madrid)",
+      "price": "Entrada libre",
+      "cta": "🍂 Ver detalles del encuentro ↗",
+      "url": "https://madridsecreto.co/dr-martens-reune-cultura-urbana-cafe-y-musica-en-su-tienda-de-fuencarral/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde sin prisas y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos y sin actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en el corazón de Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    }
+  ]
+}
