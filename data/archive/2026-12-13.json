@@ -1,0 +1,1623 @@
+{
+  "meta": {
+    "dateFull": "Domingo, 13 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "otono",
+    "seasonIcon": "🍂",
+    "seasonLabel": "Novedades de otoño"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Madrid afronta un domingo frío con niebla y hasta 12 grados marcado por el repunte delictivo por estafas y reyertas, la aprobación en comisión de la cruz de 20 metros en la plaza de Lima y el enquistamiento del conflicto educativo."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "En el ámbito nacional destacan la detención de Sito Miñanco con 167 fardos de cocaína en Galicia, el regreso presencial de Puigdemont a Barcelona antes de ocupar su escaño y las negociaciones del PP ante las demandas migratorias de Vox tras el 29-N."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "En la escena internacional sobresalen el estreno del nuevo Gobierno israelí con Gadi Eisenkot entre movilizaciones en Tel Aviv, las explosiones en una planta serbia con al menos 11 muertos y 1.800 heridos y el pacto arancelario entre Canadá e India."
+    }
+  ],
+  "charts": {
+    "chartCruzLimaVotos": {
+      "title": "📊 Votación en comisión sobre la cruz de la plaza de Lima",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " votos",
+      "labels": [
+        "Apoyos",
+        "Rechazos",
+        "Abstenciones"
+      ],
+      "values": [
+        10,
+        6,
+        3
+      ],
+      "colors": [
+        "#664891",
+        "#8f5c38",
+        "#b59d8c"
+      ]
+    },
+    "chartDetenidosAlicante": {
+      "title": "📊 Detenidos en Alicante por empadronamientos falsos",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " detenidos",
+      "labels": [
+        "Hombres",
+        "Mujeres"
+      ],
+      "values": [
+        5,
+        3
+      ],
+      "colors": [
+        "#4a6fa5",
+        "#9b5de5"
+      ]
+    },
+    "chartTiempoMadrid": {
+      "title": "📊 Temperaturas previstas hoy en Madrid",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " °C",
+      "labels": [
+        "Máxima",
+        "Mínima",
+        "Sensación térmica"
+      ],
+      "values": [
+        12,
+        0,
+        -3
+      ],
+      "colors": [
+        "#d97706",
+        "#3b82f6",
+        "#1d4ed8"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Los delitos repuntan en Madrid por las estafas, reyertas y homicidios pese a bajar los robos",
+      "shortSummary": "Las cifras oficiales reflejan un repunte delictivo en Madrid marcado por el aumento de las estafas, las reyertas, los homicidios y las agresiones sexuales, mientras descienden los robos convencionales. Los balances varían entre el 1,7% regional hasta septiembre y el 3,2%, mientras Ayuntamiento y vecinos discrepan sobre cuándo abordar la alerta en Tetuán.",
+      "longTitle": "La criminalidad cambia de perfil en Madrid: suben las estafas, las reyertas y los homicidios mientras bajan los robos",
+      "longLead": "Los últimos balances policiales muestran un incremento moderado de las infracciones penales en la Comunidad y la capital, con un desplazamiento hacia delitos digitales y episodios violentos concretos.",
+      "longParagraphs": [
+        "El mapa delictivo de Madrid refleja tendencias opuestas según la tipología de los delitos analizados. Mientras los robos tradicionales continúan descendiendo, el conjunto de la criminalidad registra un repunte impulsado por el auge de las estafas —muchas de ellas vinculadas al ámbito digital—, las reyertas, los homicidios y las agresiones sexuales. Según los datos publicados por distintos medios, el balance global arroja un aumento del 1,7% entre enero y septiembre en el conjunto regional, con la mitad de los homicidios concentrados en la capital, mientras que otro recuento sitúa la subida en el 3,2%.",
+        "<h4 class=\"article-subhead\">Lecturas institucionales y debate vecinal en Tetuán</h4>Desde la Delegación del Gobierno en Madrid se contextualizan estos datos señalando la tendencia acumulada de los últimos ocho años, periodo en el que destacan una reducción de cinco delitos menos por cada mil habitantes. Por su parte, criminólogos consultados apuntan que el debate público actual no reside únicamente en el volumen total de infracciones, sino en identificar frente a qué amenazas concretas son hoy más vulnerables los ciudadanos.",
+        "En el plano municipal, la preocupación por la seguridad ha cobrado protagonismo tras los recientes asesinatos registrados en el distrito de Tetuán. La Federación Regional de Asociaciones Vecinales de Madrid (FRAVM) ha solicitado adelantar la reunión institucional para abordar la alerta vecinal por la presencia de drogas y armas en la zona. Sin embargo, el Ayuntamiento de Madrid ha optado por posponer este encuentro hasta después de enero, con el objetivo de contar entonces con los datos anuales de seguridad cerrados y trabajar ya con la nueva Delegación del Gobierno."
+      ],
+      "beginnerBox": {
+        "title": "Quién gestiona la seguridad en Madrid",
+        "text": "En la capital intervienen distintas administraciones. La Delegación del Gobierno representa al Ejecutivo central en la comunidad y coordina a la Policía Nacional y la Guardia Civil, encargadas de investigar delitos graves como homicidios o redes criminales. El Ayuntamiento dirige la Policía Municipal, centrada en la convivencia ciudadana, el tráfico y la vigilancia de proximidad."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué miden las tasas por cada mil habitantes:</strong> Para comparar la seguridad entre ciudades grandes y pequeñas o entre años distintos sin distorsiones, las estadísticas oficiales dividen el número total de delitos entre la población censada y lo multiplican por mil. Así se obtiene una proporción estándar y comparable.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Los delitos suben un 3,2% en Madrid",
+          "url": "https://www.elmundo.es/madrid/2026/12/12/6b1c389fe9cf4ade5b8b45bb.html"
+        },
+        {
+          "name": "20minutos Madrid — Los delitos suben en Madrid en 2026",
+          "url": "https://www.20minutos.es/madrid/los-delitos-suben-madrid-con-mas-reyertas-homicidios-mitad-capital-mientras-se-reducen-los-robos_7072279_0.html"
+        },
+        {
+          "name": "20minutos Madrid — Alerta vecinal tras los asesinatos en Tetuán",
+          "url": "https://www.20minutos.es/madrid/ayuntamiento-madrid-abordara-2027-con-nueva-delegacion-alerta-vecinal-por-drogas-armas-tras-los-asesinatos-tetuan_7071854_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970135796551.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Aprobada en comisión la cruz de 20 metros en la plaza de Lima tras rebajar su diseño inicial",
+      "shortSummary": "La Comisión de Calidad del Paisaje Urbano ha aprobado instalar una cruz de acero en la plaza de Lima para conmemorar la visita del papa León XIV. El proyecto rebaja su altura inicial de 25 a 20 metros y suprime la iluminación, tras una votación dividida con diez apoyos, seis rechazos y tres abstenciones.",
+      "longTitle": "Luz verde con división política y ajustes técnicos a la cruz conmemorativa de la plaza de Lima",
+      "longLead": "El órgano municipal encargado del diseño urbano da el visto bueno al monumento en homenaje a la vigilia del papa León XIV en el paseo de la Castellana tras recortar su tamaño y eliminar las luces.",
+      "longParagraphs": [
+        "La Comisión de Calidad del Paisaje Urbano del Ayuntamiento de Madrid ha aprobado la instalación de una cruz permanente de acero en la plaza de Lima, en el paseo de la Castellana, para recordar la vigilia celebrada el pasado 6 de mayo durante la visita a España del papa León XIV. El proyecto municipal, impulsado por el equipo de gobierno que encabeza José Luis Martínez-Almeida, salió adelante con diez votos a favor, seis en contra y tres abstenciones.",
+        "<h4 class=\"article-subhead\">Modificaciones técnicas y debate sobre el gasto</h4>Antes de recibir el visto bueno definitivo de la comisión, la propuesta original fue revisada a petición de los técnicos municipales. El diseño inicial contemplaba una estructura de 25 metros con iluminación integrada, pero el dictamen técnico llevó a rebajar la altura hasta los 20 metros, suprimir las luces, ajustar el presupuesto y modificar los materiales constructivos para facilitar su futuro mantenimiento.",
+        "La iniciativa ha suscitado posturas enfrentadas en el seno municipal. Sus defensores subrayan el carácter conmemorativo de un acto multitudinario que congregó a cientos de miles de jóvenes en la Castellana, mientras que los sectores críticos cuestionan la idoneidad del emplazamiento y el desembolso de casi 700.000 euros de fondos públicos para financiar el monumento."
+      ],
+      "beginnerBox": {
+        "title": "Qué es la Comisión de Calidad del Paisaje Urbano",
+        "text": "Es un órgano consultivo y de supervisión del Ayuntamiento de Madrid formado por técnicos y representantes institucionales. Su función es analizar cómo encajan los nuevos monumentos, esculturas o grandes intervenciones en la estética de la calle, la seguridad vial y el coste de conservación."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Una cruz de acero de 20 metros recordará al Papa",
+          "url": "https://www.abc.es/espana/madrid/cruz-acero-metros-recordara-visita-leon-xiv-20261211155549-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — La cruz rebaja su altura a 20 metros y quita luces",
+          "url": "https://www.20minutos.es/madrid/cruz-proyectada-junto-bernabeu-para-recordar-visita-papa-madrid-rebaja-su-altura-20-metros-eliminaran-las-luces_7072505_0.html"
+        },
+        {
+          "name": "elDiario.es Madrid — La cruz de la Castellana aprobada pese a 6 votos en contra",
+          "url": "https://www.eldiario.es/madrid/somos/cruz-gigante-almeida-quiere-instalar-castellana-sale-aprobada-comision-pese-obtener-6-votos_1_13729871.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/11/1512821734-RbUbyHfYl0Hc2LbtDarEzpM-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid",
+      "chartId": "chartCruzLimaVotos"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-espresso",
+      "shortTitle": "Cae en Madrid Joe Jang, presunto líder de una red que cobraba 30.000 euros por traficar con migrantes",
+      "shortSummary": "La Policía Nacional ha desarticulado en Madrid una red internacional de tráfico ilícito de personas vinculada a Joe Jang, conocido como 'Cabeza de Serpiente'. El investigado presuntamente utilizaba España como escala para trasladar ciudadanos chinos y vietnamitas a Estados Unidos y Reino Unido por 30.000 euros, empleando documentación falsa y un disfraz aeroportuario.",
+      "longTitle": "La caída en Usera de 'Cabeza de Serpiente': así operaba la red de tráfico de personas a través de Barajas",
+      "longLead": "Agentes de la Brigada Central de Extranjería y Fronteras destapan una trama que usaba los aeropuertos españoles como puente clandestino hacia Norteamérica y el Reino Unido.",
+      "longParagraphs": [
+        "La investigación policial comenzó tras detectarse una llegada inusual y constante de ciudadanos procedentes de Vietnam y China al aeropuerto Adolfo Suárez Madrid-Barajas y a otras terminales principales de España con documentación falsificada correspondiente a distintos países asiáticos. A partir de esos indicios, los agentes de la Brigada Central de Extranjería y Fronteras identificaron patrones repetidos que condujeron hasta el presunto responsable de la trama en el distrito madrileño de Usera.",
+        "<h4 class=\"article-subhead\">Escala en España y disfraz de empleado aéreo</h4>Según los datos policiales recogidos en la investigación, el detenido —identificado como Joe Jang y conocido en el argot del crimen organizado como 'Cabeza de Serpiente'— presuntamente cobraba alrededor de 30.000 euros por viajero para introducirlos de manera irregular en Estados Unidos y Reino Unido. Para burlar los controles y facilitar los tránsitos desde territorio español, el sospechoso llegaba a disfrazarse de empleado de la aerolínea Iberia."
+      ],
+      "beginnerBox": {
+        "title": "Tráfico ilícito de migrantes frente a trata de personas",
+        "text": "En derecho penal se distinguen dos delitos diferentes. El tráfico ilícito de migrantes consiste en facilitar el cruce ilegal de una frontera a cambio de dinero, generalmente con acuerdo previo de quien viaja. La trata de seres humanos implica captar, trasladar o retener a una persona mediante engaño o fuerza para explotarla."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué significa el apodo 'cabeza de serpiente':</strong> Es la traducción literal del término inglés <em>snakehead</em>, utilizado internacionalmente por fuerzas de seguridad y criminólogos para designar a los cabecillas de redes dedicadas al traslado clandestino de migrantes desde países asiáticos hacia Europa o Norteamérica.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — La caída de Joe Jang, el 'cabeza de serpiente' de Usera",
+          "url": "https://www.elmundo.es/madrid/2026/12/11/6b1c3f11e4d4d857078b458a.html"
+        },
+        {
+          "name": "ABC Madrid — Cae Jang Joe, el mayor traficante de personas de Asia",
+          "url": "https://www.abc.es/espana/madrid/vuelta-operacion-inmigrantes-asiaticos-20261212011433-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970132188710.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El conflicto educativo madrileño se enquista por el marco de negociación y las normas de neutralidad",
+      "shortSummary": "El conflicto en la educación madrileña sigue encallado por el formato de negociación y las normas en los centros. La Consejería solo acepta reunirse en la Mesa Sectorial y mantendrá de forma permanente las instrucciones de neutralidad en colegios e institutos, mientras sindicatos y oposición reclaman negociar con el Comité de Huelga.",
+      "longTitle": "Choque por la mesa de diálogo y la permanencia de las instrucciones de neutralidad en los centros públicos",
+      "longLead": "La Consejería de Educación y las organizaciones convocantes de las movilizaciones mantienen posturas alejadas sobre quién debe sentarse a negociar y sobre las restricciones de símbolos en las aulas.",
+      "longParagraphs": [
+        "La salida al conflicto abierto en la enseñanza pública de la Comunidad de Madrid continúa bloqueada en torno al órgano válido para dialogar. El consejero Zarzalejo ha manifestado su disposición a reunirse con los docentes, pero únicamente dentro de la Mesa Sectorial y con los sindicatos que cuentan con representación oficial en ella. Por el contrario, las organizaciones impulsoras de las movilizaciones sostienen que la resolución de la huelga exige que el Gobierno regional se siente a negociar directamente con el Comité de Huelga.",
+        "<h4 class=\"article-subhead\">Instrucciones permanentes y tensión en un centro de Tetuán</h4>Al desencuentro sobre la interlocución se suma la decisión de la Consejería de mantener de forma permanente las instrucciones de neutralidad en colegios e institutos una vez concluya la huelga. Mientras la administración defiende la vigencia estable de estas pautas en los centros educativos, los grupos de la oposición califican estos mecanismos como una forma de «censura y persecución» hacia el profesorado.",
+        "La controversia sobre la presencia de consignas educativas en los recintos escolares tuvo un episodio concreto el pasado 29 de noviembre, coincidiendo con la jornada de elecciones generales. Según ha trascendido, la concejala-presidenta del distrito de Tetuán protagonizó un encontronazo con el director de un colegio público, quien ejercía como encargado del edificio durante los comicios, por vestir una camiseta en defensa de la educación pública."
+      ],
+      "beginnerBox": {
+        "title": "Mesa Sectorial frente a Comité de Huelga",
+        "text": "La Mesa Sectorial es el foro oficial y permanente donde la Administración negocia condiciones laborales con los sindicatos que obtuvieron más votos en las elecciones sindicales. El Comité de Huelga es un grupo temporal designado específicamente por quienes convocan un paro para gestionar la protesta y negociar su desconvocatoria."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — Zarzalejo solo se reunirá en la Mesa Sectorial",
+          "url": "https://www.20minutos.es/madrid/zarzalejo-se-reunira-con-los-profesores-madrid-pero-solo-mesa-sectorial-con-sindicatos-representados-estoy-expectante_7071936_0.html"
+        },
+        {
+          "name": "20minutos Madrid — Permanencia de las instrucciones de neutralidad",
+          "url": "https://www.20minutos.es/madrid/zarzalejo-mantendra-forma-permanente-las-instrucciones-neutralidad-los-colegios-institutos-mas-alla-huelga_7071741_0.html"
+        },
+        {
+          "name": "elDiario.es Madrid — Encontronazo en un colegio de Tetuán",
+          "url": "https://www.eldiario.es/madrid/somos/tetuan/encontronazo-concejala-tetuan-director-colegio-camiseta-educacion-publica_1_13729646.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/10/6b1ae3083e3b72-41665918.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-maquina",
+      "shortTitle": "Vallecas estrenará la próxima semana cuatro cámaras de vigilancia, dos de ellas con inteligencia artificial",
+      "shortSummary": "El Ayuntamiento de Madrid pondrá en marcha la próxima semana cuatro nuevas cámaras de videovigilancia en el bulevar de Vallecas. Dos de estos nuevos dispositivos incorporarán sistemas de inteligencia artificial para reforzar la supervisión en este punto de la capital, según ha informado el Consistorio.",
+      "longTitle": "El bulevar de Vallecas incorpora videovigilancia asistida por inteligencia artificial",
+      "longLead": "Cuatro nuevos equipos municipales comenzarán a operar en los próximos días para ampliar el control en esta zona del sureste de la ciudad.",
+      "longParagraphs": [
+        "El Ayuntamiento de Madrid ampliará la red de videovigilancia urbana en el distrito de Puente de Vallecas con la activación de cuatro nuevas cámaras en el entorno del bulevar. Los dispositivos entrarán en funcionamiento a lo largo de la próxima semana con el objetivo municipal de reforzar la seguridad y el seguimiento de la vía pública en este eje peatonal y residencial.",
+        "<h4 class=\"article-subhead\">Salto tecnológico en la supervisión urbana</h4>La principal novedad técnica del despliegue reside en que dos de las cuatro cámaras incorporan herramientas de inteligencia artificial. La introducción de este tipo de sistemas automatizados marca una transición respecto a la videovigilancia tradicional, permitiendo asistir a los centros de control policial en la detección de incidencias sin depender exclusivamente de la observación continua de múltiples pantallas por parte de un operador."
+      ],
+      "beginnerBox": {
+        "title": "Qué aporta la inteligencia artificial a una cámara urbana",
+        "text": "Una cámara convencional únicamente capta vídeo para que un agente lo vea en directo o revise una grabación tras un incidente. Cuando integra inteligencia artificial, un programa informático analiza automáticamente la imagen en busca de patrones —como concentraciones de gente, vehículos o movimientos anómalos— y genera alertas para que los operadores humanos decidan cómo actuar."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Cuatro nuevas cámaras en el bulevar de Vallecas",
+          "url": "https://www.elmundo.es/madrid/2026/12/13/6b1d8e30fc6c83c3378b4597.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971207228396.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "Unas 1.500 personas marchan hasta Titulcia contra la construcción de una incineradora de residuos",
+      "shortSummary": "Alrededor de 1.500 personas han participado este fin de semana en una marcha ciudadana hasta Titulcia para rechazar la construcción de una incineradora de residuos. La movilización cuestiona este modelo de tratamiento de basuras en la zona y reclama alternativas en la gestión de los desechos urbanos.",
+      "longTitle": "Movilización ciudadana en Titulcia contra la instalación de una planta incineradora de basuras",
+      "longLead": "Vecinos y colectivos se suman a una marcha comarcal para exigir otro modelo de tratamiento de residuos en el sureste de la Comunidad de Madrid.",
+      "longParagraphs": [
+        "Alrededor de 1.500 personas han recorrido este fin de semana el trayecto hasta el municipio madrileño de Titulcia en una marcha ciudadana convocada para mostrar su rechazo a la construcción de una planta incineradora de residuos. La protesta se enmarca en un fin de semana de movilizaciones destinadas a visibilizar la oposición vecinal frente a este proyecto industrial.",
+        "<h4 class=\"article-subhead\">Debate sobre el modelo de gestión de basuras</h4>Los participantes en la convocatoria cuestionan un modelo de gestión de residuos urbanos basado en la combustión de desechos y reclaman soluciones alternativas para el tratamiento de las basuras que genera la región. El crecimiento de la población y la saturación progresiva de los vertederos tradicionales mantienen abierto en distintos municipios madrileños el debate sobre dónde y cómo deben procesarse los residuos."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué es una incineradora y por qué genera debate:</strong> Es una instalación industrial que quema basura a temperaturas muy elevadas para reducir drásticamente su volumen y, en muchos casos, aprovechar el calor para generar electricidad. Quienes la defienden argumentan que evita ocupar más suelo con vertederos; quienes la rechazan alertan sobre posibles emisiones contaminantes y reclaman priorizar la reducción y el reciclaje.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Marcha ciudadana hasta Titulcia contra una incineradora",
+          "url": "https://www.elmundo.es/madrid/2026/12/12/6b1d822efc6c83f6238b45a7.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970961990884.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-7",
+      "origin": "km0",
+      "tag": "te-economico",
+      "shortTitle": "Madrid revalida por octavo año consecutivo el título de mejor destino mundial de congresos",
+      "shortSummary": "Madrid ha sido elegida por octavo año consecutivo como el mejor destino mundial de congresos en los premios conocidos popularmente como los 'Óscar del turismo'. La capital española se ha impuesto a candidaturas como Las Vegas, Dubái, Hong Kong y Buenos Aires, encabezando el palmarés histórico.",
+      "longTitle": "Octava distinción mundial consecutiva para Madrid como capital del turismo de congresos",
+      "longLead": "La ciudad supera a plazas internacionales de referencia como Las Vegas, Dubái, Hong Kong y Buenos Aires en unos galardones internacionales del sector turístico.",
+      "longParagraphs": [
+        "Madrid ha vuelto a situarse en lo más alto del panorama internacional de reuniones y grandes eventos profesionales al ser reconocida, por octavo año consecutivo, como el mejor destino mundial de congresos en los premios conocidos popularmente como los 'Óscar del turismo'. Con esta nueva distinción, la capital consolida su racha y acumula más galardones que ninguna otra ciudad en esta categoría.",
+        "<h4 class=\"article-subhead\">Competencia frente a grandes capitales globales</h4>En la edición de este año, la candidatura madrileña se impuso a competidores directos con amplia tradición e infraestructuras en ferias y convenciones internacionales, entre ellos Las Vegas, Dubái, Hong Kong y Buenos Aires. La continuidad del reconocimiento refuerza el posicionamiento de la capital española como nodo de conectividad aérea, capacidad hotelera y recintos para citas corporativas y científicas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Por qué es clave el turismo de congresos para la economía urbana:</strong> Conocido en el sector por las siglas inglesas MICE (reuniones, incentivos, conferencias y exposiciones), este tipo de visitante viaja principalmente entre semana y fuera de la temporada vacacional, con un gasto medio superior en alojamiento, restauración, transporte y servicios especializados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Madrid, mejor destino mundial de congresos",
+          "url": "https://www.elmundo.es/madrid/2026/12/13/6b1d8bbce9cf4a802c8b45a9.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971211662875.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Domingo de niebla y ambiente muy frío en Madrid con máxima de 12 grados y sin lluvias",
+      "shortSummary": "Domingo frío y tranquilo en Madrid con niebla matinal, cero grados de mínima y sensación térmica de menos tres grados bajo un viento casi en calma de 2 km/h. La máxima alcanzará los 12 grados sin lluvia y sin avisos activos de la AEMET.",
+      "longTitle": "Previsión para Madrid: domingo de niebla y helada débil antes de la llegada de chubascos a mitad de semana",
+      "longLead": "La jornada arranca con visibilidad reducida por niebla y temperaturas en torno a los cero grados, sin alertas meteorológicas activas.",
+      "longParagraphs": [
+        "Madrid vive hoy una jornada invernal estable marcada por la niebla y el frío intenso a primera hora, con 0°C de mínima y una sensación térmica de -3°C pese a que el viento sopla muy flojo a 2 km/h. Durante las horas centrales el termómetro subirá hasta los 12°C, sin precipitaciones previstas y sin avisos activos de la AEMET (nivel verde).",
+        "De cara a la próxima semana, lunes y martes repetirán un patrón muy similar de nieblas y mínimas bajo cero (-1°C y -2°C, con máximas de 11°C y 10°C). El cambio de tiempo llegará a partir del miércoles 16, cuando aumentará la nubosidad y volverán los chubascos (44% de probabilidad el miércoles y 66% el jueves), acompañados de una subida de las temperaturas mínimas hasta los 4°C o 5°C hacia el fin de semana."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "0°C",
+        "nowIcon": "🌫️",
+        "nowCondition": "Niebla",
+        "feelsLike": "-3°C",
+        "maxTemp": "12°C",
+        "minTemp": "0°C",
+        "rain": "0 mm",
+        "wind": "2 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Lun 14",
+            "icon": "🌫️",
+            "max": "11°",
+            "min": "-1°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mar 15",
+            "icon": "🌫️",
+            "max": "10°",
+            "min": "-2°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mié 16",
+            "icon": "🌦️",
+            "max": "9°",
+            "min": "-1°",
+            "rain": "44%"
+          },
+          {
+            "day": "Jue 17",
+            "icon": "🌦️",
+            "max": "11°",
+            "min": "5°",
+            "rain": "66%"
+          },
+          {
+            "day": "Vie 18",
+            "icon": "🌧️",
+            "max": "11°",
+            "min": "5°",
+            "rain": "40%"
+          },
+          {
+            "day": "Sáb 19",
+            "icon": "☁️",
+            "max": "9°",
+            "min": "4°",
+            "rain": "42%"
+          }
+        ]
+      },
+      "chartId": "chartTiempoMadrid"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "La Xunta activará 151 millones en ayudas a la vivienda en 2027 ante la escalada de precios en ciudades como Vigo",
+      "shortSummary": "La Xunta activará 151 millones de euros en ayudas a la vivienda a comienzos de 2027, con varias convocatorias previstas ya en enero y un gasto de 106 euros por habitante. Pese a duplicar la partida de hace cinco años, la subida de precios fuerza en Vigo a mayores de sesenta años a compartir piso.",
+      "longTitle": "El contraste de la vivienda en Galicia: 151 millones en ayudas públicas frente a jubilados que comparten piso",
+      "longLead": "La Administración autonómica abrirá en enero buena parte de sus nuevas líneas de subvención mientras el encarecimiento del alquiler empuja a trabajadores próximos a la jubilación a vivir con desconocidos.",
+      "longParagraphs": [
+        "La Xunta de Galicia pondrá en marcha al inicio de 2027 un paquete de 151 millones de euros en ayudas a la vivienda, cuyas primeras convocatorias comenzarán a publicarse a partir del próximo mes de enero. Según los datos presupuestarios difundidos en la prensa gallega, el esfuerzo público autonómico alcanza ya los 106 euros por habitante, una cifra que duplica la inversión destinada por persona hace cinco años.",
+        "<h4 class=\"article-subhead\">La brecha entre salarios y alquileres</h4>El refuerzo de las partidas oficiales coincide con un agravamiento de las dificultades de acceso tanto al alquiler como a la compra en las principales áreas urbanas de la comunidad. La distancia creciente entre la evolución de los ingresos familiares y el importe mensual exigido por el mercado se ha consolidado como una de las principales preocupaciones sociales en Galicia.",
+        "<h4 class=\"article-subhead\">Mayores de sesenta años en pisos compartidos</h4>La tensión inmobiliaria resulta especialmente visible en Vigo, donde la escasez de oferta asequible ha dejado de afectar únicamente a jóvenes o estudiantes. Personas de alrededor de sesenta años y próximas a la edad de jubilación se ven obligadas a alquilar habitaciones y convivir con desconocidos ante la imposibilidad de costear una vivienda completa en solitario, describiendo situaciones de aislamiento en sus propios domicilios.",
+        "El doble retrato de la actualidad inmobiliaria gallega refleja así el desfase temporal entre el despliegue de los programas públicos de apoyo —cuya ejecución se activará a lo largo de 2027— y la urgencia cotidiana de quienes ya buscan alojamiento en las ciudades con mayor presión residencial."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué mide el gasto por habitante en vivienda?</strong> Es el resultado de dividir el presupuesto público total asignado a políticas habitacionales entre la población de la comunidad. Permite comparar el peso que la Administración otorga a esta partida a lo largo del tiempo, aunque su efecto real en los ciudadanos depende de cuántas solicitudes logren cubrirse y del ritmo al que suban los precios del mercado privado.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Ayudas de 151 millones en 2027",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/13/xunta-activara-151-millones-euros-ayudas-vivienda-inicio-2027/0003_202612G13P14991.htm"
+        },
+        {
+          "name": "Faro de Vigo — 106 euros por habitante",
+          "url": "https://www.farodevigo.es/galicia/2026/12/13/xunta-destina-106-euros-habitante-137436090.html"
+        },
+        {
+          "name": "Atlántico Diario — Compartir piso con 60 años en Vigo",
+          "url": "https://www.atlantico.net/vigo/compartir-piso-60-anos-no_1_20261213-4529388.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/Neda-UjHt6Yvlj-tBEFqWgYyuDc=/768x/2026/12/12/00121797091982415503741/Foto/j_20261203_144126000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Detenido Sito Miñanco en A Guarda junto a 14 personas cuando intentaba descargar 167 fardos de cocaína",
+      "shortSummary": "La Policía Nacional detuvo en A Guarda al histórico narcotraficante Sito Miñanco, de 71 años, y a otras catorce personas cuando intentaban descargar 167 fardos de cocaína con una planeadora de 1.800 caballos. El operativo, abierto desde finales de 2025, reaviva las críticas de colectivos antidroga por la lentitud judicial ante la multirreincidencia.",
+      "longTitle": "Golpe policial al narcotráfico en A Guarda: cae Sito Miñanco con un alijo de más de cinco toneladas",
+      "longLead": "Los agentes sorprendieron al veterano traficante, de 71 años, mientras dirigía desde la costa el desembarco de 167 fardos transportados en una potente embarcación rápida.",
+      "longParagraphs": [
+        "La Policía Nacional ha culminado en la localidad pontevedresa de A Guarda una operación contra el tráfico de estupefacientes que se ha saldado con quince personas detenidas, entre ellas el histórico narcotraficante José Ramón Prado Bugallo, conocido como Sito Miñanco. Los investigadores seguían los pasos del grupo desde finales de 2025 y lograron interceptarlo cuando coordinaba desde tierra la recepción de la droga.",
+        "<h4 class=\"article-subhead\">Una planeadora de 1.800 caballos</h4>El dispositivo policial intervino 167 fardos de cocaína —que suman alrededor de 5.500 kilos, cerca de seis toneladas según las primeras estimaciones— junto con una planeadora equipada con motores de 1.800 caballos de potencia utilizada para trasladar el cargamento hasta la costa del Baixo Miño.",
+        "<h4 class=\"article-subhead\">Indignación por la multirreincidencia</h4>La nueva detención de Prado Bugallo, de 71 años, ha provocado una dura reacción de la Fundación Galega contra o Narcotráfico. La entidad ha criticado públicamente la lentitud de los procedimientos judiciales y ha señalado que el presunto cabecilla continuaba empleando como base operativa un astillero que ya le había sido decomisado hace cinco años por el Plan Nacional sobre Drogas.",
+        "El caso vuelve a situar en el centro del debate jurídico y policial en Galicia la eficacia de las medidas cautelares y de ejecución patrimonial frente a organizaciones con amplia trayectoria en la introducción de cocaína por vía marítima."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "José Ramón Prado Bugallo (Sito Miñanco)",
+          "role": "Histórico narcotraficante gallego",
+          "desc": "Nacido en Cambados, fue uno de los principales responsables del contrabando de tabaco y posterior tráfico de cocaína en Galicia desde los años ochenta, acumulando varias condenas y detenciones.",
+          "wiki": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
+        }
+      ],
+      "moreContext": "<p><strong>¿Qué es el comiso de bienes y por qué genera debate?</strong> El comiso (o decomiso) es la retirada definitiva por orden judicial de propiedades, barcos o instalaciones usadas para cometer delitos, que pasan a manos del Estado —en estos casos, a través del Fondo de Bienes Decomisados del Plan Nacional sobre Drogas— para impedir que las redes criminales sigan financiándose o operando desde ellas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Galicia — Operación en A Guarda",
+          "url": "https://www.eldiario.es/galicia/167-fardos-cocaina-planeadora-1-800-caballos-15-detenidos-cayo-sito-minanco-guarda_1_13728213.html"
+        },
+        {
+          "name": "elDiario.es Galicia — Reacción de los colectivos antidroga",
+          "url": "https://www.eldiario.es/galicia/sito-minanco-eterno-reincidente-narices-indigna-colectivos-antidroga_1_13721527.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/abb25b95-8d49-4b96-84b0-538f4e23d73a_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "El Tribunal Supremo acota los recursos ambientales contra parques eólicos y líneas eléctricas en Galicia",
+      "shortSummary": "El Tribunal Supremo ha limitado los recursos ambientales contra parques eólicos y líneas eléctricas tras la controversia generada por la anulación parcial del tendido Lousame-Tivo de Red Eléctrica. La resolución consolida el giro jurídico que la Xunta ya observaba desde octubre tras la renovación interna en la sala administrativa del alto tribunal gallego.",
+      "longTitle": "El Supremo fija límites a los pleitos ambientales contra redes eléctricas y proyectos eólicos gallegos",
+      "longLead": "El alto tribunal interviene tras el choque jurídico desencadenado por la anulación parcial del tendido Lousame-Tivo de Red Eléctrica y los cambios en el TSXG.",
+      "longParagraphs": [
+        "El Tribunal Supremo ha restringido el alcance de los recursos ambientales presentados contra proyectos eólicos y líneas de alta tensión en Galicia, marcando un criterio jurisprudencial tras la polémica generada por la anulación parcial del tendido eléctrico Lousame-Tivo, impulsado por Red Eléctrica entre las provincias de A Coruña y Pontevedra.",
+        "<h4 class=\"article-subhead\">Precedentes en la sala administrativa del TSXG</h4>El nuevo criterio refuerza la línea de resoluciones favorables a la continuidad de los trámites que la Xunta ya había reconocido el pasado mes de octubre con los primeros autos dictados a su favor. El cambio de escenario se produce después de las modificaciones en la composición y el reparto de asuntos en la Sala de lo Contencioso-Administrativo del Tribunal Superior de Xustiza de Galicia (TSXG), tras el nombramiento de María Azucena Recio como presidenta de la sala.",
+        "<h4 class=\"article-subhead\">Equilibrio entre transición energética y territorio</h4>La litigiosidad en torno a los permisos eólicos y a las infraestructuras de evacuación eléctrica ha mantenido paralizados numerosos expedientes en Galicia durante los últimos años, enfrentando a promotores energéticos y administraciones con asociaciones ecologistas y vecinales que reclamaban evaluaciones ambientales más estrictas.",
+        "Con el pronunciamiento del Supremo, el sector energético y las autoridades autonómicas ganan mayor previsibilidad jurídica para el desarrollo de la red eléctrica, mientras los colectivos opositores ven acotada la vía judicial para frenar estas instalaciones."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué papel juegan el TSXG y el Tribunal Supremo en los proyectos eólicos?",
+        "text": "Cuando la Administración autoriza un parque eólico o una línea eléctrica, los ciudadanos o asociaciones pueden impugnar ese permiso ante la Sala de lo Contencioso-Administrativo del Tribunal Superior de Xustiza de Galicia (TSXG), que revisa si se cumplió la ley ambiental. Si existe desacuerdo con su decisión, la última palabra corresponde al Tribunal Supremo, cuyas sentencias unifican el criterio para todos los jueces."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es un recurso contencioso-administrativo?</strong> Es la herramienta legal con la que cualquier ciudadano, empresa o asociación puede pedir a un juez que revise —y, en su caso, anule— una decisión o licencia concedida por un gobierno o ayuntamiento cuando considera que vulnera la normativa vigente.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Correo Gallego — El Supremo acota los recursos ambientales",
+          "url": "https://www.elcorreogallego.es/economia/2026/12/13/supremo-pone-coto-recursos-ambientales-parques-eolicos-lineas-electricas-137435867.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/851a1403-e898-4570-a283-d409cec11239_16-9-aspect-ratio_default_0_x416y178.jpg",
+      "imageCaption": "Imagen vía El Correo Gallego"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Raquel Arias relevará a Miguel Santalices en la presidencia de un Parlamento gallego con Mesa íntegramente femenina",
+      "shortSummary": "Raquel Arias asumirá la presidencia del Parlamento de Galicia en sustitución de Miguel Santalices. Con la incorporación de las diputadas populares Noelia Pérez y Paula Prado, la Mesa de la Cámara autonómica quedará integrada íntegramente por mujeres, abriendo una nueva etapa en el órgano de gobierno del legislativo gallego.",
+      "longTitle": "Relevo institucional en O Hórreo: Raquel Arias sustituirá a Miguel Santalices al frente del Parlamento",
+      "longLead": "La entrada de Noelia Pérez y Paula Prado configura por primera vez una Mesa parlamentaria compuesta exclusivamente por mujeres.",
+      "longParagraphs": [
+        "El Parlamento de Galicia renovará su máxima representación institucional con la designación de Raquel Arias como nueva presidenta de la Cámara, en sustitución de Miguel Santalices. El relevo pone fin a la etapa del dirigente ourensano al frente del legislativo autonómico y sitúa a la diputada lucense al mando de la institución.",
+        "<h4 class=\"article-subhead\">Una Mesa formada solo por mujeres</h4>Junto al cambio en la presidencia, la remodelación del órgano rector del Parlamento incorpora a las parlamentarias del Partido Popular Noelia Pérez y Paula Prado. Con estos nombramientos, todos los puestos de la Mesa de la Cámara gallega pasarán a estar ocupados exclusivamente por mujeres.",
+        "La nueva configuración busca dar continuidad al funcionamiento ordinario de la Cámara en la segunda mitad del ciclo político, asumiendo la ordenación de los debates, la tramitación de las iniciativas legislativas y la representación institucional de O Hórreo en toda Galicia."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Mesa del Parlamento de Galicia?",
+        "text": "Es el órgano de gobierno interno de la Cámara autonómica, formado por la Presidencia, dos Vicepresidencias y dos Secretarías. Su función no es votar leyes en solitario, sino organizar el calendario de sesiones, decidir qué preguntas o proyectos cumplen los requisitos legales para debatirse y dirigir los recursos del Parlamento."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Relevo en la presidencia del Parlamento",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/12/raquel-arias-sustituira-miguel-santalices-presidencia-parlamento-gallego/00031797084571316300979.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/HVSc5ZKBBdwa5AijYFw6s0-6rr4=/768x/2026/12/12/00121797095464982472291/Foto/i_20260519_103548000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-maquina",
+      "shortTitle": "Galicia desplegará 4.450 relojes para localizar a personas desaparecidas incluso en zonas sin cobertura móvil",
+      "shortSummary": "Galicia desplegará 4.450 relojes de pulsera, con un coste estimado de unos 90 euros por unidad, para localizar a personas con alzhéimer o problemas de orientación que se extravíen en zonas de monte. El dispositivo permite el rastreo incluso en áreas rurales sin cobertura de telefonía móvil convencional.",
+      "longTitle": "Tecnología para proteger el rural: 4.450 relojes rastrearán extravíos sin necesidad de cobertura móvil",
+      "longLead": "El sistema, pensado para personas con alzhéimer o desorientación, busca reducir los tiempos de búsqueda en entornos forestales y aldeas aisladas.",
+      "longParagraphs": [
+        "La comunidad gallega pondrá en servicio 4.450 relojes de pulsera destinados a facilitar la localización rápida de personas vulnerables —especialmente mayores con alzhéimer u otros trastornos de orientación— que puedan desorientarse y desaparecer en entornos rurales o zonas de monte.",
+        "<h4 class=\"article-subhead\">Un coste reducido frente a un problema frecuente</h4>Cada dispositivo tiene un coste estimado en torno a los 90 euros, una inversión modesta destinada a marcar la diferencia durante las primeras horas tras un extravío, cuando el frío, la caída de la noche o lo abrupto del terreno agravan el riesgo para la vida de la persona desaparecida.",
+        "<h4 class=\"article-subhead\">Operativo en zonas de sombra telefónica</h4>La principal ventaja técnica de estos relojes radica en su capacidad para emitir señales de localización incluso en áreas de Galicia donde no llega la cobertura de telefonía móvil convencional, un obstáculo habitual que complica tanto la comunicación como el rastreo mediante teléfonos estándar en parroquias dispersas y áreas boscosas."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo puede localizar un reloj si no hay cobertura de móvil?",
+        "text": "Los teléfonos convencionales dependen de antenas cercanas de telefonía celular. En cambio, los dispositivos de rastreo para zonas aisladas utilizan redes de radiofrecuencia de largo alcance y bajo consumo (LPWAN) o enlaces directos por satélite y balizas específicas que permiten enviar las coordenadas de posición aunque no exista señal para hacer una llamada."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Opinión A Coruña — 4.450 relojes para localizar desaparecidos",
+          "url": "https://www.laopinioncoruna.es/galicia/2026/12/13/galicia-desplegara-4-450-relojes-137436299.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/5ee682f7-078d-49a2-925d-a4ce13c0f1e9_16-9-aspect-ratio_default_0_x564y281.jpg",
+      "imageCaption": "Imagen vía La Opinión A Coruña"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-amargo",
+      "shortTitle": "Investigan si el uso del manos libres causó el accidente mortal de Rubiá en la N-120, el más grave en 22 años",
+      "shortSummary": "La investigación sobre el accidente mortal ocurrido en la N-120 en Rubiá analiza si un despiste del camionero al usar el manos libres provocó la colisión contra un turismo. Tres vecinos de Camponaraya fallecieron y otro permanece grave en el siniestro viario más trágico en la zona en 22 años.",
+      "longTitle": "Un posible despiste telefónico, bajo investigación tras la tragedia viaria de Rubiá en la N-120",
+      "longLead": "Tres integrantes de dos matrimonios vecinos de Camponaraya murieron arrollados y un cuarto sigue ingresado en estado grave; el municipio leonés ha decretado dos días de luto.",
+      "longParagraphs": [
+        "Los investigadores tratan de esclarecer las causas exactas del grave accidente de tráfico registrado en la carretera N-120 a su paso por el municipio ourensano de Rubiá, centrando las pesquisas en si un posible despiste del conductor del camión implicado mientras utilizaba una llamada con el sistema de manos libres estuvo en el origen de la colisión.",
+        "<h4 class=\"article-subhead\">Dos matrimonios de Camponaraya</h4>En el turismo arrollado viajaban dos matrimonios de entre 48 y 57 años residentes en la localidad leonesa de Camponaraya. Tres de los cuatro ocupantes perdieron la vida en el siniestro y el cuarto permanece hospitalizado en estado muy grave. El Ayuntamiento de Camponaraya ha decretado dos días de luto oficial tras la muerte de unos vecinos muy integrados en la vida social del municipio.",
+        "<h4 class=\"article-subhead\">El peor siniestro en más de dos décadas</h4>La tragedia de Rubiá se ha convertido en el accidente de tráfico más grave contabilizado en el entorno en los últimos 22 años. Para encontrar un precedente de mayor impacto en la provincia hay que remontarse a una colisión contra dos camiones en la que fallecieron los cuatro miembros de una misma familia natural de Palas de Rei y residente en Coles."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Región — Investigan un despiste con el manos libres",
+          "url": "https://www.laregion.es/rubia/investigan-accidente-mortal-n-120-despiste-camionero-llamada-manos-libres_1_20261213-4529493.html"
+        },
+        {
+          "name": "La Región — El accidente más trágico en 22 años",
+          "url": "https://www.laregion.es/rubia/accidente-tragico-ultimos-22-anos_1_20261213-4529503.html"
+        },
+        {
+          "name": "La Región — Dos días de luto en Camponaraya",
+          "url": "https://www.laregion.es/rubia/dias-luto-camponaraya-muerte-tres-vecinos-accidente-n-120_1_20261213-4529499.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/b6a32bbf-ba1b-4d2c-ad71-2a0e97c24ab7_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía La Región"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El PP explora el margen del reglamento europeo de retorno ante las demandas migratorias de Vox",
+      "shortSummary": "Tras las elecciones generales del 29-N, el Partido Popular analiza cómo encajar las propuestas migratorias de Vox dentro de la normativa comunitaria. Aunque el reglamento europeo permitiría ampliar expulsiones por delitos y crear centros en terceros países, excluye deportaciones indiscriminadas, mientras los líderes de ambas formaciones perfilan su estrategia de coalición.",
+      "longTitle": "El futuro Ejecutivo de PP y Vox busca encaje jurídico en Bruselas para endurecer la política migratoria tras el 29-N",
+      "longLead": "Las negociaciones posteriores a los comicios del 29 de noviembre sitúan la política migratoria en el centro del diálogo entre el Partido Popular y Vox, condicionada por los límites legales de la Unión Europea.",
+      "longParagraphs": [
+        "La aritmética parlamentaria surgida de las elecciones del 29 de noviembre abre la puerta a un gobierno de coalición entre el Partido Popular y Vox en el que la política de fronteras ocupa un lugar prioritario. Según publica El País, los equipos jurídicos del PP estudian el nuevo reglamento europeo de retorno para determinar hasta qué punto pueden incorporar las demandas de su potencial socio, centradas en el concepto de «remigración».",
+        "<h4 class=\"article-subhead\">Límites legales frente a las demandas de campaña</h4>De acuerdo con el análisis jurídico recogido por el citado diario, el marco comunitario permitiría ampliar las expulsiones de ciudadanos extranjeros que cometan delitos, endurecer los requisitos de residencia y habilitar centros de acogida o retorno en terceros países fuera de la Unión Europea. Sin embargo, la normativa europea no ampara expulsiones masivas ni deportaciones indiscriminadas sin evaluación individual, lo que obliga a modular las propuestas planteadas durante la campaña electoral.",
+        "<h4 class=\"article-subhead\">Impacto social y estrategia política en Europa</h4>El debate institucional convive con la inquietud en parte de la población extranjera residente en España, que observa con cautela el alcance real que puedan tener estas medidas una vez conformado el nuevo Ejecutivo, según recoge también El País en testimonios a pie de calle. En paralelo, el presidente de Vox participó este sábado en Roma en el congreso anual del partido de la primera ministra italiana, Giorgia Meloni, donde abogó por un «cambio tranquilo» en España y una Europa con mayor «decisión», tal como informa El Mundo.",
+        "Analistas políticos citados por El Periódico señalan además que el salto de la oposición al Consejo de Ministros suele enfrentar a los socios minoritarios a contradicciones entre su programa inicial y las restricciones jurídicas o presupuestarias del Estado, un precedente que ya afrontaron otras coaliciones recientes en España."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un reglamento europeo y qué significa «retorno»?",
+        "text": "Un reglamento europeo es una ley aprobada por la Unión Europea que se aplica de forma directa y obligatoria en todos los países miembros, por encima de las leyes nacionales. En materia migratoria, el «retorno» regula los procedimientos legales para devolver a su país de origen —o a un tercer país con acuerdos vigentes— a personas que no tienen autorización de residencia, garantizando siempre un expediente individual y el respeto a los derechos fundamentales."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El contexto tras el 29-N:</strong> Las elecciones generales del 29 de noviembre dieron mayoría a la suma de PP y Vox en el Congreso, abriendo un proceso de negociación programática antes de la sesión de investidura, marcado en paralelo por la apertura del relevo interno en el PSOE tras la renuncia de su secretario general.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Encaje legal en el reglamento europeo",
+          "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html"
+        },
+        {
+          "name": "El País — Reacción de la población inmigrante",
+          "url": "https://elpais.com/espana/2026-12-13/inmigrantes-entre-la-confianza-y-el-miedo-no-podran-hacer-lo-que-quieran-las-calles-son-del-pueblo-todavia.html"
+        },
+        {
+          "name": "El Mundo — Intervención de Abascal en Italia",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html"
+        },
+        {
+          "name": "El Periódico — Precedentes en gobiernos de coalición",
+          "url": "https://www.elperiodico.com/es/politica/20261213/precedente-pablo-iglesias-abascal-contradicciones-137398071?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/2AGJ7AZM5VBBTDDMLWHHMLRQEE.jpg?auth=d6b2df02dd61a303eae295371f2d433f70f5aa11aebfe956733d184df0f8e70f",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Puigdemont retoma su agenda presencial en Barcelona y abre el debate sobre su papel político",
+      "shortSummary": "Tras regresar a Cataluña desde Bélgica acompañado de dirigentes flamencos y ser recibido por simpatizantes en el parque de la Ciutadella, Carles Puigdemont presidirá este lunes la ejecutiva de Junts en Barcelona. El miércoles ocupará su escaño en el Parlament mientras se define su rol como líder opositor o futuro candidato.",
+      "longTitle": "El regreso de Carles Puigdemont reconfigura la estrategia de Junts y el tablero político catalán",
+      "longLead": "Nueve años después de su marcha a Bélgica en octubre de 2017, el expresidente de la Generalitat vuelve a la actividad institucional presencial en Cataluña en medio de lecturas contrapuestas.",
+      "longParagraphs": [
+        "El expresidente de la Generalitat y líder de Junts, Carles Puigdemont, inicia esta semana su nueva etapa política en Cataluña tras aterrizar en un vuelo privado procedente de Bélgica. Según detalla La Vanguardia, los únicos representantes políticos que viajaron junto a él en el trayecto de regreso fueron dirigentes flamencos que le habían prestado apoyo durante sus años de residencia en Waterloo.",
+        "<h4 class=\"article-subhead\">Agenda inmediata en Junts y en el Parlament</h4>Según informa El Periódico, Puigdemont presidirá este lunes por primera vez de manera presencial en Barcelona la reunión de la ejecutiva de su partido y el miércoles tomará posesión de su escaño en el Parlament de Catalunya. Su retorno obliga a aclarar cuál será su función concreta en la cámara autonómica: si ejercerá directamente como jefe de la oposición frente al Govern socialista de Salvador Illa o si se centrará en la dirección orgánica de Junts de cara a próximas convocatorias electorales.",
+        "<h4 class=\"article-subhead\">Valoraciones enfrentadas sobre su impacto político</h4>La cobertura del regreso refleja interpretaciones muy distintas según la línea editorial de cada medio. En las crónicas de El Mundo, el acto de bienvenida en el parque de la Ciutadella —al que acudieron simpatizantes convencidos de que su vuelta impulsará de nuevo al movimiento independentista— se analiza en clave de nostalgia de una etapa política superada y como un elemento incómodo tanto para el Gobierno central como para sus propios competidores en Cataluña.",
+        "Por su parte, El Periódico subraya la dimensión personal y estratégica del relevo tras casi una década de dirección a distancia, en un momento en que la política catalana también afronta la presión de otros grupos parlamentarios, como Vox, que según La Vanguardia busca endurecer su oposición al Ejecutivo autonómico tras los resultados del 29-N."
+      ],
+      "beginnerBox": {
+        "title": "El contexto institucional del regreso",
+        "text": "Carles Puigdemont presidió la Generalitat de Cataluña hasta octubre de 2017, cuando abandonó España tras la declaración fallida de independencia para evitar su detención. Aunque desde entonces mantuvo su liderazgo sobre Junts per Catalunya desde Bélgica, su regreso presencial le permite participar de forma directa en los plenos del Parlament de Catalunya y en las reuniones orgánicas de su partido."
+      },
+      "whoIsWho": [
+        {
+          "name": "Carles Puigdemont",
+          "role": "Expresidente de la Generalitat y líder de Junts",
+          "desc": "Dirigente independentista catalán que residía en Bélgica desde octubre de 2017 y retoma ahora su escaño en el Parlament.",
+          "wiki": "https://es.wikipedia.org/wiki/Carles_Puigdemont"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — Incógnitas sobre su papel en Cataluña",
+          "url": "https://www.elperiodico.com/es/politica/20261213/puigdemont-regreso-catalunya-jefe-oposicion-candidato-generalitat-presidente-junts-137180113?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "La Vanguardia — Detalles del vuelo de retorno",
+          "url": "https://www.lavanguardia.com/politica/20261213/11706959/bautismo-cat-force-one.html"
+        },
+        {
+          "name": "El Mundo — Análisis político del regreso",
+          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d7eddfdddff90038b459f.html"
+        },
+        {
+          "name": "El Mundo — Crónica desde la Ciutadella",
+          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d4ccfe4d4d8d9108b457d.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/6e0ce434-51f9-4745-891c-8d2aee033d58_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-amargo",
+      "shortTitle": "Archivos del expresidente francés Mitterrand vinculan a Felipe González con el conocimiento de los GAL",
+      "shortSummary": "Una investigación conjunta de Mediapart y elDiario.es saca a la luz documentos desclasificados del Elíseo de la etapa de François Mitterrand. Según una nota de su jefe de gabinete, el expresidente español Felipe González habría confirmado implícitamente que la policía española disponía de medios para controlar las actividades de los GAL.",
+      "longTitle": "Documentos inéditos de los archivos de François Mitterrand reabren el debate histórico sobre los GAL y la «X»",
+      "longLead": "Los papeles presidenciales franceses publicados por Mediapart y elDiario.es recogen comunicaciones diplomáticas y de inteligencia sobre la guerra sucia contra ETA en la década de 1980.",
+      "longParagraphs": [
+        "El medio francés Mediapart y el diario digital español elDiario.es han publicado de forma conjunta una serie de documentos inéditos procedentes de los archivos del expresidente de Francia François Mitterrand sobre la actuación de los Grupos Antiterroristas de Liberación (GAL). El material incluye notas internas de la presidencia francesa que aluden al grado de conocimiento del entonces jefe del Ejecutivo español, Felipe González.",
+        "<h4 class=\"article-subhead\">El contenido de la nota del Elíseo</h4>Según recoge la investigación periodística, el jefe de gabinete de Mitterrand transmitió al mandatario francés que González confirmó «implícitamente que la policía española dispone de los medios para controlar las actividades de los GAL». Los archivos publicados se complementan con documentación atribuida a un antiguo informante que percibía fondos del Ministerio del Interior español, identificado en las informaciones como Guerrero Lucas.",
+        "<h4 class=\"article-subhead\">Contraste con las declaraciones históricas de González</h4>Los documentos publicados cuestionan la postura mantenida públicamente por Felipe González a lo largo de las últimas décadas. El propio expresidente afirmó en enero de 1995 que resultaba imposible demostrar cualquier vinculación suya o de su Gobierno con la trama parapolicial, un extremo que nunca derivó en una imputación judicial contra él pese a las condenas dictadas contra varios altos cargos de su Ministerio del Interior."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué fueron los GAL y qué significa «la X de los GAL»?",
+        "text": "Los Grupos Antiterroristas de Liberación (GAL) fueron una organización parapolicial creada en secreto entre 1983 y 1987 para cometer atentados, secuestros y asesinatos contra miembros o presuntos colaboradores de ETA en el sur de Francia (lo que se conoció como «guerra sucia»). La Justicia española condenó por estos hechos a policías y altos cargos del Ministerio del Interior, pero nunca se identificó judicialmente quién ocupaba la cúspide política que autorizó la trama, figura a la que históricamente la prensa y los tribunales denominaron «la X»."
+      },
+      "whoIsWho": [
+        {
+          "name": "Felipe González",
+          "role": "Expresidente del Gobierno de España (1982-1996)",
+          "desc": "Líder socialista bajo cuyo mandato actuaron los GAL, quien siempre ha negado cualquier implicación o conocimiento previo.",
+          "wiki": "https://es.wikipedia.org/wiki/Felipe_Gonz%C3%A1lez",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Felipe_Gonz%C3%A1lez_recibe_al_presidente_de_la_Diputaci%C3%B3n_General_de_Arag%C3%B3n_%28cropped%29.jpg/330px-Felipe_Gonz%C3%A1lez_recibe_al_presidente_de_la_Diputaci%C3%B3n_General_de_Arag%C3%B3n_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "François Mitterrand",
+          "role": "Expresidente de Francia (1981-1995)",
+          "desc": "Jefe del Estado francés cuyos archivos presidenciales contienen los informes diplomáticos publicados ahora.",
+          "wiki": "https://es.wikipedia.org/wiki/Fran%C3%A7ois_Mitterrand",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/President_Mitterand_bij_slotzitting_Europa_Congres_Mitterand%2C_kop%2C_Bestanddeelnr_934-2444_%28portrait_crop%29.jpg/330px-President_Mitterand_bij_slotzitting_Europa_Congres_Mitterand%2C_kop%2C_Bestanddeelnr_934-2444_%28portrait_crop%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>Valor documental frente a valor judicial:</strong> Los archivos diplomáticos y de inteligencia tienen un alto valor historiográfico para reconstruir conversaciones entre Estados, aunque no constituyen por sí mismos resoluciones judiciales ni alteran sentencias ya firmes o causas prescritas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es — Archivos de Mitterrand sobre los GAL",
+          "url": "https://www.eldiario.es/politica/archivos-mitterrand-revelan-felipe-gonzalez-conocia-acciones-gal_1_13727345.html"
+        },
+        {
+          "name": "elDiario.es — Investigación con Mediapart",
+          "url": "https://www.eldiario.es/politica/mediapart-eldiario-publican-archivos-expresidente-mitterrand-gal-felipe-gonzalez_1_13728692.html"
+        },
+        {
+          "name": "elDiario.es — Los papeles del Elíseo y Guerrero Lucas",
+          "url": "https://www.eldiario.es/politica/documentos-x-gal-archivos-guerrero-lucas-papeles-eliseo_1_13728686.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/42470460-35f2-4fe0-8692-7289556ce224_16-9-discover-aspect-ratio_default_0_x1054y221.jpg",
+      "imageCaption": "Imagen vía elDiario.es"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Ocho detenidos en Alicante por empadronar fraudulentamente a inmigrantes en pisos turísticos",
+      "shortSummary": "La Policía Nacional ha detenido en Alicante a cinco hombres y tres mujeres de entre 23 y 45 años acusados de integrar una trama que cobraba entre 100 y 150 euros por emitir contratos de alquiler falsos en alojamientos turísticos para facilitar empadronamientos de cara a la regularización extraordinaria.",
+      "longTitle": "Desarticulada en Alicante una red que vendía empadronamientos falsos en apartamentos turísticos",
+      "longLead": "Los agentes investigan una estructura dedicada a falsificar contratos de arrendamiento para que extranjeros en situación irregular pudieran acreditar residencia en España.",
+      "longParagraphs": [
+        "Agentes de la Policía Nacional han detenido en la provincia de Alicante a ocho personas —cinco hombres y tres mujeres de edades comprendidas entre los 23 y los 45 años— por su presunta implicación en una red de falsificación documental vinculada a trámites de extranjería, según informa el diario ABC.",
+        "<h4 class=\"article-subhead\">Contratos fraudulentos a cambio de dinero</h4>De acuerdo con la investigación policial, los implicados facilitaban contratos de alquiler simulados correspondientes a viviendas de uso turístico, un tipo de inmueble que no está destinado a residencia habitual. Por cada documento fraudulento exigían pagos de entre 100 y 150 euros a ciudadanos extranjeros en situación administrativa irregular.",
+        "<h4 class=\"article-subhead\">El padrón como llave para la regularización</h4>El objetivo de la trama era permitir que los solicitantes pudieran inscribirse en el padrón municipal y utilizar ese certificado administrativo para optar al proceso de regularización extraordinaria. Las diligencias policiales tratan de determinar el alcance total de las inscripciones irregulares tramitadas mediante este método."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Por qué es clave el padrón municipal?:</strong> El padrón es el registro oficial donde cada ayuntamiento anota quién vive en su término municipal. En España, el certificado de empadronamiento constituye la prueba principal de permanencia continuada en el país, un requisito indispensable para acceder a procesos de arraigo o regularización administrativa.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Detenciones por empadronamientos falsos en Alicante",
+          "url": "https://www.abc.es/espana/comunidad-valenciana/empadronan-inmigrantes-pisos-turisticos-150-euros-regularizacion-20261213092021-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/13/policia-alicante-RxGAO6dWtwA18ju85c9ezzK-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC",
+      "chartId": "chartDetenidosAlicante"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "La presión policial en el Estrecho devuelve el foco de las redes del narcotráfico a Galicia",
+      "shortSummary": "El refuerzo de la vigilancia contra el tráfico de drogas en el estrecho de Gibraltar ha desplazado de nuevo parte de la actividad hacia la costa gallega. Tras la reciente detención del histórico narcotraficante Sito Miñanco, fuentes policiales advierten en El País de un ecosistema criminal muy activo y complejo de neutralizar.",
+      "longTitle": "El narcotráfico en Galicia recupera actividad ante la mayor presión policial en el sur peninsular",
+      "longLead": "La detención de Sito Miñanco evidencia la persistencia de las rutas atlánticas de entrada de droga en Europa frente al blindaje del Estrecho.",
+      "longParagraphs": [
+        "La intensidad operativa de las organizaciones dedicadas al narcotráfico en Galicia atraviesa un momento de notable actividad, según relata un reportaje publicado este domingo por El País. La reciente detención de José Ramón Prado Bugallo, conocido como Sito Miñanco, representa únicamente la parte más visible de una estructura logística asentada en la costa atlántica desde hace décadas.",
+        "<h4 class=\"article-subhead\">Efecto desplazamiento desde el Estrecho</h4>Los especialistas en lucha contra el crimen organizado explican que el aumento sostenido de la presión policial y de los controles marítimos en el estrecho de Gibraltar ha empujado a las redes internacionales a reactivar las descargas en el noroeste español. La orografía de las rías gallegas y la experiencia acumulada por los clanes locales facilitan la recepción de alijos procedentes de Sudamérica.",
+        "<h4 class=\"article-subhead\">Un ecosistema difícil de desmantelar</h4>Los investigadores consultados por el diario subrayan que el narcotráfico gallego funciona como un ecosistema altamente especializado en el transporte, la ocultación y el blanqueo de capitales, lo que dificulta su erradicación definitiva incluso tras golpes policiales contra figuras históricas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Sito Miñanco",
+          "role": "Histórico narcotraficante gallego",
+          "desc": "Uno de los principales nombres ligados al tráfico de cocaína en Galicia desde los años ochenta, detenido de nuevo recientemente.",
+          "wiki": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
+        }
+      ],
+      "moreContext": "<p><strong>El «efecto globo» en seguridad:</strong> En criminología se denomina así al fenómeno por el cual intensificar la vigilancia policial en una frontera o ruta marítima concreta no elimina el tráfico ilícito, sino que suele desplazarlo hacia otras zonas geográficas con menor saturación de controles.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — El narco gallego, más activo que nunca",
+          "url": "https://elpais.com/espana/2026-12-13/el-narco-gallego-fuera-de-control-esta-mas-activo-que-nunca.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/J3QEQOHQBBCMFB6WI37UEIW77U.JPG?auth=0bb8eb6cfbdeb073fdac14d2806bac0d410c331086077b6984fe9b9c1f22b57c",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Los diplomáticos alertan de retrasos que impidieron votar el 29-N en consulados de tres continentes",
+      "shortSummary": "La Asociación de Diplomáticos Españoles denuncia que las credenciales necesarias para votar en las elecciones generales del 29 de noviembre no llegaron a tiempo a numerosos consulados en Europa, América y China. El colectivo advierte de que el fallo se repetirá en las elecciones municipales y autonómicas de 2027 si no se corrige.",
+      "longTitle": "Fallos logísticos dejaron sin credencial de voto a tiempo a electores españoles en el exterior el 29-N",
+      "longLead": "El cuerpo diplomático reclama reformas urgentes en los envíos electorales tras las incidencias registradas en oficinas consulares de Europa, América y Asia.",
+      "longParagraphs": [
+        "El desarrollo de las elecciones generales del pasado 29 de noviembre ha dejado al descubierto graves deficiencias en la gestión del voto de los ciudadanos españoles residentes en el extranjero. Según publica La Vanguardia, la documentación electoral —concretamente las credenciales necesarias para emitir el sufragio— no llegó dentro de plazo a diversas demarcaciones consulares situadas en Europa, América y China.",
+        "<h4 class=\"article-subhead\">Aviso ante el ciclo electoral de 2027</h4>La Asociación de Diplomáticos Españoles ha alzado la voz para advertir de que no se trata de un incidente aislado, sino de un problema logístico y administrativo que volverá a repetirse en las elecciones municipales y autonómicas previstas para 2027 si no se adoptan medidas correctoras con antelación.",
+        "<h4 class=\"article-subhead\">Impacto en un derecho constitucional</h4>Los representantes del servicio exterior reclaman una revisión de los plazos, de los sistemas de envío postal internacional y de los recursos asignados a las oficinas consulares para evitar que la residencia en el extranjero suponga una merma efectiva del derecho al voto."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo funciona el voto exterior en España?",
+        "text": "Los españoles inscritos como residentes en el extranjero votan a través del censo CERA (Censo de los Españoles Residentes Ausentes). Para poder depositar su papeleta en un consulado o enviarla por correo certificado, necesitan recibir previamente la documentación oficial y unas credenciales o certificados censales emitidos desde España dentro de un calendario muy ajustado."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Retrasos en consulados el 29-N",
+          "url": "https://www.lavanguardia.com/politica/20261213/11707245/credencial-votar-29-n-llego-consulados-china-europa-america.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12d5c4d7efa.r_d.2959-1973-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "te-verde",
+      "shortTitle": "Investigadores jóvenes en inteligencia artificial emigran a EE. UU. por la precariedad doctoral en España",
+      "shortSummary": "Doctorandos catalanes en Estados Unidos explican en El Periódico que los salarios de investigación en España dificultan emanciparse y ahorrar, frente a remuneraciones más competitivas en universidades norteamericanas. El testimonio de especialistas en inteligencia artificial ilustra el reto de retener talento científico en un sector estratégico.",
+      "longTitle": "La brecha salarial en los doctorados impulsa la marcha de jóvenes investigadores en inteligencia artificial a Estados Unidos",
+      "longLead": "Estudiantes españoles de posgrado en campus estadounidenses señalan que la falta de capacidad económica para independizarse sigue pesando a la hora de abandonar la carrera científica en España.",
+      "longParagraphs": [
+        "La fuga de talento investigador hacia centros extranjeros continúa afectando a áreas tecnológicas punteras como la inteligencia artificial. En un reportaje publicado por El Periódico, jóvenes científicos catalanes que cursan sus estudios de doctorado en Estados Unidos explican las diferencias materiales entre investigar en universidades españolas y hacerlo en instituciones norteamericanas.",
+        "<h4 class=\"article-subhead\">Salarios predoctorales y coste de la vida</h4>«Estudiar un doctorado en Barcelona no te permite ni independizarte», resume Eduard Aliaga, investigador de 24 años especializado en inteligencia artificial en la Northeastern University de Estados Unidos desde hace año y medio. Según detalla, aunque la retribución que percibe es modesta para los estándares estadounidenses, supera claramente a la ofertada en España y le permite costear una habitación y ahorrar.",
+        "<h4 class=\"article-subhead\">El desafío de la retención en áreas estratégicas</h4>El contraste entre el elevado coste del alojamiento en grandes ciudades españolas y la cuantía de los contratos predoctorales reabre el debate sobre la financiación de la ciencia y las condiciones laborales al inicio de la carrera académica, especialmente en disciplinas con alta demanda internacional como la computación y la inteligencia artificial."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un contrato predoctoral?",
+        "text": "Un doctorado es el nivel universitario más alto y consiste en realizar una investigación original durante unos cuatro años mientras se redacta una tesis. Para vivir durante esa etapa, los investigadores firman un «contrato predoctoral», es decir, un sueldo público o universitario destinado a pagar su trabajo científico a tiempo completo mientras se forman."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — Investigadores en EE. UU. y salarios doctorales",
+          "url": "https://www.elperiodico.com/es/politica/20261213/investigadores-catalanes-eeuu-estudiar-doctorado-no-permite-independizarse-barcelona-137422781?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/da37ae26-3e13-41de-ab9b-acda4dafd0a6_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Identificada la presunta autora del correo con amenazas de muerte contra la jueza Beatriz Biedma",
+      "shortSummary": "Las fuerzas de seguridad han identificado ya a la presunta responsable del correo electrónico con insultos y amenazas de muerte recibido hace una semana por la jueza de Badajoz Beatriz Biedma, instructora del caso de David Sánchez. Según fuentes citadas por El Periódico, se trata de una mujer con otros procedimientos previos.",
+      "longTitle": "La investigación policial identifica a la sospechosa de amenazar por correo a la jueza Beatriz Biedma",
+      "longLead": "La magistrada denunció hace siete días un mensaje con amenazas de muerte e insultos vinculado a su labor al frente del juzgado de instrucción en Badajoz.",
+      "longParagraphs": [
+        "La investigación abierta tras la denuncia presentada por la magistrada Beatriz Biedma ha permitido identificar a la presunta autora del correo electrónico amenazante que recibió hace una semana, según informa El Periódico citando fuentes recogidas por La Crónica de Badajoz.",
+        "<h4 class=\"article-subhead\">Perfil de la investigada</h4>De acuerdo con los datos avanzados por ambos medios, la sospechosa es una mujer que cuenta con otros procedimientos judiciales abiertos. El mensaje remitido a la magistrada —instructora de la causa que afecta a David Sánchez, hermano del expresidente del Gobierno— contenía insultos y amenazas directas contra su integridad física.",
+        "<h4 class=\"article-subhead\">Protección de la independencia judicial</h4>Tras conocerse el envío del correo, la denuncia activó las diligencias policiales para rastrear el origen digital de la comunicación y garantizar la seguridad de la titular del juzgado pacense mientras continúa la tramitación ordinaria de sus causas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Beatriz Biedma",
+          "role": "Titular del Juzgado de Instrucción n.º 3 de Badajoz",
+          "desc": "Magistrada encargada de la investigación judicial abierta sobre David Sánchez en Extremadura.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>¿Qué hace un juzgado de instrucción?:</strong> Es el órgano judicial encargado de investigar los hechos presuntamente delictivos en una primera fase, recabar pruebas y tomar declaración a los implicados antes de decidir si el caso se archiva o pasa a juicio oral ante otro tribunal.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — Identificada la presunta autora de las amenazas",
+          "url": "https://www.elperiodico.com/es/politica/20261213/autora-correo-amenazante-jueza-beatriz-137435552?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/45550231-ca92-401c-b6fd-feafa6b960af_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Israel estrena Gobierno con Gadi Eisenkot mientras Netanyahu moviliza a la oposición en la calle",
+      "shortSummary": "Tres días después de dejar el cargo, Benjamín Netanyahu ha salido a las calles para cuestionar al nuevo Ejecutivo de coalición encabezado por Gadi Eisenkot. Miles de ciudadanos se manifestaron este sábado en Tel Aviv en dos marchas de signo opuesto que reflejan la profunda división social del país.",
+      "longTitle": "El relevo en Israel abre una pugna callejera y parlamentaria entre el nuevo primer ministro Gadi Eisenkot y Benjamín Netanyahu",
+      "longLead": "La salida del poder de Benjamín Netanyahu tras casi dos décadas no consecutivas ha dado paso a un Ejecutivo de coalición liderado por Gadi Eisenkot, aunque el exmandatario ya ha iniciado una campaña para regresar al cargo.",
+      "longParagraphs": [
+        "El centro de Tel Aviv vivió este sábado el primer gran pulso en la calle desde la toma de posesión del nuevo Gobierno israelí. Mientras miles de simpatizantes del primer ministro Gadi Eisenkot se concentraban bajo el lema «Sí al cambio, no al odio», una marcha opositora contra la nueva coalición terminó con varias detenciones policiales tras registrarse bloqueos en la vía pública.",
+        "<h4 class=\"article-subhead\">Dos lecturas sobre el futuro del país</h4>Los distintos medios internacionales ofrecen enfoques contrastados sobre el alcance real de este relevo institucional. Desde una perspectiva favorable al cambio político, cabeceras como <em>El País</em> interpretan la llegada de Eisenkot como un giro sutil hacia la moderación respecto a la retórica anterior, aunque subrayan que no supone una ruptura total con las líneas estratégicas previas del Estado.",
+        "Por su parte, análisis como el de <em>The New York Times</em> y las crónicas de <em>France 24</em> ponen el acento en la capacidad de resistencia de Benjamín Netanyahu, quien tres días después de ceder el poder ya se define públicamente como el «próximo primer ministro» y moviliza a la base de su partido, el Likud, para restar legitimidad parlamentaria al nuevo gabinete.",
+        "<h4 class=\"article-subhead\">Un equilibrio parlamentario frágil</h4>El Ejecutivo de Eisenkot depende de una amplia coalición parlamentaria —un pacto entre partidos distintos para sumar la mayoría necesaria de escaños en el Parlamento, llamado Knéset— que deberá gestionar tanto las tensiones internas como el frente regional. La estrategia de Netanyahu pasa por desgastar esa alianza desde la oposición aprovechando cualquier fisura entre sus socios."
+      ],
+      "beginnerBox": {
+        "title": "Cómo funciona el cambio de Gobierno en Israel",
+        "text": "Israel tiene un sistema parlamentario donde los ciudadanos votan a partidos y no directamente al primer ministro. Para gobernar, un líder necesita el apoyo de al menos 61 de los 120 diputados de la Knéset (el Parlamento). Como ningún partido suele lograr esa cifra en solitario, se forman coaliciones de varios grupos; si una coalición se rompe o pierde apoyos, puede formarse otra mayoría alternativa sin convocar elecciones inmediatas."
+      },
+      "whoIsWho": [
+        {
+          "name": "Gadi Eisenkot",
+          "role": "Primer ministro de Israel",
+          "desc": "Exjefe del Estado Mayor de las Fuerzas de Defensa de Israel y actual líder de la coalición de Gobierno.",
+          "wiki": "https://es.wikipedia.org/wiki/Gadi_Eisenkot"
+        },
+        {
+          "name": "Benjamín Netanyahu",
+          "role": "Líder de la oposición y exprimer ministro",
+          "desc": "Veterano dirigente del partido conservador Likud que ha encabezado el Ejecutivo israelí durante casi veinte años no consecutivos.",
+          "wiki": "https://es.wikipedia.org/wiki/Benjam%C3%ADn_Netanyahu",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/330px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>Retórica frente a hechos políticos:</strong> Aunque el tono institucional del nuevo gabinete busca rebajar la crispación interna, los analistas coinciden en que las decisiones sobre seguridad y reconstrucción en la región seguirán condicionadas por el equilibrio entre partidos centristas y sectores más conservadores dentro de la propia coalición.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Netanyahu batalla para que Eisenkot sea un breve paréntesis",
+          "url": "https://elpais.com/internacional/2026-12-13/netanyahu-batalla-para-que-eisenkot-sea-un-breve-parentesis-en-su-reinado.html"
+        },
+        {
+          "name": "El País — La esperanza se abre paso en Israel",
+          "url": "https://elpais.com/internacional/2026-12-13/la-esperanza-se-abre-paso-en-israel.html"
+        },
+        {
+          "name": "The New York Times — Netanyahu Vows to Fight Israel’s New Government",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+        },
+        {
+          "name": "France 24 — Israel dividido en las calles",
+          "url": "https://www.france24.com/es/medio-oriente/20261213-israel-dividido-en-las-calles-marcha-de-apoyo-a-gadi-eisenkot-y-detenciones-en-protestas-opositoras"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/ZZOPDCDHZFCJBOIURLLDJ22MGY.JPG?auth=c802dda0e76b8e20bc163496dcd7b33a14fce831ed285f051a914be17cf27f78",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Al menos 11 muertos y 1.800 heridos tras varias explosiones en una fábrica de municiones en Serbia",
+      "shortSummary": "Una serie de potentes detonaciones en la planta de explosivos Prva Iskra, en la localidad serbia de Barič, ha dejado al menos 11 fallecidos y más de 1.800 heridos. La Fiscalía contra el Crimen Organizado investiga si el suceso fue un accidente industrial o un sabotaje vinculado a la guerra de Ucrania.",
+      "longTitle": "Serbia declara tres días de luto y abre una investigación por posible sabotaje tras la catástrofe en la planta Prva Iskra",
+      "longLead": "La onda expansiva destruyó el centro de Barič, a treinta kilómetros de Belgrado, obligó a evacuar a miles de vecinos y puso bajo la lupa judicial la seguridad de la industria militar serbia.",
+      "longParagraphs": [
+        "El complejo industrial Prva Iskra, especializado en la producción de trinitrotolueno —un compuesto químico explosivo conocido por sus siglas TNT— y municiones, sufrió múltiples detonaciones que sacudieron la zona residencial de Barič y se sintieron hasta en la capital serbia. Entre las al menos once víctimas mortales confirmadas por las autoridades figura un bombero que participaba en las labores de rescate.",
+        "<h4 class=\"article-subhead\">Testimonios de una noche en vela</h4>Los relatos recogidos por la <em>BBC</em> describen escenas de pánico con cristales rotos, edificios dañados en el núcleo urbano y miles de residentes pasando la noche en albergues improvisados mientras voluntarios repartían colchones y alimentos. Las autoridades mantienen la orden de no regresar a numerosas viviendas ante el riesgo de explosiones secundarias en los almacenes químicos.",
+        "<h4 class=\"article-subhead\">Accidente industrial o hipótesis de sabotaje</h4>Mientras los servicios de emergencia trabajan sobre el terreno, la Fiscalía contra el Crimen Organizado de Serbia ha asumido el caso para esclarecer el origen de las detonaciones. Medios como <em>El Mundo</em> y <em>The New York Times</em> señalan que los investigadores no descartan un posible sabotaje relacionado con el suministro indirecto de munición hacia la guerra de Ucrania, aunque por el momento no existen pruebas públicas concluyentes que confirmen esa vía frente a la hipótesis de un fallo técnico."
+      ],
+      "beginnerBox": {
+        "title": "Por qué se vincula una fábrica serbia con Ucrania",
+        "text": "Serbia mantiene una posición diplomática compleja: conserva lazos históricos y energéticos con Rusia, pero cuenta con una importante industria armamentística heredada de la antigua Yugoslavia cuyas municiones han llegado a terceros países y, según diversas investigaciones periodísticas, han terminado abasteciendo a Ucrania a través de intermediarios."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué implica la intervención de la Fiscalía contra el Crimen Organizado:</strong> En accidentes laborales ordinarios intervienen juzgados locales; que asuma la causa una fiscalía especializada en crimen organizado indica que el Estado investiga posibles delitos graves contra la seguridad nacional, redes ilícitas o ataques deliberados a infraestructuras estratégicas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Explosión en fábrica de explosivos en Serbia",
+          "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html"
+        },
+        {
+          "name": "BBC Mundo — Al menos 11 muertos tras explosiones en Serbia",
+          "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times — Blasts at Serbian Explosives Factory",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970723205706.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Trump niega planes militares inmediatos en Cuba y plantea la idea del «estado 51» en el diálogo con Venezuela",
+      "shortSummary": "El presidente estadounidense Donald Trump afirmó este sábado que su Administración «todavía» no contempla una operación militar contra Cuba, matizando informaciones periodísticas que apuntaban a preparativos antes de enero. Paralelamente, utiliza la fórmula del «estado 51» para buscar acuerdos duraderos con Caracas.",
+      "longTitle": "Contrastes en Washington: entre la presión filtrada sobre La Habana y la estrategia de acuerdos permanentes con Caracas",
+      "longLead": "Las declaraciones públicas de la Casa Blanca buscan enfriar los rumores sobre una acción militar inminente en el Caribe mientras la diplomacia estadounidense negocia pactos a largo plazo en Venezuela.",
+      "longParagraphs": [
+        "El debate sobre la política exterior de Estados Unidos hacia América Latina ha quedado marcado este fin de semana por dos mensajes en apariencia contrapuestos. Según publicó la revista estadounidense <em>The Atlantic</em> y recogió el diario <em>El Mundo</em>, el Ejecutivo de Donald Trump tendría preparada una operación militar contra la cúpula dirigente cubana a la espera de una orden presidencial antes del 3 de enero, fecha en la que tomará posesión el nuevo Congreso de mayoría demócrata.",
+        "<h4 class=\"article-subhead\">El matiz oficial desde la Casa Blanca</h4>Sin embargo, en declaraciones recogidas por <em>ABC</em>, el propio Trump rebajó esa urgencia al señalar que Washington «todavía» no está pensando en una intervención armada en la isla, evitando además aclarar si busca replicar allí un proceso de transición tutelada similar al que encabeza en Caracas la presidenta encargada Delcy Rodríguez.",
+        "<h4 class=\"article-subhead\">El recurso retórico del «estado 51» en Venezuela</h4>De forma paralela, fuentes conocedoras de las conversaciones en Washington citadas por <em>ABC</em> explican que Trump recurre en privado y en público a la idea simbólica de convertir a Venezuela en el «estado 51» de Estados Unidos. Más allá de una anexión literal —jurídicamente inviable sin reformas constitucionales complejas—, el propósito sería blindar pactos energéticos y de seguridad que sigan vigentes cuando Trump abandone la Casa Blanca."
+      ],
+      "beginnerBox": {
+        "title": "Qué significa hablar del «estado 51»",
+        "text": "Estados Unidos está integrado por 50 estados federados. Cuando un dirigente usa la expresión «estado 51» en política exterior, suele hacerlo como metáfora política para expresar una integración económica y estratégica muy estrecha —en acceso a recursos, comercio y seguridad— que ate los intereses de ambos países durante décadas."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Mandatario estadounidense cuya política hacia América Latina combina presión militar declarativa y negociaciones bilaterales sobre energía y transición política.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump"
+        },
+        {
+          "name": "Delcy Rodríguez",
+          "role": "Presidenta encargada de Venezuela",
+          "desc": "Dirigente venezolana al frente del Ejecutivo de transición en Caracas con el que Washington mantiene contactos sobre acuerdos a largo plazo.",
+          "wiki": "https://es.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez"
+        }
+      ],
+      "moreContext": "<p><strong>El calendario del 3 de enero en Washington:</strong> En Estados Unidos, un cambio de mayoría en el Congreso otorga a la oposición capacidad para frenar presupuestos, abrir comisiones de investigación y limitar la autorización de operaciones militares en el exterior. Por eso los analistas observan de cerca las decisiones que el Ejecutivo pueda tomar o descartar antes de esa fecha.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — EEUU tiene lista una operación militar contra la cúpula cubana",
+          "url": "https://www.elmundo.es/internacional/2026/12/12/6b1d6dbbe85ececd0b8b459f.html"
+        },
+        {
+          "name": "ABC — Trump asegura que EE.UU. «todavía» no piensa en una operación en Cuba",
+          "url": "https://www.abc.es/internacional/trump-asegura-eeuu-piensa-operacion-militar-cuba-20261213092755-nt.html"
+        },
+        {
+          "name": "ABC — Trump usa la idea del «estado 51» con Venezuela",
+          "url": "https://www.abc.es/internacional/trump-usa-idea-estado-negociar-pacto-duradero-20261213022526-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/12/17970907764904.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "Putin participará por videoconferencia en el G20 de Trump mientras Zelenski critica la exclusión de Ucrania",
+      "shortSummary": "El presidente estadounidense Donald Trump confirmó que su homólogo ruso, Vladímir Putin, intervendrá de forma telemática en la próxima cumbre del G20 tras declinar la invitación presencial. La decisión coincide con las críticas del presidente ucraniano, Volodímir Zelenski, por no haber sido invitado al foro.",
+      "longTitle": "La cumbre del G20 reabre la fractura diplomática internacional con el regreso virtual de Rusia y la ausencia de Ucrania",
+      "longLead": "La gestión de las invitaciones por parte de la presidencia estadounidense del G20 ha generado malestar en Kiev y tensiones en la agenda multilateral.",
+      "longParagraphs": [
+        "Según informó la cadena internacional <em>Al Jazeera</em>, el presidente ruso Vladímir Putin declinó viajar en persona a la cumbre del G20 organizada bajo el turno de Estados Unidos, pero aceptó participar mediante videoconferencia. La invitación cursada por Donald Trump marca un cambio notable respecto a cumbres anteriores, en las que la presencia de Moscú había sido motivo de boicots y desacuerdos entre los socios occidentales.",
+        "<h4 class=\"article-subhead\">El malestar de Kiev</h4>Frente a ese gesto hacia el Kremlin, el presidente de Ucrania, Volodímir Zelenski, criticó públicamente que su país haya quedado fuera de la lista de invitados. Ucrania no forma parte formal del G20, pero en ediciones previas recibió invitaciones especiales como país afectado por un conflicto con impacto global en los precios de la energía y los alimentos.",
+        "<h4 class=\"article-subhead\">Un foro marcado por las citas bilaterales</h4>Más allá de las sesiones plenarias sobre economía global, el encuentro estará condicionado por las reuniones al margen de la cumbre —entre ellas una cena prevista entre Trump y el presidente chino Xi Jinping— en un momento en que la arquitectura diplomática multilateral atraviesa fuertes desacuerdos sobre seguridad y comercio."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el G20 y quién decide los invitados",
+        "text": "El G20 reúne a 19 países con las mayores economías industrializadas y emergentes del planeta, además de la Unión Europea y la Unión Africana. Cada año un país miembro asume la presidencia rotatoria, organiza la cumbre y tiene la potestad de invitar a Estados que no son miembros permanentes, como ocurre habitualmente con España o, en años anteriores, con Ucrania."
+      },
+      "whoIsWho": [
+        {
+          "name": "Vladímir Putin",
+          "role": "Presidente de Rusia",
+          "desc": "Jefe de Estado ruso que intervendrá por videoconferencia en la cumbre tras rechazar acudir en persona.",
+          "wiki": "https://es.wikipedia.org/wiki/Vlad%C3%ADmir_Putin",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Volodímir Zelenski",
+          "role": "Presidente de Ucrania",
+          "desc": "Mandatario ucraniano que ha denunciado la exclusión de su país en la cita diplomática.",
+          "wiki": "https://es.wikipedia.org/wiki/Volod%C3%ADmir_Zelenski"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Al Jazeera — Trump says Putin to join G20 via video; Zelenskyy slams exclusion",
+          "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+        }
+      ],
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440",
+      "imageCaption": "Imagen vía Al Jazeera"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "Canadá e India cierran un acuerdo comercial histórico que reduce o elimina aranceles al 95% de su intercambio",
+      "shortSummary": "El primer ministro canadiense, Mark Carney, anunció un amplio acuerdo comercial con India que suprimirá o rebajará aranceles en el 95% del comercio bilateral. El pacto supone un giro diplomático tras años de tensiones entre Ottawa y Nueva Delhi y busca diversificar sus mercados exteriores.",
+      "longTitle": "Ottawa y Nueva Delhi aparcan sus diferencias diplomáticas para sellar una alianza comercial sin precedentes",
+      "longLead": "El tratado abre el gigantesco mercado indio a las exportaciones canadienses y refuerza el comercio bilateral en un contexto internacional marcado por el proteccionismo.",
+      "longParagraphs": [
+        "Según detalla <em>The New York Times</em>, el acuerdo alcanzado entre los gobiernos de Mark Carney y Narendra Modi afectará de forma progresiva al 95% de los bienes y servicios intercambiados entre Canadá e India, mediante la eliminación o reducción sustancial de aranceles —los impuestos que un país cobra a los productos extranjeros al cruzar su frontera—.",
+        "<h4 class=\"article-subhead\">Reconstrucción de la confianza bilateral</h4>El pacto resulta llamativo por el trasfondo político de los últimos años, en los que ambas capitales mantuvieron serios roces diplomáticos y expulsiones de funcionarios. La firma refleja una apuesta pragmática de ambos ejecutivos por priorizar la estabilidad económica y asegurar nuevas rutas de suministro.",
+        "<h4 class=\"article-subhead\">Diversificar socios en tiempos de incertidumbre</h4>Para Canadá, cuya economía depende históricamente en gran medida de su vecino estadounidense, abrir puertas en la quinta economía mundial reduce vulnerabilidades ante posibles guerras comerciales. Para India, supone asegurar materias primas, tecnología y acuerdos de inversión que acompañen su crecimiento industrial."
+      ],
+      "beginnerBox": {
+        "title": "Para qué sirve un tratado de libre comercio",
+        "text": "Cuando dos países firman un tratado comercial, acuerdan bajar o eliminar los impuestos de aduana (aranceles) sobre los productos que se compran entre sí. Esto abarata las importaciones para consumidores y empresas, y facilita que las compañías de ambos países vendan más fuera de sus fronteras, aunque suele dejar fuera un pequeño porcentaje de sectores sensibles para proteger la producción local."
+      },
+      "whoIsWho": [
+        {
+          "name": "Mark Carney",
+          "role": "Primer ministro de Canadá",
+          "desc": "Economista y jefe del Ejecutivo canadiense, exgobernador de los bancos centrales de Canadá y Reino Unido.",
+          "wiki": "https://es.wikipedia.org/wiki/Mark_Carney"
+        },
+        {
+          "name": "Narendra Modi",
+          "role": "Primer ministro de India",
+          "desc": "Jefe de Gobierno indio desde 2014, impulsor de acuerdos comerciales estratégicos para atraer inversión extranjera.",
+          "wiki": "https://es.wikipedia.org/wiki/Narendra_Modi"
+        }
+      ],
+      "moreContext": "<p><strong>El 5% excluido del acuerdo:</strong> En casi todos los pactos comerciales internacionales se reserva un margen reducido (en este caso, alrededor del 5% del intercambio) para proteger productos estratégicos o sensibles, habitualmente ligados a la agricultura, los lácteos o determinadas industrias nacionales vulnerables a la competencia exterior.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "The New York Times — Canada and India Reach Sweeping Trade Deal",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+        }
+      ],
+      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
+      "imageCaption": "Imagen vía The New York Times"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "La misión BepiColombo despliega con éxito dos sondas europea y japonesa en torno a Mercurio",
+      "shortSummary": "Las agencias espaciales europea y japonesa confirmaron la separación y el encendido exitoso de los dos orbitadores de la misión BepiColombo alrededor de Mercurio. Tras un viaje de varios años, el hito permitirá estudiar con precisión inédita el planeta más cercano al Sol.",
+      "longTitle": "Europa y Japón culminan una maniobra histórica en Mercurio para desentrañar los secretos del planeta más extremo del sistema solar",
+      "longLead": "Tras recibir las primeras señales de telemetría, las dos naves independientes inician su fase científica para cartografiar la superficie y el campo magnético mercurianos.",
+      "longParagraphs": [
+        "Según informa <em>El País</em>, las salas de control de la Agencia Espacial Europea (ESA) y la Agencia Japonesa de Exploración Aeroespacial (JAXA) han confirmado la correcta separación del módulo de transferencia y el encendido de las dos sondas científicas que componen BepiColombo: la europea <em>MPO</em> (dedicada a observar el planeta) y la japonesa <em>Mio</em> (especializada en su entorno magnético).",
+        "<h4 class=\"article-subhead\">Un viaje contra la gravedad del Sol</h4>Llegar a Mercurio y frenar lo suficiente para quedar atrapado en su órbita es uno de los mayores retos de la ingeniería espacial. Al estar tan cerca del Sol, la atracción gravitatoria solar acelera cualquier nave de forma brutal; por ello, BepiColombo tuvo que realizar múltiples maniobras de asistencia gravitatoria —aprovechar la gravedad de la Tierra, Venus y el propio Mercurio como freno natural— antes de alcanzar su órbita definitiva.",
+        "<h4 class=\"article-subhead\">Qué busca descubrir la ciencia</h4>Las dos sondas trabajarán en tándem soportando temperaturas superiores a los 350 grados centígrados. Su objetivo es explicar por qué un planeta tan pequeño posee un núcleo metálico desproporcionadamente gigante, cómo sobrevive su débil campo magnético frente al viento solar y qué composición exacta tienen los hielos detectados en los cráteres polares en sombra perpetua."
+      ],
+      "beginnerBox": {
+        "title": "Por qué es tan difícil llegar a Mercurio",
+        "text": "Aunque Mercurio está más cerca de la Tierra que Júpiter o Saturno, enviar una sonda allí exige más energía de frenado. Al caer hacia el interior del sistema solar, la gravedad del Sol acelera la nave como si bajara una cuesta muy empinada; sin frenos complejos durante años, pasaría de largo sin poder orbitar el planeta."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Magnetosfera y exosfera en lenguaje sencillo:</strong> La <em>magnetosfera</em> es el escudo invisible generado por el núcleo de hierro de un planeta que desvía las partículas cargadas que emite el Sol. La <em>exosfera</em> de Mercurio no es una atmósfera densa como la nuestra, sino una capa finísima de átomos sueltos que apenas chocan entre sí.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — BepiColombo: Europa y Japón despliegan dos sondas en Mercurio",
+          "url": "https://elpais.com/ciencia/2026-12-10/las-primeras-senales-confirman-la-separacion-y-encendido-de-las-naves-de-europa-y-japon-en-mercurio.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/Z6HG2UKBOBEB5GRJMHTTRY7NHI.jpg?auth=825a23b79787b084fd0690fed17e6c0bb9d503bd52f59083433cf95172932aa3",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "La paradoja de la línea de costa: por qué es imposible medir exactamente el perímetro de un país",
+      "shortSummary": "En la década de 1950, un físico descubrió que España y Portugal declaraban longitudes muy distintas para su frontera común. El misterio reveló la llamada paradoja de la línea de costa: cuanto más pequeña es la regla con la que mides un litoral, más cerca del infinito crece su longitud.",
+      "longTitle": "El enigma matemático que demostró por qué el perímetro de una isla puede crecer sin límite según cómo lo midas",
+      "longLead": "Lo que comenzó como una discrepancia en los mapas de la península ibérica terminó dando origen a la geometría fractal, la matemática capaz de describir nubes, costas y pulmones.",
+      "longParagraphs": [
+        "Si intentas medir el perímetro de un cuadrado perfecto, el resultado es siempre el mismo utilices una regla de un metro o un calibrador milimétrico. Sin embargo, en los años cincuenta, el físico y matemático británico Lewis Fry Richardson notó un detalle desconcertante al consultar enciclopedias oficiales: España estimaba que su frontera con Portugal medía unos 987 kilómetros, mientras que los libros portugueses la cifraban en 1.214 kilómetros.",
+        "<h4 class=\"article-subhead\">El truco de encoger la regla</h4>Richardson comprendió que ninguno de los dos países se había equivocado al sumar: simplemente estaban usando escalas distintas. Si mides la costa de Gran Bretaña con pasos rectos de cien kilómetros, saltas por encima de golfos y bahías enteras. Si reduces tu regla a un kilómetro, empiezas a rodear cada ensenada; si bajas a un metro, bordearás cada roca; y si midieras alrededor de cada grano de arena, la cifra se dispararía hacia el infinito.",
+        "<h4 class=\"article-subhead\">El nacimiento de los fractales</h4>En 1967, el matemático Benoît Mandelbrot retomó ese hallazgo en un artículo célebre titulado <em>«¿Cuánto mide la costa de Gran Bretaña?»</em>. Mandelbrot demostró que las líneas naturales no tienen una longitud única absoluta, sino una propiedad llamada <em>dimensión fractal</em>: una medida de su grado de rugosidad y <em>autosemejanza</em>, es decir, la tendencia de una forma irregular a repetir patrones parecidos tanto si la observas desde un satélite como desde la orilla.",
+        "<h4 class=\"article-subhead\">De los mapas a la medicina y el cine</h4>Lejos de ser un mero juego teórico, resolver esta paradoja transformó la ciencia moderna. Hoy la geometría fractal permite diseñar antenas compactas para teléfonos móviles, analizar la ramificación de los bronquios y los vasos sanguíneos en medicina o generar paisajes digitales hiperrealistas de montañas y océanos."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una dimensión fractal",
+        "text": "En la geometría clásica del colegio, una línea recta tiene 1 dimensión y una superficie plana tiene 2 dimensiones. Una línea de costa muy recortada y llena de recovecos ocupa más espacio que una línea recta, pero menos que un plano completo: por eso su dimensión fractal es un número intermedio, por ejemplo 1,25."
+      },
+      "whoIsWho": [
+        {
+          "name": "Benoît Mandelbrot",
+          "role": "Matemático franco-estadounidense",
+          "desc": "Creador de la geometría fractal en la segunda mitad del siglo XX, clave para modelar formas irregulares de la naturaleza.",
+          "wiki": "https://es.wikipedia.org/wiki/Beno%C3%AEt_Mandelbrot"
+        },
+        {
+          "name": "Lewis Fry Richardson",
+          "role": "Físico y matemático británico",
+          "desc": "Pionero de la predicción meteorológica numérica que descubrió cómo la longitud de fronteras y costas depende de la escala de medida.",
+          "wiki": "https://es.wikipedia.org/wiki/Lewis_Fry_Richardson"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "k-afe",
+      "shortTitle": "Sirenas: ¿Quién sobrevivirá a la isla?, estrategia territorial y alianzas tácticas en Netflix",
+      "shortSummary": "Para quienes disfrutaron de los juegos de alianzas y el ingenio de El plan del diablo, Netflix ofrece este formato coreano en el que seis equipos femeninos agrupados por profesiones compiten por conquistar bases en una isla remota gestionando información, recursos y pactos cambiantes.",
+      "longTitle": "«Sirenas: ¿Quién sobrevivirá a la isla?»: cuando la estrategia de equipo y la lectura psicológica deciden quién mantiene su base",
+      "longLead": "Este formato surcoreano de diez episodios traslada el ajedrez táctico y la negociación entre rivales a un tablero real con reglas tan simples como exigentes.",
+      "longParagraphs": [
+        "Estrenado como producción original de Netflix, <em>Sirenas: ¿Quién sobrevivirá a la isla?</em> (<em>Siren: Survive the Island</em>) reúne a veinticuatro mujeres divididas en seis equipos de cuatro integrantes según su profesión: policías, bomberas, militares, guardaespaldas y especialistas de acción en cine, entre otras. Todas comparten una isla desierta donde cada grupo defiende una base propia con una bandera escondida.",
+        "<h4 class=\"article-subhead\">Más que fuerza: gestión de información y pactos</h4>Aunque las pruebas diarias exigen temple y coordinación, el corazón del programa reside en los asaltos sorpresa por las banderas y en la economía interna del juego. Las concursantes acumulan puntos en función del esfuerzo diario y los utilizan como moneda para comprar ventajas estratégicas, cámaras de vigilancia o información sobre el mapa enemigo, mientras negocian treguas temporales sabiendo que cualquier aliado de hoy puede atacar su refugio esa misma noche.",
+        "<h4 class=\"article-subhead\">Un ritmo ágil con sabor coreano</h4>Con una realización cuidada, planos aéreos claros y un montaje que explica bien cada movimiento táctico —muy en la línea de los grandes concursos mentales surcoreanos—, la serie atrapa por la camaradería interna de cada escuadra y por el suspense de ver cómo una buena estrategia de engaño supera a menudo a la mera superioridad numérica."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "El gafe (The Jinx), la serie documental de Max que destapó pistas reales sobre tres crímenes sin resolver",
+      "shortSummary": "Dirigida por Andrew Jarecki y disponible en Max, esta miniserie de investigación periodística sigue durante años el rastro de Robert Durst, heredero de un imperio inmobiliario neoyorquino vinculado a tres muertes y desapariciones misteriosas, hasta lograr un giro judicial insólito ante las cámaras.",
+      "longTitle": "«El gafe (The Jinx)»: la investigación documental que cambió el rumbo de un proceso judicial real",
+      "longLead": "Lo que comenzó como la curiosidad de un cineasta por un caso archivado terminó convirtiéndose en una de las piezas más influyentes del periodismo criminal contemporáneo.",
+      "longParagraphs": [
+        "Disponible en el catálogo de Max, <em>El gafe</em> (<em>The Jinx: The Life and Deaths of Robert Durst</em>) reconstruye uno de los expedientes más desconcertantes de la crónica negra estadounidense. Robert Durst, miembro de una de las familias inmobiliarias más adineradas de Nueva York, estuvo bajo sospecha durante más de tres décadas por la desaparición de su primera esposa Kathleen en 1982, el asesinato de su confidente Susan Berman en 2000 y la muerte de su vecino Morris Black en Texas en 2001.",
+        "<h4 class=\"article-subhead\">El propio sospechoso frente al micrófono</h4>Lo que distingue a esta miniserie de seis episodios iniciales —ampliada años después con una segunda entrega tras el juicio— es que el propio Durst aceptó conceder largas entrevistas al director Andrew Jarecki tras ver una película de ficción inspirada en su vida. A lo largo de las conversaciones, el contraste entre su aparente franqueza y las contradicciones documentales va cerrando el cerco.",
+        "<h4 class=\"article-subhead\">Periodismo forense con consecuencias reales</h4>Sin recurrir a artificios sensacionalistas, el equipo del documental revisa archivos judiciales, testimonios olvidados y pruebas caligráficas hasta dar con un documento decisivo y un descuido final de micrófono abierto que tuvieron repercusión directa en los tribunales estadounidenses."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Robert Durst",
+          "role": "Empresario estadounidense",
+          "desc": "Heredero inmobiliario neoyorquino cuya implicación en tres desapariciones y homicidios centró la investigación documental.",
+          "wiki": "https://es.wikipedia.org/wiki/Robert_Durst"
+        },
+        {
+          "name": "Andrew Jarecki",
+          "role": "Director y documentalista",
+          "desc": "Cineasta estadounidense responsable de la investigación y realización de la serie documental.",
+          "wiki": "https://es.wikipedia.org/wiki/Andrew_Jarecki"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "El regreso del hermetismo: por qué actores y cantantes vuelven a blindar su vida privada frente a las redes",
+      "shortSummary": "Tras años en los que compartir cada desayuno en redes parecía obligatorio para triunfar, figuras del cine y la música como Cillian Murphy, Adele o Taylor Swift apuestan por separar estrictamente su obra de su intimidad, abriendo el debate sobre si el público prefiere cercanía o misterio.",
+      "longTitle": "Del relato diario en redes al silencio medido: las estrellas recuperan el valor del misterio en su vida personal",
+      "longLead": "Cada vez más intérpretes y músicos de primer nivel limitan sus apariciones públicas al estreno de sus proyectos y cierran la puerta a mostrar su día a día doméstico.",
+      "longParagraphs": [
+        "Durante la última década, la regla no escrita en la industria del entretenimiento dictaba que un actor o una cantante debía mantener un contacto casi constante con sus seguidores en plataformas digitales para seguir siendo relevante. Sin embargo, en los últimos años ha cobrado fuerza la tendencia contraria: el regreso de las figuras reservadas que apenas conceden entrevistas personales.",
+        "<h4 class=\"article-subhead\">Separar a la persona del personaje</h4>Intérpretes como Cillian Murphy o Emma Stone han defendido en repetidas ocasiones que cuanto menos sepa el espectador sobre sus rutinas reales, más fácil resulta creerles cuando encarnan a un personaje distinto en pantalla. En el ámbito musical, artistas de enorme proyección como Adele o Taylor Swift han optado en distintos momentos por desactivar comentarios, espaciar sus apariciones mediáticas y comunicarse exclusivamente cuando presentan un álbum o una gira.",
+        "<h4 class=\"article-subhead\">Menos exposición, más expectación</h4>Para los especialistas en comunicación cultural, este repliegue responde tanto al desgaste de la exposición continua como a una estrategia eficaz: en un entorno saturado de información inmediata sobre la vida ajena, el silencio selectivo devuelve aura y expectación a cada estreno artístico."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": []
+    },
+    {
+      "id": "cib-yt-1E7Jcf03N1s",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "1E7Jcf03N1s",
+        "title": "FÍSICOS de los VIDEOJUEGOS ¿DOPADO o NATURAL?🤔 Jason, Lucia, Leon, Wolverine...",
+        "channelName": "Joelus2.0",
+        "handle": "@Joelus2.0",
+        "url": "https://www.youtube.com/watch?v=1E7Jcf03N1s",
+        "publishedMadrid": "12/12 a las 16:00"
+      },
+      "shortTitle": "Joelus2.0 (@Joelus2.0): «FÍSICOS de los VIDEOJUEGOS ¿DOPADO o NATURAL?🤔 Jason, Lucia, Leon, Wolverine...»",
+      "shortSummary": "Nuevo vídeo subido el 12/12 a las 16:00 por Joelus2.0 (@Joelus2.0). 👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…",
+      "longTitle": "Nuevo vídeo en YouTube de Joelus2.0 (@Joelus2.0): «FÍSICOS de los VIDEOJUEGOS ¿DOPADO o NATURAL?🤔 Jason, Lucia, Leon, Wolverine...»",
+      "longLead": "Joelus2.0 (@Joelus2.0) ha publicado nuevo vídeo el 12/12 a las 16:00.",
+      "longParagraphs": [
+        "👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Joelus2.0 (@Joelus2.0)",
+          "url": "https://www.youtube.com/watch?v=1E7Jcf03N1s"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-IKRvUi1cBVk",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "IKRvUi1cBVk",
+        "title": "GATOUZZ: EL MONSTRUO AMADO del N0P*R",
+        "channelName": "Joelus",
+        "handle": "@Joelus",
+        "url": "https://www.youtube.com/watch?v=IKRvUi1cBVk",
+        "publishedMadrid": "12/12 a las 15:54"
+      },
+      "shortTitle": "Joelus (@Joelus): «GATOUZZ: EL MONSTRUO AMADO del N0P*R»",
+      "shortSummary": "Nuevo vídeo subido el 12/12 a las 15:54 por Joelus (@Joelus). 👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…",
+      "longTitle": "Nuevo vídeo en YouTube de Joelus (@Joelus): «GATOUZZ: EL MONSTRUO AMADO del N0P*R»",
+      "longLead": "Joelus (@Joelus) ha publicado nuevo vídeo el 12/12 a las 15:54.",
+      "longParagraphs": [
+        "👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Joelus (@Joelus)",
+          "url": "https://www.youtube.com/watch?v=IKRvUi1cBVk"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-PrCMEyrg0lc",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "PrCMEyrg0lc",
+        "title": "VLOGMAS 10 || Mi adicción a las compras es clara😅🛒.",
+        "channelName": "Marta Rodriguez Gomez",
+        "handle": "@Martarodrigzg",
+        "url": "https://www.youtube.com/watch?v=PrCMEyrg0lc",
+        "publishedMadrid": "11/12 a las 22:44"
+      },
+      "shortTitle": "Marta Rodriguez Gomez (@Martarodrigzg): «VLOGMAS 10 || Mi adicción a las compras es clara😅🛒.»",
+      "shortSummary": "Nuevo vídeo subido el 11/12 a las 22:44 por Marta Rodriguez Gomez (@Martarodrigzg). Bienvenidas a un nuevo capítulo de mis diarios de Navidad. Un diciembre más compartiendo con vosotras pequeños momentos de mi día a día, romantizando la rutina y disfrutando de la época más mágica del año. Preparad vuestro cafecito,…",
+      "longTitle": "Nuevo vídeo en YouTube de Marta Rodriguez Gomez (@Martarodrigzg): «VLOGMAS 10 || Mi adicción a las compras es clara😅🛒.»",
+      "longLead": "Marta Rodriguez Gomez (@Martarodrigzg) ha publicado nuevo vídeo el 11/12 a las 22:44.",
+      "longParagraphs": [
+        "Bienvenidas a un nuevo capítulo de mis diarios de Navidad. Un diciembre más compartiendo con vosotras pequeños momentos de mi día a día, romantizando la rutina y disfrutando de la época más mágica del año. Preparad vuestro cafecito,…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Marta Rodriguez Gomez (@Martarodrigzg)",
+          "url": "https://www.youtube.com/watch?v=PrCMEyrg0lc"
+        }
+      ]
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Estreno de hoy viernes con diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto al final de la semana.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona de la noche a la mañana al quedar en el punto de mira del Estado.",
+      "why": "Una de las películas europeas más premiadas de 2026, con tensión dramática sostenida y actuaciones milimétricas ideales para ver en VOSE.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller dramático dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda y desarrollo personal cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga psicológica contemporánea de ritmo muy cuidado que engancha desde el primer minuto y se disfruta al máximo en versión original.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "El nuevo drama histórico de Pawel Pawlikowski («Cold War», «Ida»), que cierra su trilogía de la Guerra Fría tomando como punto de partida la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Señalada por la crítica como una de las grandes películas de 2026; su contención emocional y su cuidada puesta en escena se disfrutan especialmente en VOSE y butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los conflictos de sus personajes.",
+      "why": "Una de las propuestas autorales más celebradas de este final de año, ideal para ver en versión original subtitulada y saborear cada réplica del guion.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Salen las lobas",
+      "synopsis": "Drama social español dirigido por Claudia Estrada y protagonizado por Luna, una joven que ingresa en un centro de internamiento tras ser acusada por su padre y descubre en la música y en sus compañeras una familia elegida.",
+      "why": "Cine español cercano, honesto y muy bien valorado por su autenticidad emocional, perfecto para una sesión tranquila de tarde.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Burundanga",
+      "synopsis": "Comedia española dirigida por José Corbacho y protagonizada por Adriana Torrebejano y Carol Rovira: una joven recurre al «suero de la verdad» para saber si su pareja la quiere, destapando una cadena de secretos disparatados.",
+      "why": "Adaptación ágil del gran éxito teatral madrileño, ideal para una noche ligera de risas inteligentes sin pretensiones.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · Laser Ultra",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Noche de paz 2",
+      "synopsis": "Secuela de acción y comedia gamberra dirigida por Tommy Wirkola con David Harbour y Kristen Bell, en la que un peculiar Papá Noel vuelve a entrar en acción para proteger un centro comercial frente a una red criminal.",
+      "why": "Entretenimiento adulto desenfadado y con buen ritmo, ideal para aprovechar las salas 4DX o Laser Ultra de Ciudad de la Imagen.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida real de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que hicieron posible su obra antes de su olvido final.",
+      "why": "Una joya visual y musical con un diseño sonoro extraordinario para disfrutar sin prisas en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, empoderamiento y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en sus últimas semanas de cartelera antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un adolescente con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que está agotando entradas en plena Gran Vía; perfecta para desconectar a carcajadas.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver entradas ↗",
+      "url": "https://teatromadrid.com/"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios imposibles y una cuidada estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Mercado Navideño Fantasía en Pinto",
+      "synopsis": "Desde hoy viernes 11 hasta el domingo 13 de diciembre, el centro de Pinto estrena su programación con el Mercado Navideño Fantasía, un recorrido al aire libre entre puestos artesanales, acróbatas, música coral y el Tren Fantasía.",
+      "why": "Una excursión cercana en Cercanías para cambiar de aires este fin de semana y pasear sin prisas por un mercado distinto en la recta final del otoño.",
+      "place": "Centro urbano de Pinto (Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Ver programación del mercado ↗",
+      "url": "https://madridsecreto.co/talleres-villancicos-acrobatas-tren-navideno-mercado-fantasia-pinto-madrid/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil se reúnen a lo largo del Paseo de Recoletos en una cita cultural al aire libre centrada en el diseño hecho a mano.",
+      "why": "Plan tranquilo de paseo otoñal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales sin aglomeraciones de centro comercial.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo y pausado de otoño, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "🍂 Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Jornada de cultura urbana, café y música en Dr. Martens Fuencarral",
+      "synopsis": "Este sábado 12 de diciembre, la tienda de Dr. Martens en el número 37 de la calle Fuencarral organiza una jornada especial de puertas abiertas centrada en la creatividad, el café de especialidad y la música en directo en horario diurno.",
+      "why": "Un plan diferente de sábado por la tarde en pleno centro, con buen café de especialidad, ambiente cultural relajado y cero alcohol.",
+      "place": "C/ de Fuencarral, 37 (Centro, Madrid)",
+      "price": "Entrada libre",
+      "cta": "🍂 Ver detalles del encuentro ↗",
+      "url": "https://madridsecreto.co/dr-martens-reune-cultura-urbana-cafe-y-musica-en-su-tienda-de-fuencarral/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde sin prisas y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos y sin actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en el corazón de Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    }
+  ]
+}
