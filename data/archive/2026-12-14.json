@@ -1,0 +1,1462 @@
+{
+  "meta": {
+    "dateFull": "Lunes, 14 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "otono",
+    "seasonIcon": "🍂",
+    "seasonLabel": "Novedades de otoño"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "La huelga docente cumple dos meses enquistada con dos detenidos, mientras la Comunidad destina 2,8 millones de euros a reparar viales de la línea 7B en San Fernando y Madrid amanece a -2 °C."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "Fallece Pasqual Maragall a los 85 años en la jornada en que Sánchez y Feijóo activan en La Moncloa un traspaso de poderes que afectará a unos mil asesores y más de ochocientos altos cargos."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "Una explosión en una fábrica de municiones en Serbia deja 14 muertos y más de 1.700 heridos, mientras la cumbre del G20 arranca en Miami marcada por las exclusiones y el pulso sobre Ucrania."
+    }
+  ],
+  "charts": {
+    "chartTemperaturasMadrid": {
+      "title": "📊 Temperaturas extremas previstas hoy en Madrid",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " °C",
+      "labels": [
+        "Mínima",
+        "Máxima"
+      ],
+      "values": [
+        -2,
+        12
+      ],
+      "colors": [
+        "#3b6e8c",
+        "#c87d4b"
+      ]
+    },
+    "chartRelevoMoncloa": {
+      "title": "📊 Puestos afectados por el traspaso de poderes",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " puestos",
+      "labels": [
+        "Asesores (aprox.)",
+        "Altos cargos (mín.)"
+      ],
+      "values": [
+        1000,
+        800
+      ],
+      "colors": [
+        "#664891",
+        "#8f5c38"
+      ]
+    },
+    "chartVictimasSerbia": {
+      "title": "📊 Balance inicial de víctimas en la planta de Barič",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " personas",
+      "labels": [
+        "Fallecidos",
+        "Heridos (mín.)"
+      ],
+      "values": [
+        14,
+        1700
+      ],
+      "colors": [
+        "#9e3b33",
+        "#d49b54"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El conflicto educativo madrileño se enquista a las puertas de las evaluaciones",
+      "shortSummary": "La huelga docente en la Comunidad de Madrid cumple dos meses sin reuniones formales entre la administración y los sindicatos. Las protestas del fin de semana culminaron con incidentes en un acto público y la detención de dos docentes por resistencia a la autoridad.",
+      "longTitle": "El enquistamiento del conflicto educativo en Madrid amenaza las evaluaciones del primer trimestre",
+      "longLead": "Tras dos meses sin mesas de negociación activas entre la Consejería de Educación y los comités sindicales, la comunidad educativa afronta el cierre del trimestre con incertidumbre lectiva y un clima de creciente tensión.",
+      "longParagraphs": [
+        "El conflicto laboral en la enseñanza pública no universitaria de la Comunidad de Madrid ha entrado en una fase crítica al coincidir con el cierre de las evaluaciones trimestrales. Los comités de huelga, respaldados por organizaciones sindicales y colectivos de familias, mantienen su pulso para reclamar la reducción de las horas lectivas del profesorado de secundaria, una rebaja en las ratios de alumnos por aula y un incremento sustancial de las plantillas dedicadas a la atención a la diversidad funcional. Por el contrario, la administración regional defiende que el actual marco laboral garantiza los estándares pedagógicos y sostiene que las medidas presupuestarias deben ajustarse a la sostenibilidad de las cuentas públicas.",
+        "<h4 class=\"article-subhead\">Protestas en la calle e incidentes durante un acto público</h4>La falta de interlocución directa durante las últimas ocho semanas ha trasladado la protesta del plano sectorial al espacio urbano. Una nueva manifestación recorrió el centro de la capital durante el fin de semana para visibilizar el malestar de los claustros. De forma paralela, la tensión institucional tuvo un reflejo directo en un centro comercial de la calle Goya, donde un grupo de docentes interrumpió la firma de libros de la presidenta autonómica con consignas a favor de la escuela pública y exigencias de sentarse a negociar.",
+        "La intervención de los servicios de seguridad y de los efectivos policiales en el recinto concluyó con el arresto de dos docentes de 31 años, acusados formalmente de presuntos delitos de atentado y resistencia a la autoridad. Mientras los sindicatos denuncian una desproporción en la respuesta policial ante una reclamación laboral, las fuentes oficiales sostienen que las detenciones se produjeron tras desobedecer de forma reiterada las órdenes de desalojo y enfrentarse a los agentes de servicio."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Marco regulatorio de horas lectivas:</strong> La principal disputa técnica radica en la jornada lectiva (las horas dedicadas a impartir clase presencial frente a las horas de guardia, preparación y tutorías). Los sindicatos exigen volver al esquema previo a 2011 (18 horas semanales en Secundaria), mientras la administración mantiene el tope en 20 horas argumentando el impacto presupuestario.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos — La huelga de profesores en Madrid se encalla tras dos meses sin diálogo",
+          "url": "https://www.20minutos.es/madrid/huelga-profesores-madrid-se-encalla-tras-dos-meses-sin-dialogo-con-las-notas-navidad-aire-riesgo-perder-curso_7072139_0.html"
+        },
+        {
+          "name": "El Mundo — La marea verde vuelve a tomar Madrid en defensa de la educación",
+          "url": "https://www.elmundo.es/madrid/2026/12/13/6b1ea692e9cf4ad72a8b4589.html"
+        },
+        {
+          "name": "ABC — Dos profesores detenidos en la firma del libro de Ayuso",
+          "url": "https://www.abc.es/espana/madrid/dos-detenidos-tras-irrumpir-grupo-docentes-firma-20261213182753-nt.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1e967b2dcbf0-42341448.jpeg",
+      "imageCaption": "Imagen vía 20minutos"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "San Fernando de Henares recupera viales dañados por las obras de Metro",
+      "shortSummary": "La Comunidad de Madrid ha concluido la remodelación de cinco tramos de calles afectadas por el hundimiento del terreno derivado de la línea 7B de Metro. La intervención ha supuesto una inversión de 2,8 millones de euros en pavimentos y canalizaciones.",
+      "longTitle": "Concluye la reurbanización de cinco calles en San Fernando de Henares dañadas por la línea 7B de Metro",
+      "longLead": "Una inversión regional de 2,8 millones de euros devuelve el uso peatonal y rodado a Nazario Calonge, Francisco Sabatini y varios tramos de Rafael Alberti y la calle de la Presa.",
+      "longParagraphs": [
+        "El área urbana afectada por las filtraciones geológicas y los asentamientos del terreno vinculados a la prolongación de la línea 7B de Metro de Madrid ha sumado un nuevo hito en su proceso de consolidación. La Consejería de Transportes e Infraestructuras ha abierto al tránsito cinco viales situados en el núcleo urbano de San Fernando de Henares, tras completar unas obras de reposición superficial y reordenación de servicios básicos presupuestadas en 2,8 millones de euros.",
+        "<h4 class=\"article-subhead\">Renovación estructural y prioridad peatonal</h4>Los trabajos se han centrado en la rehabilitación íntegra de las calles Nazario Calonge, Francisco Sabatini y el Callejón de la Presa, así como en sendas secciones de las calles Rafael Alberti y de la Presa. Las intervenciones han requerido una renovación completa de las redes de saneamiento, abastecimiento de agua y alumbrado público, que habían resultado alteradas por los movimientos del subsuelo durante los últimos años.",
+        "El nuevo diseño arquitectónico prioriza las plataformas semipeatonales con pavimento absorbente y nuevo arbolado para amortiguar el impacto urbano que provocaron los desalojos y las demoliciones previas en la zona cero del municipio. Fuentes técnicas de la Consejería señalan que el control piezométrico e inclinómetro sobre el terreno subterráneo sigue activo de forma continuada para verificar la estabilización de los estratos de sal y yesos subyacentes."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>La problemática geológica de la L7B:</strong> El subsuelo de San Fernando de Henares contiene estratos de anhidrita y sales solubles. Las obras del suburbano alteraron las corrientes freáticas subterráneas, disolviendo el terreno y provocando subsidencias (hundimientos graduales del suelo) que han afectado a decenas de edificios residenciales e infraestructuras públicas desde hace más de una década.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — La Comunidad recupera cinco calles en San Fernando de Henares afectadas por la línea 7B",
+          "url": "https://www.abc.es/espana/madrid/comunidad-madrid-abre-nuevas-zonas-peatonales-renovadas-20261214012637-nt.html"
+        },
+        {
+          "name": "20minutos — Cinco calles de San Fernando de Henares reabren tras la reforma",
+          "url": "https://www.20minutos.es/madrid/cinco-calles-san-fernando-henares-reabren-tras-reforma-tramos-afectados-por-las-filtraciones-linea-7b-metro_7072333_0.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/Rafael%20Alberti%20esq.%20Sabatini-RHOrrfjUd0lAR368jGUgvkI-1200x840@diario_abc.png",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "El Ayuntamiento de Madrid retira los nuevos contenedores de ropa por actos vandálicos",
+      "shortSummary": "El Área de Medio Ambiente traslada los contenedores textiles de la vía pública a recintos cerrados municipales tras constatar sabotajes constantes y acumulación de basuras en las aceras, desatando críticas vecinales por la falta de aviso.",
+      "longTitle": "Medio Ambiente repliega los nuevos contenedores textiles a dependencias municipales tras sufrir continuos sabotajes",
+      "longLead": "La decisión del consistorio busca frenar los robos y el desbordamiento de enseres, aunque despierta quejas entre los residentes por la pérdida de puntos de recogida de proximidad.",
+      "longParagraphs": [
+        "El despliegue del nuevo modelo de contenedores para la recogida selectiva de ropa y calzado en la capital ha sufrido un importante reajuste operativo. El Área de Medio Ambiente y Movilidad del Ayuntamiento de Madrid ha procedido en los últimos días a la retirada de numerosos depósitos ubicados en la vía pública para recolocarlos en lo que califica como «entornos seguros», principalmente en instalaciones dotacionales municipales, polideportivos y dependencias con vallado perimetral.",
+        "<h4 class=\"article-subhead\">Vandalismo recurrente y desbordamiento en aceras</h4>La medida técnica responde a las incidencias registradas desde su instalación, caracterizadas por manipulaciones forzadas de las trampillas antirretorno, actos vandálicos y la proliferación de bolsas amontonadas en las aceras circundantes. Desde el área municipal argumentan que el desplazamiento busca salvaguardar el material donado y garantizar la limpieza, mientras que diversas asociaciones vecinales lamentan que la medida reduce drásticamente la comodidad de reciclaje de los vecinos sin previo aviso informativo.",
+        "Este repliegue se produce de manera simultánea al debate generado por la implantación de la tasa municipal de residuos y el incremento de las inspecciones sobre el depósito indebido de basura comercial y doméstica. El Ayuntamiento recalca que la red de puntos limpios fijos y de proximidad continúa operativa, si bien técnicos del sector admiten la complejidad de equilibrar la accesibilidad vecinal a pie con la protección del mobiliario urbano ante redes informales de sustracción."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es — El Ayuntamiento retira los criticados nuevos contenedores de ropa",
+          "url": "https://www.eldiario.es/madrid/somos/ayuntamiento-madrid-retira-criticados-nuevos-contenedores-ropa-calles-vandalizan_1_13711282.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/df5b5bce-421b-414e-b862-bfaf352f337f_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "San Cristóbal de los Ángeles reclama un plan integral contra el deterioro y el menudeo",
+      "shortSummary": "Las asociaciones de vecinos del barrio de Villaverde intensifican sus protestas frente al trapicheo de drogas y el robo continuado de piezas de vehículos. El vecindario rechaza además la ubicación proyectada para un centro asistencial de adicciones.",
+      "longTitle": "La degradación urbana y el tráfico de drogas encienden las quejas vecinales en San Cristóbal de los Ángeles",
+      "longLead": "Colectivos de Villaverde denuncian una pérdida continuada de la convivencia ciudadana y exigen intervenciones coordinadas entre la Policía Nacional y los servicios asistenciales.",
+      "longParagraphs": [
+        "El barrio de San Cristóbal de los Ángeles, en el distrito de Villaverde, vive semanas de notable movilización social debido al agravamiento de los problemas de seguridad y salubridad en sus vías públicas. Los vecinos señalan una presencia creciente de toxicómanos en parques infantiles y plazas públicas, acompañada del hallazgo recurrente de material de consumo sanitario y de un incremento de robos menores, como la sustracción masiva de limpiaparabrisas y accesorios de automóviles aparcados.",
+        "<h4 class=\"article-subhead\">Controversia por el centro asistencial</h4>A las reivindicaciones policiales se añade el rechazo frontal del tejido asociativo al proyecto del Ayuntamiento para instalar un centro de atención a drogodependientes en las inmediaciones del barrio. Los portavoces vecinales argumentan que la concentración de dotaciones de vulnerabilidad en una zona ya castigada por el desempleo y la escasez de dotaciones profundizaría la estigmatización y agravaría el efecto llamada del menudeo de estupefacientes.",
+        "Por parte de las fuerzas de seguridad, la Jefatura Superior de Policía y la Policía Municipal mantienen despliegues preventivos y patrullajes en las horas de mayor afluencia, si bien fuentes policiales apuntan a la dificultad añadida que supone la falta de denuncias formales por parte de los afectados en hurtos de baja cuantía económica. El vecindario reclama una mesa de trabajo tripartita que vincule actuaciones judiciales, regeneración urbanística y programas sociolaborales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — San Cristóbal de los Ángeles se harta de las jeringuillas y los toxicómanos",
+          "url": "https://www.elmundo.es/madrid/2026/12/14/6b1c46e2e9cf4a31298b4598.html"
+        },
+        {
+          "name": "20minutos — El robo de limpiaparabrisas en San Cristóbal, huella de deterioro por la droga",
+          "url": "https://www.20minutos.es/madrid/robo-limpiaparabrisas-san-cristobal-los-angeles-enesima-huella-deterioro-un-barrio-azotado-por-droga-va-peor_7063881_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/11/17970162317450.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-espresso",
+      "shortTitle": "La Policía desmantela una banda itinerante que desvalijaba pisos en Madrid",
+      "shortSummary": "Cinco personas han sido detenidas acusadas de sustraer llaves y documentación a víctimas de hurtos para asaltar inmediatamente sus viviendas familiares. La red operaba de forma coordinada ocultándose en pisos turísticos.",
+      "longTitle": "Desarticulada en la capital una organización especializada en asaltar viviendas tras hurtar bolsos y llaves",
+      "longLead": "Los arrestados aprovechaban los datos personales y las llaves obtenidas al descuido en lugares concurridos para entrar a los domicilios sin forzar las cerraduras.",
+      "longParagraphs": [
+        "Efectivos de la Policía Nacional han desmantelado una estructura delictiva presuntamente especializada en robos con fuerza en domicilios mediante un modus operandi de alta sincronización. La investigación, culminada en las últimas horas con la detención de cinco personas, ha permitido esclarecer varios asaltos a viviendas cometidos en la Comunidad de Madrid y localidades limítrofes.",
+        "<h4 class=\"article-subhead\">Sustracción de llaves y dirección domiciliaria</h4>El grupo actuaba sustrayendo previamente al descuido bolsos, carteras o mochilas a ciudadanos en zonas comerciales o nodos de transporte. Tras hacerse con el botín, analizaban la documentación de identidad de las víctimas para obtener la dirección exacta de sus viviendas y utilizaban de inmediato las llaves sustraídas para acudir al inmueble antes de que los afectados pudieran avisar a un cerrajero o formalizar la denuncia.",
+        "Los investigadores registraron tres inmuebles en Madrid y San Sebastián de los Reyes, donde intervinieron joyas, dispositivos electrónicos y dinero en metálico procedente de los asaltos. Las pesquisas acreditaron además que los miembros de la banda utilizaban alojamientos turísticos de corta estancia para establecer bases temporales y dificultar su localización por parte de las brigadas de policía judicial."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Desarticulada en Madrid una banda que desvalijaba los pisos de sus víctimas tras robarles el bolso",
+          "url": "https://www.elmundo.es/madrid/2026/12/13/6b1f0ee1fc6c830d678b457e.html"
+        },
+        {
+          "name": "ABC — Los pisos turísticos, guaridas de ladrones itinerantes",
+          "url": "https://www.abc.es/espana/madrid/pisos-turisticos-guaridas-ladrones-itinerantes-estafadores-traficantes-20261213170213-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971976648082.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Fallece en Valdemingómez José Hernández, cantante del grupo flamenco Los Calis",
+      "shortSummary": "El intérprete de la mítica canción 'Heroína', de 64 años, fue hallado sin vida en el interior de su vehículo en el entorno de la Cañada Real Galiana. Los servicios médicos no pudieron reanimarlo.",
+      "longTitle": "Hallado sin vida en Valdemingómez el vocalista de Los Calis, autor de la canción 'Heroína'",
+      "longLead": "José Hernández, figura representativa de la rumba flamenca urbana de los años ochenta, fue localizado de madrugada en el entorno de la Cañada Real.",
+      "longParagraphs": [
+        "El músico José Hernández, integrante histórico y voz principal de la formación de rumba flamenca Los Calis, falleció a los 64 años en el término municipal de Madrid. Su cuerpo sin vida fue localizado por una persona allegada en el interior de su propio automóvil, aparcado en una zona de la Cañada Real Galiana perteneciente al sector de Valdemingómez.",
+        "<h4 class=\"article-subhead\">Intervención sanitaria e investigación judicial</h4>Los equipos sanitarios del Samur-Protección Civil acudieron al aviso con una unidad de soporte vital avanzado, si bien a su llegada solo pudieron certificar el óbito del músico tras constatar que no existía posibilidad de reanimación cardiopulmonar. Las primeras valoraciones forenses apuntan a un colapso orgánico severo, presuntamente relacionado con una sobredosis de sustancias tóxicas, extremo pendiente del informe definitivo de la autopsia.",
+        "Los Calis alcanzaron notoriedad estatal en la década de 1980 gracias al tema 'Heroína', una composición que se convirtió en un himno callejero contra la epidemia de estupefacientes que diezmó a la juventud en las barriadas periféricas españolas. La Policía Nacional mantiene abiertas las diligencias para esclarecer las circunstancias exactas que rodearon sus últimas horas en la zona."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "José Hernández",
+          "role": "Músico y vocalista del grupo Los Calis",
+          "desc": "Intérprete destacado de la rumba de temática social y urbana durante los años 80 en España.",
+          "wiki": null
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Hallan muerto en su coche en Valdemingómez al cantante de Los Calis",
+          "url": "https://www.elmundo.es/madrid/2026/12/13/6b1ecd0ce9cf4aae498b4570.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971808447858.png",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Lunes gélido y nieblas matinales densas en la Comunidad de Madrid",
+      "shortSummary": "Madrid inicia la semana con heladas a primera hora de hasta -2 °C y nieblas cerradas que activan la prudencia vial, con una máxima diurna que no superará los 12 °C.",
+      "longTitle": "Aviso por nieblas densas y ambiente invernal en el arranque de la semana madrileña",
+      "longLead": "La entrada de una masa de aire frío estabilizada sobre la cuenca del Tajo favorece la inversión térmica con mínimas negativas y bancos de niebla persistentes.",
+      "longParagraphs": [
+        "La capital y los municipios de la periferia metropolitana afrontan un lunes marcado por una niebla densa y bajas temperaturas. Los termómetros arrancan con valores en torno a los -1 °C y una sensación térmica de hasta -4 °C en zonas abiertas debido a la humedad concentrada. La visibilidad se encuentra sensiblemente reducida en los accesos de la M-40, la A-42 y la A-3, lo que exige extremar la distancia de frenado.",
+        "A lo largo de la tarde se prevé que el sol consiga abrir claros en el valle del Manzanares, impulsando los registros térmicos hasta una cota máxima de 12 °C con viento prácticamente en calma. La estabilidad dominará la jornada previa a un cambio de patrón meteorológico anunciado para el ecuador de la semana, cuando aumentará la probabilidad de precipitaciones."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "-1°C",
+        "nowIcon": "🌫️",
+        "nowCondition": "Niebla",
+        "feelsLike": "-4°C",
+        "maxTemp": "12°C",
+        "minTemp": "-2°C",
+        "rain": "0 mm",
+        "wind": "2 km/h",
+        "alertStatus": "Aviso amarillo posible por condiciones adversas (consultar AEMET)",
+        "alertLevel": "yellow",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Mar 15",
+            "icon": "🌫️",
+            "max": "11°",
+            "min": "-2°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mié 16",
+            "icon": "🌦️",
+            "max": "10°",
+            "min": "-2°",
+            "rain": "50%"
+          },
+          {
+            "day": "Jue 17",
+            "icon": "🌧️",
+            "max": "9°",
+            "min": "5°",
+            "rain": "71%"
+          },
+          {
+            "day": "Vie 18",
+            "icon": "🌦️",
+            "max": "11°",
+            "min": "5°",
+            "rain": "78%"
+          },
+          {
+            "day": "Sáb 19",
+            "icon": "🌦️",
+            "max": "12°",
+            "min": "7°",
+            "rain": "55%"
+          },
+          {
+            "day": "Dom 20",
+            "icon": "☁️",
+            "max": "11°",
+            "min": "5°",
+            "rain": "55%"
+          }
+        ]
+      },
+      "chartId": "chartTemperaturasMadrid"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "La caída de Sito Miñanco en A Guarda reabre el debate sobre la presión policial frente al narcotráfico",
+      "shortSummary": "La detención del histórico narcotraficante José Ramón Prado Bugallo en A Guarda durante una operación con 15 arrestados y 167 fardos de cocaína coincide con las alertas de colectivos antidroga y fuentes policiales sobre la reincidencia judicial, la falta de medios y el auge de redes criminales en Galicia.",
+      "longTitle": "Un alijo de 5,5 toneladas en A Guarda y la nueva detención de Sito Miñanco evidencian el relevo y la dureza actual del narcotráfico gallego",
+      "longLead": "La intervención policial que frustró el desembarco de cocaína en el Baixo Miño pone el foco en la convivencia de veteranos capos con nuevas organizaciones locales y transnacionales.",
+      "longParagraphs": [
+        "La Policía Nacional sorprendió recientemente en A Guarda a José Ramón Prado Bugallo, conocido como Sito Miñanco, cuando presuntamente coordinaba desde la costa la descarga de 167 fardos de cocaína —unos 5.500 kilos, aunque otras valoraciones iniciales sitúan el cargamento en torno a seis toneladas— transportados en una planeadora de 1.800 caballos de potencia. El dispositivo, cuya investigación se remontaba a finales de 2025, se saldó con quince personas detenidas.",
+        "<h4 class=\"article-subhead\">Reincidencia bajo escrutinio</h4>La nueva detención del traficante, de 71 años, ha provocado una reacción crítica entre las organizaciones sociales dedicadas a combatir la drogodependencia. Desde la Fundación Galega contra o Narcotráfico señalan la lentitud de los procesos judiciales y lamentan que la multirreincidencia no resulte suficientemente disuasoria, subrayando que el operativo policial habría detectado actividad vinculada a un astillero ya intervenido hace cinco años por el Plan Nacional sobre Drogas.",
+        "<h4 class=\"article-subhead\">Un escenario más violento y complejo</h4>Más allá de este golpe concreto, los análisis sobre la lucha contra el narcotráfico en Galicia describen una transformación profunda del fenómeno. Fuentes especializadas advierten de un mayor volumen de droga en circulación, un incremento de la violencia y una escasez de medios materiales y humanos frente a redes criminales internacionales que colaboran con nuevas generaciones de traficantes locales.",
+        "La combinación de antiguos nombres del contrabando gallego con grupos criminales llegados de distintos puntos del mundo plantea un desafío sostenido para las fuerzas de seguridad y los juzgados, que reclaman herramientas ágiles para frenar tanto los alijos marítimos como el blanqueo de capitales en tierra."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Conceptos clave:</strong> Una <em>planeadora</em> (o narcolancha) es una embarcación semirrígida equipada con varios motores de altísima potencia —en este caso, 1.800 caballos— diseñada para navegar a gran velocidad desde buques nodriza en alta mar hasta la costa. Por su parte, el <em>Plan Nacional sobre Drogas</em> gestiona los bienes incautados a los traficantes (como barcos o naves industriales) para evitar que vuelvan al circuito delictivo y destinar su valor a programas de prevención y seguridad.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Galicia — Así cayó Sito Miñanco en A Guarda",
+          "url": "https://www.eldiario.es/galicia/167-fardos-cocaina-planeadora-1-800-caballos-15-detenidos-cayo-sito-minanco-guarda_1_13728213.html"
+        },
+        {
+          "name": "elDiario.es Galicia — Reacción de colectivos antidroga",
+          "url": "https://www.eldiario.es/galicia/sito-minanco-eterno-reincidente-narices-indigna-colectivos-antidroga_1_13721527.html"
+        },
+        {
+          "name": "La Voz de Galicia — La vida no sigue igual en la lucha contra el narco",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/13/vida-sigue-igual-lucha-contra-narco/00031797183488431974646.htm"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/abb25b95-8d49-4b96-84b0-538f4e23d73a_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-amargo",
+      "shortTitle": "El Sergas admite demoras en las revisiones prioritarias de virus del papiloma de alto riesgo en A Coruña",
+      "shortSummary": "La Consellería de Sanidade reconoce retrasos en los controles de seguimiento ginecológico para pacientes prioritarias con virus del papiloma humano de alto riesgo en el área sanitaria de A Coruña. La Administración autonómica atribuye esta situación a una elevada carga asistencial en el servicio hospitalario.",
+      "longTitle": "La sobrecarga asistencial en Ginecología retrasa los controles de seguimiento a pacientes con papiloma de alto riesgo en A Coruña",
+      "longLead": "El área sanitaria coruñesa confirma demoras en citas catalogadas como prioritarias mientras persiste el debate sobre los tiempos de espera en la sanidad pública gallega.",
+      "longParagraphs": [
+        "El Servizo Galego de Saúde (Sergas) ha reconocido la existencia de retrasos en las consultas de revisión destinadas a pacientes incluidas en el seguimiento prioritario por infección con virus del papiloma humano (VPH) de alto riesgo en el área sanitaria de A Coruña. La confirmación afecta al servicio de Ginecología, encargado de vigilar periódicamente la evolución clínica de estas mujeres.",
+        "<h4 class=\"article-subhead\">La explicación del área sanitaria</h4>Desde la gerencia del área sanitaria de A Coruña se atribuyen las demoras a una elevada carga asistencial acumulada en la especialidad de Ginecología. Según la postura trasladada por la Administración autonómica, el volumen de demanda clínica está dificultando cumplir con los plazos previstos para los controles sucesivos de estas pacientes.",
+        "La admisión de estas demoras se produce en un contexto de atención pública sobre la gestión de las listas de espera en Galicia, donde distintas informaciones periodísticas han recogido recientemente quejas de usuarios sobre los tiempos de demora y la derivación de intervenciones quirúrgicas hacia centros privados concertados."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es el VPH de alto riesgo?:</strong> El <em>virus del papiloma humano</em> es una infección muy común de transmisión sexual. La mayoría de las variantes desaparecen solas, pero las denominadas de «alto riesgo» pueden provocar alteraciones celulares en el cuello del útero si persisten en el tiempo. Por ello, las pacientes no siempre requieren tratamiento inmediato, pero sí <em>revisiones prioritarias</em> periódicas para detectar a tiempo cualquier lesión precancerosa.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Galicia — Retrasos en revisiones de VPH en A Coruña",
+          "url": "https://www.eldiario.es/galicia/xunta-admite-retrasos-revisiones-pacientes-prioritarias-virus-papiloma-alto-riesgo-coruna_1_13724907.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/7939270e-8ca2-4f22-bc9e-1dfdce745942_16-9-discover-aspect-ratio_default_0_x1408y419.jpg",
+      "imageCaption": "Imagen vía elDiario.es Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Cinco fallecidos en las carreteras gallegas este fin de semana y refuerzo de controles navideños en Ourense",
+      "shortSummary": "Dos octogenarios de Vigo murieron este domingo al caer su coche al río en Barro (Pontevedra), elevando a cinco los fallecidos del fin de semana tras el choque mortal de la N-120 en Rubiá (Ourense). Ante estos datos, la Guardia Civil intensifica desde hoy los controles de alcohol y drogas.",
+      "longTitle": "Un fin de semana con cinco víctimas mortales en Barro y Rubiá marca el inicio de la campaña de vigilancia vial de Navidad",
+      "longLead": "Las provincias de Pontevedra y Ourense concentran los siniestros más graves de los últimos días mientras Tráfico despliega controles preventivos ante las fiestas.",
+      "longParagraphs": [
+        "La red viaria gallega cerró el fin de semana con un balance provisional de cinco personas fallecidas en dos siniestros ocurridos en las provincias de Pontevedra y Ourense. El último accidente se conoció en torno a las siete de la tarde de este domingo en la carretera provincial EP-9407, a la altura de Gondula-Porráns, en el municipio de Barro, donde una vecina localizó un turismo precipitado al río con dos vecinos de Vigo de 84 y 80 años en su interior.",
+        "<h4 class=\"article-subhead\">Investigación en la N-120 en Rubiá</h4>Los bomberos tuvieron que excarcelar los cuerpos de ambos ocupantes en Barro, mientras los investigadores tratan de precisar a qué hora exacta se produjo la salida de vía. Este suceso se sumó a la colisión registrada en la carretera nacional N-120 a su paso por Rubiá (Ourense), considerada la más grave en la comarca en los últimos 22 años.",
+        "En el siniestro de Rubiá fallecieron tres de los cuatro ocupantes de un turismo —dos matrimonios de entre 48 y 57 años residentes en el municipio leonés de Camponaraya, que ha decretado dos días de luto oficial—, mientras que la cuarta persona permanece ingresada en estado muy grave. Las pesquisas analizan si el accidente pudo originarse por un despiste del conductor de un camión al utilizar una llamada con el sistema de manos libres.",
+        "<h4 class=\"article-subhead\">Campaña de controles en Ourense</h4>En paralelo, los balances de la Guardia Civil reflejan que la provincia de Ourense acumula 3.314 accidentes en lo que va de año, con un saldo de 18 fallecidos y 67 heridos graves. Ante la proximidad de las celebraciones navideñas, el instituto armado refuerza desde este lunes los controles preventivos de alcohol y drogas en las carreteras ourensanas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Accidente mortal en Barro",
+          "url": "https://www.lavozdegalicia.es/noticia/pontevedra/2026/12/13/mueren-hombre-mujer-caer-rio-barro-coche-viajaban/00031797184764320545205.htm"
+        },
+        {
+          "name": "La Región — Balance de cinco fallecidos en Galicia",
+          "url": "https://www.laregion.es/galicia/mueren-personas-caer-rio-coche-barro-jornada-tragica_1_20261213-4530078.html"
+        },
+        {
+          "name": "La Región — Investigación del accidente de la N-120 en Rubiá",
+          "url": "https://www.laregion.es/rubia/investigan-accidente-mortal-n-120-despiste-camionero-llamada-manos-libres_1_20261213-4529493.html"
+        },
+        {
+          "name": "Faro de Vigo — Siniestralidad y controles en Ourense",
+          "url": "https://www.farodevigo.es/ourense/2026/12/14/accidentes-trafico-muertos-heridos-guardia-civil-137446318.html"
+        },
+        {
+          "name": "Atlántico Diario — Dos vigueses fallecidos en Barro",
+          "url": "https://www.atlantico.net/pontevedra/mueren-personas-caer-rio-vehiculo-barro_1_20261213-4530055.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/nHK1pmMibbhGJ2ARCmRR4aZaX84=/768x/2026/12/13/00121797187683374990853/Foto/p_20261213_194608000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Coruña Marítima concentrará las nuevas viviendas en los terrenos de Adif en San Diego",
+      "shortSummary": "La propuesta ganadora del concurso Coruña Marítima plantea levantar la oferta residencial prevista sobre las parcelas de la estación ferroviaria de mercancías de San Diego, propiedad de Adif. El diseño proyecta un nuevo barrio junto al parque y reordena por fases la fachada portuaria de la ciudad.",
+      "longTitle": "El diseño ganador de Coruña Marítima sitúa el desarrollo residencial sobre la estación de mercancías de San Diego",
+      "longLead": "La documentación técnica del proyecto elegido define la conversión de suelo ferroviario estatal en un nuevo sector urbano integrado en la transformación del puerto coruñés.",
+      "longParagraphs": [
+        "El proyecto seleccionado en el concurso internacional Coruña Marítima fija en la estación de mercancías de San Diego el emplazamiento principal para concentrar la edificabilidad residencial de la futura fachada litoral. Según recogen las láminas expuestas tras la resolución del certamen y la memoria sobre el desarrollo de las distintas fases, las viviendas se levantarán sobre parcelas actualmente bajo titularidad de Adif.",
+        "<h4 class=\"article-subhead\">Un nuevo barrio junto al litoral</h4>La ordenación propuesta plantea crear un nuevo ámbito urbano residencial en este enclave próximo al parque de San Diego, liberando de uso puramente logístico parte del frente marítimo interior. De este modo, el diseño busca compatibilizar la apertura de los muelles a usos ciudadanos con la creación de suelo para vivienda.",
+        "La transformación por etapas requerirá coordinar los plazos entre las administraciones implicadas en el puerto y el gestor estatal de infraestructuras ferroviarias, de modo que la actividad de mercancías y las nuevas dotaciones urbanas puedan reordenarse de forma progresiva."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué papel juega Adif en el puerto?:</strong> <em>Adif</em> (Administrador de Infraestructuras Ferroviarias) es la entidad pública estatal dueña de las vías y estaciones ferroviarias en España. En ciudades portuarias como A Coruña, los trenes de carga llegaban históricamente hasta los muelles; al perder uso o trasladarse a puertos exteriores, esos terrenos ferroviarios quedan disponibles para proyectos urbanos y vivienda.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Opinión A Coruña — Viviendas de Coruña Marítima en San Diego",
+          "url": "https://www.laopinioncoruna.es/coruna/2026/12/14/proyeccion-vivienda-muelle-san-diego-coruna-maritima-renfe-137445805.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/805ae29f-f5f5-4ba7-99fa-9853a22e9210_16-9-aspect-ratio_default_0_x500y173.jpg",
+      "imageCaption": "Imagen vía La Opinión A Coruña"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "Lugo y A Coruña concentran las primeras solicitudes para trasladar plantaciones de eucaliptos",
+      "shortSummary": "Las provincias de Lugo y A Coruña reúnen por ahora la totalidad de las peticiones tramitadas para reubicar masas de eucalipto en Galicia. Paralelamente, el sector forestal busca nuevas variedades resistentes a las plagas ante un escenario climático marcado por más calor y menos precipitaciones.",
+      "longTitle": "El monte gallego inicia el traslado de eucaliptales en Lugo y A Coruña mientras busca especies adaptadas a la sequía",
+      "longLead": "La gestión forestal afronta el doble reto de reordenar la superficie plantada y anticipar los efectos del aumento térmico sobre el eucalipto nítens y el pino radiata.",
+      "longParagraphs": [
+        "El procedimiento habilitado para reubicar plantaciones de eucaliptos en Galicia ha comenzado a registrar sus primeras solicitudes, todas ellas concentradas hasta el momento en las provincias de Lugo y A Coruña. Este goteo inicial marca el arranque práctico de los cambios de localización de una de las especies con mayor peso en la industria forestal de la comunidad.",
+        "<h4 class=\"article-subhead\">El impacto de más calor y menos lluvia</h4>Al mismo tiempo, los expertos y agentes del sector forestal trabajan en la adaptación del monte gallego a las proyecciones climáticas de los próximos años, caracterizadas por temperaturas más elevadas y una reducción de las lluvias. Este cambio de condiciones meteorológicas debilita la capacidad defensiva de los árboles y modifica el mapa de especies viables en el territorio.",
+        "La investigación se centra especialmente en encontrar variedades o especies alternativas más resistentes a las plagas que afectan actualmente al eucalipto nítens y al pino radiata, dos de los pilares de la producción maderera gallega cuya salud vegetal resulta más vulnerable en episodios de estrés hídrico."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Especies en observación:</strong> El <em>eucalipto nítens</em> es una variedad que soporta mejor el frío que el eucalipto común, por lo que se extendió por comarcas del interior de Lugo y A Coruña. El <em>pino radiata</em> (o pino insigne) es una conífera de crecimiento rápido muy valorada para madera de sierra. Ambos sufren mayor ataque de hongos e insectos cuando el calor y la falta de lluvia los debilitan.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Solicitudes para mover eucaliptos",
+          "url": "https://www.lavozdegalicia.es/noticia/somosagro/forestal/2026/12/12/comienza-goteo-solicitudes-mover-plantaciones-eucaliptos/00031797103958681326244.htm"
+        },
+        {
+          "name": "La Voz de Galicia — Más calor y menos lluvias en el mapa forestal",
+          "url": "https://www.lavozdegalicia.es/noticia/somosagro/forestal/2026/12/13/calor-lluvias-condicionaran-mapa-forestal/00031797184637425863702.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/DeBxfgNPrfzxTCHUz3Sj8eoxq6o=/768x/2026/12/12/00121797105422972420215/Foto/l_20260407_165720000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Santiago suma ya más vecinos nacidos en el extranjero que las otras tres provincias gallegas juntas",
+      "shortSummary": "El último Censo Anual de Población del INE confirma que Santiago de Compostela supera en residentes nacidos fuera de España a Lugo, Ourense y Pontevedra en conjunto. El dato ilustra el giro demográfico de Galicia, que ha pasado de tierra emisora de emigrantes a receptora de población, sobre todo latinoamericana.",
+      "longTitle": "El censo del INE constata el peso de la población nacida en el extranjero en Santiago y el cambio migratorio de Galicia",
+      "longLead": "Las estadísticas oficiales reflejan la concentración de nuevos residentes foráneos en la capital gallega y su creciente inserción en sectores como la hostelería.",
+      "longParagraphs": [
+        "La capital de Galicia concentra una parte mayoritaria de la inmigración registrada en la comunidad autónoma. Según los últimos datos del Censo Anual de Población elaborados por el Instituto Nacional de Estadística (INE), el municipio de Santiago de Compostela cuenta ya con más habitantes nacidos en el extranjero que la suma de las otras tres provincias gallegas.",
+        "<h4 class=\"article-subhead\">De tierra de emigrantes a territorio receptor</h4>Esta evolución estadística refleja un cambio histórico en la demografía gallega. Frente a las oleadas migratorias que llevaron a miles de gallegos hacia Latinoamérica entre finales del siglo XIX y principios del XX, la comunidad actúa hoy como destino para población llegada de países latinoamericanos y de otras regiones del mundo.",
+        "Buena parte de estos nuevos residentes se incorporan a actividades laborales con alta demanda de mano de obra en la capital y su entorno, destacando especialmente el sector de la hostelería y los servicios, lo que sostiene parte de la actividad económica y del pulso demográfico urbano."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Dato censal:</strong> En las estadísticas del <em>INE</em>, el criterio de «habitante nacido en el extranjero» agrupa a todas las personas empadronadas cuyo lugar de nacimiento está fuera de España, independientemente de su pasaporte actual. Por tanto, incluye tanto a ciudadanos extranjeros como a personas que han obtenido la nacionalidad española o descendientes de antiguos emigrantes gallegos retornados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Correo Gallego — Santiago en el censo de población extranjera",
+          "url": "https://www.elcorreogallego.es/santiago/2026/12/14/santiago-habitantes-nacidos-extranjero-tres-137292407.html"
+        },
+        {
+          "name": "El Correo Gallego — Galicia deja de migrar y recibe emigrantes",
+          "url": "https://www.elcorreogallego.es/santiago/2026/12/14/maleta-buscarse-vida-galicia-deja-137450503.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/4ecfda37-54e9-460f-9738-e587f8ed72d1_16-9-aspect-ratio_default_0_x867y386.jpg",
+      "imageCaption": "Imagen vía El Correo Gallego"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Muere Pasqual Maragall a los 85 años, exalcalde de Barcelona y expresident de la Generalitat",
+      "shortSummary": "El expresident de la Generalitat de Cataluña y exalcalde de Barcelona Pasqual Maragall ha fallecido este domingo a los 85 años tras convivir casi dos décadas con el alzhéimer. El Palau de la Generalitat acogerá su capilla ardiente abierta al público en las próximas jornadas, tras un amplio reconocimiento institucional transversal.",
+      "longTitle": "Fallece Pasqual Maragall a los 85 años: el dirigente que transformó Barcelona y presidió la Generalitat",
+      "longLead": "Políticos de todo el arco parlamentario despiden al exalcalde olímpico y expresident catalán, cuya capilla ardiente se instalará esta semana en el Palau de la Generalitat.",
+      "longParagraphs": [
+        "Pasqual Maragall i Mira, alcalde de Barcelona entre 1982 y 1997 y presidente de la Generalitat de Cataluña entre 2003 y 2006, falleció este domingo a los 85 años tras diecinueve años conviviendo con la enfermedad de Alzheimer. Su muerte ha provocado numerosas muestras de reconocimiento procedentes de distintas formaciones políticas e instituciones tanto catalanas como del conjunto de España.",
+        "Durante sus quince años al frente del Ayuntamiento de Barcelona, Maragall encabezó la transformación urbanística vinculada a los Juegos Olímpicos de 1992, un periodo que proyectó la ciudad en el ámbito internacional. Posteriormente, al frente de la Generalitat, lideró el primer gobierno de coalición tripartito que puso fin a más de dos décadas de hegemonía de Convergència i Unió en el Ejecutivo autonómico.",
+        "<h4 class=\"article-subhead\">Capilla ardiente y legado científico</h4>Según han confirmado fuentes institucionales, la llegada del féretro con sus restos mortales al Palau de la Generalitat está prevista para el martes 15 de diciembre a las 18:00 horas, mientras que la capilla ardiente abierta a la ciudadanía se celebrará el miércoles en la sede del Gobierno catalán.",
+        "Apartado de la vida política activa desde que en 2007 hizo público su diagnóstico, Maragall impulsó una fundación dedicada a la investigación biomédica sobre el alzhéimer, una enfermedad neurodegenerativa progresiva (que deteriora de forma paulatina la memoria y las capacidades cognitivas). Dirigentes de signos políticos opuestos, desde el Gobierno central y la Generalitat hasta el ámbito independentista, han destacado su europeísmo y su defensa de la cooperación entre administraciones."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Pasqual Maragall",
+          "role": "Exalcalde de Barcelona (1982-1997) y expresident de la Generalitat (2003-2006)",
+          "desc": "Histórico dirigente socialista catalán, figura clave en la modernización urbana de Barcelona y en el impulso de la investigación sobre el alzhéimer.",
+          "wiki": "https://es.wikipedia.org/wiki/Pasqual_Maragall"
+        }
+      ],
+      "moreContext": "<p><strong>La enfermedad de Alzheimer:</strong> Es la causa más frecuente de demencia. Se trata de un trastorno neurológico progresivo en el que se acumulan proteínas anómalas en el cerebro, provocando la pérdida gradual de neuronas y afectando a la memoria, el lenguaje y la autonomía personal.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Muere Pasqual Maragall a los 85 años",
+          "url": "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html"
+        },
+        {
+          "name": "El Periódico — Última hora del fallecimiento de Pasqual Maragall",
+          "url": "https://www.elperiodico.com/es/politica/20261214/pasqual-maragall-muere-ultima-hora-directo-137435191?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "elDiario.es — Muere Pasqual Maragall, el president del cambio",
+          "url": "https://www.eldiario.es/catalunya/muere-pasqual-maragall-president-cambio-catalunya-alcalde-transformo-barcelona_1_13732241.html"
+        },
+        {
+          "name": "elDiario.es — Reacciones políticas a la muerte de Maragall",
+          "url": "https://www.eldiario.es/catalunya/sanchez-illa-puigdemont-despiden-maragall-enseno-creer_1_13733713.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/14/6b1f2c4ec40ca.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Sánchez y Feijóo se reúnen en La Moncloa para activar el traspaso de poderes tras el 29-N",
+      "shortSummary": "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo, se reúnen hoy en La Moncloa tras las elecciones del 29-N para activar el traspaso de poderes. El relevo afectará a unos mil asesores y más de ochocientos altos cargos en la Administración.",
+      "longTitle": "La Moncloa acoge el encuentro entre Sánchez y Feijóo para pactar los equipos de transición",
+      "longLead": "Ambos líderes se citan casi dos años después de su última reunión en un clima de desconfianza mutua sobre los límites de la gestión hasta la investidura.",
+      "longParagraphs": [
+        "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del Partido Popular, Alberto Núñez Feijóo, mantienen este lunes una reunión en el Palacio de La Moncloa tras las elecciones generales del pasado 29 de noviembre. El objetivo formal de la cita es designar y coordinar los equipos encargados del traspaso de poderes entre el Ejecutivo saliente y el futuro Gobierno que aspira a formar el dirigente popular.",
+        "El encuentro se produce en un ambiente de marcada tensión política tras los recientes desacuerdos en el ámbito europeo. Desde La Moncloa sostienen que el Partido Popular pretende intervenir en decisiones ejecutivas antes de que se produzca la sesión de investidura en el Congreso, una actuación que el entorno socialista considera contraria a la ley. Por su parte, la dirección del PP afirma que el Ejecutivo en funciones no está facilitando la información necesaria sobre el estado de la Administración.",
+        "<h4 class=\"article-subhead\">Alcance administrativo del relevo</h4>Para coordinar el proceso técnico de transición, el ministro de Economía en funciones, Carlos Cuerpo, encabezará el equipo designado por el Gobierno saliente. La transición institucional entre ejecutivos suele abarcar la entrega de documentación presupuestaria, expedientes en curso y compromisos internacionales pendientes.",
+        "Según los datos de la Estadística del Personal al Servicio de las Administraciones Públicas, el cambio de Gobierno supondrá el relevo en cascada de algo más de un millar de empleados eventuales —conocidos habitualmente como asesores de confianza— y más de ochocientos altos cargos repartidos entre los veintidós ministerios, tres vicepresidencias y diversos organismos autónomos, además de previsiblemente afectar a puestos directivos en empresas estratégicas con participación estatal como Aena o Telefónica."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo funciona un Gobierno en funciones y el traspaso de poderes?",
+        "text": "Tras unas elecciones, el Gobierno saliente pasa a estar 'en funciones' hasta que el nuevo presidente es investido por el Congreso de los Diputados. Durante ese tiempo solo puede atender el despacho ordinario de los asuntos públicos y casos de urgencia, pero no aprobar presupuestos ni proyectos de ley nuevos. El traspaso de poderes consiste en reuniones técnicas para entregar al equipo entrante la situación financiera, jurídica y administrativa de cada ministerio."
+      },
+      "whoIsWho": [
+        {
+          "name": "Carlos Cuerpo",
+          "role": "Ministro de Economía, Comercio y Empresa en funciones",
+          "desc": "Economista y técnico comercial del Estado designado para encabezar el equipo gubernamental de traspaso de poderes.",
+          "wiki": "https://es.wikipedia.org/wiki/Carlos_Cuerpo",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Carlos_Cuerpo_2024_%28cropped%29.png/330px-Carlos_Cuerpo_2024_%28cropped%29.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Sánchez y Feijóo mantienen las espadas en alto",
+          "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html"
+        },
+        {
+          "name": "La Vanguardia — Feijóo y Sánchez se citan hoy en la Moncloa",
+          "url": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html"
+        },
+        {
+          "name": "El Periódico — Un millar de asesores y más de 800 altos cargos saltarán del Gobierno",
+          "url": "https://www.elperiodico.com/es/politica/20261214/asesores-altos-cargos-gobierno-sanchez-137385964?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "El Periódico — Los traspasos de poder más polémicos",
+          "url": "https://www.elperiodico.com/es/politica/20261214/traspasos-polemicos-formateo-ordenadores-aznar-indultos-gonzalez-137401989?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/ABTOB5WRBNB2HDOJJA6FBMZOLY.jpg?auth=62fd065e35ebbbafc3e8986d0749f501f672989e0f178761165a70d1702f1167",
+      "imageCaption": "Imagen vía El País",
+      "chartId": "chartRelevoMoncloa"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El PSOE debate su relevo interno mientras el Tribunal de Cuentas objeta un fondo de seis millones para cesados",
+      "shortSummary": "El PSOE afronta el debate sobre la sucesión de Pedro Sánchez con discrepancias internas sobre el calendario congresual y la portavocía parlamentaria. Paralelamente, el Tribunal de Cuentas ha objetado en la contabilidad socialista una provisión de seis millones de euros destinada a indemnizar o reubicar a personal cesado.",
+      "longTitle": "Pulso interno en el PSOE por los tiempos de la sucesión y reparos contables a su fondo para cargos salientes",
+      "longLead": "Alcaldes socialistas piden alejar el relevo de las elecciones municipales del 23 de mayo mientras la Gestora analiza quién liderará la oposición en el Congreso.",
+      "longParagraphs": [
+        "Tras la derrota electoral del 29 de noviembre, el Partido Socialista Obrero Español (PSOE) ha abierto un proceso interno para reorganizar su dirección y preparar la futura etapa en la oposición. Varios alcaldes de la formación han trasladado a la dirección su petición de alejar el congreso de sustitución de Pedro Sánchez de la cita electoral municipal del próximo 23 de mayo, con el fin de evitar que el debate orgánico perjudique sus campañas locales.",
+        "En paralelo, distintos sectores del partido discuten quién asumirá la portavocía del Grupo Socialista en el Congreso de los Diputados durante la nueva legislatura. Mientras una corriente interna propone a Francina Armengol —quien hasta el momento solo ha descartado competir por la secretaría general—, desde la Gestora encargada de pilotar la transición se valora la continuidad de Patxi López al frente del grupo parlamentario.",
+        "<h4 class=\"article-subhead\">Reparos del Tribunal de Cuentas y estrategia en el Senado</h4>Al debate orgánico se suma la controversia sobre las finanzas del partido. Según ha trascendido de la fiscalización contable, el PSOE dispone de una provisión contable (una reserva de dinero apartada en sus cuentas para afrontar un gasto futuro previsible) de seis millones de euros para rescatar o indemnizar a trabajadores vinculados al partido que perderán sus puestos en la Administración tras el cambio de Ejecutivo.",
+        "La gerencia socialista defiende la legalidad y necesidad de esta partida para cubrir desvinculaciones laborales, aunque el Tribunal de Cuentas ha afeado que el importe resulte excesivamente elevado en la contabilidad de la formación. Mientras tanto, varios ministros en funciones que concurrieron como candidatos autonómicos, como Ángel Víctor Torres o Diana Morant, estudian o tramitan su incorporación al Senado para conservar presencia institucional y visibilidad política."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el Tribunal de Cuentas y qué revisa en los partidos?",
+        "text": "El Tribunal de Cuentas es el órgano constitucional encargado de vigilar las cuentas públicas del Estado y la contabilidad anual de los partidos políticos. Su función es comprobar que el dinero público, las subvenciones electorales y las reservas financieras de las formaciones cumplen con la ley y reflejan gastos reales y justificados."
+      },
+      "whoIsWho": [
+        {
+          "name": "Francina Armengol",
+          "role": "Dirigente del PSOE y expresidenta del Congreso",
+          "desc": "Mencionada por un sector socialista como posible portavoz parlamentaria en la nueva legislatura tras descartar optar a la sucesión orgánica.",
+          "wiki": "https://es.wikipedia.org/wiki/Francina_Armengol"
+        },
+        {
+          "name": "Patxi López",
+          "role": "Portavoz del Grupo Socialista en el Congreso",
+          "desc": "Exlehendakari y dirigente socialista cuya continuidad como portavoz en la Cámara Baja valora la Gestora del PSOE.",
+          "wiki": "https://es.wikipedia.org/wiki/Patxi_L%C3%B3pez"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Los alcaldes del PSOE empujan para alejar la sustitución del 23-M",
+          "url": "https://elpais.com/espana/2026-12-14/los-alcaldes-del-psoe-empujan-para-alejar-la-sustitucion-de-sanchez-del-23-m.html"
+        },
+        {
+          "name": "El Mundo — El PSOE cuenta con un 'colchón' de seis millones para contratados",
+          "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html"
+        },
+        {
+          "name": "El Mundo — Un sector del PSOE quiere como portavoz en el Congreso a Armengol",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b1e88f5fdddff36058b456f.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/IBYPYPVHRBGWZK4PNR2XWBRAWU.jpg?auth=79c3741daa5327e0dd8a7accccb7d74b4b76d5003cd9a80b747c3c289439b9ae",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La ley de amnistía encalla en nueve activistas tras concluir su aplicación a los líderes del 'procés'",
+      "shortSummary": "La aplicación de la ley de amnistía aprobada en 2024 ha concluido para la dirección política del proceso soberanista catalán, incluido el regreso de Carles Puigdemont, pero continúa encallada en los tribunales para nueve activistas cuyos procedimientos judiciales siguen pendientes de resolución definitiva en distintas instancias.",
+      "longTitle": "Nueve activistas siguen pendientes de la amnistía tras cerrarse los procesos de la cúpula del 'procés'",
+      "longLead": "Aunque el regreso de Carles Puigdemont simbolizó el cierre de la vía penal para los principales dirigentes políticos, varios casos de manifestantes permanecen bloqueados.",
+      "longParagraphs": [
+        "La Ley Orgánica de Amnistía aprobada en 2024 ha completado prácticamente su recorrido respecto a la cúpula política que impulsó el proceso soberanista catalán de 2017, con la extinción de las causas penales y el regreso a España del expresident de la Generalitat Carles Puigdemont. Sin embargo, la aplicación práctica de la norma por parte de los órganos judiciales sigue sin resolverse para un grupo de ciudadanos y activistas.",
+        "En concreto, nueve activistas vinculados a movilizaciones del 'procés' continúan a la espera de que los tribunales decidan si los hechos que se les atribuyen encajan dentro de los supuestos de perdón previstos en el texto legal. Esta disparidad mantiene abiertos procedimientos que afectan a manifestantes de base pese a haberse cerrado los expedientes de los antiguos responsables institucionales.",
+        "<h4 class=\"article-subhead\">Diferencias en la interpretación judicial</h4>El bloqueo responde a los distintos criterios jurídicos que aplican las audiencias y juzgados al examinar cada caso concreto, especialmente cuando las acusaciones incluyen presuntos delitos de desórdenes públicos, atentado contra la autoridad o daños durante protestas callejeras.",
+        "Mientras las defensas reclaman el archivo automático de las causas amparándose en el espíritu de la norma de 2024, las acusaciones y parte de la judicatura analizan caso por caso si concurrieron conductas excluidas explícitamente por el legislador, prolongando la tramitación judicial más de dos años después de la entrada en vigor de la ley."
+      ],
+      "beginnerBox": {
+        "title": "¿En qué se diferencia una amnistía de un indulto?",
+        "text": "Un indulto es una medida individual del Gobierno que perdona toda o parte de la pena impuesta a una persona ya condenada, pero el delito no desaparece de su historial. Una amnistía, en cambio, es una ley aprobada por el Parlamento que borra la responsabilidad penal de un grupo de hechos concretos, incluso antes de que exista sentencia, aunque siempre debe ser aplicada por los jueces caso por caso."
+      },
+      "whoIsWho": [
+        {
+          "name": "Carles Puigdemont",
+          "role": "Expresident de la Generalitat de Cataluña",
+          "desc": "Principal figura política del proceso independentista de 2017, cuyo regreso a España marcó la culminación de la amnistía para la cúpula del 'procés'.",
+          "wiki": "https://es.wikipedia.org/wiki/Carles_Puigdemont"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — La amnistía encalla con nueve activistas",
+          "url": "https://elpais.com/espana/catalunya/2026-12-14/la-amnistia-encalla-con-nueve-activistas-tras-finiquitar-el-perdon-a-la-direccion-politica-del-proces.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/ILZZEOFPJRHFXEZPLZYFKLDY3I.jpg?auth=483ef7ac974ee2cea67a823d85d4d6f53acb5577a4181ce16ba393a423e0af56",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Cosco suspende a un directivo encarcelado por una trama de narcotráfico en el Puerto de Valencia",
+      "shortSummary": "La naviera Cosco, a través de su filial CSP Spain, ha suspendido temporalmente a su alto cargo Gustavo Ferrer tras ingresar en prisión por una supuesta trama para infiltrar a narcotraficantes en el Puerto de Valencia. La empresa se desvincula de las actividades investigadas en el centro portuario.",
+      "longTitle": "La operadora portuaria Cosco aparta a un alto cargo en prisión por la infiltración del narcotráfico en Valencia",
+      "longLead": "La filial española CSP Spain se desvincula de la presunta actividad delictiva investigada en el Centro Portuario de Empleo valenciano.",
+      "longParagraphs": [
+        "La multinacional naviera y operadora de terminales Cosco, a través de su filial en España CSP Spain, ha decidido suspender temporalmente de sus funciones al directivo Gustavo Ferrer tras ordenarse su ingreso en prisión provisional. El ejecutivo está siendo investigado en una causa judicial que indaga una presunta trama dedicada a facilitar la infiltración de redes de narcotráfico en la operativa del Puerto de Valencia.",
+        "Según ha comunicado la compañía, la medida disciplinaria tiene carácter cautelar mientras avanza la instrucción judicial. En su posicionamiento oficial, CSP Spain se ha desvinculado por completo de las supuestas prácticas ilícitas atribuidas al directivo en el ámbito del Centro Portuario de Empleo de Valencia, la entidad que coordina la contratación y asignación de estibadores (los trabajadores encargados de la carga y descarga de mercancías en los buques).",
+        "<h4 class=\"article-subhead\">Vulnerabilidad de los grandes puertos comerciales</h4>El Puerto de Valencia constituye uno de los principales nodos de tráfico de contenedores del Mediterráneo, lo que lo convierte en un punto estratégico tanto para el comercio legal como para organizaciones criminales internacionales que intentan introducir cargamentos ilícitos ocultos entre mercancía convencional.",
+        "Las investigaciones policiales y aduaneras en este tipo de infraestructuras suelen centrarse en detectar la denominada 'contaminación' de contenedores o la obtención de información privilegiada sobre turnos de trabajo, rutas y controles de inspección, un mecanismo conocido en el argot policial como el método del 'gancho ciego'."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El método del 'gancho ciego':</strong> En el ámbito del narcotráfico portuario, consiste en introducir droga dentro de un contenedor comercial legítimo sin el conocimiento del exportador ni del comprador. Para recuperarla antes de que salga del recinto portuario hacia su destino final, las redes criminales intentan captar o infiltrar personal con acceso a las terminales y a los registros informáticos de ubicación.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Cosco suspende a un alto cargo encarcelado en Valencia",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/13/6b1ea7fdfc6c8351628b4571.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971713565964.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-amargo",
+      "shortTitle": "Un incendio en una torre de 20 plantas en el centro de Barcelona deja nueve heridos leves",
+      "shortSummary": "Un incendio declarado en la cuarta planta de una torre de veinte pisos en el centro de Barcelona ha dejado nueve personas atendidas por heridas leves. Los servicios de emergencia han controlado la situación y el edificio permanece bajo tareas de ventilación mientras se investigan las causas.",
+      "longTitle": "Nueve heridos leves tras declararse un incendio en una torre de veinte pisos en Barcelona",
+      "longLead": "El fuego se originó en la cuarta planta del inmueble y obligó a desplegar equipos sanitarios y de bomberos para evacuar y ventilar el edificio.",
+      "longParagraphs": [
+        "Un incendio registrado en un edificio de veinte plantas situado en el centro de Barcelona ha provocado que nueve personas tuvieran que recibir asistencia médica por heridas de carácter leve. Las llamas comenzaron en la cuarta planta del inmueble, generando una densa columna de humo que obligó a activar el protocolo de emergencias urbanas.",
+        "Efectivos de los servicios de extinción y emergencias sanitarias se desplazaron hasta la zona para sofocar el foco del fuego, atender a los afectados y garantizar la seguridad de los residentes. Ninguno de los heridos reviste gravedad, según los primeros partes médicos difundidos tras la intervención.",
+        "<h4 class=\"article-subhead\">Ventilación e investigación de las causas</h4>Una vez controladas las llamas en la vivienda afectada, los bomberos han mantenido el edificio bajo tareas de ventilación mecánica para eliminar los gases tóxicos acumulados en las cajas de escalera y las plantas superiores, un procedimiento habitual en edificios de gran altura donde el humo asciende con rapidez por efecto chimenea.",
+        "Por el momento se desconocen las causas exactas que originaron el fuego en el cuarto piso, extremo que deberá esclarecer el informe técnico correspondiente una vez concluyan las labores de aseguramiento estructural del inmueble."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Un incendio en una torre de 20 plantas en Barcelona deja nueve heridos leves",
+          "url": "https://www.elconfidencial.com/espana/cataluna/2026-12-14/incendio-edificio-barcelona-heridos-1tna-1tps_4483434/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/LdE4S3yYtp4qcK0SVRhFG9U28DU=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fb1f%2F26b%2Fd43%2Fb1f26bd434456d02bcc87893fc9de125.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "te-economico",
+      "shortTitle": "Córdoba registra salarios un 20,7 % inferiores a la media española según los datos tributarios",
+      "shortSummary": "Un informe de la Agencia Tributaria sobre el ejercicio 2025 sitúa a Córdoba como la sexta provincia española con salarios más bajos, un 20,7 % inferiores a la media nacional. Especialistas económicos atribuyen la brecha al reducido tamaño empresarial y al menor valor añadido de su tejido productivo.",
+      "longTitle": "La Agencia Tributaria sitúa a Córdoba como la sexta provincia con sueldos más bajos de España",
+      "longLead": "Aunque las remuneraciones han crecido, la brecha salarial respecto al promedio estatal alcanza el 20,7 % por la estructura productiva local.",
+      "longParagraphs": [
+        "Los salarios percibidos en la provincia de Córdoba continúan situándose entre los más reducidos del país, con una diferencia del 20,7 % por debajo de la media española. Así lo refleja la última edición de la estadística 'Mercado de trabajo y pensiones en las fuentes tributarias', elaborada por la Agencia Tributaria con datos correspondientes al ejercicio 2025 y que abarca a más de 340.700 asalariados en el territorio.",
+        "Pese a que las retribuciones nominales han experimentado subidas en los últimos años, el incremento no ha resultado suficiente para recortar de forma sustancial la distancia respecto a otras provincias españolas. De este modo, Córdoba figura en el sexto lugar por la cola en la clasificación salarial estatal.",
+        "<h4 class=\"article-subhead\">El papel del tamaño empresarial y el valor añadido</h4>Expertos en geografía económica y mercado laboral consultados sobre estas cifras, entre ellos responsables del Área de Geografía Humana de la Universidad de Córdoba, señalan que el fenómeno responde a causas estructurales de largo recorrido más que a una coyuntura puntual.",
+        "En concreto, apuntan a la necesidad de contar con empresas de mayor dimensión y orientadas a sectores de mayor productividad y valor añadido (la riqueza adicional que una empresa genera sobre el coste de las materias primas mediante tecnología, conocimiento o transformación industrial). La fuerte presencia de microempresas y actividades estacionales o de baja cualificación limita la capacidad de las compañías para ofrecer sueldos más elevados."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué miden las fuentes tributarias frente a otras encuestas?</strong> La estadística de la Agencia Tributaria no se basa en muestras ni encuestas, sino en las declaraciones reales de retenciones del IRPF que presentan las empresas por cada trabajador contratado, lo que ofrece una radiografía fiscal muy precisa de los ingresos anuales brutos declarados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Córdoba es la sexta provincia con los sueldos más bajos de España",
+          "url": "https://www.abc.es/espana/andalucia/cordoba/cordoba-sexta-provincia-sueldos-bajos-espana-207-20261214070209-nts.html"
+        },
+        {
+          "name": "ABC — Cómo salvar la brecha salarial en Córdoba",
+          "url": "https://www.abc.es/espana/andalucia/cordoba/salvar-brecha-salarial-cordoba-necesitamos-empresas-grandes-20261214070146-nts.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/12/trabajadores-campo-sueldos-kjqG-U40801049776NIC-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "te-verde",
+      "shortTitle": "La sucesión de brotes infecciosos mantiene en alerta sanitaria a la ganadería en Córdoba",
+      "shortSummary": "La sucesión de brotes de lengua azul, virus Shamonda, peste porcina, gripe aviar, enfermedad hemorrágica epizoótica y ántrax mantiene en alerta al sector ganadero de Córdoba. Aunque no se ha producido una crisis generalizada, las explotaciones afrontan crecientes amenazas sanitarias y presión sobre su rentabilidad económica.",
+      "longTitle": "Seis enfermedades animales en poco tiempo ponen en alerta al sector ganadero cordobés",
+      "longLead": "Patologías víricas y bacterianas como la lengua azul, la gripe aviar o el ántrax obligan a extremar la vigilancia veterinaria en las explotaciones.",
+      "longParagraphs": [
+        "El sector ganadero de la provincia de Córdoba atraviesa un periodo de especial vigilancia sanitaria tras encadenar en un corto espacio de tiempo la aparición de distintas patologías infecciosas. Entre las afecciones detectadas figuran la lengua azul, el virus Shamonda, la peste porcina, la gripe aviar, la enfermedad hemorrágica epizoótica (EHE) y, más recientemente, casos de ántrax.",
+        "Aunque la concatenación de estos episodios no ha derivado en un colapso generalizado de la cabaña ganadera, los profesionales del sector advierten de que la presión constante de estas enfermedades compromete la estabilidad sanitaria de los rebaños y reduce los márgenes de rentabilidad de las explotaciones debido a los costes veterinarios y a las restricciones de movimiento.",
+        "<h4 class=\"article-subhead\">Vectores climáticos y bioseguridad</h4>Buena parte de estas patologías, como la lengua azul, la EHE o el virus Shamonda, se transmiten mediante insectos vectores —principalmente mosquitos del género *Culicoides*—, cuya presencia y periodo de actividad suelen ampliarse con temperaturas suaves.",
+        "Ante este escenario, los servicios veterinarios y las asociaciones agrarias subrayan la importancia de reforzar las medidas de bioseguridad en las granjas, acelerar las campañas de vacunación disponibles y mantener la detección temprana para evitar que los brotes locales se extiendan a otras comarcas ganaderas."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una enfermedad epizoótica y qué implican estos brotes?",
+        "text": "Una epizootia es el equivalente en animales a una epidemia en humanos: una enfermedad infecciosa que afecta a un número elevado de ejemplares en una zona concreta al mismo tiempo. Algunas, como la gripe aviar o el ántrax (carbunco bacteridiano), son zoonosis, lo que significa que pueden transmitirse de animales a personas si no se aplican controles sanitarios estrictos, mientras que otras como la lengua azul solo afectan al ganado."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — La aparición de varias enfermedades pone en alerta a la ganadería",
+          "url": "https://www.abc.es/espana/andalucia/cordoba/aparicion-varias-enfermedades-poco-tiempo-pone-alerta-20261214070140-nts.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/ganaderia-vacuno-cordoba-k7wD-U40848110777EYD-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Serbia investiga la explosión en la fábrica de municiones de Barič con 14 muertos y más de 1.700 heridos",
+      "shortSummary": "Las deflagraciones registradas en una planta de explosivos en Barič han dejado al menos 14 fallecidos, cerca de 1.800 heridos y miles de desplazados. Mientras las autoridades piden cautela y evitan confirmar una causa oficial, la prensa debate entre las sospechas de sabotaje vinculado a Ucrania y la crisis política del Gobierno serbio en funciones.",
+      "longTitle": "La tragedia industrial de Barič sacude a Serbia entre incógnitas sobre un posible sabotaje y un Ejecutivo en funciones",
+      "longLead": "Una serie de violentas explosiones arrasó la planta de municiones y explosivos de Barič, cerca de Belgrado, dejando un balance provisional de 14 víctimas mortales y más de 1.700 heridos.",
+      "longParagraphs": [
+        "Los servicios de emergencia serbios mantienen acordonada la zona industrial de Barič tras las sucesivas detonaciones ocurridas durante el fin de semana, cuya onda expansiva dañó viviendas y obligó a evacuar a miles de vecinos que todavía no han podido regresar a sus casas. Según los balances difundidos por la BBC y The New York Times, el número de fallecidos asciende ya a 14 y los heridos superan los 1.700, muchos de ellos alcanzados por cristales y escombros.",
+        "<h4 class=\"article-subhead\">Cautela oficial frente a las alertas de seguridad</h4>Por el momento, las autoridades serbias subrayan que la investigación sigue abierta y han pedido públicamente evitar especulaciones prematuras sobre el origen del siniestro. No obstante, medios como El Mundo y The New York Times sitúan el suceso bajo el foco de las alertas emitidas en los últimos meses por agencias de seguridad europeas ante posibles actos de sabotaje contra instalaciones de defensa vinculadas al suministro de armamento hacia Ucrania, especialmente tras otros incidentes recientes en plantas militares.",
+        "<h4 class=\"article-subhead\">Un país en transición política y desgaste institucional</h4>En paralelo al análisis técnico, El País enmarca el desastre en una profunda crisis de credibilidad institucional en Serbia, donde el Ejecutivo vinculado a Aleksandar Vučić gobierna en funciones tras su derrota electoral frente a la denominada Lista Estudiantil. Para los sectores críticos con la gestión saliente, la catástrofe de Barič se suma a una cadena de accidentes mortales previos que alimentaron el descontento ciudadano, aunque los hechos confirmados hasta hoy no permiten atribuir todavía responsabilidad penal ni política específica sobre la explosión."
+      ],
+      "beginnerBox": {
+        "title": "Gobierno en funciones y sabotaje híbrido",
+        "text": "Un gobierno en funciones es un Ejecutivo que sigue despachando asuntos urgentes tras perder unas elecciones mientras se forma el nuevo gabinete, pero con capacidad limitada para aprobar grandes reformas. En seguridad europea, el término sabotaje híbrido designa ataques encubiertos contra fábricas, redes eléctricas o infraestructuras civiles para debilitar a un adversario sin declarar una guerra abierta."
+      },
+      "whoIsWho": [
+        {
+          "name": "Aleksandar Vučić",
+          "role": "Figura central de la política serbia",
+          "desc": "Líder cuyo bloque gobernante ha quedado en funciones tras la derrota frente a la Lista Estudiantil, en medio de un fuerte desgaste por tragedias previas.",
+          "wiki": "https://es.wikipedia.org/wiki/Aleksandar_Vu%C4%8Di%C4%87"
+        }
+      ],
+      "moreContext": "<p><strong>¿Por qué hay tantos heridos lejos de la planta?</strong> En instalaciones donde se almacenan propulsantes o explosivos industriales, las detonaciones en cadena generan una <em>onda expansiva</em> (una pared de aire comprimido que viaja a gran velocidad) capaz de reventar ventanas y fachadas a varios kilómetros a la redonda, causando la mayoría de las lesiones por cortes.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Tragedia en Barič y crisis política",
+          "url": "https://elpais.com/internacional/2026-12-14/serbia-afronta-una-de-sus-peores-tragedias-con-un-gobierno-en-funciones-y-sin-credibilidad.html"
+        },
+        {
+          "name": "El Mundo — Serbia blinda su industria militar",
+          "url": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html"
+        },
+        {
+          "name": "BBC Mundo — Qué se sabe de las explosiones",
+          "url": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times — Patrón bajo investigación",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/S3BEXHQD3BHSNCHP3S7D2G2NLA.JPG?auth=6f3ce8179fc0cd1ade6803c3c96b319783454b0dd097008131d2806f9e943298",
+      "imageCaption": "Imagen vía El País",
+      "chartId": "chartVictimasSerbia"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Israel aprueba investigar el 7 de octubre con una comisión estatal entre protestas encabezadas por Netanyahu",
+      "shortSummary": "El nuevo primer ministro israelí, Gadi Eisenkot, ha anunciado la creación de una comisión estatal independiente para investigar los fallos de seguridad del 7 de octubre de 2023. Su estreno llega marcado por una fuerte polarización: miles de seguidores de Benjamin Netanyahu protestaron en Tel Aviv contra el nuevo Ejecutivo.",
+      "longTitle": "El Gobierno de Eisenkot impulsa la comisión estatal sobre el 7 de octubre mientras Netanyahu moviliza la calle en Israel",
+      "longLead": "Tres años después de los ataques de Hamás contra el festival Nova y las comunidades del sur, el nuevo primer ministro israelí da paso a la investigación independiente que su antecesor rechazó.",
+      "longParagraphs": [
+        "Durante una visita simbólica al recinto donde se celebró el festival de música Nova en octubre de 2023, el primer ministro Gadi Eisenkot confirmó que su gabinete aprobará este lunes la constitución de una comisión estatal de investigación sobre aquella jornada. Se trata de un paso largamente reclamado por familiares de las víctimas y sectores de la oposición, al que el anterior Ejecutivo de Benjamin Netanyahu se había opuesto reiteradamente mientras continuaban las operaciones militares.",
+        "<h4 class=\"article-subhead\">Dos lecturas opuestas sobre el clima político</h4>La transición de poder ha generado interpretaciones divergentes en la prensa internacional. Según destaca El País en su análisis, el relevo no supone un giro ideológico abrupto, pero sí introduce cambios relevantes frente a la retórica expansionista anterior y abre cierto margen para una etapa menos crispada. Por el contrario, tanto The New York Times como ABC ponen el acento en la fractura social inmediata: miles de simpatizantes de Netanyahu salieron a protestar en el centro de Tel Aviv contra el nuevo Gobierno.",
+        "<h4 class=\"article-subhead\">Tensión callejera y memoria histórica</h4>El diario ABC describe la concentración convocada por el entorno del líder del Likud como una protesta violenta y racista, y recoge las advertencias de comentaristas que comparan la virulencia verbal actual con la campaña que precedió al asesinato del primer ministro Isaac Rabin en 1995. Desde un plano estrictamente fáctico, France 24 y The New York Times confirman que Eisenkot ha prometido trabajar para reparar las divisiones internas del país, aunque el pulso político entre el nuevo Ejecutivo y la oposición encabezada por Netanyahu amenaza con prolongarse en las calles."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una comisión estatal de investigación en Israel?",
+        "text": "Es el órgano investigador de mayor rango jurídico en el país. A diferencia de una auditoría interna del propio Gobierno o del Ejército, la comisión estatal suele estar presidida por un juez del Tribunal Supremo designado de forma independiente y tiene poder legal para citar a testigos bajo juramento y revisar documentos clasificados."
+      },
+      "whoIsWho": [
+        {
+          "name": "Gadi Eisenkot",
+          "role": "Primer ministro de Israel",
+          "desc": "Exjefe del Estado Mayor de las Fuerzas Armadas y actual mandatario que ha prometido impulsar una investigación independiente sobre el 7 de octubre.",
+          "wiki": "https://es.wikipedia.org/wiki/Gadi_Eisenkot",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Benjamin Netanyahu",
+          "role": "Líder del Likud y ex primer ministro",
+          "desc": "Principal figura de la oposición tras dejar la jefatura del Gobierno; mantiene abiertos procesos judiciales y rechaza el rumbo del nuevo Ejecutivo.",
+          "wiki": "https://es.wikipedia.org/wiki/Benjam%C3%ADn_Netanyahu",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/330px-Benjamin_Netanyahu%2C_February_2023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>Comisión estatal frente a comisión gubernamental:</strong> El debate jurídico en Israel gira en torno a quién nombra a los investigadores. En una <em>comisión gubernamental</em>, los miembros los elige el Consejo de Ministros en ejercicio; en una <em>comisión estatal</em>, la designación recae en la judicatura, lo que blinda su autonomía frente al poder político.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "France 24 — Comisión estatal sobre el 7 de octubre",
+          "url": "https://www.france24.com/es/video/20261214-eisenkot-anuncia-una-comisi%C3%B3n-estatal-para-investigar-los-ataques-del-7-de-octubre-en-israel"
+        },
+        {
+          "name": "The New York Times — Eisenkot inicia mandato entre protestas",
+          "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
+        },
+        {
+          "name": "El País — La esperanza se abre paso en Israel",
+          "url": "https://elpais.com/internacional/2026-12-13/la-esperanza-se-abre-paso-en-israel.html"
+        },
+        {
+          "name": "ABC — Tensión en Tel Aviv y el recuerdo de Rabin",
+          "url": "https://www.abc.es/internacional/discurso-odio-netanyahu-resucita-fantasma-asesinato-rabin-20261214024631-nt.html"
+        }
+      ],
+      "image": "https://s.france24.com/media/display/054dc8da-f75b-11f1-9b4d-af8654021c81/w:1024/p:16x9/ES-20261213-190409-190553-CS.jpg",
+      "imageCaption": "Imagen vía France 24"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "La cumbre del G20 arranca en Miami marcada por exclusiones diplomáticas y el pulso sobre Ucrania",
+      "shortSummary": "El presidente estadounidense Donald Trump ejerce de anfitrión de la cumbre del G20 en Miami en medio de críticas por la exclusión de varios países y organismos multilaterales. En paralelo, el primer ministro británico Andy Burnham ha anunciado que exigirá a Vladímir Putin un alto el fuego inmediato en Ucrania si interviene por videoconferencia.",
+      "longTitle": "Un G20 dividido en Miami pone a prueba el multilateralismo entre listas de excluidos y presiones por Ucrania",
+      "longLead": "La reunión anual de las principales economías mundiales comienza en Florida bajo el sello de la Administración Trump y con fuertes discrepancias sobre quién tiene asiento y qué agenda debe priorizarse.",
+      "longParagraphs": [
+        "Estados Unidos recibe esta semana en Miami a jefes de Estado y de Gobierno en una cumbre del G20 que llega rodeada de controversia diplomática incluso antes de sus sesiones plenarias. Según informa Al Jazeera, la decisión de la Casa Blanca encabezada por Donald Trump de limitar la presencia de determinados países invitados y reducir el papel de varias instituciones internacionales ha suscitado malestar entre socios tradicionales y potencias emergentes, que ven debilitado el carácter inclusivo del foro.",
+        "<h4 class=\"article-subhead\">El frente europeo ante una eventual aparición de Putin</h4>Al margen de los debates sobre comercio, energía y arquitectura financiera, la guerra en Ucrania vuelve a tensar las previas de la reunión. De acuerdo con la BBC, el primer ministro británico, Andy Burnham, ha adelantado que aprovechará cualquier encuentro o sesión en la que participe por vía telemática el presidente ruso, Vladímir Putin, para exigirle de forma directa un alto el fuego inmediato.",
+        "<h4 class=\"article-subhead\">Un foro económico convertido en termómetro geopolítico</h4>Aunque el G20 nació para coordinar respuestas ante crisis económicas globales, su formato sin tratados vinculantes depende por completo de la voluntad política de quien ostenta la presidencia rotatoria. Mientras Washington busca proyectar una agenda centrada en acuerdos bilaterales y prioridades nacionales, las capitales europeas y los países del llamado Sur Global miden hasta qué punto el foro sigue siendo útil para alcanzar consensos mínimos."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo funciona el G20 y qué poder real tiene?",
+        "text": "El Grupo de los Veinte (G20) reúne a 19 grandes economías, la Unión Europea y la Unión Africana. No es un organismo con leyes obligatorias como la ONU en su Consejo de Seguridad, sino un foro de coordinación informal: sus acuerdos son compromisos políticos que luego cada país decide si aplica, y el país anfitrión marca la lista de invitados especiales."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Anfitrión de la cumbre del G20 en Miami, impulsor de una agenda bilateral que ha generado fricciones con organismos multilaterales.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump"
+        },
+        {
+          "name": "Andy Burnham",
+          "role": "Primer ministro del Reino Unido",
+          "desc": "Jefe del Ejecutivo británico que ha prometido reclamar un alto el fuego inmediato en Ucrania si Vladímir Putin interviene en la cita.",
+          "wiki": "https://es.wikipedia.org/wiki/Andy_Burnham"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Al Jazeera — Cumbre del G20 en Miami y polémica por exclusiones",
+          "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss"
+        },
+        {
+          "name": "BBC World — Burnham exigirá un alto el fuego a Putin",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2CT8VR__v6__HighRes__UsVicePresidentJdVanceAttendsABusinessRoundtabl-1797226325.jpg?resize=1920%2C1440",
+      "imageCaption": "Imagen vía Al Jazeera"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "Cientos de solicitudes sin respuesta: la desaceleración china golpea las expectativas de sus universitarios",
+      "shortSummary": "Millones de jóvenes graduados en China afrontan un mercado laboral incapaz de absorber su formación tras años de desaceleración económica. Algunos candidatos relatan haber enviado hasta 500 currículos sin recibir una sola oferta, resquebrajando la promesa social de que el título universitario garantiza estabilidad y ascenso económico.",
+      "longTitle": "El cuello de botella laboral de China: graduados con 500 candidaturas y cero ofertas",
+      "longLead": "La desaceleración de la segunda economía mundial está transformando la transición de la universidad al empleo en una carrera de obstáculos para toda una generación.",
+      "longParagraphs": [
+        "Durante décadas, el pacto implícito en la sociedad china era claro: superar los exigentes exámenes de acceso y obtener un título universitario aseguraba un empleo cualificado, ingresos crecientes y estabilidad familiar. Sin embargo, un reportaje publicado por BBC Mundo documenta cómo esa expectativa se ha ido quebrando en los últimos años, con recién graduados que envían alrededor de 500 solicitudes de trabajo sin lograr ni una sola oferta en firme.",
+        "<h4 class=\"article-subhead\">Choque entre oferta educativa y demanda empresarial</h4>El fenómeno responde a un desajuste estructural agravado por el enfriamiento económico. Mientras el sistema universitario chino ha seguido batiendo récords de egresados cada curso, sectores que tradicionalmente absorbían talento joven —como las grandes tecnológicas, la educación privada o los servicios inmobiliarios y financieros— han recortado contrataciones o frenado su expansión ante la debilidad del consumo interno y la incertidumbre exterior.",
+        "<h4 class=\"article-subhead\">Impacto en el consumo y en la demografía</h4>Cuando los jóvenes con estudios superiores quedan atrapados en el desempleo o aceptan puestos muy por debajo de su cualificación, las consecuencias trascienden lo individual. Los economistas advierten de que la precariedad juvenil reduce el gasto de los hogares, retrasa la emancipación y desalienta la formación de nuevas familias, complicando los esfuerzos de Pekín por reorientar su modelo hacia el consumo doméstico."
+      ],
+      "beginnerBox": {
+        "title": "Desaceleración económica y desajuste estructural",
+        "text": "La desaceleración económica significa que un país sigue creciendo, pero a un ritmo mucho menor que en años anteriores, por lo que crea menos empleos nuevos. El desajuste estructural aparece cuando las universidades forman a millones de personas para trabajos de oficina cualificados, mientras la economía genera sobre todo empleos manuales o de baja remuneración."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es la sobrecualificación y por qué preocupa?</strong> Se produce cuando titulados universitarios terminan trabajando en empleos que no requieren estudios superiores (como reparto o tareas administrativas básicas). Aunque reduce temporalmente las cifras oficiales de paro, supone una pérdida de productividad y suele frenar el consumo y el ahorro juvenil a largo plazo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC Mundo — 500 aplicaciones y cero ofertas en China",
+          "url": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "Logran cultivar embriones de ratón fuera del útero hasta la mitad de la gestación con corazón latente",
+      "shortSummary": "Investigadores han conseguido desarrollar embriones de ratón en laboratorio fuera del útero materno durante nueve días y medio, aproximadamente la mitad de su gestación. En esa fase, los embriones ya muestran latido cardiaco y circulación sanguínea, un avance técnico que reabre el debate científico y bioético sobre su posible traslado a modelos humanos.",
+      "longTitle": "Embriones de ratón cultivados fuera del útero alcanzan la mitad de la gestación y abren un intenso debate bioético",
+      "longLead": "Nuevos sistemas de cultivo ex útero permiten observar en tiempo real la formación de órganos clave hasta los nueve días y medio de desarrollo embrionario.",
+      "longParagraphs": [
+        "Según detalla El País Ciencia, los equipos investigadores han perfeccionado métodos de cultivo en laboratorio capaces de sostener embriones de ratón fuera del útero hasta los nueve días y medio, el equivalente aproximado a la mitad del embarazo completo en esta especie. A esa altura del desarrollo, las estructuras embrionarias ya cuentan con un corazón primitivo que late de forma rítmica y con circulación sanguínea activa, algo extremadamente difícil de mantener sin placenta materna.",
+        "<h4 class=\"article-subhead\">Una ventana directa al origen de malformaciones</h4>Desde el punto de vista biomédico, poder observar paso a paso la organogénesis —la etapa en la que las células madre se organizan para construir órganos y tejidos— permite estudiar cómo se originan defectos congénitos o fallos tempranos de implantación sin interferencias externas. Hasta ahora, gran parte de ese proceso ocurría oculto dentro del útero, obligando a reconstruir las fases intermedias de manera indirecta.",
+        "<h4 class=\"article-subhead\">Límites legales y dilemas éticos si se traslada a humanos</h4>Aunque el avance se ha logrado en ratones, la comunidad científica subraya que abre inevitablemente la pregunta sobre hasta dónde podría replicarse en modelos de embriones humanos creados con fines de investigación. Las legislaciones de numerosos países fijan límites estrictos —como la tradicional regla de los 14 días para cultivar embriones humanos en placa— precisamente para evitar traspasar el umbral en el que aparece el sistema nervioso primitivo, por lo que cualquier aplicación futura exigirá consenso ético y regulación específica."
+      ],
+      "beginnerBox": {
+        "title": "Cultivo ex útero y regla de los 14 días",
+        "text": "El cultivo ex útero consiste en recrear en incubadoras especiales los nutrientes, el oxígeno y el movimiento de líquidos que normalmente aporta el útero materno. En investigación humana, la mayoría de países prohíbe mantener embriones en laboratorio más allá de los 14 días tras la fecundación, justo antes de que empiece a formarse la estructura precursora del sistema nervioso."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué ocurre a mitad de gestación en un ratón?</strong> La gestación completa de un ratón dura unos 19 o 20 días. Al llegar al día 9,5 ya se ha completado el cierre inicial del tubo neural (base del cerebro y la médula) y el corazón tubular bombea sangre, lo que convierte a esta técnica en un laboratorio vivo para entender abortos espontáneos y cardiopatías congénitas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — Embriones de ratón fuera del útero",
+          "url": "https://elpais.com/ciencia/2026-12-14/el-desarrollo-de-embriones-de-raton-fuera-del-utero-hasta-la-mitad-de-la-gestacion-abre-la-posibilidad-de-hacerlo-en-humanos.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/JUR5353P7NC6XFVWDMZC7YG2VE.jpg?auth=82b8390874d5228a981aae4a826800eb4e53d0642023b0926eb3bb4357b63677",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Un ordenador cuántico de 97 cúbits logra un avance decisivo en corrección de errores tras más de 2.000 puertas",
+      "shortSummary": "Un nuevo experimento con 97 cúbits físicos y más de 2.000 puertas cuánticas ha demostrado que es posible ejecutar operaciones complejas manteniendo los errores bajo control. El resultado acerca a la industria tecnológica a máquinas cuánticas realmente fiables para cálculos químicos, de materiales o criptografía avanzada.",
+      "longTitle": "Un procesador de 97 cúbits supera el gran obstáculo de la computación cuántica: corregir errores en marcha",
+      "longLead": "El experimento logra encadenar más de 2.000 operaciones lógicas sin que el ruido ambiental arruine el cálculo, un requisito imprescindible para construir ordenadores cuánticos útiles.",
+      "longParagraphs": [
+        "La computación cuántica prometía desde hace años resolver problemas imposibles para los superordenadores tradicionales, pero chocaba siempre contra un mismo muro: la extrema fragilidad de sus unidades de cálculo. Ahora, según recoge Muy Interesante, un experimento realizado con 97 cúbits físicos ha conseguido completar más de 2.000 puertas cuánticas —las operaciones elementales equivalentes a las sumas o comparaciones lógicas de un chip convencional— aplicando técnicas eficaces de corrección de errores.",
+        "<h4 class=\"article-subhead\">Por qué fallan tanto los procesadores cuánticos</h4>A diferencia de un bit clásico, que solo vale 0 o 1 y resiste bien pequeñas interferencias eléctricas, un cúbit físico aprovecha propiedades subatómicas que se alteran con la mínima vibración, cambio térmico o radiación electromagnética. Ese fenómeno, llamado decoherencia, introduce errores constantes: si no se detectan y corrigen a tiempo, el resultado final de un cálculo largo se convierte en mero ruido estadístico.",
+        "<h4 class=\"article-subhead\">El salto hacia la tolerancia a fallos</h4>La clave del avance reside en combinar varios cúbits físicos para proteger la información como si formaran unidades lógicas más robustas y corregir fallos sin destruir el estado cuántico mientras el programa sigue ejecutándose. Aunque todavía quedan años de ingeniería para escalar estos sistemas a miles o millones de cúbits, demostrar estabilidad tras más de 2.000 puertas marca una diferencia sustancial entre los prototipos experimentales y las futuras máquinas tolerantes a fallos."
+      ],
+      "beginnerBox": {
+        "title": "Cúbit físico, puerta cuántica y corrección de errores",
+        "text": "Un cúbit es la unidad básica de un ordenador cuántico; mientras un bit normal es 0 o 1, el cúbit puede estar en una combinación de ambos estados hasta que se mide. Las puertas cuánticas son las instrucciones que manipulan esos cúbits durante un cálculo, y la corrección de errores agrupa varios cúbits físicos reales para detectar fallos y salvar el dato sin parar la operación."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Cúbits físicos frente a cúbits lógicos:</strong> En los titulares suele hablarse del número de <em>cúbits físicos</em> (las partículas o circuitos reales del chip), pero como cometen muchos errores, los ingenieros necesitan agrupar decenas de ellos para crear un solo <em>cúbit lógico</em> fiable capaz de ejecutar algoritmos útiles en medicina o ciencia de materiales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Muy Interesante — Ordenador cuántico de 97 cúbits",
+          "url": "https://muyinteresante.okdiario.com/tecnologia/ordenador-cuantico-97-cubits-correccion-errores-quantinuum.html"
+        }
+      ],
+      "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/algoritmo-cubits-og.jpg",
+      "imageCaption": "Imagen vía Muy Interesante"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "Por qué la leche de cada mamífero es única y beber la de otra especie suele sentar mal",
+      "shortSummary": "Aunque los humanos consumimos leche de vaca a diario, en la naturaleza cada especie fabrica una fórmula química a medida para su propia cría. Al llegar a la edad adulta, casi todos los mamíferos apagan el gen de la lactasa, la enzima necesaria para digerirla, lo que explica malestares digestivos en mascotas y humanos.",
+      "longTitle": "La receta irrepetible de cada leche: por qué la biología animal desaconseja compartirla entre especies",
+      "longLead": "Desde leches casi acuosas ricas en azúcares hasta auténticas cremas hipercalóricas de foca, la evolución diseñó un alimento exclusivo para cada cría y con fecha de caducidad biológica.",
+      "longParagraphs": [
+        "La imagen clásica de un gato bebiendo feliz de un platito de leche de vaca es, en realidad, un malentendido biológico muy extendido. Como explica un artículo divulgativo de Muy Interesante, que un animal pueda tragar y disfrutar del sabor graso de la leche de otra especie no significa que su aparato digestivo esté preparado para procesarla sin consecuencias. Cada mamífero produce una leche ajustada al milímetro al ritmo de crecimiento, al entorno y a las necesidades metabólicas de su descendencia.",
+        "<h4 class=\"article-subhead\">Fórmulas extremas según el entorno</h4>Las diferencias de composición entre especies son llamativas. Las crías de foca encapuchada, que necesitan acumular rápidamente una gruesa capa de grasa aislante en aguas heladas, beben una leche con alrededor de un 60 % de grasa y muy poca agua. En el extremo opuesto, la leche humana o la de yegua es mucho más diluida y rica en lactosa, el azúcar natural pensado para alimentar cerebros de desarrollo lento pero muy exigentes en energía.",
+        "<h4 class=\"article-subhead\">El interruptor genético del destete</h4>Además de cambiar la proporción de proteínas y grasas, casi todos los mamíferos nacen produciendo <em>lactasa</em> —la enzima intestinal que actúa como unas tijeras moleculares para dividir la lactosa en azúcares simples absorbibles— y dejan de fabricarla tras el destete. En ese momento, si un animal adulto ingiere leche, el azúcar llega intacto al colon y fermenta por acción de las bacterias, provocando gases y diarrea. Solo algunas poblaciones humanas desarrollaron hace pocos milenios una mutación llamada persistencia de la lactasa, vinculada a la ganadería, que mantuvo abierto ese grifo enzimático."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Muy Interesante — ¿Puede un animal beber leche de otra especie?",
+          "url": "https://muyinteresante.okdiario.com/naturaleza/animal-beber-leche-otra-especie.html"
+        }
+      ],
+      "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/a26121101-animal-beber-leche-otra-especie-portada-og.jpg",
+      "imageCaption": "Imagen vía Muy Interesante"
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "k-afe",
+      "shortTitle": "«La paradoja del asesino» en Netflix: un thriller psicológico coreano sobre azar, culpa y persecución",
+      "shortSummary": "Si aún no has visto «La paradoja del asesino» en Netflix, esta miniserie coreana de ocho episodios combina thriller psicológico y pulso policial. Un estudiante anodino descubre tras un homicidio fortuito que sus víctimas son criminales impunes, desatando un tenso duelo mental con un detective implacable.",
+      "longTitle": "Un juego moral sin coartadas: por qué merece la pena descubrir «La paradoja del asesino»",
+      "longLead": "Alejada del tópico del héroe justiciero convencional, esta producción coreana de ocho capítulos convierte la casualidad y el suspense policial en un incómodo dilema ético.",
+      "longParagraphs": [
+        "Para quienes disfrutan de los thrillers psicológicos coreanos con ritmo ágil y dilemas morales retorcidos, «La paradoja del asesino» (disponible en Netflix) es una recomendación muy sólida si pasó desapercibida en su momento. La historia parte de Lee Tang, un joven universitario apático que trabaja a tiempo parcial en una tienda de conveniencia y cuya vida da un vuelco tras matar accidentalmente a un cliente violento en defensa propia.",
+        "<h4 class=\"article-subhead\">Un duelo de inteligencia e instinto</h4>Lejos de quedarse en un drama policial clásico, la trama gira cuando el protagonista comprueba que la persona fallecida era un asesino en serie buscado y que los indicios parecen esfumarse de forma casi inexplicable. Frente a él aparece el detective Jang Nan-gam, un investigador observador y obstinado que sospecha desde el primer instante y convierte cada episodio en una partida de ajedrez psicológica donde ni las pruebas ni las conciencias son limpias.",
+        "<h4 class=\"article-subhead\">Montaje visual y tensión contenida</h4>Basada en un popular webtoon surcoreano, la serie destaca por su montaje ágil, sus transiciones visuales ingeniosas y un reparto encabezado por Choi Woo-shik y Son Suk-ku que sostiene la ambigüedad moral sin caer en sermones fáciles. Con solo ocho episodios cerrados, resulta ideal para disfrutar sin compromisos largos cuando apetece suspense inteligente y atmósfera oscura."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "«Pesadilla de un secuestro en California»: el true crime sobre el caso real en que la policía acusó a la víctima",
+      "shortSummary": "Esta docuserie de tres episodios en Netflix reconstruye el secuestro real de Denise Huskins en 2015 en Vallejo, California. Cuando su pareja denunció el rapto, los investigadores concluyeron sin pruebas sólidas que habían fingido un montaje como en la película «Perdida», hasta que otra agente ató cabos.",
+      "longTitle": "Cuando el prejuicio policial eclipsa la investigación: la historia detrás de «Pesadilla de un secuestro en California»",
+      "longLead": "En solo tres capítulos sobrios y absorbentes, el documental expone cómo un error de enfoque institucional convirtió a las víctimas de un delito real en sospechosas públicas.",
+      "longParagraphs": [
+        "Dentro del género true crime, pocas docuseries logran mantener la tensión investigativa con tanto rigor periodístico como «Pesadilla de un secuestro en California» (Netflix). Dirigida por Felicity Morris y Bernadette Higgins, la miniserie de tres episodios regresa a marzo de 2015 en Vallejo, cuando Aaron Quinn llamó a emergencias asegurando que unos asaltantes habían entrado de noche en su casa, los habían drogado y se habían llevado a su pareja, Denise Huskins.",
+        "<h4 class=\"article-subhead\">El peligro del sesgo de confirmación</h4>En lugar de centrarse en buscar al secuestrador, los interrogatorios iniciales derivaron rápidamente hacia la sospecha contra el propio denunciante. Cuando Huskins reapareció con vida días después, el departamento de policía compareció ante los medios sugiriendo públicamente que la pareja había orquestado un falso secuestro inspirado en la novela y película «Perdida» (Gone Girl), sometiéndolos a un linchamiento mediático devastador.",
+        "<h4 class=\"article-subhead\">Una investigación paralela que cambió el caso</h4>La docuserie resulta fascinante porque muestra paso a paso cómo una detective de otra localidad, Misty Carausu, detectó patrones idénticos en otro intento de intrusión y consiguió desmontar la versión oficial gracias al trabajo policial meticuloso y al rastreo de pruebas digitales. Sin recurrir al morbo gratuito, el relato funciona a la vez como crónica criminal y como advertencia sobre el daño de las conclusiones precipitadas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Investigan al ex príncipe Andrés por presunto abuso de cargo público en sus tratos comerciales con Libia",
+      "shortSummary": "El hermano menor del rey Carlos III afronta una nueva investigación centrada en su etapa como representante especial del Reino Unido para Comercio e Inversión entre 2001 y 2011. Las pesquisas analizan si incurrió en abuso de cargo público por sus contactos y gestiones vinculadas a la Libia de Muamar el Gadafi.",
+      "longTitle": "La sombra de la etapa comercial del ex príncipe Andrés vuelve a incomodar a la Casa Real británica",
+      "longLead": "Un nuevo frente por su gestión oficial entre 2001 y 2011 reabre el escrutinio sobre los viajes y contactos del duque de York con el régimen de Gadafi.",
+      "longParagraphs": [
+        "Cuando parecía que el margen de maniobra pública del hermano menor del rey Carlos III no podía reducirse más, una nueva investigación vuelve a situar a Andrés de York en el centro de la crónica social y judicial británica. Según publica El Mundo, las pesquisas examinan un posible abuso de cargo público durante el decenio comprendido entre 2001 y 2011, periodo en el que ejerció como representante especial del Reino Unido para Comercio e Inversión.",
+        "<h4 class=\"article-subhead\">Contactos diplomáticos bajo la lupa</h4>El foco de las averiguaciones apunta específicamente a sus tratos y mediaciones relacionados con la Libia gobernada entonces por Muamar el Gadafi, una etapa en la que distintos Gobiernos occidentales trataban de normalizar relaciones económicas con Trípoli tras años de aislamiento. Años después, aquellas visitas y vínculos personales ya habían despertado críticas en Westminster por la mezcla de agenda institucional, contactos empresariales y escasa transparencia.",
+        "<h4 class=\"article-subhead\">Un frente distinto para el Palacio de Buckingham</h4>Aunque Andrés lleva apartado de las funciones reales oficiales desde 2019 a raíz de otros escándalos que dañaron gravemente su imagen, cada nuevo episodio ligado a su etapa pública supone un quebradero de cabeza para el entorno de Carlos III. El proceso vuelve a alimentar el debate en el Reino Unido sobre los controles que rodearon durante años a los miembros de la familia real cuando representaban intereses comerciales del Estado."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Andrés de York",
+          "role": "Hermano menor del rey Carlos III",
+          "desc": "Ex representante especial del Reino Unido para Comercio e Inversión entre 2001 y 2011, apartado de la vida oficial de la Corona desde 2019.",
+          "wiki": "https://es.wikipedia.org/wiki/Andr%C3%A9s_de_York",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Prince_Andrew%2C_Duke_of_York_%28cropped%29.jpg/330px-Prince_Andrew%2C_Duke_of_York_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": [
+        {
+          "name": "El Mundo — Investigan al ex príncipe Andrés por su etapa comercial",
+          "url": "https://www.elmundo.es/internacional/2026/12/13/6b1efb37fc6c83921f8b457a.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/13/17971926029179.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Estreno de hoy viernes con diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto al final de la semana.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona de la noche a la mañana al quedar en el punto de mira del Estado.",
+      "why": "Una de las películas europeas más premiadas de 2026, con tensión dramática sostenida y actuaciones milimétricas ideales para ver en VOSE.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller dramático dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda y desarrollo personal cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga psicológica contemporánea de ritmo muy cuidado que engancha desde el primer minuto y se disfruta al máximo en versión original.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "El nuevo drama histórico de Pawel Pawlikowski («Cold War», «Ida»), que cierra su trilogía de la Guerra Fría tomando como punto de partida la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Señalada por la crítica como una de las grandes películas de 2026; su contención emocional y su cuidada puesta en escena se disfrutan especialmente en VOSE y butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los conflictos de sus personajes.",
+      "why": "Una de las propuestas autorales más celebradas de este final de año, ideal para ver en versión original subtitulada y saborear cada réplica del guion.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Salen las lobas",
+      "synopsis": "Drama social español dirigido por Claudia Estrada y protagonizado por Luna, una joven que ingresa en un centro de internamiento tras ser acusada por su padre y descubre en la música y en sus compañeras una familia elegida.",
+      "why": "Cine español cercano, honesto y muy bien valorado por su autenticidad emocional, perfecto para una sesión tranquila de tarde.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Burundanga",
+      "synopsis": "Comedia española dirigida por José Corbacho y protagonizada por Adriana Torrebejano y Carol Rovira: una joven recurre al «suero de la verdad» para saber si su pareja la quiere, destapando una cadena de secretos disparatados.",
+      "why": "Adaptación ágil del gran éxito teatral madrileño, ideal para una noche ligera de risas inteligentes sin pretensiones.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · Laser Ultra",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Noche de paz 2",
+      "synopsis": "Secuela de acción y comedia gamberra dirigida por Tommy Wirkola con David Harbour y Kristen Bell, en la que un peculiar Papá Noel vuelve a entrar en acción para proteger un centro comercial frente a una red criminal.",
+      "why": "Entretenimiento adulto desenfadado y con buen ritmo, ideal para aprovechar las salas 4DX o Laser Ultra de Ciudad de la Imagen.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida real de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que hicieron posible su obra antes de su olvido final.",
+      "why": "Una joya visual y musical con un diseño sonoro extraordinario para disfrutar sin prisas en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, empoderamiento y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en sus últimas semanas de cartelera antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un adolescente con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que está agotando entradas en plena Gran Vía; perfecta para desconectar a carcajadas.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver entradas ↗",
+      "url": "https://teatromadrid.com/"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios imposibles y una cuidada estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Mercado Navideño Fantasía en Pinto",
+      "synopsis": "Desde hoy viernes 11 hasta el domingo 13 de diciembre, el centro de Pinto estrena su programación con el Mercado Navideño Fantasía, un recorrido al aire libre entre puestos artesanales, acróbatas, música coral y el Tren Fantasía.",
+      "why": "Una excursión cercana en Cercanías para cambiar de aires este fin de semana y pasear sin prisas por un mercado distinto en la recta final del otoño.",
+      "place": "Centro urbano de Pinto (Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Ver programación del mercado ↗",
+      "url": "https://madridsecreto.co/talleres-villancicos-acrobatas-tren-navideno-mercado-fantasia-pinto-madrid/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil se reúnen a lo largo del Paseo de Recoletos en una cita cultural al aire libre centrada en el diseño hecho a mano.",
+      "why": "Plan tranquilo de paseo otoñal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales sin aglomeraciones de centro comercial.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo y pausado de otoño, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "🍂 Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Jornada de cultura urbana, café y música en Dr. Martens Fuencarral",
+      "synopsis": "Este sábado 12 de diciembre, la tienda de Dr. Martens en el número 37 de la calle Fuencarral organiza una jornada especial de puertas abiertas centrada en la creatividad, el café de especialidad y la música en directo en horario diurno.",
+      "why": "Un plan diferente de sábado por la tarde en pleno centro, con buen café de especialidad, ambiente cultural relajado y cero alcohol.",
+      "place": "C/ de Fuencarral, 37 (Centro, Madrid)",
+      "price": "Entrada libre",
+      "cta": "🍂 Ver detalles del encuentro ↗",
+      "url": "https://madridsecreto.co/dr-martens-reune-cultura-urbana-cafe-y-musica-en-su-tienda-de-fuencarral/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde sin prisas y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos y sin actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en el corazón de Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    }
+  ]
+}
