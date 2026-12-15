@@ -1,0 +1,1514 @@
+{
+  "meta": {
+    "dateFull": "Martes, 15 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "otono",
+    "seasonIcon": "🍂",
+    "seasonLabel": "Novedades de otoño"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Metro de Madrid completa la mitad de la excavación del túnel de la Línea 5 que conectará Alameda de Osuna con el aeropuerto de Barajas hacia 2028."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "La transición de poder entre el Gobierno en funciones y el PP se tensa por el posible indulto al exfiscal general ante la inminente negociación de 12.000 millones en Bruselas."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "Venezuela promulga un indulto masivo para más de mil procesados políticos mientras concluye una cumbre del G20 en Miami marcada por fracturas geopolíticas y aranceles."
+    }
+  ],
+  "charts": {
+    "chartBuffett": {
+      "title": "Distribución del patrimonio en la herencia de Warren Buffett",
+      "type": "bar",
+      "horizontal": true,
+      "unit": "%",
+      "labels": [
+        "Donación a filantropía",
+        "Herencia para sus hijos"
+      ],
+      "values": [
+        99,
+        1
+      ],
+      "colors": [
+        "#2d6a4f",
+        "#c07d32"
+      ]
+    },
+    "chartIncendioAlcala": {
+      "title": "Balance de personas afectadas en el incendio de la calle Alcalá",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " personas",
+      "labels": [
+        "Vecinos rescatados",
+        "Atendidos por intoxicación"
+      ],
+      "values": [
+        22,
+        4
+      ],
+      "colors": [
+        "#3d5a80",
+        "#e76f51"
+      ]
+    },
+    "chartIndultosVenezuela": {
+      "title": "Alcance del decreto de indultos políticos en Venezuela",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " personas",
+      "labels": [
+        "Total de procesados beneficiados",
+        "Presos encarcelados a liberar"
+      ],
+      "values": [
+        1000,
+        300
+      ],
+      "colors": [
+        "#664891",
+        "#d4a373"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-espresso",
+      "shortTitle": "Metro de Madrid completa la mitad del túnel de la Línea 5 hasta el aeropuerto de Barajas",
+      "shortSummary": "Los trabajos de ampliación del suburbano madrileño han alcanzado un nuevo hito técnico con la unión de los primeros frentes de excavación, con el objetivo de conectar la estación de Alameda de Osuna con la Línea 8 y poner el servicio en marcha en 2028.",
+      "longTitle": "La Línea 5 de Metro alcanza un hito clave en su expansión subterránea hacia el aeropuerto Adolfo Suárez Madrid-Barajas",
+      "longLead": "Los ingenieros completan el primer cale del túnel que enlazará Alameda de Osuna con el aeródromo, un proyecto estratégico presupuestado para culminar a lo largo del año 2028.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Un hito técnico en el subsuelo madrileño</h4>La ampliación de la Línea 5 de Metro de Madrid ha registrado un avance significativo con la ejecución del primer cale —la conexión física entre dos frentes de excavación independientes— que permitirá prolongar el trazado suburbano hasta las instalaciones del aeropuerto Adolfo Suárez Madrid-Barajas.",
+        "Los equipos técnicos operan de manera simultánea en una decena de frentes subterráneos, logrando un rendimiento medio de cincuenta metros mensuales de perforación. Esta compleja infraestructura enlazará la actual estación de Alameda de Osuna con la Línea 8, configurando una nueva ruta directa que absorberá parte del flujo de viajeros internacionales.",
+        "<h4 class=\"article-subhead\">Plazos de ejecución y previsión de apertura</h4>Según el cronograma oficial facilitado por las administraciones competentes, la fase de excavación y obra civil del túnel principal concluirá previsiblemente durante el primer semestre del próximo año 2027.",
+        "No obstante, la puesta en servicio definitiva para los usuarios y la integración completa de los sistemas de señalización y electrificación se proyectan para el ejercicio 2028, un plazo necesario para garantizar la seguridad operacional de la red de transporte público."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un 'cale' en ingeniería de túneles?",
+        "text": "En terminología de obra civil y minería, se denomina cale al momento exacto en el que dos frentes de excavación de un túnel se encuentran y perforan la última pared de roca o terreno que los separaba, confirmando la perfecta alineación matemática del trazado."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Ampliación de redes suburbanas:</strong> La integración de nodos aeroportuarios mediante transporte metropolitano pesado reduce la dependencia del vehículo privado en los accesos periféricos de la capital.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Metro completa la primera conexión del túnel que llevará la Línea 5 hasta el aeropuerto",
+          "url": "https://www.abc.es/espana/madrid/linea-metro-completa-excavacion-primer-tramo-tunel-20261214133403-nt.html"
+        },
+        {
+          "name": "elDiario.es Madrid — La Comunidad de Madrid fija en el año 2028 la llegada de la línea 5 de Metro al aeropuerto de Barajas",
+          "url": "https://www.eldiario.es/madrid/somos/comunidad-madrid-fija-ano-2028-llegada-linea-5-metro-aeropuerto-barajas-1_13735074.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/1521635835-RK5N4khJ2yoPDuHu1AiC77H-1200x840@diario_abc.jpeg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "El Ayuntamiento de Madrid reorganiza las terrazas del tramo reformado de la calle Alcalá limitando su impacto",
+      "shortSummary": "El consistorio autorizará hasta diez instalaciones de hostelería en la acera norte del paseo peatonalizado entre Cibeles y la Puerta de Alcalá, prohibiendo expresamente los cerramientos y las sombrillas para cumplir con las directrices de protección patrimonial.",
+      "longTitle": "Las nuevas terrazas del eje Alcalá se reordenan bajo criterios estrictos de integración paisajística y movilidad",
+      "longLead": "La intervención municipal fija un máximo de diez espacios de veladores exclusivamente en el margen norte, reservando la acera sur para el tránsito ciudadano y un carril bici.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Restricciones estrictas para preservar el entorno</h4>El área competente del Ayuntamiento de Madrid ha detallado las condiciones definitivas para la implantación de terrazas en el tramo recientemente reformado de la calle Alcalá, situado entre la plaza de Cibeles y la emblemática Puerta de Alcalá.",
+        "La normativa municipal limita la presencia de veladores a un total de diez establecimientos y restringe su ubicación de manera exclusiva a la acera norte. Quedan prohibidos de forma absoluta los cerramientos estables y el uso de sombrillas, obligando a los operadores a mantener un mobiliario homogéneo.",
+        "<h4 class=\"article-subhead\">Prioridad para el peatón y la bicicleta</h4>Por su parte, la acera sur del paseo carecerá por completo de actividad hostelera. Este lado del vial se destinará íntegramente a facilitar el tránsito fluido de los peatones y a la habilitación de un carril bici segregado.",
+        "Estas modificaciones urbanísticas responden a las recomendaciones emitidas por los organismos de salvaguarda patrimonial para proteger el paisaje urbano histórico circundante."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Gestión del espacio público:</strong> La ordenanza municipal de terrazas regula la ocupación de la vía pública equilibrando la actividad económica de la hostelería con el derecho ciudadano al descanso y la movilidad peatonal accesible.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — Las terrazas se duplican en el polémico tramo de la calle Alcalá reformado por Almeida",
+          "url": "https://www.eldiario.es/madrid/somos/diez-terrazas-hosteleria-ocuparan-parte-nueva-acera-ganada-trafico-alcala-reforma-almeida-1_13734205.html"
+        },
+        {
+          "name": "20minutos Madrid — Las terrazas entre Cibeles y la Puerta de Alcalá aumentan a diez, pero sin sombrillas",
+          "url": "https://www.20minutos.es/madrid/las-terrazas-entre-cibeles-puerta-alcala-aumentan-diez-pero-sin-sombrillas-solo-se-instalaran-acera-norte_7073211_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/23/6b0477094252d4-81020128.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "La huelga indefinida del profesorado en Madrid cumple dos meses sin vías de diálogo abiertas",
+      "shortSummary": "El conflicto laboral en el sector educativo madrileño se mantiene encallado tras semanas de protestas, con los docentes exigiendo la apertura de negociaciones oficiales ante el impacto acumulado en el desarrollo lectivo y el periodo de evaluaciones.",
+      "longTitle": "El conflicto educativo madrileño se enquista tras sesenta días de movilizaciones y falta de acuerdo institucional",
+      "longLead": "La comunidad docente reclama a los departamentos autonómicos la reactivación de las mesas de negociación para reconducir una huelga que afecta al calendario escolar.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Un parón prolongado sin cauces de interlocución</h4>El sector educativo de la Comunidad de Madrid afronta un escenario de alta tensión institucional al cumplirse dos meses desde el inicio de la huelga indefinida convocada por diversos colectivos de docentes.",
+        "Los representantes sindicales denuncian la ausencia prolongada de canales de diálogo estables con la administración autonómica, una situación que, a su juicio, dificulta la resolución de las reivindicaciones laborales y organizativas planteadas desde el inicio del curso.",
+        "<h4 class=\"article-subhead\">Preocupación por el impacto académico</h4>Por su parte, distintos sectores de la comunidad educativa han advertido sobre las consecuencias colaterales derivadas de la pérdida acumulada de horas lectivas, coincidiendo con las fechas clave para la evaluación y el cierre de los expedientes del primer trimestre.",
+        "Mientras las movilizaciones ciudadanas se suceden en varios puntos de la región, los sindicatos insisten en la necesidad urgente de convocar un foro técnico que permita desbloquear el conflicto laboral antes de que afecte de manera irreversible al desarrollo general del curso escolar."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Negociación colectiva en la función pública:</strong> Los procesos de mediación laboral entre empleados públicos y administraciones autonómicas se rigen por marcos normativos específicos que establecen los servicios mínimos y los protocolos de arbitraje.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — La huelga de profesores en Madrid se encalla tras dos meses sin diálogo",
+          "url": "https://www.20minutos.es/madrid/huelga-profesores-madrid-se-encalla-tras-dos-meses-sin-dialogo-con-las-notas-navidad-aire-riesgo-perder-curso_7072139_0.html"
+        },
+        {
+          "name": "elDiario.es Madrid — Decenas de profesores protestan frente a un acto institucional pese al despliegue policial",
+          "url": "https://www.eldiario.es/madrid/somos/decenas-profesores-protestan-frente-acto-ayuso-pese-fuerte-despliegue-policial-frenarlos-1_13734849.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1e967b2dcbf0-42341448.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "El Ayuntamiento inaugura la profunda renovación del acceso a la Casa de Campo por el Arroyo de Meaques",
+      "shortSummary": "El rehabilitado parque Juan Carmona 'Habichuela' abre al público incorporando un nuevo diseño paisajístico que incluye áreas infantiles con toboganes, un paseo peatonal, una plaza escuela al aire libre y la plantación de más de un centenar de árboles.",
+      "longTitle": "Transformación integral del acceso a la Casa de Campo mediante la apertura del renovado parque Juan Carmona 'Habichuela'",
+      "longLead": "La actuación municipal regenera una zona degradada del distrito de Latina integrando elementos de ocio sostenible, arbolado y nuevas luminarias.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Regeneración del entorno natural y urbano</h4>El Ayuntamiento de Madrid ha completado los trabajos de remodelación del acceso histórico a la Casa de Campo a través del cauce del Arroyo de Meaques, dotando al distrito de Latina de un espacio público completamente actualizado.",
+        "El proyecto ha transformado el anterior parque Juan Carmona 'Habichuela' —que presentaba síntomas evidentes de deterioro material— en una moderna zona de esparcimiento que integra criterios de accesibilidad universal y sostenibilidad medioambiental.",
+        "<h4 class=\"article-subhead\">Dotaciones e instalaciones de uso público</h4>La intervención ha permitido la incorporación de un centenar y medio de nuevos ejemplares arbóreos, medio centenar de bancos para el descanso ciudadano y cerca de cuarenta puntos de luz eficientes.",
+        "Asimismo, el diseño incluye un paseo peatonal continuo, una plaza escuela al aire libre orientada a actividades comunitarias y elementos singulares como toboganes integrados en la orografía del terreno para uso recreativo."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Renaturalización urbana:</strong> Las intervenciones de diseño paisajístico en entornos periurbanos buscan mitigar el efecto isla de calor y fomentar la biodiversidad local mediante especies vegetales adaptadas al clima mediterráneo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Almeida inaugura el parque dedicado a Juan Habichuela",
+          "url": "https://www.abc.es/espana/madrid/almeida-inaugura-parque-dedicado-juan-habichuela-tirandose-20261214185403-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — Toboganes, un paseo peatonal y una plaza escuela transforman el acceso a la Casa de Campo",
+          "url": "https://www.20minutos.es/madrid/toboganes-un-paseo-peatonal-una-plaza-escuela-aire-libre-transforman-acceso-casa-campo-por-arroyo-meaques-7073328_0.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/OLE03296-1495x1000-R3iL7qNn31MFpIS6ljnSjxH-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "La Policía Municipal de Madrid desmantela puntos de actividad delictiva y detiene a varios implicados en discotecas",
+      "shortSummary": "Los operativos especiales desarrollados durante el puente festivo se saldaron con inspecciones exhaustivas en locales de ocio nocturno, donde los agentes requisaron armas blancas y sustancias estupefacientes procediendo a varias detenciones.",
+      "longTitle": "Intensa actividad policial en Madrid: controles de seguridad en locales de ocio y desarticulación de puntos de venta de droga",
+      "longLead": "Los cuerpos de seguridad incrementan los dispositivos preventivos en varios distritos de la capital, logrando incautar armas y drogas en establecimientos públicos.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Dispositivos especiales en el ocio nocturno</h4>Efectivos de la Policía Municipal de Madrid llevaron a cabo durante las jornadas festivas del Puente de la Constitución una serie de inspecciones rigurosas en diversos establecimientos de ocio nocturno de la capital con el fin de garantizar la seguridad ciudadana.",
+        "Como resultado de estas actuaciones, los agentes procedieron a la detención de varias personas y al decomiso de distintas cantidades de sustancias estupefacientes, así como de varias armas blancas halladas en el interior de los locales analizados.",
+        "<h4 class=\"article-subhead\">Actuaciones contra redes de criminalidad</h4>En paralelo, los cuerpos policiales han intensificado sus operativos en diferentes barrios para combatir la criminalidad itinerante y el narcomenudeo, desmantelando infraestructuras logísticas dedicadas al almacenamiento y distribución de sustancias ilegales.",
+        "Las autoridades recuerdan que estos controles preventivos continuarán activos de forma regular para disuadir conductas ilícitas y asegurar el cumplimiento de la normativa administrativa vigente en los locales de pública concurrencia."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Seguridad ciudadana y prevención:</strong> Los operativos especiales de inspección en locales públicos se amparan en las normativas autonómicas de espectáculos públicos y actividades recreativas para salvaguardar la integridad de los asistentes.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Tres detenidos en cuatro inspecciones a discotecas madrileñas",
+          "url": "https://www.elmundo.es/madrid/2026/12/15/6b20283dfc6c834c298b4598.html"
+        },
+        {
+          "name": "ABC Madrid — Jaque policial al narcogaraje que tenía aterrorizado al barrio de La Elipa",
+          "url": "https://www.abc.es/espana/madrid/jaque-policial-narcogaraje-aterrorizado-barrio-elipa-20261214130119-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972695133542.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "te-economico",
+      "shortTitle": "Los desahucios en la Comunidad de Madrid aumentan un 12,5% interanual durante el tercer trimestre",
+      "shortSummary": "Los datos oficiales de los órganos judiciales reflejan un incremento generalizado de los lanzamientos practicados en la región entre julio y septiembre de 2026, impulsados principalmente por procedimientos derivados de la Ley de Arrendamientos Urbanos.",
+      "longTitle": "Los juzgados madrileños ejecutan cerca de quinientos desahucios en tres meses, constatando un repunte en el sector del alquiler",
+      "longLead": "Las estadísticas judiciales del tercer trimestre muestran un crecimiento interanual del 12,5% en los lanzamientos, afectando mayoritariamente a contratos residenciales.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Incremento de los lanzamientos judiciales</h4>Los órganos judiciales de la Comunidad de Madrid practicaron un total de 487 desahucios durante el tercer trimestre del año 2026, lo que representa un incremento del 12,5% en comparación con el mismo periodo del ejercicio anterior.",
+        "El análisis detallado de las estadísticas revela que la gran mayoría de estos procedimientos —en concreto 414 casos— estuvieron vinculados directamente a la aplicación de la Ley de Arrendamientos Urbanos (LAU), experimentando un crecimiento interanual del 13,4% en este segmento específico.",
+        "<h4 class=\"article-subhead\">Presión en el mercado residencial</h4>Este comportamiento de los datos judiciales coincide con un escenario de alta tensión en el mercado inmobiliario regional, caracterizado por el encarecimiento sostenido de los precios de arrendamiento y la alta demanda de vivienda en los principales núcleos urbanos.",
+        "Las instituciones encargadas del seguimiento social continúan monitorizando estas cifras para evaluar el impacto habitacional sobre los hogares en situación de vulnerabilidad económica."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Lanzamiento judicial:</strong> En derecho procesal español, se define como lanzamiento a la diligencia por la cual la autoridad judicial ejecuta el desalojo forzoso de los ocupantes de un inmueble tras una resolución firme.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Madrid registra 487 desahucios en tres meses, un 12,5% más que hace un año",
+          "url": "https://www.abc.es/espana/madrid/madrid-registra-487-desahucios-tres-meses-125-20261214124613-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/14/1410638478-RZMSzMEcWBJrNtiaA2NZ6nI-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "El tiempo en Madrid: Ambiente despejado y frío matinal con mínimas bajo cero",
+      "shortSummary": "La jornada se presenta soleada pero con temperaturas muy bajas a primera hora, registrando mínimas de -2°C que descenderán hasta los -5°C de sensación térmica, antes de alcanzar una máxima diurna de 12°C con vientos muy suaves.",
+      "longTitle": "Parte meteorológico diario para la Comunidad de Madrid",
+      "longLead": "Estabilidad atmosférica con cielos despejados y ambiente plenamente invernal en toda la región.",
+      "longParagraphs": [
+        "La Comunidad de Madrid amanece este martes con cielos despejados y un ambiente frío generalizado. Los termómetros marcan valores negativos en las primeras horas del día, situándose la temperatura mínima en los -2°C, con una sensación térmica que descenderá hasta los -5°C debido a la estabilidad y la inversión térmica matinal.",
+        "A lo largo de las horas centrales, la insolación permitirá recuperar los valores hasta alcanzar una temperatura máxima de 12°C. El viento soplará de forma casi imperceptible desde dirección variable a unos 2 km/h, sin precipitaciones previstas para la jornada actual."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "-2°C",
+        "nowIcon": "☀️",
+        "nowCondition": "Despejado",
+        "feelsLike": "-5°C",
+        "maxTemp": "12°C",
+        "minTemp": "-2°C",
+        "rain": "0 mm",
+        "wind": "2 km/h",
+        "alertStatus": "Aviso amarillo posible por condiciones adversas (consultar AEMET)",
+        "alertLevel": "yellow",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Mié 16",
+            "icon": "🌦️",
+            "max": "10°",
+            "min": "-2°",
+            "rain": "65%"
+          },
+          {
+            "day": "Jue 17",
+            "icon": "🌦️",
+            "max": "10°",
+            "min": "4°",
+            "rain": "95%"
+          },
+          {
+            "day": "Vie 18",
+            "icon": "🌦️",
+            "max": "11°",
+            "min": "4°",
+            "rain": "86%"
+          },
+          {
+            "day": "Sáb 19",
+            "icon": "🌦️",
+            "max": "12°",
+            "min": "6°",
+            "rain": "60%"
+          },
+          {
+            "day": "Dom 20",
+            "icon": "🌦️",
+            "max": "12°",
+            "min": "4°",
+            "rain": "32%"
+          },
+          {
+            "day": "Lun 21",
+            "icon": "☁️",
+            "max": "8°",
+            "min": "3°",
+            "rain": "3%"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "Recuperan del fondo del mar la avioneta siniestrada en Oia tras extraer dos cuerpos",
+      "shortSummary": "Los equipos de rescate consiguieron izar este lunes los restos de la avioneta siniestrada en Oia a 76 metros de profundidad, localizando en su interior a dos de los tres ocupantes fallecidos, mientras continúa el operativo para dar con el tercer integrante.",
+      "longTitle": "La Guardia Civil recupera la avioneta hundida en Oia con dos cuerpos en su interior a escasas horas de la llegada de un temporal",
+      "longLead": "Un operativo de buzos especializados en grandes profundidades logró reflotar este lunes la aeronave siniestrada hace nueve días en la costa pontevedresa, enfrentándose a condiciones técnicas extremas y contrarreloj antes de que empeorara el estado del mar.",
+      "longParagraphs": [
+        "El dispositivo de rescate desplegado en la costa de Oia (Pontevedra) alcanzó un hito crítico este lunes a las 19:35 horas, cuando los equipos de salvamento lograron izar a la superficie los restos de la avioneta que permanecía sumergida desde hacía nueve días. Los trabajos, liderados por buzos especializados en grandes profundidades, dieron comienzo a las nueve de la mañana en un entorno de alta complejidad técnica debido a que los restos de la aeronave se encontraban localizados a 76 metros de lecho marino.",
+        "<h4 class=\"article-subhead\">Un rescate milimétrico bajo la presión del temporal</h4>",
+        "La operación se ejecutó bajo una fuerte presión temporal, ya que los servicios meteorológicos alertaban de la inminente llegada de un nuevo frente tormentoso que amenazaba con suspender de forma indefinida las inmersiones. Durante la extracción de la cabina, los efectivos confirmaron la presencia de dos de los tres ocupantes que viajaban a bordo en el momento del siniestro. Las autoridades judiciales y policiales procedieron al levantamiento de los cuerpos para su posterior autopsia y plena identificación en el instituto médico legal.",
+        "A pesar del éxito parcial en la recuperación del fuselaje principal y de los dos cuerpos, el dispositivo de búsqueda continúa activo en la zona marítima circundante. Las patrulleras de la Guardia Civil y los equipos de buceo mantienen desplegados los rastreos para dar con el tercer tripulante desaparecido, cuyas labores se ven condicionadas por la virulencia del mar y la pérdida de luz natural en las franjas horarias de tarde."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Buceo de saturación y grandes profundidades:</strong> A más de 70 metros de profundidad, la presión atmosférica es extrema y exige el uso de mezclas de gases respirables especiales (como heliox, compuesto de helio y oxígeno) para evitar la narcosis de nitrógeno —un trastorno neurológico temporal similar a la embriaguez— y permitir que los buzos trabajen con seguridad.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Recuperan dos cuerpos de la avioneta de Oia y siguen buscando al tercer ocupante",
+          "url": "https://www.lavozdegalicia.es/noticia/vigo/2026/12/14/recuperan-dos-cuerpos-avioneta-oia-siguen-buscando-tercer-ocupante/00031797277003422108138.htm"
+        },
+        {
+          "name": "El Correo Gallego — Recuperan la avioneta del fondo del mar con solo dos cuerpos en su interior",
+          "url": "https://www.elcorreogallego.es/galicia/2026/12/15/recuperan-avioneta-estrellada-en-oia-fondo-mar-dos-cuerpos-cuerpos-137495641.html"
+        },
+        {
+          "name": "Atlántico Diario — Extraída del mar la avioneta siniestrada en Oia",
+          "url": "https://www.atlantico.net/vigo/recuperados-cuerpos-restos-avioneta-siniestrada_1_20261214-4531521.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/TPKrsduDfuvJCO9w5R3y-aStctA=/768x/2026/12/14/00121797288061989167501/Foto/i_20261214_233257000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "La Xunta aprueba la primera metodología del mercado gallego de créditos de carbono forestal",
+      "shortSummary": "El Gobierno gallego ha establecido un sistema voluntario para que los propietarios forestales puedan certificar ingresos adicionales mediante prácticas de gestión sostenible, como el retraso planificado de la tala para fijar mayores cantidades de dióxido de carbono.",
+      "longTitle": "El nuevo mercado gallego de carbono ofrece incentivos económicos a los propietarios forestales por retrasar las talas",
+      "longLead": "La Xunta de Galicia ha dado luz verde al marco normativo pionero que cuantificará la absorción de gases de efecto invernadero en los montes de la comunidad, abriendo una vía de monetización directa para el sector forestal a través de la custodia ambiental.",
+      "longParagraphs": [
+        "El Diario Oficial de Galicia ha publicado la puesta en marcha oficial del Sistema Voluntario de Créditos de Carbono, una iniciativa autonómica diseñada para incentivar económicamente a los titulares de terrenos forestales que implementen prácticas de gestión orientadas a maximizar la captura de dióxido de carbono. La primera metodología aprobada establece los parámetros técnicos rigurosos para certificar de forma oficial cuántas toneladas de CO₂ retiene una masa forestal concreta gracias al retraso voluntario de los turnos de tala tradicionales.",
+        "<h4 class=\"article-subhead\">Diversificación de ingresos para el sector primario</h4>",
+        "Con este mecanismo, los propietarios de montes podrán generar unidades de absorción verificables que posteriormente podrán ser adquiridas, de manera voluntaria, por empresas y corporaciones interesadas en compensar su huella de carbono dentro de sus estrategias de sostenibilidad corporativa. Desde el ejecutivo autonómico se subraya que esta herramienta busca dotar al sector forestal gallego de una fuente de rentabilidad complementaria a la madera tradicional, fomentando al mismo tiempo la resiliencia y biodiversidad de los ecosistemas arbolados de la comunidad.",
+        "El sistema funcionará bajo estrictos controles de trazabilidad y auditoría técnica independientes para evitar la doble contabilización de emisiones y garantizar la permanencia a largo plazo de las masas forestales acogidas al programa. Está previsto que en los próximos meses se incorporen nuevas metodologías específicas adaptadas a diferentes tipologías de suelo y especies autóctonas presentes en el territorio gallego."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un crédito de carbono?",
+        "text": "Un crédito o bono de carbono es un título certificado que representa la reducción o eliminación de una tonelada de dióxido de carbono (CO₂) de la atmósfera. Las empresas que emiten gases contaminantes pueden comprar estos títulos a proyectos ecológicos —como la reforestación o la protección de bosques— para compensar su impacto ambiental."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Secuestro de carbono forestal:</strong> Proceso biológico natural mediante el cual los árboles y la vegetación absorben el dióxido de carbono atmosférico durante la fotosíntesis y lo almacenan en forma de biomasa (madera, ramas, raíces) y en la materia orgánica del suelo, mitigando así el calentamiento global.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Cómo ganar dinero extra en tu monte retrasando la tala: así funcionará el nuevo mercado gallego de carbono",
+          "url": "https://www.lavozdegalicia.es/noticia/somosagro/2026/12/14/ganar-dinero-extra-tu-monte-retrasando-tala-funcionara-nuevo-mercado-gallego-carbono/00031797277193844668118.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/mt8agCeprWIHJwJUXEYB34KTr20=/768x/2026/12/14/00121797279541937279701/Foto/A_20240122_190431000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Investigan a un guardia civil tras verse involucrado en un accidente conduciendo ebrio un coche camuflado",
+      "shortSummary": "Un agente del instituto armado que circulaba bajo los efectos del alcohol en un vehículo oficial sin rotular sufrió un siniestro vial en el municipio coruñés de Dumbría portando además su arma reglamentaria en el habitáculo.",
+      "longTitle": "La Guardia Civil investiga penalmente a uno de sus agentes tras un accidente con un coche camuflado en Dumbría",
+      "shortLead": "",
+      "longLead": "Los mandos del cuerpo han abierto diligencias informativas y judiciales tras comprobar que el efectivo conducía un automóvil oficial de paisano superando las tasas permitidas de alcohol en el momento en que se produjo la colisión.",
+      "longParagraphs": [
+        "Los servicios de atestados de la Guardia Civil han abierto una investigación formal a uno de sus propios efectivos tras verse implicado en un accidente de circulación ocurrido en el término municipal de Dumbría (A Coruña). El aspecto más grave del suceso radica en que el agente conducía en el momento de los hechos un vehículo oficial dotado con sistema de camuflaje y que, además, transportaba en el interior del habitáculo el arma de fuego reglamentaria asignada.",
+        "<h4 class=\"article-subhead\">Pruebas de alcoholemia positivas y apertura de expediente</h4>",
+        "Tras personarse en el lugar del siniestro las patrullas encargadas de la seguridad vial, se le practicaron al conductor las pruebas pertinentes de detección alcohólica, cuyos resultados arrojaron tasas positivas que superaban los límites establecidos por el Código Penal para la conducción de vehículos a motor. El protocolo interno del cuerpo policial se activó de manera inmediata para esclarecer las circunstancias exactas en las que el agente hacía uso del automóvil camuflado fuera de las pautas estrictas de servicio.",
+        "Paralelamente a la vía penal abierta por un presunto delito contra la seguridad vial, la Comandancia ha iniciado un expediente disciplinario que podría acarrear la suspensión temporal de funciones mientras se sustancia el procedimiento judicial en los tribunales correspondientes de la provincia."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Investigan a un guardia civil que conducía ebrio un vehículo de camuflaje y se vio involucrado un accidente",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/14/investigan-guardia-civil-conducia-ebrio-vehiculo-camuflaje-vio-involucrado-accidente/00031797270344859220238.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/Exo6p7Tu9QMYYR2rYXdknDRmIjQ=/768x/2026/12/14/00121797272462358584333/Foto/B_20250605_142526000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "El mercado inmobiliario gallego se enfría con una tendencia hacia pisos más pequeños y caros",
+      "shortSummary": "Un informe reciente sobre el sector de la vivienda en Galicia constata un encarecimiento continuado de los precios que obliga a los compradores a adquirir inmuebles de menor superficie para contener el desembolso financiero.",
+      "longTitle": "El Banco de España y los datos sectoriales alertan del desajuste en la accesibilidad a la vivienda en Galicia",
+      "longLead": "El incremento sostenido de los valores de compraventa contrasta con una reducción media en los metros cuadrados útiles de las nuevas adquisiciones, en un escenario marcado por la contención hipotecaria y la subida de costes.",
+      "longParagraphs": [
+        "El análisis económico del mercado inmobiliario gallego refleja un enfriamiento operativo en las transacciones que viene acompañado de una paradoja estructural: precios elevados por metro cuadrado y una superficie media de las viviendas que tiende a reducirse. Los datos del sector constatan que los compradores deben destinar mayores sumas económicas a adquirir inmuebles más compactos para ajustarse a los límites de endeudamiento permitidos por las entidades financieras.",
+        "<h4 class=\"article-subhead\">Prudencia en la concesión de crédito hipotecario</h4>",
+        "A pesar del volumen de operaciones registrado en los últimos ejercicios, las instituciones supervisoras, incluido el Banco de España, inciden en que la concesión de nuevo crédito hipotecario mantiene criterios de prudencia superiores a los observados en el ciclo previo a la crisis de 2008. No obstante, una proporción relevante de los préstamos se firma bajo niveles elevados de esfuerzo financiero para los hogares, condicionados por la evolución de los tipos de interés de referencia.",
+        "Paralelamente, las políticas públicas de rehabilitación de viviendas en la comunidad sufren contratiempos derivados de la reducción de los flujos procedentes de los fondos europeos de recuperación, lo que frena la necesaria modernización de un parque de edificaciones envejecido en los cascos históricos y áreas rurales gallegas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Esfuerzo hipotecario:</strong> Indicador financiero que mide el porcentaje de los ingresos netos anuales o mensuales que un hogar debe destinar al pago de la cuota del préstamo hipotecario y los gastos asociados a la vivienda.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Correo Gallego — El mercado inmobiliario se enfría en Galicia con precios disparados y pisos cada vez más pequeños",
+          "url": "https://www.elcorreogallego.es/economia/2026/12/15/mercado-inmobiliario-enfria-galicia-precios-pisos-pequenos-137495502.html"
+        },
+        {
+          "name": "La Opinión A Coruña — Las ayudas a la rehabilitación se desploman en Galicia a la mitad tras la reducción de fondos europeos",
+          "url": "https://www.laopinioncoruna.es/galicia/2026/12/15/ayudas-rehabilitacion-desploman-galicia-mitad-137495635.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/506030f1-7591-4dbe-9196-adb4d72a7661_16-9-aspect-ratio_default_0_x1024y459.jpg",
+      "imageCaption": "Imagen vía El Correo Gallego"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-amargo",
+      "shortTitle": "Hallan en Bulgaria el cuerpo sin vida del estudiante del campus de Ourense sepultado por una avalancha",
+      "shortSummary": "Los equipos de rescate búlgaros localizaron este martes el cadáver del joven tuidense de 20 años, estudiante del Grado en Ingeniería Aeroespacial de la UVigo, tras doce horas de intensa búsqueda en los montes Pirin.",
+      "longTitle": "Concluye sin rastro de esperanza el operativo de búsqueda del universitario gallego atrapado por la nieve en Bulgaria",
+      "longLead": "Quince rescatistas especializados trabajaron contrarreloj en una zona montañosa de difícil acceso para recuperar los restos mortales del alumno, que se encontraba realizando una estancia de movilidad académica Erasmus+.",
+      "longParagraphs": [
+        "El trágico desenlace se confirmó este martes tras la localización del cuerpo sin vida del estudiante gallego de 20 años y natural de Tui, quien había quedado sepultado bajo una avalancha de nieve en los montes Pirin, en Bulgaria. El joven, que cursaba el Grado en Ingeniería Aeroespacial en el campus de Ourense de la Universidad de Vigo, se encontraba disfrutando de una estancia formativa internacional enmarcada en el programa europeo de movilidad Erasmus+.",
+        "<h4 class=\"article-subhead\">Un operativo de rescate en condiciones extremas</h4>",
+        "Los servicios de emergencia y rescate de montaña búlgaros desplegaron un dispositivo compuesto por quince especialistas que se prolongó durante más de doce horas consecutivas. Las labores de localización se vieron severamente obstaculizadas por la inestabilidad del terreno nevado y el riesgo latente de nuevos desprendimientos en la zona alpina donde se produjo el accidente durante una ruta de excursionismo.",
+        "La Universidad de Vigo emitió un comunicado oficial expresando su profundo pesar por la pérdida del alumno y trasladando sus condolencias institucionales y apoyo directo a la familia en estos momentos de duelo. Las autoridades consulares de España en el país balcánico colaboran estrechamente en los trámites burocráticos para la repatriación de los restos mortales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Región — Los rescatistas búlgaros hallaron el cuerpo del estudiante del campus de Ourense tras 12 horas de operativo",
+          "url": "https://www.laregion.es/ourense/rescatistas-bulgaros-hallaron-cuerpo-estudiante_1_20261215-4531630.html"
+        },
+        {
+          "name": "Atlántico Diario — Muere un estudiante de Erasmus de la UVigo en una avalancha de nieve en Bulgaria",
+          "url": "https://www.atlantico.net/vigo/muere-estudiante-erasmus-uvigo-avalancha_1_20261214-4531162.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/e614e9aa-2d4c-4078-b389-c89d2e51dc8e_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía La Región"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-maquina",
+      "shortTitle": "La Xunta destina 85 millones de euros en tres años para impulsar la carrera investigadora en Galicia",
+      "shortSummary": "El Ejecutivo autonómico ha aprobado un paquete de cinco programas orientados a consolidar el talento científico en la comunidad y facilitar la transferencia directa de los resultados tecnológicos al tejido productivo y al mercado.",
+      "longTitle": "El Gobierno gallego moviliza 85 millones para retener talento investigador y conectar la ciencia con la industria",
+      "longLead": "La mayor parte de los fondos autonómicos, que ascienden a 62 millones, se concentrarán en apoyar la labor directa del personal científico en universidades y centros tecnológicos durante el próximo trienio.",
+      "longParagraphs": [
+        "El presidente de la Xunta detalló este lunes un plan estratégico dotado con 85 millones de euros que se ejecutarán de forma continuada a lo largo de los próximos tres años. La iniciativa se estructura en cinco programas específicos diseñados para responder a los principales retos del sistema gallego de I+D+i: la estabilidad laboral de los investigadores, la financiación de proyectos punteros y la conexión efectiva con las demandas del sector empresarial.",
+        "<h4 class=\"article-subhead\">Foco en la transferencia de conocimiento</h4>",
+        "Del montante total previsto, aproximadamente 62 millones de euros se destinarán de manera directa a respaldar las trayectorias del personal científico en las universidades públicas de Santiago, A Coruña y Vigo, así como en los centros mixtos de investigación. El objetivo prioritario es evitar la fuga de talento altamente cualificado y garantizar que las innovaciones desarrolladas en los laboratorios no se queden en el ámbito académico, sino que cristalicen en patentes y aplicaciones comerciales útiles para la sociedad.",
+        "Este esfuerzo inversor coincide con el buen momento que atraviesa el sector aeroespacial y tecnológico gallego, consolidado como un polo de alta cualificación industrial en el noroeste peninsular."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Transferencia de tecnología:</strong> Proceso mediante el cual los descubrimientos científicos y los desarrollos técnicos generados en universidades o centros públicos de investigación se trasladan al mercado y a la sociedad en forma de nuevos productos, servicios o empresas de base tecnológica (spin-offs).</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Opinión A Coruña — Educación destina 85 millones a programas para impulsar la carrera investigadora y trasladar los resultados a la sociedad",
+          "url": "https://www.laopinioncoruna.es/galicia/2026/12/15/educacion-destina-85-millones-programas-137481235.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/832364c5-4c19-44f3-9b7c-d6b0058499b5_16-9-aspect-ratio_default_0_x600y266.jpg",
+      "imageCaption": "Imagen vía La Opinión A Coruña"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El traspaso de poderes entre el Gobierno en funciones y el PP se tensa por el posible indulto al exfiscal general",
+      "shortSummary": "Las comisiones de enlace para la transición gubernamental afrontan discrepancias operativas tras solicitar el Partido Popular que no se tramite la medida de gracia al exfiscal general Álvaro García Ortiz. El Ejecutivo en funciones mantiene su calendario de deliberaciones, mientras la delegación entrante incorpora a representantes de Vox a las mesas técnicas de información.",
+      "longTitle": "El relevo en La Moncloa arranca entre discrepancias por la agenda del Ejecutivo en funciones y la presencia de Vox",
+      "longLead": "El procedimiento formal de traspaso de competencias ministeriales afronta fricciones jurídicas sobre los límites de actuación de un gabinete saliente y la fiscalización del futuro gabinete.",
+      "longParagraphs": [
+        "El relevo administrativo tras las elecciones generales ha entrado en una fase de contrastes institucionales. La reunión de más de dos horas mantenida en el Palacio de La Moncloa entre el presidente del Gobierno en funciones y el candidato propuesto para la investidura formalizó la entrega de un documento técnico de noventa y tres requerimientos formulado por el Partido Popular. En el centro de la controversia figura la petición expresa de congelar la tramitación de medidas de gracia en los últimos Consejos de Ministros, con especial foco en el expediente del exfiscal general del Estado, Álvaro García Ortiz.",
+        "<h4 class=\"article-subhead\">Límites competenciales de un gabinete en funciones</h4>Desde el Ejecutivo saliente se argumenta que la Ley del Gobierno regula con precisión el despacho ordinario de los asuntos públicos y que las deliberaciones del Consejo de Ministros no pueden verse condicionadas con anterioridad a la investidura efectiva de un nuevo presidente. Por el contrario, la delegación del Partido Popular sostiene que la adopción de indultos de alto calado político en la recta final de un mandato vulnera el principio de lealtad institucional y contraviene el mandato de las urnas.",
+        "Paralelamente, el proceso ha incorporado una novedad procedimental con la inclusión de cuadros técnicos de Vox dentro del equipo negociador que asiste a las reuniones de intercambio documental. Aunque la formación de Abascal desvincula su presencia técnica de una entrada automática en un hipotético gabinete de coalición, fuentes gubernamentales han calificado la medida de inédita en los traspasos de poderes de la democracia contemporánea.",
+        "Los equipos sectoriales continuarán reuniéndose durante los próximos días para analizar el estado de ejecución de los fondos comunitarios, las obligaciones presupuestarias comprometidas y el calendario legislativo pendiente en la Unión Europea antes de la sesión de investidura parlamentaria."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué facultades tiene un gobierno en funciones?",
+        "text": "La Ley 50/1997 del Gobierno establece que un Ejecutivo en funciones debe limitar su gestión al despacho ordinario de los asuntos públicos y abstenerse de adoptar medidas irreversibles o de dirección política de carácter estructural, salvo supuestos de urgencia manifiesta o interés general debidamente justificados."
+      },
+      "whoIsWho": [
+        {
+          "name": "Álvaro García Ortiz",
+          "role": "Exfiscal General del Estado",
+          "desc": "Jurista español cuya gestión y posterior procesamiento judicial han centrado el debate sobre las prerrogativas del indulto gubernamental durante periodos de interinidad ejecutiva.",
+          "wiki": "https://es.wikipedia.org/wiki/%C3%81lvaro_Garc%C3%ADa_Ortiz"
+        }
+      ],
+      "moreContext": "<p><strong>Traspaso de poderes en cifras:</strong> El protocolo actual no cuenta con una ley orgánica específica de transición, sino que se rige por instrucciones de la Comisión General de Secretarios de Estado y Subsecretarios, lo que históricamente ha generado discrepancias en torno al acceso a memorias económicas y compromisos plurianuales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Medio siglo de traspasos de poderes: de los cajones de facturas a las 93 exigencias",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-15/medio-siglo-de-traspasos-de-poderes-de-los-cajones-de-facturas-impagadas-a-las-93-exigencias-de-feijoo.html"
+        },
+        {
+          "name": "ABC — Feijóo advierte a Sánchez sobre el indulto a García Ortiz",
+          "url": "https://www.abc.es/espana/feijoo-advierte-sanchez-error-indultar-fiscal-general-20261215012712-nt.html"
+        },
+        {
+          "name": "elDiario.es — Sánchez ignora la exigencia de Feijóo y mantiene su plan de indultar al ex fiscal general",
+          "url": "https://www.eldiario.es/politica/sanchez-ignora-exigencia-feijoo-mantiene-plan-indultar-ex-fiscal-general_1_13736015.html"
+        },
+        {
+          "name": "La Vanguardia — Feijóo incorpora a Vox en el proceso del traspaso de poderes con Sánchez",
+          "url": "https://www.lavanguardia.com/politica/20261215/11708476/feijoo-incorpora-vox-proceso-traspaso-poderes-sanchez.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/FOEYHWRGAFAVJDGAN7MT47YSCY.jpg?auth=847f5c1c4ceec623b36483e0e04d336d6825861ec1ea60af515e878bd783c3c6",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "El debate migratorio se agudiza ante las propuestas de agilización de expulsiones por reincidencia penal",
+      "shortSummary": "El Partido Popular redefine su doctrina en materia de extranjería al plantear la repatriación sistemática de personas foráneas condenadas por delitos graves y revisar prestaciones sociales no contributivas. Juristas advierten de que cualquier modificación deberá respetar los márgenes del Convenio Europeo de Derechos Humanos y el Código Penal.",
+      "longTitle": "El centro-derecha acota su estrategia de extranjería sobre la expulsión de delincuentes y el control de prestaciones",
+      "longLead": "La formulación de un marco más restrictivo busca armonizar las demandas de los sectores conservadores con los límites que imponen la Carta Magna y los tratados comunitarios.",
+      "longParagraphs": [
+        "El debate sobre las políticas migratorias ha registrado un viraje doctrinal en el principal partido conservador, que ha comenzado a articular propuestas orientadas a endurecer los mecanismos de devolución de ciudadanos extranjeros que hayan incurrido en actividades delictivas. La iniciativa propone agilizar la sustitución de penas privativas de libertad por decretos de expulsión judicial inmediata cuando concurran antecedentes o reincidencia penal.",
+        "<h4 class=\"article-subhead\">Encaje jurídico frente a los tratados internacionales</h4>La propuesta examina asimismo la modulación del acceso a ayudas asistenciales para personas en situación administrativa irregular. Diversos catedráticos en Derecho Constitucional recuerdan que el artículo 13 de la Constitución española supedita los derechos de los extranjeros a lo establecido en los tratados internacionales y las leyes orgánicas, advirtiendo de que la jurisprudencia del Tribunal Constitucional consagra un núcleo irreductible de derechos fundamentales ligados a la dignidad de la persona.",
+        "Desde las organizaciones no gubernamentales dedicadas a la acogida señalan que la legislación actual ya contempla en la Ley de Extranjería la expulsión judicial o gubernativa en supuestos de condenas penales superiores a un año de prisión. Los promotores de la reforma alegan, en cambio, que la saturación de los juzgados y las dificultades de repatriación con terceros países bloquean en la práctica la ejecución efectiva de estas resoluciones."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la sustitución de penas por expulsión?",
+        "text": "Es un mecanismo regulado en el artículo 89 del Código Penal español por el cual un juez puede acordar que una persona extranjera condenada a penas de prisión cumpla la sanción mediante su expulsión del territorio nacional y la prohibición de regresar en un periodo de entre cinco y diez años."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Tratados de readmisión:</strong> La efectividad de cualquier procedimiento de retorno o expulsión depende obligatoriamente de la existencia de acuerdos bilaterales de repatriación firmados con los países de origen o tránsito, así como de la expedición de salvoconductos consulares.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Feijóo se abre a una versión limitada de propuestas migratorias sobre expulsión por delitos",
+          "url": "https://elpais.com/espana/2026-12-15/feijoo-se-abre-a-la-remigracion-de-vox-con-una-version-limitada-expulsar-a-los-inmigrantes-que-delincan-y-recortar-derechos-a-los-irregulares.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/BZUJKKK3BFH4VAC3PPQRSINCBY.jpg?auth=11c492066cc1a280fa7b7376ad55713ccd52cdccbd9c8aee825ca81f49d00b70",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Bruselas defiende la revisión de sanciones a Venezuela para afianzar la excarcelación de presos",
+      "shortSummary": "La diplomacia de la Unión Europea aboga por modular de forma selectiva las medidas restrictivas contra Caracas tras el anuncio de indultos penitenciarios. La estrategia de la alta representante Kaja Kallas contrasta con las reticencias del Partido Popular, que reclama no relajar el régimen punitivo internacional.",
+      "longTitle": "Divergencia entre la diplomacia comunitaria y la oposición española sobre el alivio de sanciones al Gobierno de Caracas",
+      "longLead": "El Consejo de Asuntos Exteriores de la UE recalca que los incentivos diplomáticos son indispensables para consolidar las liberaciones de detenidos por razones políticas.",
+      "longParagraphs": [
+        "El anuncio de medidas de gracia en Venezuela, que contempla la liberación progresiva de centenares de internos encarcelados por causas políticas, ha desencadenado valoraciones contrapuestas en el plano diplomático europeo. Tras el Consejo de Asuntos Exteriores en Bruselas, la alta representante comunitaria Kaja Kallas remarcó la conveniencia de preservar el diálogo bilateral y abrir la puerta al levantamiento de sanciones específicas siempre que faciliten la distensión.",
+        "<h4 class=\"article-subhead\">Condicionalidad y posiciones diplomáticas en juego</h4>Desde el Partido Popular español se atribuyeron los indultos decretados por la presidenta interina Delcy Rodríguez a la firmeza exterior y a la negativa a rebajar las penalizaciones económicas y de movilidad. El partido defendió que ceder en el régimen de sanciones enviaría una señal equívoca que restaría garantías a la reinstitucionalización del país caribeño.",
+        "Por contra, la posición mayoritaria expresada en la sede comunitaria sostiene que la política de medidas restrictivas de la UE es de carácter flexible: se endurece ante retrocesos democráticos y se calibra a la baja cuando se verifican avances tangibles en materia de derechos humanos, evitando que el aislamiento económico perjudique a la población civil."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué son las sanciones individuales de la Unión Europea?",
+        "text": "Son medidas restrictivas dirigidas contra personas o entidades concretas señaladas por vulneraciones de derechos fundamentales. No castigan al país entero, sino que congelan los activos financieros de esos individuos en entidades europeas y prohíben su ingreso o tránsito en el espacio Schengen."
+      },
+      "whoIsWho": [
+        {
+          "name": "Kaja Kallas",
+          "role": "Alta Representante de la Unión Europea para Asuntos Exteriores",
+          "desc": "Política y abogada estonia, máxima responsable de coordinar la política exterior y de seguridad común de los Estados miembros de la UE.",
+          "wiki": "https://es.wikipedia.org/wiki/Kaja_Kallas"
+        },
+        {
+          "name": "Delcy Rodríguez",
+          "role": "Dirigente política venezolana",
+          "desc": "Figura clave del ejecutivo en Caracas, objeto de litigios diplomáticos internacionales relativos a sanciones y mediaciones multilaterales.",
+          "wiki": "https://es.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es — La UE afea a Feijóo su postura sobre las sanciones a Venezuela y defiende levantarlas",
+          "url": "https://www.eldiario.es/internacional/ue-afea-feijoo-postura-sanciones-delcy-rodriguez-defiende-levantarlas-facilitar-liberacion-presos_1_13735727.html"
+        },
+        {
+          "name": "ABC — El PP atribuye los indultos en Venezuela a la firmeza sobre las sanciones",
+          "url": "https://www.abc.es/espana/feijoo-paso-buena-direccion-indultos-venezuela-pp-20261215082823-nt.html"
+        },
+        {
+          "name": "El Periódico — Feijóo celebra los indultos en Venezuela y liga la decisión a las sanciones",
+          "url": "https://www.elperiodico.com/es/politica/20261215/feijoo-celebra-indultos-venezuela-asegura-137494558"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/97c82b48-af02-47d1-a833-a1b7e3d5b4e9_16-9-discover-aspect-ratio_default_0_x1118y315.jpg",
+      "imageCaption": "Imagen vía elDiario.es"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "te-economico",
+      "shortTitle": "España encara la negociación de 12.000 millones anuales del presupuesto europeo en plena transición de Gobierno",
+      "shortSummary": "La cumbre de jefes de Estado y de Gobierno sobre el Marco Financiero Plurianual comunitario hasta 2034 sitúa a España ante la defensa de partidas agrícolas y de cohesión esenciales. El retraso en la ratificación del estatuto de Gibraltar en la Eurocámara añade complejidad a la agenda negociadora.",
+      "longTitle": "El relevo institucional en Madrid coincide con el pulso por el reparto financiero plurianual en Bruselas",
+      "longLead": "Los equipos diplomáticos y económicos preparan la defensa de las asignaciones estructurales que representan cerca de 12.000 millones de euros anuales para el país.",
+      "longParagraphs": [
+        "El calendario institucional europeo no se detiene ante los ciclos electorales nacionales. A un mes de las deliberaciones clave en el Consejo Europeo sobre el diseño del Marco Financiero Plurianual (MFP) para el horizonte 2028-2034, las delegaciones técnicas del Gobierno en funciones han comenzado a trasladar la memoria de prioridades nacionales a los portavoces económicos del Partido Popular para asegurar la continuidad de Estado.",
+        "<h4 class=\"article-subhead\">Focos de cohesión, PAC y el expediente de Gibraltar</h4>En juego se encuentran transferencias netas de aproximadamente 12.000 millones de euros anuales vinculadas a los fondos de desarrollo regional y a las ayudas de la Política Agraria Común (PAC). La discusión comunitaria coincide con debates presupuestarios paralelos en las autonomías, como la aprobación del presupuesto gallego para 2027 por 15.158 millones de euros, primera comunidad en cerrar sus cuentas del próximo ejercicio.",
+        "Al mismo tiempo, la actividad en el Parlamento Europeo se intensifica en torno a la ratificación de las relaciones entre la Unión Europea y el Reino Unido respecto a Gibraltar. Mientras el grupo de socialistas y demócratas intentó acelerar el dictamen favorable antes de fin de año, las mayorías conformadas por el Partido Popular Europeo y formaciones conservadoras han pospuesto el escrutinio a comienzos de 2027 para evaluar el impacto aduanero en el Campo de Gibraltar."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el Marco Financiero Plurianual (MFP)?",
+        "text": "Es el presupuesto a largo plazo de la Unión Europea, fijado habitualmente para periodos de siete años. Determina los límites máximos de gasto que el bloque comunitario puede comprometer en políticas clave como agricultura, cohesión territorial, innovación y transición energética."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>La encrucijada del Fondo de Cohesión:</strong> Con la ampliación hacia el este en debate y los nuevos objetivos de defensa, la asignación de fondos estructurales tradicionales para los países del sur de Europa afronta recortes potenciales frente a las exigencias de autonomía estratégica comunitaria.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Negociación de 12.000 millones anuales para España en el marco presupuestario europeo",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b2036df21efa001438b4594.html"
+        },
+        {
+          "name": "El Mundo — El Parlamento Europeo pospone a 2027 la votación sobre el acuerdo de Gibraltar",
+          "url": "https://www.elmundo.es/espana/2026/12/14/6b201eabfdddff9e3d8b459d.html"
+        },
+        {
+          "name": "El Mundo — Galicia aprueba sus presupuestos para 2027 con 15.158 millones",
+          "url": "https://www.elmundo.es/galicia/2026/12/14/6b202008e85ece37318b4599.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972735020274.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "Los maquinistas prevén que las incidencias en el AVE Madrid-Andalucía persistirán hasta enero",
+      "shortSummary": "El sindicato Semaf certifica las obras de reparación de vía acometidas por Adif tras el accidente ferroviario de Urda, en Toledo. No obstante, advierte de que las limitaciones temporales de velocidad mantendrán retrasos en los tiempos de trayecto de alta velocidad durante las fechas navideñas.",
+      "longTitle": "El corredor ferroviario de alta velocidad hacia el sur retoma el servicio con limitaciones operativas preventivas",
+      "longLead": "Aunque la infraestructura principal ha superado las pruebas de seguridad, la normalización plena de los horarios se demorará varias semanas.",
+      "longParagraphs": [
+        "El Sindicato Español de Maquinistas Ferroviarios (Semaf) ha validado técnicamente las intervenciones de urgencia ejecutadas por el Administrador de Infraestructuras Ferroviarias (Adif) en el tramo afectado por el reciente siniestro de Urda (Toledo). La verificación era un requisito operativo indispensable antes de reanudar el tráfico comercial regular que conecta la capital con Córdoba, Sevilla y Málaga.",
+        "<h4 class=\"article-subhead\">Marchas cautelares y ajustes de frecuencia</h4>Pese a la reactivación de la circulación, los maquinistas han precisado que la explotación de la línea no recuperará sus parámetros habituales hasta el mes de enero. La existencia de zonas con reducción obligatoria de velocidad por asentamiento de balasto y comprobaciones de catenaria provocará demoras acumuladas que obligarán a los operadores a reajustar sus gráficos de servicio.",
+        "Renfe y los operadores privados que compiten en el corredor han reforzado los canales de atención al cliente para informar de los desvíos horarios. Las asociaciones de usuarios del transporte ferroviario reclaman que se minimicen los perjuicios en plena campaña de desplazamientos vacacionales de invierno."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una limitación temporal de velocidad (LTV)?",
+        "text": "Es una orden operativa impuesta por el gestor de la infraestructura (Adif) que obliga a los trenes a circular por debajo de la velocidad habitual de diseño en un tramo concreto debido a obras recientes, averías de señalización o asentamiento de la vía."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Los maquinistas estiman que las incidencias del AVE a Andalucía seguirán hasta enero",
+          "url": "https://www.abc.es/espana/andalucia/cordoba/reapertura-ave-andalucia-queda-pendiente-solo-ultimos-20261215072343-nts.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/obras-adamuz-trenes-kpSD-U408753230840RC-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "te-verde",
+      "shortTitle": "La investigación biomédica reivindica el modelo pionero de Barcelona en el diagnóstico precoz del alzhéimer",
+      "shortSummary": "Neurólogos y centros de investigación destacan el impulso decisivo de las fundaciones catalanas en la detección anticipada de patologías neurodegenerativas. El modelo integrador creado hace más de tres décadas sitúa a la comunidad científica española en primera línea de ensayos clínicos mundiales.",
+      "longTitle": "La consolidación de Barcelona como referente internacional en la investigación del deterioro cognitivo",
+      "longLead": "El trabajo conjunto entre instituciones clínicas y entidades de apoyo ha permitido construir biobancos y cohortes diagnósticas determinantes en neurología.",
+      "longParagraphs": [
+        "El papel de Barcelona como nodo biomédico internacional en el estudio de las demencias neurodegenerativas ha sido subrayado por la comunidad científica española con motivo del balance de las tres últimas décadas de ensayos clínicos. La neuróloga Mercè Boada, cofundadora de Ace Alzheimer Center Barcelona, rememoró los inicios de un modelo asistencial que aunó el acompañamiento social con la investigación traslacional de vanguardia.",
+        "<h4 class=\"article-subhead\">Del diagnóstico clínico a los biomarcadores en sangre</h4>El desarrollo de este ecosistema científico recibió un impulso de visibilidad pública determinante cuando el expresidente de la Generalitat y exalcalde barcelonés, Pasqual Maragall, anunció en 2007 que padecía la enfermedad y promovió la creación de su propia fundación de investigación, orientada a la fase preclínica de la dolencia.",
+        "En la actualidad, los centros de investigación españoles participan de forma activa en la validación de biomarcadores plasmáticos —análisis de sangre capaces de detectar proteínas amiloide y tau fosforilada—, lo que reduce la dependencia de costosas pruebas de neuroimagen y punción lumbar, allanando el camino para terapias modificadoras aplicadas antes de la pérdida neuronal irreversible."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la fase preclínica del alzhéimer?",
+        "text": "Es el periodo, que puede extenderse entre quince y veinte años, durante el cual las proteínas anómalas (beta-amiloide y tau) ya comienzan a acumularse en el cerebro, pero la persona todavía no manifiesta pérdida de memoria ni síntomas clínicos visibles."
+      },
+      "whoIsWho": [
+        {
+          "name": "Mercè Boada",
+          "role": "Neuróloga y Directora Médica de Ace Alzheimer Center Barcelona",
+          "desc": "Pionera española en el diagnóstico integral del alzhéimer y en la implantación de ensayos clínicos multicéntricos sobre deterioro cognitivo.",
+          "wiki": "https://es.wikipedia.org/wiki/Merc%C3%A8_Boada"
+        },
+        {
+          "name": "Pasqual Maragall",
+          "role": "Político e impulsor científico",
+          "desc": "Exalcalde de Barcelona (1982-1997) y expresidente de la Generalitat de Cataluña (2003-2006); tras ser diagnosticado de alzhéimer en 2007 creó una fundación referente en investigación preventiva.",
+          "wiki": "https://es.wikipedia.org/wiki/Pasqual_Maragall"
+        }
+      ],
+      "moreContext": "<p><strong>Biomarcadores en neurología:</strong> El gran salto científico actual consiste en los biomarcadores p-tau217 y p-tau181 detectados en suero sanguíneo, cuya precisión para predecir la patología amiloide cerebral alcanza ya niveles comparables a la tomografía por emisión de positrones (PET).</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — Mercè Boada, neuróloga: Maragall fue clave en que Barcelona sea hoy referente en alzhéimer",
+          "url": "https://www.elperiodico.com/es/sociedad/20261215/pasqual-maragall-alzheimer-giro-enfermedad-barcelona-referente-merce-boada-neurologa-fundacion-ace-alzheimer-137483055"
+        },
+        {
+          "name": "La Vanguardia — Pasqual Maragall, el valor de imaginar el futuro",
+          "url": "https://www.lavanguardia.com/politica/20261215/11708709/pasqual-maragall-valor-imaginar-futuro.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/fdd2bcd1-f330-4a6e-b711-8acea9350a3b_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-amargo",
+      "shortTitle": "Un incendio en la calle Alcalá de Madrid y un choque frontal en Toledo activan a los servicios de emergencias",
+      "shortSummary": "Los bomberos de la capital rescataron a veintidós vecinos en un edificio del distrito de Salamanca tras desatarse un fuego en una sexta planta que dejó cuatro personas intoxicadas. En Castilla-La Mancha, dos conductores se encuentran en estado grave tras colisionar frontalmente en Toledo.",
+      "longTitle": "Jornada de siniestros graves: rescate múltiple en un bloque de viviendas en Madrid y choque violento en Toledo",
+      "longLead": "Los dispositivos de seguridad y emergencias sanitarias atendieron incidentes de gravedad con personas atrapadas durante las primeras horas de la jornada.",
+      "longParagraphs": [
+        "Un virulento incendio declarado en las primeras horas de la mañana en un inmueble residencial de la calle Alcalá de Madrid obligó a desplegar un amplio dispositivo del cuerpo de Bomberos del Ayuntamiento y del Samur-Protección Civil. El fuego, localizado en la sexta planta del edificio, generó una densa columna de humo que obligó a evacuar y rescatar mediante autoescalas a veintidós residentes.",
+        "<h4 class=\"article-subhead\">Intervenciones médicas y rescates mecánicos</h4>Cuatro personas precisaron atención médica especializada por inhalación de humos tóxicos, siendo dos de ellas trasladadas a centros hospitalarios con pronóstico reservado, mientras la Policía Municipal mantenía acordonado el tramo viario para facilitar la ventilación y peritaje del bloque siniestrado.",
+        "Simultáneamente, en la provincia de Toledo, los servicios del 112 de Castilla-La Mancha coordinaron el rescate de dos conductores que resultaron heridos graves tras una colisión frontal entre dos turismos. Uno de los ocupantes precisó maniobras de descarcelación por parte de los bomberos del consorcio provincial al quedar atrapado en el habitáculo, siendo ambos trasladados en unidades de vigilancia intensiva (UVI móvil) al Hospital Universitario de Toledo."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Un incendio deja cuatro intoxicados y 22 rescatados en Madrid",
+          "url": "https://www.elconfidencial.com/espana/madrid/2026-12-15/incendio-vivienda-madrid-rescatan-vecinos-1tna-1tps_4484431/"
+        },
+        {
+          "name": "El Confidencial — Dos heridos graves en una colisión frontal de dos vehículos en Toledo",
+          "url": "https://www.elconfidencial.com/espana/2026-12-15/heridos-graves-colision-frontal-toledo-1tna-1tps_4484436/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/7w0ejcw1lHk5Cj0a_ci9GyGwtUk=/0x0:1920x1440/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F4ae%2F2ac%2F795%2F4ae2ac79574168c8eb345da7ad366e4d.jpg",
+      "imageCaption": "Imagen vía El Confidencial",
+      "chartId": "chartIncendioAlcala"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Venezuela decreta un indulto masivo para más de un millar de procesados políticos",
+      "shortSummary": "El Ejecutivo venezolano ha promulgado un decreto que concede el indulto a más de mil personas vinculadas a causas políticas, de las cuales trescientas se encuentran actualmente encarceladas. La medida genera lecturas contrapuestas entre el gesto de distensión oficial y la cautela de la oposición.",
+      "longTitle": "El Gobierno de Venezuela decreta el indulto a más de mil procesados en el marco de la crisis política",
+      "longLead": "La medida de gracia alcanza a detenidos por protestas y figuras vinculadas a la oposición democrática, en un intento de las autoridades de Caracas por aliviar la presión internacional.",
+      "longParagraphs": [
+        "El Ejecutivo de Caracas ha hecho público un decreto de indulto presidencial que beneficia a más de un millar de personas procesadas o condenadas en relación con acontecimientos políticos acaecidos en los últimos años. De acuerdo con los datos facilitados por la vicepresidenta Delcy Rodríguez en su ejercicio de funciones ejecutivas, entre los beneficiarios figuran más de 300 ciudadanos actualmente privados de libertad en diversos centros penitenciarios del país, mientras que el resto mantenía medidas cautelares, prohibiciones de salida del territorio o causas abiertas sin sentencia definitiva.",
+        "<h4 class=\"article-subhead\">Divergencia entre la narrativa oficial y las organizaciones de derechos humanos</h4>Desde la perspectiva del oficialismo, la iniciativa ha sido calificada como el mayor acto de concordia jurídica de la historia reciente de la nación, orientado a distender el clima institucional tras los comicios presidenciales. Entre las primeras excarcelaciones confirmadas destaca la del abogado Perkins Rocha, asesor jurídico del comando opositor vinculado a María Corina Machado, cuya detención había provocado condenas reiteradas por parte de misiones diplomáticas extranjeras.",
+        "Por el contrario, organizaciones no gubernamentales como Foro Penal y portavoces de las plataformas opositoras han reaccionado con cautela, recordando que el sistema penal venezolano ha utilizado históricamente la figura de las liberaciones como mecanismo de despresurización coyuntural, sin desmantelar las estructuras judiciales que permiten nuevas detenciones arbitrarias. Los colectivos jurídicos exigen el cese definitivo de la persecución y señalan que todavía permanecen entre rejas cientos de personas clasificadas como presos de conciencia por instancias internacionales."
+      ],
+      "beginnerBox": {
+        "title": "Diferencia jurídica: indulto frente a amnistía",
+        "text": "El indulto es una medida de gracia concedida por el poder ejecutivo que perdona total o parcialmente el cumplimiento de la pena impuesta por un tribunal, pero no borra el delito cometido ni los antecedentes penales. La amnistía, en cambio, emana habitualmente del poder legislativo (parlamento), extingue la responsabilidad penal por completo y actúa como si los hechos nunca se hubieran tipificado como delito, borrando todo registro jurídico."
+      },
+      "whoIsWho": [
+        {
+          "name": "Delcy Rodríguez",
+          "role": "Vicepresidenta de Venezuela",
+          "desc": "Figura clave del oficialismo chavista encargada de la coordinación ejecutiva y la política exterior venezolana.",
+          "wiki": "https://es.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez"
+        },
+        {
+          "name": "Perkins Rocha",
+          "role": "Abogado y asesor de la oposición",
+          "desc": "Letrado venezolano y miembro del equipo jurídico de la Plataforma Unitaria Democrática, detenido durante la crisis postelectoral de 2024.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>El contexto de las detenciones:</strong> Las medidas de gracia se producen tras meses de intensas denuncias en el seno del Consejo de Derechos Humanos de las Naciones Unidas sobre la situación penitenciaria en cárceles como El Helicoide o Yare III. La liberación de activistas y asesores legales es vista por los analistas diplomáticos como una moneda de cambio para intentar mitigar las sanciones comerciales impuestas por Washington y la Unión Europea a la comercialización de hidrocarburos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Delcy Rodríguez anuncia el indulto de más de 1.000 personas",
+          "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html"
+        },
+        {
+          "name": "ABC — Delcy Rodríguez indulta a unos 1.200 presos políticos venezolanos",
+          "url": "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html"
+        },
+        {
+          "name": "BBC Mundo — Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela",
+          "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera — Venezuelan political prisoners freed after mass pardon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/JADKZWXRLVBYRCEFNJDCK7C2QU.jpg?auth=cb2eb41ae2c9efba46755ec8269f112540e695f2d5db2c48dc78208334a22018",
+      "imageCaption": "Imagen vía El País",
+      "chartId": "chartIndultosVenezuela"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "El G20 de Miami concluye marcado por el revisionismo de Putin y la agenda comercial de Trump",
+      "shortSummary": "La cumbre del G20 celebrada en Florida cierra sus sesiones con profundas divisiones sobre la guerra en Ucrania. Vladímir Putin aprovechó su intervención telemática para defender sus posiciones, mientras los mandatarios europeos exigieron el repliegue militar y Washington selló pactos arancelarios bilaterales.",
+      "longTitle": "Tensiones geopolíticas y acuerdos arancelarios marcan el cierre del G20 bajo la presidencia estadounidense",
+      "longLead": "La intervención por videoconferencia del líder ruso rechazando calificar el conflicto ucraniano como invasión desató la réplica inmediata de las delegaciones europeas presentes en Miami.",
+      "longParagraphs": [
+        "La reunión anual de jefes de Estado y de Gobierno del G20 ha concluido en el complejo Trump National Doral de Miami tras dos jornadas marcadas por un marcado contraste entre las pretensiones de entendimiento económico y las fallas tectónicas de la seguridad global. La intervención del presidente ruso, Vladímir Putin, que participó a distancia, dominó la agenda política al sostener que las operaciones militares de su país no constituyen una invasión y achacar los problemas energéticos globales a las medidas sancionadoras impuestas por los países occidentales.",
+        "<h4 class=\"article-subhead\">Firme respuesta europea y diplomacia transaccional</h4>La comparecencia de Putin provocó una contestación inmediata de los líderes del bloque europeo. La primera ministra italiana, Giorgia Meloni, subrayó que la única contribución genuina que Moscú puede aportar a la estabilidad financiera y social del planeta es ordenar la retirada de sus tropas del territorio ucraniano reconocido internacionalmente. Por su parte, el presidente estadounidense Donald Trump recurrió a expresiones pragmáticas al señalar que para alcanzar la paz «se necesitan dos partes dispuestas a negociar», eludiendo una condena frontal pero evitando avalar las tesis maximalistas del Kremlin.",
+        "En el terreno estrictamente económico, la delegación anfitriona utilizó la cumbre para consolidar su política comercial bilateral, anunciando preacuerdos de rebaja arancelaria con naciones como India y Vietnam en sectores estratégicos como la agricultura, la aeronáutica y la defensa. La presidencia rotatoria del organismo pasará formalmente a manos del Reino Unido para el ejercicio de 2027, con el reto añadido de restaurar consensos multilaterales cada vez más fragmentados."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es y para qué sirve el G20?",
+        "text": "El Grupo de los Veinte (G20) es el principal foro de coordinación económica y financiera internacional. Reúne a 19 países industrializados y emergentes, además de la Unión Europea y la Unión Africana. Juntos representan cerca del 85% del producto interior bruto (PIB) mundial, el 75% del comercio global y dos tercios de la población del planeta."
+      },
+      "whoIsWho": [
+        {
+          "name": "Giorgia Meloni",
+          "role": "Primera ministra de Italia",
+          "desc": "Líder del Ejecutivo italiano desde 2022, partidaria del atlantismo y de la firmeza comunitaria ante la agresión a Ucrania.",
+          "wiki": "https://es.wikipedia.org/wiki/Giorgia_Meloni"
+        },
+        {
+          "name": "Vladímir Putin",
+          "role": "Presidente de la Federación Rusa",
+          "desc": "Mandatario ruso que ordenó la invasión a gran escala de Ucrania en febrero de 2022 y dirige la política exterior de Moscú.",
+          "wiki": "https://es.wikipedia.org/wiki/Vlad%C3%ADmir_Putin"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Putin aprovecha el altavoz que le ofrece Trump en el G-20",
+          "url": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html"
+        },
+        {
+          "name": "ABC — Estatua de oro, acuerdos a medias y gala en Mar-a-Lago",
+          "url": "https://www.abc.es/internacional/estatua-oro-acuerdos-medias-gala-maralago-g20-20261215063821-nt.html"
+        },
+        {
+          "name": "BBC World — Trump says 'it takes two to tango' to end war in Ukraine",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera — Full speech: Putin tells G20 Ukraine war was not an 'invasion'",
+          "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972696846223.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "La explosión en una fábrica serbia expone la presión industrial del suministro armamentístico",
+      "shortSummary": "La deflagración ocurrida en la factoría militar Sloboda, en Serbia, destapa las advertencias previas de su directiva sobre la saturación de explosivos en sus almacenes, originada por el bloqueo a las exportaciones en un centro neurálgico para la munición enviada a Ucrania.",
+      "longTitle": "El siniestro en una factoría de munición serbia evidencia las contradicciones logísticas en torno al frente ucraniano",
+      "longLead": "La acumulación no reglamentaria de material bélico en las instalaciones de Čačak se produjo tras la paralización de permisos de exportación sujeta a presiones diplomáticas rusas.",
+      "longParagraphs": [
+        "Las investigaciones técnicas sobre el estallido accidental en la fábrica de armamento Sloboda, ubicada en la localidad serbia de Čačak, han sacado a la luz informes internos en los que la dirección alertaba con semanas de antelación del gravísimo riesgo de saturación en los depósitos de sustancias propelentes y altos explosivos. La planta, una de las mayores del complejo militar-industrial de los Balcanes occidentales, continuó operando a pleno rendimiento pese a que las salidas de material terminado habían quedado prácticamente interrumpidas.",
+        "<h4 class=\"article-subhead\">Un eslabón clave en el equilibrio entre Belgrado y Moscú</h4>Expertos en defensa señalan que la factoría desempeñaba un papel logístico de primer orden en la fabricación de proyectiles de artillería de estándar soviético y de calibre OTAN que, mediante complejas redes de intermediarios comerciales autorizados, terminaban abasteciendo a las Fuerzas Armadas de Ucrania. La suspensión sobrevenida de las licencias de salida respondió a la intensificación de las advertencias del Kremlin hacia el gobierno de Belgrado, tradicional aliado eslavo que intenta mantener un difícil equilibrio entre su aspiración de ingresar en la Unión Europea y su dependencia energética de Moscú.",
+        "Al impedirse la salida de los embarques pactados mientras las líneas de ensamblaje mantenían sus cuotas de producción para evitar pérdidas laborales, los depósitos superaron con creces los umbrales de seguridad química y volumétrica. La deflagración destruyó varias naves auxiliares y ha forzado la paralización completa del complejo fabril, comprometiendo uno de los canales indirectos más estables de reaprovisionamiento para las reservas europeas."
+      ],
+      "beginnerBox": {
+        "title": "Complejo militar-industrial y calibres duales",
+        "text": "La industria militar serbia posee la particularidad técnica de fabricar tanto munición de origen soviético (como proyectiles de 122 y 152 milímetros) como calibres occidentales estandarizados por la OTAN (155 milímetros). Esta compatibilidad dual convierte a sus factorías en suministradores muy codiciados en guerras de alta intensidad donde convive material de diversas procedencias."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "sources": [
+        {
+          "name": "El País — El director de la fábrica que explotó en Serbia denunció la falta de espacio para almacenar explosivos",
+          "url": "https://elpais.com/internacional/2026-12-15/el-director-de-la-fabrica-que-exploto-en-serbia-denuncio-la-falta-de-espacio-para-almacenar-explosivos.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/IR52MQ3UNRCZDNMYZM3636XP6A.JPG?auth=ea38db973d1f460381d8bf1e8b7c4cb6f858aa6f010f2d7ee04bd7295d0176a3",
+      "imageCaption": "Imagen vía El País",
+      "hasBombonPoll": false
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "El endurecimiento fronterizo de la UE colapsa el transporte de mercancías desde Turquía",
+      "shortSummary": "Filas de camiones de hasta 50 kilómetros y esperas de casi una semana en la frontera turco-búlgara amenazan el suministro de componentes industriales y bienes de consumo en la Unión Europea, como consecuencia del endurecimiento burocrático de visados y controles aduaneros.",
+      "longTitle": "El endurecimiento en los visados de la Unión Europea desata un atasco logístico crítico en la frontera turca",
+      "longLead": "Las asociaciones internacionales de transporte denuncian pérdidas millonarias y paradas de producción inminentes en factorías centroeuropeas por la retención de miles de tráileres.",
+      "longParagraphs": [
+        "El paso fronterizo de Kapıkule, que une el noroeste de Turquía con Bulgaria y representa la principal arteria de transporte terrestre de mercancías entre el mercado euroasiático y el espacio comunitario, se encuentra en una situación de parálisis técnica. Las retenciones en el lado turco superan los 50 kilómetros de longitud, con tiempos de espera que rondan los cinco días de promedio para los conductores profesionales, según han denunciado las principales confederaciones de logística.",
+        "<h4 class=\"article-subhead\">Fricciones entre la directiva de visados y las cadenas de valor</h4>El origen del embudo radica en la reciente puesta en marcha de un marco más riguroso para la concesión y renovación de visados de tránsito comercial del espacio Schengen a conductores extracomunitarios, sumado a la implantación obligatoria de comprobaciones biométricas avanzadas en los puestos aduaneros. Estas medidas, diseñadas por Bruselas para atajar la inmigración irregular y armonizar las fronteras exteriores, han reducido a la mitad la velocidad de tramitación diaria en las terminales de carga.",
+        "El impacto económico amenaza con sentirse de forma inmediata en las cadenas de producción ajustadas al sistema *just-in-time* (producción bajo demanda) de sectores como la automoción y el textil en países como Alemania, Austria e Italia. Diversas patronales europeas han remitido una carta urgente a la Comisión solicitando un régimen de excepción temporal para el transporte pesado, advirtiendo de que Europa carece de conductores comunitarios suficientes para suplir a la flota turca."
+      ],
+      "beginnerBox": {
+        "title": "Producción 'Just-in-time' (JIT)",
+        "text": "Es una estrategia de gestión industrial que consiste en recibir las materias primas y piezas en la fábrica exactamente en el momento en que se necesitan para el ensamblaje, evitando costosos almacenes de existencias. Su gran debilidad es que cualquier retraso logístico o aduanero en el transporte puede detener en pocas horas toda la cadena de montaje."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>La encrucijada de Kapıkule:</strong> Este puesto fronterizo es el segundo con mayor volumen de tránsito de vehículos de carga pesada del mundo, únicamente por detrás del cruce entre Estados Unidos y México en Nuevo Laredo. Por sus carriles transita cerca del 10% del total de las importaciones manufactureras que recibe la Unión Europea por vía terrestre.</p>",
+      "sources": [
+        {
+          "name": "El País — Colas de hasta 50 kilómetros y cinco días de espera: los camioneros turcos alertan del caos",
+          "url": "https://elpais.com/internacional/2026-12-15/colas-de-hasta-50-kilometros-y-cinco-dias-de-espera-los-camioneros-turcos-alertan-del-caos-y-riesgos-de-suministros-por-las-reglas-de-la-ue.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/YKPHAURTYBEKJMSGLDH35YAB5Y.jpg?auth=6b0a963fd6ee42b08079b93df1064e43b2d9d34f4ceb296b8b158e00ce6b579f",
+      "imageCaption": "Imagen vía El País",
+      "hasBombonPoll": false
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "La ciencia logra desarrollar embriones de mamífero fuera del útero hasta la mitad de la gestación",
+      "shortSummary": "Un equipo internacional de biólogos ha conseguido cultivar embriones de ratón in vitro durante nueve días y medio, alcanzando fases donde ya late el corazón y circula la sangre, un hito que ilumina las causas de las malformaciones congénitas tempranas.",
+      "longTitle": "Un avance biomédico recrea la embriogénesis avanzada en laboratorio sin necesidad de implantación materna",
+      "longLead": "El sistema perfecciona incubadoras mecánicas de ventilación y nutrientes capaces de sostener la formación de órganos complejos en modelos animales.",
+      "longParagraphs": [
+        "La investigación en biología del desarrollo ha dado un paso cualitativo decisivo tras lograrse la viabilidad prolongada de embriones de mamíferos criados íntegramente fuera del organismo materno. Científicos especializados en organogénesis han logrado extender el cultivo de embriones de ratón hasta los nueve días y medio de desarrollo —lo que equivale aproximadamente a la mitad de los 20 días que dura su gestación natural—, un punto en el que las estructuras corporales ya presentan un corazón pulsátil funcional, extremidades primitivas y una red circulatoria organizada.",
+        "<h4 class=\"article-subhead\">Innovación en microfluidos y oxigenación controlada</h4>El avance ha sido posible gracias al rediseño de cámaras de cultivo dinámico que combinan frascos rotatorios de presión de oxígeno controlada con sistemas de perfusión continua de suero nutritivo, imitando la fisiología vascular de la placenta biológica. Hasta la fecha, los embriones cultivados en placas convencionales colapsaban al superar el sexto día debido a la falta de intercambio gaseoso profundo una vez que la masa celular supera el límite de difusión pasiva.",
+        "Los investigadores recalcan que el objetivo principal de este modelo animal es desentrañar los mecanismos moleculares que desencadenan abortos espontáneos tempranos y malformaciones cardíacas congénitas durante el primer trimestre humano, fases actualmente ocultas a la observación directa. El protocolo se limita estrictamente a la investigación de laboratorio bajo normativas éticas de bienestar animal, despejando dudas sobre aplicaciones reproductivas artificiales inmediatas."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la organogénesis?",
+        "text": "La organogénesis es el período del desarrollo embrionario durante el cual las capas de células primitivas (ectodermo, mesodermo y endodermo) se transforman y diferencian para dar lugar a los órganos individuales del cuerpo, como el corazón, el hígado, el sistema nervioso o los riñones."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "sources": [
+        {
+          "name": "El País — El desarrollo de embriones de ratón fuera del útero hasta la mitad de la gestación",
+          "url": "https://elpais.com/ciencia/2026-12-14/el-desarrollo-de-embriones-de-raton-fuera-del-utero-hasta-la-mitad-de-la-gestacion-abre-la-posibilidad-de-hacerlo-en-humanos.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/JUR5353P7NC6XFVWDMZC7YG2VE.jpg?auth=82b8390874d5228a981aae4a826800eb4e53d0642023b0926eb3bb4357b63677",
+      "imageCaption": "Imagen vía El País",
+      "hasBombonPoll": false
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "Warren Buffett estructura su legado: millones para empleados veteranos y 99% a filantropía",
+      "shortSummary": "El inversor Warren Buffett ha dejado ultimadas las disposiciones de su herencia, destinando legados directos a sus colaboradores más antiguos y reservando menos del 1% de su fortuna para sus tres hijos, canalizando el resto hacia fundaciones que deberán gastarlo en vida.",
+      "longTitle": "Las cláusulas del testamento de Warren Buffett reafirman su doctrina de filantropía activa y reparto patrimonial",
+      "longLead": "El presidente de Berkshire Hathaway establece que su inmensa riqueza bursátil debe ser completamente ejecutada en un plazo tasado tras su fallecimiento.",
+      "longParagraphs": [
+        "A sus 96 años, Warren Buffett ha concluido los detalles legales del destino final de su patrimonio personal, valorado en más de 140.000 millones de dólares y compuesto fundamentalmente por acciones de clase A de su conglomerado Berkshire Hathaway. En una actualización formal de sus disposiciones fiduciarias, el financiero ha estipulado legados monetarios específicos de varios millones de dólares para un grupo selecto de empleados y asistentes que han formado parte de su círculo operativo en la sede de Omaha durante décadas.",
+        "<h4 class=\"article-subhead\">Menos del 1% para sus herederos biológicos</h4>El testamento ratifica una de las premisas que Buffett ha defendido públicamente a lo largo de su carrera: sus tres hijos biológicos heredarán una asignación de aproximadamente 20 millones de dólares cada uno —junto con un fondo de 100 millones para su esposa—, lo que representa conjuntamente menos de un uno por ciento de su masa patrimonial global. Para el inversor, una herencia dinástica desmesurada distorsiona la meritocracia social y desincentiva la iniciativa individual.",
+        "El 99% restante de sus activos quedará depositado en un fideicomiso benéfico supervisado colegiadamente por sus tres hijos, quienes tendrán la obligación de liquidar y distribuir la totalidad de los fondos en obras de impacto humanitario en un periodo no superior a diez años. Buffett busca así evitar la creación de burocracias fundacionales perpetuas que consuman recursos en gastos de gestión antes que en resolver necesidades tangibles."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es 'The Giving Pledge'?",
+        "text": "Es una campaña filantrópica iniciada en 2010 por Warren Buffett y Bill Gates que invita a las personas y familias más acaudaladas del mundo a comprometerse públicamente a donar la mayor parte de su fortuna (al menos el 50%) a causas benéficas, ya sea en vida o a través de su testamento."
+      },
+      "whoIsWho": [
+        {
+          "name": "Warren Buffett",
+          "role": "Presidente y consejero delegado de Berkshire Hathaway",
+          "desc": "Conocido como el 'Oráculo de Omaha', es uno de los inversores en valor más reconocidos y prolíficos de la historia contemporánea.",
+          "wiki": "https://es.wikipedia.org/wiki/Warren_Buffett"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — Billionaire Warren Buffett leaves millions for longtime employees",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
+      "imageCaption": "Imagen vía BBC World",
+      "chartId": "chartBuffett"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "Una 'nieve de arcilla' submarina pudo concentrar las moléculas que dieron origen a la vida",
+      "shortSummary": "Una investigación geológica plantea que partículas microscópicas de arcilla que caían como nieve en los océanos primitivos actuaron como imanes químicos, reuniendo compuestos orgánicos dispersos y facilitando las primeras reacciones bioquímicas en la Tierra.",
+      "longTitle": "El enigma del caldo primordial: cómo la sedimentación de arcillas logró reunir los ladrillos de la vida",
+      "longLead": "Un nuevo modelo termodinámico resuelve el problema de la excesiva dilución de los ingredientes prebióticos en los mares de la Tierra joven.",
+      "longParagraphs": [
+        "Uno de los grandes rompecabezas de la química prebiótica reside en lo que los científicos denominan el dilema de la concentración: si los aminoácidos y nucleótidos primigenios se generaban en puntos distantes —ya fuera mediante descargas eléctricas en la atmósfera, impactos de meteoritos o chimeneas hidrotermales submarinas—, el inmenso volumen del océano primitivo los habría mantenido tan dispersos que la probabilidad de que reaccionaran entre sí para formar polímeros complejos era prácticamente nula.",
+        "<h4 class=\"article-subhead\">Floculación mineral como catalizador biológico</h4>Un reciente estudio geológico propone que la clave estuvo en la meteorización constante de las rocas basálticas expuestas al agua ácida de la época, proceso que liberó masivamente filosilicatos (nanopartículas de arcilla). Al suspenderse en el agua, estas partículas microscópicas formaron una continua «nieve mineral» que descendía hacia los lechos marinos. Debido a las cargas eléctricas intrínsecas de sus superficies cristalinas laminares, la arcilla actuó como un adsorbente natural de alta potencia, atrayendo y fijando lípidos, azúcares y bases nitrogenadas a su paso.",
+        "Al depositarse en el fondo, esta nieve de arcilla comprimió los compuestos en microambientes protegidos de la radiación ultravioleta y con baja actividad de agua libre, un entorno que favorece termodinámicamente las reacciones de condensación para formar las primeras cadenas de ARN. Este mecanismo geológico sitúa a la interacción entre la roca y el agua en el centro del nacimiento biológico del planeta."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Muy Interesante — Una especie de nieve de arcilla pudo reunir los ingredientes de la vida",
+          "url": "https://muyinteresante.okdiario.com/ciencia/particulas-arcilla-origen-vida-tierra.html"
+        }
+      ],
+      "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/particulas-arcilla-origen-vida-tierra-og.jpg",
+      "imageCaption": "Imagen vía Muy Interesante"
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "'The Jinx': La anatomía de la investigación documental que dinamitó una coartada perfecta",
+      "shortSummary": "Revisamos 'The Jinx' (HBO/Max), la docuserie de Andrew Jarecki que transformó el género de la investigación criminal al destapar los enigmas en torno al magnate inmobiliario Robert Durst y demostrar el poder del periodismo frente al encubrimiento judicial.",
+      "longTitle": "El hito de la no ficción forense: cuando una serie documental reabre y resuelve crímenes archivados",
+      "longLead": "La exhaustiva reconstrucción de las desapariciones y asesinatos vinculados al clan Durst sigue constituyendo la cúspide metodológica del periodismo de investigación audiovisual.",
+      "longParagraphs": [
+        "En el prolífico panorama de las narrativas de sucesos, pocas producciones han ejercido un impacto tan directo sobre los tribunales de justicia como *The Jinx: The Life and Deaths of Robert Durst*, dirigida por el cineasta Andrew Jarecki. La serie, estructurada a partir de cientos de horas de entrevistas exclusivas y un rastreo documental que abarcó varias décadas de archivos policiales en tres estados norteamericanos, desentraña la figura del heredero multimillonario Robert Durst, señalado reiteradamente por la desaparición de su esposa Kathie en 1982 y las muertes violentas de su amiga Susan Berman y de un vecino en Texas.",
+        "<h4 class=\"article-subhead\">Metodología documental frente al laberinto forense</h4>Lejos del sensacionalismo habitual de los formatos de consumo rápido, la obra destaca por su rigor forense: el equipo de investigación no solo revisó miles de folios sumariales previamente descartados, sino que recurrió a peritos calígrafos independientes para comparar manuscritos originales anonimizados con notas dirigidas a la policía de Beverly Hills. Este trabajo archivístico permitió hallar un error ortográfico idéntico —la grafía errónea «Beverley»— que terminó convirtiéndose en una de las pruebas de cargo clave admitidas en juicio.",
+        "El desenlace de la producción, marcado por un descuido sonoro involuntario del protagonista mientras aún portaba el micrófono de solapa en el baño, trascendió las pantallas para integrarse en la historia jurídica contemporánea al motivar la detención de Durst por homicidio en vísperas de la emisión del último episodio. Para los aficionados a la investigación criminal pausada y analítica, *The Jinx* representa una lección magistral de cómo la tenacidad periodística puede subsanar las lagunas dejadas por investigaciones policiales comprometidas por el poder económico."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Andrew Jarecki",
+          "role": "Director y documentalista",
+          "desc": "Cineasta estadounidense reconocido por sus trabajos de investigación en el ámbito de la no ficción y el análisis judicial.",
+          "wiki": "https://es.wikipedia.org/wiki/Andrew_Jarecki"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "La industria musical reabre el debate sobre la venta de catálogos y el control de las memorias de autor",
+      "shortSummary": "Grandes leyendas de la composición y sus herederos debaten si ceder sus catálogos editoriales a fondos de inversión a cambio de liquidez millonaria o preservar el control patrimonial y biográfico para las futuras generaciones.",
+      "longTitle": "El éxodo de catálogos musicales hacia fondos financieros: el dilema entre liquidez inmediata y custodia del legado artístico",
+      "longLead": "Compositores e intérpretes de alcance global se dividen ante una tendencia que transforma las canciones históricas en activos bursátiles despersonalizados.",
+      "longParagraphs": [
+        "En los últimos meses, el mercado de derechos editoriales y de máster discográfico ha vuelto a situarse en el centro de las conversaciones entre creadores de primer nivel. Artistas que marcaron época analizan propuestas multimillonarias formuladas por firmas de inversión como Hipgnosis o Concord, que ofrecen sumas récord a cambio de comprar la totalidad o la mayoría de sus canciones. Esta fiebre financiera, motivada por la estabilidad de los flujos de ingresos derivados de las plataformas de streaming, plantea dilemas artísticos y personales de difícil resolución.",
+        "<h4 class=\"article-subhead\">Independencia familiar frente a la desnaturalización de la obra</h4>Quienes han optado por firmar estas transacciones justifican su decisión en motivos fiscales y de planificación hereditaria: percibir un pago único de cientos de millones de dólares evita conflictos familiares futuros en el reparto de regalías y asegura el bienestar de sus descendientes sin someterlos a litigios corporativos. Sin embargo, figuras veteranas que se han resistido a la venta argumentan que ceder las decisiones de uso a comités financieros entraña el riesgo de ver sus creaciones más personales licenciadas indiscriminadamente para campañas publicitarias de productos éticamente cuestionables.",
+        "El fenómeno ha desatado también un vivo debate en el terreno de las biografías y los documentales autorizados. Al perder la titularidad de su obra, los propios creadores pierden el poder de veto sobre cómo se sincroniza su música en producciones audiovisuales que aborden sus vidas privadas, dejando en manos de terceros la narrativa de su trayectoria vital y artística."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": []
+    },
+    {
+      "id": "cib-yt-jN4TiutXldU",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "jN4TiutXldU",
+        "title": "Nos vamos a un lugar a -20°C y no me esperaba esto…🥹",
+        "channelName": "danielagartija",
+        "handle": "@amordelbueno8_",
+        "url": "https://www.youtube.com/watch?v=jN4TiutXldU",
+        "publishedMadrid": "14/12 a las 20:00"
+      },
+      "shortTitle": "danielagartija (@amordelbueno8_): «Nos vamos a un lugar a -20°C y no me esperaba esto…🥹»",
+      "shortSummary": "Nuevo vídeo subido el 14/12 a las 20:00 por danielagartija (@amordelbueno8_). ¡Nos vamos de viaje! ✈️❄️ En el vlog de hoy os cuento cuál será nuestro próximo destino y os llevo conmigo en el caos de preparar las maletas para sobrevivir a temperaturas de hasta -20 grados. Además, mi madre me hace un regalo que jamás…",
+      "longTitle": "Nuevo vídeo en YouTube de danielagartija (@amordelbueno8_): «Nos vamos a un lugar a -20°C y no me esperaba esto…🥹»",
+      "longLead": "danielagartija (@amordelbueno8_) ha publicado nuevo vídeo el 14/12 a las 20:00.",
+      "longParagraphs": [
+        "¡Nos vamos de viaje! ✈️❄️ En el vlog de hoy os cuento cuál será nuestro próximo destino y os llevo conmigo en el caos de preparar las maletas para sobrevivir a temperaturas de hasta -20 grados. Además, mi madre me hace un regalo que jamás…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — danielagartija (@amordelbueno8_)",
+          "url": "https://www.youtube.com/watch?v=jN4TiutXldU"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-qjo5gvWYFbc",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "qjo5gvWYFbc",
+        "title": "El pastor se encontró a su mujer embarazada inconsciente en la bañera Y NO HIZO NADA",
+        "channelName": "Martha Caballero",
+        "handle": "@MarthaCaballero",
+        "url": "https://www.youtube.com/watch?v=qjo5gvWYFbc",
+        "publishedMadrid": "14/12 a las 18:00"
+      },
+      "shortTitle": "Martha Caballero (@MarthaCaballero): «El pastor se encontró a su mujer embarazada inconsciente en la bañera Y NO HIZO NADA»",
+      "shortSummary": "Nuevo vídeo subido el 14/12 a las 18:00 por Martha Caballero (@MarthaCaballero).",
+      "longTitle": "Nuevo vídeo en YouTube de Martha Caballero (@MarthaCaballero): «El pastor se encontró a su mujer embarazada inconsciente en la bañera Y NO HIZO NADA»",
+      "longLead": "Martha Caballero (@MarthaCaballero) ha publicado nuevo vídeo el 14/12 a las 18:00.",
+      "longParagraphs": [
+        "Ya tienes disponible en YouTube el nuevo vídeo de Martha Caballero (@MarthaCaballero): «El pastor se encontró a su mujer embarazada inconsciente en la bañera Y NO HIZO NADA»."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Martha Caballero (@MarthaCaballero)",
+          "url": "https://www.youtube.com/watch?v=qjo5gvWYFbc"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-EqTeg0hfkr0",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "EqTeg0hfkr0",
+        "title": "VLOGMAS CAP. 12|| Pasando unos días en casa de mi novio🤍",
+        "channelName": "Marta Rodriguez Gomez",
+        "handle": "@Martarodrigzg",
+        "url": "https://www.youtube.com/watch?v=EqTeg0hfkr0",
+        "publishedMadrid": "14/12 a las 08:00"
+      },
+      "shortTitle": "Marta Rodriguez Gomez (@Martarodrigzg): «VLOGMAS CAP. 12|| Pasando unos días en casa de mi novio🤍»",
+      "shortSummary": "Nuevo vídeo subido el 14/12 a las 08:00 por Marta Rodriguez Gomez (@Martarodrigzg). Bienvenidas a un nuevo capítulo de mis diarios de Navidad. Un diciembre más compartiendo con vosotras pequeños momentos de mi día a día, romantizando la rutina y disfrutando de la época más mágica del año. Preparad vuestro cafecito,…",
+      "longTitle": "Nuevo vídeo en YouTube de Marta Rodriguez Gomez (@Martarodrigzg): «VLOGMAS CAP. 12|| Pasando unos días en casa de mi novio🤍»",
+      "longLead": "Marta Rodriguez Gomez (@Martarodrigzg) ha publicado nuevo vídeo el 14/12 a las 08:00.",
+      "longParagraphs": [
+        "Bienvenidas a un nuevo capítulo de mis diarios de Navidad. Un diciembre más compartiendo con vosotras pequeños momentos de mi día a día, romantizando la rutina y disfrutando de la época más mágica del año. Preparad vuestro cafecito,…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Marta Rodriguez Gomez (@Martarodrigzg)",
+          "url": "https://www.youtube.com/watch?v=EqTeg0hfkr0"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-L5MT1xIQpn0",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "L5MT1xIQpn0",
+        "title": "No puedo traer a mi familia a España aún…les envío la Navidad a Cuba 🇨🇺",
+        "channelName": "Anita Mateu",
+        "handle": "@AnitaMateu",
+        "url": "https://www.youtube.com/watch?v=L5MT1xIQpn0",
+        "publishedMadrid": "13/12 a las 21:30"
+      },
+      "shortTitle": "Anita Mateu (@AnitaMateu): «No puedo traer a mi familia a España aún…les envío la Navidad a Cuba 🇨🇺»",
+      "shortSummary": "Nuevo vídeo subido el 13/12 a las 21:30 por Anita Mateu (@AnitaMateu). Siempre me gusta en esta fecha mandar regalitos para mi familia en Cuba, cosas típicas de España y cosas que en Cuba no hay… Suscríbete que es gratis 🤍 Correo para collab: anamateu.colab@gmail.com #españa #cuba #navidad #vidaencuba…",
+      "longTitle": "Nuevo vídeo en YouTube de Anita Mateu (@AnitaMateu): «No puedo traer a mi familia a España aún…les envío la Navidad a Cuba 🇨🇺»",
+      "longLead": "Anita Mateu (@AnitaMateu) ha publicado nuevo vídeo el 13/12 a las 21:30.",
+      "longParagraphs": [
+        "Siempre me gusta en esta fecha mandar regalitos para mi familia en Cuba, cosas típicas de España y cosas que en Cuba no hay… Suscríbete que es gratis 🤍 Correo para collab: anamateu.colab@gmail.com #españa #cuba #navidad #vidaencuba…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Anita Mateu (@AnitaMateu)",
+          "url": "https://www.youtube.com/watch?v=L5MT1xIQpn0"
+        }
+      ]
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Estreno de hoy viernes con diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto al final de la semana.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona de la noche a la mañana al quedar en el punto de mira del Estado.",
+      "why": "Una de las películas europeas más premiadas de 2026, con tensión dramática sostenida y actuaciones milimétricas ideales para ver en VOSE.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller dramático dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda y desarrollo personal cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga psicológica contemporánea de ritmo muy cuidado que engancha desde el primer minuto y se disfruta al máximo en versión original.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "El nuevo drama histórico de Pawel Pawlikowski («Cold War», «Ida»), que cierra su trilogía de la Guerra Fría tomando como punto de partida la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Señalada por la crítica como una de las grandes películas de 2026; su contención emocional y su cuidada puesta en escena se disfrutan especialmente en VOSE y butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los conflictos de sus personajes.",
+      "why": "Una de las propuestas autorales más celebradas de este final de año, ideal para ver en versión original subtitulada y saborear cada réplica del guion.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Salen las lobas",
+      "synopsis": "Drama social español dirigido por Claudia Estrada y protagonizado por Luna, una joven que ingresa en un centro de internamiento tras ser acusada por su padre y descubre en la música y en sus compañeras una familia elegida.",
+      "why": "Cine español cercano, honesto y muy bien valorado por su autenticidad emocional, perfecto para una sesión tranquila de tarde.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Burundanga",
+      "synopsis": "Comedia española dirigida por José Corbacho y protagonizada por Adriana Torrebejano y Carol Rovira: una joven recurre al «suero de la verdad» para saber si su pareja la quiere, destapando una cadena de secretos disparatados.",
+      "why": "Adaptación ágil del gran éxito teatral madrileño, ideal para una noche ligera de risas inteligentes sin pretensiones.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · Laser Ultra",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Noche de paz 2",
+      "synopsis": "Secuela de acción y comedia gamberra dirigida por Tommy Wirkola con David Harbour y Kristen Bell, en la que un peculiar Papá Noel vuelve a entrar en acción para proteger un centro comercial frente a una red criminal.",
+      "why": "Entretenimiento adulto desenfadado y con buen ritmo, ideal para aprovechar las salas 4DX o Laser Ultra de Ciudad de la Imagen.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida real de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que hicieron posible su obra antes de su olvido final.",
+      "why": "Una joya visual y musical con un diseño sonoro extraordinario para disfrutar sin prisas en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, empoderamiento y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en sus últimas semanas de cartelera antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un adolescente con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que está agotando entradas en plena Gran Vía; perfecta para desconectar a carcajadas.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver entradas ↗",
+      "url": "https://teatromadrid.com/"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios imposibles y una cuidada estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Mercado Navideño Fantasía en Pinto",
+      "synopsis": "Desde hoy viernes 11 hasta el domingo 13 de diciembre, el centro de Pinto estrena su programación con el Mercado Navideño Fantasía, un recorrido al aire libre entre puestos artesanales, acróbatas, música coral y el Tren Fantasía.",
+      "why": "Una excursión cercana en Cercanías para cambiar de aires este fin de semana y pasear sin prisas por un mercado distinto en la recta final del otoño.",
+      "place": "Centro urbano de Pinto (Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Ver programación del mercado ↗",
+      "url": "https://madridsecreto.co/talleres-villancicos-acrobatas-tren-navideno-mercado-fantasia-pinto-madrid/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil se reúnen a lo largo del Paseo de Recoletos en una cita cultural al aire libre centrada en el diseño hecho a mano.",
+      "why": "Plan tranquilo de paseo otoñal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales sin aglomeraciones de centro comercial.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo y pausado de otoño, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "🍂 Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Jornada de cultura urbana, café y música en Dr. Martens Fuencarral",
+      "synopsis": "Este sábado 12 de diciembre, la tienda de Dr. Martens en el número 37 de la calle Fuencarral organiza una jornada especial de puertas abiertas centrada en la creatividad, el café de especialidad y la música en directo en horario diurno.",
+      "why": "Un plan diferente de sábado por la tarde en pleno centro, con buen café de especialidad, ambiente cultural relajado y cero alcohol.",
+      "place": "C/ de Fuencarral, 37 (Centro, Madrid)",
+      "price": "Entrada libre",
+      "cta": "🍂 Ver detalles del encuentro ↗",
+      "url": "https://madridsecreto.co/dr-martens-reune-cultura-urbana-cafe-y-musica-en-su-tienda-de-fuencarral/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde sin prisas y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos y sin actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en el corazón de Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    }
+  ]
+}
