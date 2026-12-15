@@ -1,0 +1,1517 @@
+{
+  "meta": {
+    "dateFull": "Miércoles, 16 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "otono",
+    "seasonIcon": "🍂",
+    "seasonLabel": "Novedades de otoño"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "El Tribunal Constitucional suspende cautelarmente la ley madrileña del concebido no nacido mientras los autobuses interurbanos del suroeste regresan a Príncipe Pío el 23 de diciembre y la ampliación de la Línea 5 de Metro hacia Barajas alcanza la mitad de su túnel."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "La Audiencia Nacional condena a 12 años y tres meses de cárcel a Jorge Fernández Díaz y a Francisco Martínez por el caso Kitchen en una jornada marcada por el último adiós institucional a Pasqual Maragall y las detenciones de la operación Nemiña en Galicia."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "Rusia y Ucrania inician en Bielorrusia el mayor canje de prisioneros de la guerra con más de 3.000 personas previstas, al tiempo que el G20 de Miami concluye con un giro bilateral sobre inteligencia artificial y Europa da el primer paso hacia su propia nave espacial tripulada."
+    }
+  ],
+  "charts": {
+    "ayudasVehiculosMadrid": {
+      "title": "📊 Ayudas máximas en Madrid por tipo de vehículo (2026)",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " €",
+      "labels": [
+        "Vehículos CERO",
+        "Vehículos ECO"
+      ],
+      "values": [
+        4000,
+        2000
+      ],
+      "colors": [
+        "#664891",
+        "#8f5c38"
+      ]
+    },
+    "temperaturasMadridHoy": {
+      "title": "📊 Temperaturas registradas y previstas hoy en Madrid",
+      "type": "bar",
+      "horizontal": false,
+      "unit": " °C",
+      "labels": [
+        "Sensación al arranque",
+        "Temperatura inicial",
+        "Máxima prevista"
+      ],
+      "values": [
+        -2,
+        0,
+        10
+      ],
+      "colors": [
+        "#4a6fa5",
+        "#664891",
+        "#d9822b"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "El Tribunal Constitucional suspende cautelarmente la ley madrileña del 'concebido no nacido'",
+      "shortSummary": "El Pleno del Tribunal Constitucional ha admitido a trámite el recurso del Gobierno central contra la ley madrileña de reconocimiento del concebido no nacido. Al haberse invocado el artículo 161.2 de la Constitución, la normativa autonómica queda suspendida de forma cautelar mientras el tribunal estudia su encaje constitucional.",
+      "longTitle": "El Constitucional admite a trámite el recurso del Gobierno y paraliza de forma temporal la ley madrileña del 'nasciturus'",
+      "longLead": "La norma autonómica que reconoce efectos jurídicos al concebido no nacido en las medidas de apoyo a la familia queda en suspenso mientras el alto tribunal resuelve el fondo del litigio competencial y legal.",
+      "longParagraphs": [
+        "El Pleno del Tribunal Constitucional ha acordado admitir a trámite el recurso de inconstitucionalidad promovido por el presidente del Gobierno contra la ley aprobada en la Comunidad de Madrid para el reconocimiento del concebido —término jurídico conocido en latín como 'nasciturus', es decir, el ser humano ya concebido pero aún no nacido— dentro de las políticas autonómicas de apoyo familiar.",
+        "<h4 class=\"article-subhead\">Qué implica la suspensión cautelar</h4>La paralización inmediata de la norma no supone todavía una sentencia definitiva sobre su legalidad. El Gobierno central invocó expresamente el artículo 161.2 de la Constitución española al presentar la impugnación, un mecanismo que obliga al Tribunal Constitucional a suspender la aplicación de la ley autonómica de manera automática desde el momento en que admite a trámite el recurso.",
+        "A partir de ahora se abre la fase procesal para que las partes presenten sus alegaciones jurídicas y el Pleno valore si la Comunidad de Madrid cuenta con competencias para regular este reconocimiento o si la norma vulnera preceptos constitucionales y legislación básica estatal. Dentro de un plazo máximo de cinco meses, el tribunal deberá decidir si mantiene la suspensión o la levanta mientras redacta la sentencia definitiva."
+      ],
+      "beginnerBox": {
+        "title": "Cómo funciona la suspensión de leyes autonómicas ante el Constitucional",
+        "text": "Cuando el Gobierno de España recurre una ley de una comunidad autónoma ante el Tribunal Constitucional e invoca el artículo 161.2 de la Constitución, la norma queda bloqueada automáticamente de forma temporal. Esto no significa que la ley sea ilegal todavía, sino que no se puede aplicar hasta que los magistrados decidan si respeta la Constitución y el reparto de competencias entre el Estado y las autonomías."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Nasciturus (concebido no nacido):</strong> En el derecho civil español, es la figura jurídica que protege ciertos intereses patrimoniales o familiares del feto antes del parto, siempre supeditados a que llegue a nacer con vida. El debate en este recurso gira en torno al alcance de esa protección en las ayudas públicas autonómicas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — El TC suspende la ley de Ayuso del 'concebido no nacido'",
+          "url": "https://www.abc.es/espana/madrid/tc-suspende-ley-ayuso-concedido-nacido-20261215130905-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — El reconocimiento del 'nasciturus' en Madrid queda en suspensión",
+          "url": "https://www.20minutos.es/madrid/reconocimiento-nasciturus-madrid-queda-suspension-mientras-tribunal-constitucional-valora-legalidad-ley_7073711_0.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/1521414828-RMb3HtbNYuwlgOfeB02wfLI-1200x840@diario_abc.JPG",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Los autobuses interurbanos del suroeste vuelven a Príncipe Pío el 23 de diciembre tras las obras de la A-5",
+      "shortSummary": "Los autobuses interurbanos que conectan municipios del suroeste madrileño como Móstoles, Alcorcón o Arroyomolinos con la capital recuperarán sus recorridos habituales hasta el intercambiador de Príncipe Pío el próximo 23 de diciembre, tras concluir la fase de obras en la autovía A-5 que obligaba a modificar su operativa diaria.",
+      "longTitle": "Príncipe Pío recupera el 23 de diciembre las líneas interurbanas desviadas por los trabajos en la A-5",
+      "longLead": "El restablecimiento de las paradas de cabecera en el intercambiador aliviará los tiempos de viaje y los transbordos de miles de usuarios procedentes del corredor suroeste justo antes de las fiestas navideñas.",
+      "longParagraphs": [
+        "Las líneas de autobuses interurbanos que enlazan localidades del suroeste de la región, entre ellas Móstoles, Alcorcón y Arroyomolinos, con la ciudad de Madrid volverán a operar con normalidad en el intercambiador de Príncipe Pío a partir del miércoles 23 de diciembre, según el calendario previsto tras el avance de las obras en la carretera de Extremadura (A-5).",
+        "<h4 class=\"article-subhead\">Impacto en la movilidad diaria</h4>Durante los trabajos en este eje viario, los viajeros de estos municipios habían visto alterados sus trayectos y puntos de llegada a la capital, viéndose obligados en muchos casos a realizar transbordos adicionales en la red de Metro o Cercanías para alcanzar el centro.",
+        "La recuperación de las conexiones directas con Príncipe Pío permitirá restaurar la capacidad habitual del transporte público por carretera en uno de los corredores con mayor volumen de desplazamientos laborales y educativos del área metropolitana madrileña."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Regresan las conexiones de los autobuses interurbanos con Príncipe Pío",
+          "url": "https://www.elmundo.es/madrid/2026/12/16/6b21721afc6c836f638b4589.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973537696511.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "La ampliación de la Línea 5 de Metro hacia Barajas alcanza la mitad de su túnel con horizonte en 2028",
+      "shortSummary": "La ampliación de la Línea 5 de Metro hacia el aeropuerto Adolfo Suárez Madrid-Barajas ha alcanzado la mitad de la excavación de su túnel tras completarse el primer cale en el tramo central. La Comunidad de Madrid prevé concluir la perforación en 2027 y abrir el servicio en 2028.",
+      "longTitle": "Metro de Madrid completa el primer cale de la prolongación de la Línea 5 hasta el aeropuerto de Barajas",
+      "longLead": "Las obras avanzan a un ritmo medio de 50 metros de excavación al mes repartidos en diez frentes de trabajo simultáneos para conectar Alameda de Osuna con las terminales aeroportuarias.",
+      "longParagraphs": [
+        "La prolongación de la Línea 5 del suburbano madrileño (Alameda de Osuna-Casa de Campo) hasta el aeropuerto Adolfo Suárez Madrid-Barajas ha superado un hito técnico clave al completar el primer cale —el encuentro subterráneo de dos galerías excavadas desde puntos distintos— que une ya el tramo central del nuevo túnel.",
+        "<h4 class=\"article-subhead\">Calendario y próximos trabajos</h4>Con la mitad del trazado subterráneo ya perforado, los equipos trabajan actualmente en diez frentes abiertos que permiten avanzar unos 50 metros mensuales. La siguiente fase se concentrará en el entorno de la futura estación intermedia y bajo la calle de San Severo.",
+        "Según las previsiones trasladadas por la Administración autonómica, la excavación completa del túnel concluirá durante el primer semestre de 2027, mientras que la puesta en servicio comercial de la ampliación está fijada para el año 2028, ofreciendo una alternativa directa a la actual Línea 8 para acceder al recinto aeroportuario."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Cale de un túnel:</strong> En ingeniería civil, es el momento en que se perfora el último tabique de tierra o roca que separaba dos tramos de túnel excavados en sentidos opuestos, dejando el conducto comunicado de extremo a extremo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — La Comunidad fija en 2028 la llegada de la línea 5 al aeropuerto",
+          "url": "https://www.eldiario.es/madrid/somos/comunidad-madrid-fija-ano-2028-llegada-linea-5-metro-aeropuerto-barajas_1_13735074.html"
+        },
+        {
+          "name": "20minutos Madrid — La ampliación de la L5 de Metro completa la mitad del túnel",
+          "url": "https://www.20minutos.es/madrid/ampliacion-l5-metro-completa-mitad-tunel-para-llegar-aeropuerto-50-metros-excavacion-mes-diez-frentes_7073139_0.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/ce3984a8-1470-490a-b962-2c5d54db5dc3_16-9-discover-aspect-ratio_default_0_x948y606.jpg",
+      "imageCaption": "Imagen vía elDiario.es Madrid"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La gripe repunta en Madrid entre los menores de cuatro años y eleva los ingresos en mayores de 80",
+      "shortSummary": "La circulación de la gripe continúa en ascenso en la Comunidad de Madrid, con una tasa de 50,14 casos por cada 100.000 habitantes. El aumento de los contagios se concentra especialmente en los menores de cuatro años, mientras crecen los ingresos hospitalarios entre las personas mayores de 80 años.",
+      "longTitle": "La incidencia de la gripe sigue una curva similar a la de 2023-2024 y presiona sobre los grupos de edad extremos",
+      "longLead": "El último seguimiento epidemiológico regional refleja una multiplicación de diagnósticos en la primera infancia y un repunte de las hospitalizaciones entre la población de mayor edad.",
+      "longParagraphs": [
+        "La transmisión del virus de la gripe mantiene su tendencia al alza en la Comunidad de Madrid al situarse en una tasa de incidencia de 50,14 casos por cada 100.000 habitantes, una magnitud que mide cuántos contagios nuevos se detectan respecto al tamaño total de la población.",
+        "<h4 class=\"article-subhead\">Diferente impacto por edades</h4>El incremento más acusado de nuevas infecciones se está registrando en los niños menores de cuatro años, un grupo que suele actuar como motor de transmisión estacional. Al mismo tiempo, la red hospitalaria observa un aumento en los ingresos de pacientes mayores de 80 años, el segmento más vulnerable ante complicaciones respiratorias.",
+        "Los datos recogidos hasta ahora muestran una velocidad de expansión equiparable a la de la temporada 2023-2024, en la que el pico máximo de contagios coincidió precisamente con las celebraciones de Navidad, cuando aumentan las reuniones en espacios cerrados."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Tasa por cada 100.000 habitantes:</strong> Es el indicador estándar en salud pública para comparar la extensión de una enfermedad entre territorios o semanas distintas, independientemente de cuántas personas vivan en cada lugar.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — La gripe avanza por Madrid entre menores de 4 años y mayores de 80",
+          "url": "https://www.20minutos.es/madrid/gripe-avanza-por-madrid-multiplicarse-los-contagios-entre-menores-4-anos-los-ingresos-entre-los-mayores-80-anos_7073907_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b2175db652fa3-90153729.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "te-economico",
+      "shortTitle": "Madrid amplía con 2,7 millones las ayudas para coches CERO y ECO, achatarramiento y calderas",
+      "shortSummary": "El Ayuntamiento de Madrid ampliará en 2,7 millones de euros las subvenciones municipales de 2026 ante la alta demanda ciudadana. Las ayudas permiten obtener hasta 4.000 euros por vehículos CERO y 2.000 por ECO, además de incentivos para achatarrar coches antiguos con etiquetas A y B y sustituir calderas.",
+      "longTitle": "El Consistorio refuerza las líneas de subvención para renovar vehículos particulares y sistemas térmicos domésticos",
+      "longLead": "El elevado volumen de peticiones presentadas este ejercicio ha llevado a inyectar fondos adicionales para cubrir la transición hacia tecnologías menos contaminantes.",
+      "longParagraphs": [
+        "El Ayuntamiento de Madrid ha aprobado una ampliación presupuestaria de 2,7 millones de euros destinada a reforzar las líneas de subvenciones ambientales correspondientes a 2026, tras constatar una alta demanda por parte de los solicitantes en toda la capital.",
+        "<h4 class=\"article-subhead\">Cuantías para vehículos y calefacción</h4>Dentro del capítulo de movilidad, los importes alcanzan hasta 4.000 euros para la adquisición de automóviles con distintivo ambiental CERO emisiones (vehículos eléctricos puros o híbridos enchufables de larga autonomía) y 2.000 euros para los modelos clasificados con etiqueta ECO.",
+        "A estas cantidades se suman 1.500 euros adicionales cuando el beneficiario entrega para su achatarramiento un vehículo antiguo con clasificación A (sin distintivo ambiental por su antigüedad) o B. La partida extraordinaria también da cobertura a las solicitudes para sustituir calderas viejas de calefacción por equipos más eficientes."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Etiquetas ambientales de la DGT:</strong> Clasifican los vehículos según sus emisiones. Los distintivos <em>CERO</em> corresponden a eléctricos e híbridos de gran autonomía; los <em>ECO</em>, a híbridos y de gas; y los <em>A</em> y <em>B</em>, a los motores de combustión más antiguos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — Madrid amplía las ayudas para coches CERO y ECO y calderas",
+          "url": "https://www.20minutos.es/madrid/madrid-amplia-las-ayudas-previstas-para-comprar-coches-cero-eco-achatarrar-etiquetas-b-sustituir-calderas-viejas_7073657_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b2120d6df12f6-06976638.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid",
+      "chartId": "ayudasVehiculosMadrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Detenido en Madrid Celestino Carbone, presunto dirigente financiero del clan Nuvoletta de la Camorra",
+      "shortSummary": "Agentes policiales han detenido en Madrid a Celestino Carbone, ciudadano italiano de 43 años señalado por la Fiscalía Antimafia de Nápoles como presunto dirigente del clan Nuvoletta de la Camorra. Según la investigación, residía habitualmente en Marbella y coordinaba el narcotráfico, las extorsiones y los pagos a familiares de reclusos.",
+      "longTitle": "Cae en la capital un presunto responsable operativo y económico de la mafia napolitana asentado en España",
+      "longLead": "Las autoridades judiciales italianas atribuyen al arrestado un papel clave en la gestión de las finanzas del grupo criminal y en la dirección de sus actividades ilícitas desde territorio español.",
+      "longParagraphs": [
+        "La Policía ha detenido en Madrid a Celestino Carbone, un ciudadano italiano de 43 años requerido en el marco de las investigaciones de la Fiscalía Antimafia de Nápoles sobre la estructura directiva del clan Nuvoletta, una de las facciones históricas de la Camorra.",
+        "<h4 class=\"article-subhead\">Gestión económica y delitos atribuidos</h4>De acuerdo con los indicios recopilados por los investigadores italianos, el detenido tenía fijada su residencia habitual en Marbella, desde donde presuntamente dirigía operaciones vinculadas al tráfico de drogas y a las extorsiones atribuidas a la organización.",
+        "Asimismo, la Fiscalía napolitana sostiene que Carbone se encargaba de administrar y distribuir los pagos periódicos destinados a sostener económicamente a las familias de los miembros del clan que se encuentran cumpliendo condena en prisión, un mecanismo habitual de cohesión interna en estas redes criminales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>La Camorra:</strong> Es una organización criminal de tipo mafioso originaria de la región italiana de Campania (Nápoles), estructurada en clanes autónomos dedicados principalmente al narcotráfico, la extorsión y el blanqueo de capitales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Detienen en Madrid a Celestino Carbone, capo de la Camorra",
+          "url": "https://www.elmundo.es/madrid/2026/12/15/6b21494ae9cf4a46308b4584.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973441436201.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-7",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Peironcely 10 musealizará dos viviendas de los años 30 junto a un centro artístico para jóvenes",
+      "shortSummary": "El Ayuntamiento de Madrid recuperará y musealizará dos viviendas originales de los años treinta en el número 10 de la calle Peironcely, el edificio vallecano que fotografió Robert Capa durante la Guerra Civil. El espacio convivirá con un centro de experimentación artística para jóvenes en riesgo de exclusión social.",
+      "longTitle": "El histórico edificio de Peironcely 10 combinará memoria histórica y acción social en Puente de Vallecas",
+      "longLead": "El proyecto municipal define un uso mixto que preserva la fisonomía doméstica de la época retratada en 1936 junto a talleres culturales gestionados por la Fundación José María de Llanos.",
+      "longParagraphs": [
+        "El número 10 de la calle Peironcely, el inmueble humilde de Vallecas convertido en icono internacional tras la fotografía tomada por Robert Capa durante los bombardeos de la Guerra Civil, abrirá sus puertas con un modelo de doble uso tras descartarse que funcione únicamente como espacio expositivo.",
+        "<h4 class=\"article-subhead\">Convivencia entre patrimonio y formación</h4>El Ayuntamiento de Madrid ha concretado que el edificio albergará la recuperación y musealización de dos viviendas originales para mostrar cómo era la vida cotidiana en el barrio durante la década de 1930, así como la historia asociada a la célebre imagen del fotorreportero.",
+        "De forma paralela y compatible, el resto de las dependencias acogerá el Centro de Experimentación Artística para Jóvenes en Riesgo de Exclusión, un proyecto social y formativo cuya gestión correrá a cargo de la Fundación José María de Llanos."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Madrid musealizará dos viviendas de Peironcely, 10",
+          "url": "https://www.abc.es/espana/madrid/ayuntamiento-musealizara-dos-viviendas-peironcely-edificio-inmortalizo-20261215132104-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — El edificio Peironcely 10 recuperará dos viviendas originales",
+          "url": "https://www.20minutos.es/madrid/edificio-peironcely-10-recuperara-dos-viviendas-originales-para-recordar-vida-los-anos-30-legado-robert-capa_7073632_0.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/1474353684-RNPJ6EacE0gTBtvqV5SR2pO-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Miércoles frío y con niebla en Madrid antes de la llegada de lluvias generalizadas desde mañana",
+      "shortSummary": "Madrid arranca este miércoles con niebla, cero grados de temperatura y una sensación térmica de menos dos grados, aunque alcanzará una máxima de diez grados sin lluvias ni viento apreciable. A partir del jueves regresarán las precipitaciones generalizadas y la inestabilidad de cara al fin de semana.",
+      "longTitle": "Arranque invernal con niebla en la capital a la espera de un frente lluvioso entre el jueves y el sábado",
+      "longLead": "Conviene abrigarse bien a primera hora por la humedad y las temperaturas bajo cero en la sensación térmica, además de consultar los avisos vigentes de la AEMET.",
+      "longParagraphs": [
+        "La jornada de este miércoles comienza en Madrid con bancos de niebla, cero grados en el termómetro (mínima de -2 °C y sensación térmica de -2 °C) y viento prácticamente en calma a 3 km/h, con posible aviso amarillo activo por condiciones adversas. A lo largo del día el ambiente se suavizará hasta los 10 °C de máxima sin precipitaciones.",
+        "El tiempo cambiará de forma acusada desde mañana jueves 17 hasta el sábado 19, con probabilidades de lluvia entre el 89 % y el 98 % —incluidas posibles tormentas el sábado— y mínimas algo más suaves en torno a los 5 °C, antes de tender a estabilizarse con cielos nubosos entre el domingo y el martes."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "0°C",
+        "nowIcon": "🌫️",
+        "nowCondition": "Niebla",
+        "feelsLike": "-2°C",
+        "maxTemp": "10°C",
+        "minTemp": "-2°C",
+        "rain": "0 mm",
+        "wind": "3 km/h",
+        "alertStatus": "Aviso amarillo posible por condiciones adversas (consultar AEMET)",
+        "alertLevel": "yellow",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Jue 17",
+            "icon": "🌦️",
+            "max": "12°",
+            "min": "5°",
+            "rain": "98%"
+          },
+          {
+            "day": "Vie 18",
+            "icon": "🌦️",
+            "max": "12°",
+            "min": "5°",
+            "rain": "89%"
+          },
+          {
+            "day": "Sáb 19",
+            "icon": "⛈️",
+            "max": "11°",
+            "min": "5°",
+            "rain": "90%"
+          },
+          {
+            "day": "Dom 20",
+            "icon": "🌦️",
+            "max": "11°",
+            "min": "4°",
+            "rain": "33%"
+          },
+          {
+            "day": "Lun 21",
+            "icon": "☁️",
+            "max": "9°",
+            "min": "1°",
+            "rain": "4%"
+          },
+          {
+            "day": "Mar 22",
+            "icon": "☁️",
+            "max": "14°",
+            "min": "6°",
+            "rain": "10%"
+          }
+        ]
+      },
+      "chartId": "temperaturasMadridHoy"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "La operación Nemiña suma las detenciones de David Pérez Lago y de un concejal de Ribeira",
+      "shortSummary": "Las ramificaciones de la operación Nemiña contra el narcotráfico alcanzan a David Pérez Lago y al concejal de Ribeira Eladio Muñiz, arrestados tras la incautación de casi seis toneladas de cocaína vinculada a Sito Miñanco. El Partido Popular ha suspendido cautelarmente al edil mientras la oposición pide explicaciones en el Parlamento.",
+      "longTitle": "La operación Nemiña contra el narcotráfico golpea de nuevo a las rías gallegas y abre un debate político en O Hórreo",
+      "longLead": "Las investigaciones posteriores al alijo de casi seis toneladas de cocaína que motivó el arresto de Sito Miñanco derivan en nuevas detenciones en la provincia de Pontevedra y en la comarca do Barbanza.",
+      "longParagraphs": [
+        "La macrooperación policial Nemiña continúa arrojando detalles sobre la estructura logística investigada tras la aprehensión de casi seis toneladas de cocaína. Según publican La Voz de Galicia y elDiario.es, entre los arrestados figura David Pérez Lago, hijastro de Laureano Oubiña —con quien rompió su relación hace años—, quien no mostró sorpresa en el momento de su detención. En el pasado, Pérez Lago había alcanzado acuerdos de conformidad con la Fiscalía —pactos procesales mediante los cuales un acusado acepta los hechos a cambio de una reducción de pena— tras haber sido condenado por delitos vinculados al tráfico de drogas.",
+        "<h4 class=\"article-subhead\">Un edil detenido en Ribeira y respuesta partidaria</h4>En paralelo a las diligencias sobre el entorno histórico del narcotráfico en Arousa, los agentes detuvieron en Ribeira (A Coruña) al concejal del Partido Popular Eladio Muñiz Muñiz, responsable de relaciones vecinales con el rural y miembro de la junta local de gobierno. Tras conocerse el arresto, el Partido Popular de Galicia abrió un expediente disciplinario y acordó su suspensión cautelar de militancia, advirtiendo de su posible expulsión. Asimismo, el grupo municipal popular en Ribeira solicitó su cese en las funciones de gobierno local.",
+        "<h4 class=\"article-subhead\">Cruce de reproches en el Parlamento</h4>El caso saltó este martes al pleno del Parlamento de Galicia durante la sesión de control. La portavoz nacionalista, Ana Pontón, interpeló al presidente de la Xunta, Alfonso Rueda, reclamándole explicaciones públicas sobre la detención del edil de Ribeira y criticando su silencio parlamentario, que calificó de «cobardía política». Rueda evitó responder directamente a esa cuestión en el hemiciclo, mientras la causa judicial sigue su curso bajo coordinación policial y judicial."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una suspensión cautelar de militancia?",
+        "text": "Es una medida temporal que aplica un partido político cuando uno de sus cargos es detenido o investigado judicialmente. No supone una condena penal —que solo corresponde a un juez tras el juicio—, pero aparta a la persona de la organización y de sus responsabilidades públicas de forma preventiva hasta que se aclaren los hechos."
+      },
+      "whoIsWho": [
+        {
+          "name": "Sito Miñanco",
+          "role": "Investigado en la operación Nemiña",
+          "desc": "Histórico narcotraficante gallego detenido recientemente en Pontevedra en el marco de la operación policial tras la incautación de casi seis toneladas de cocaína.",
+          "wiki": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
+        },
+        {
+          "name": "Alfonso Rueda",
+          "role": "Presidente de la Xunta de Galicia",
+          "desc": "Líder del Ejecutivo gallego y del PPdeG, interpelado en el Parlamento autonómico por la oposición tras el arresto del concejal de Ribeira.",
+          "wiki": "https://es.wikipedia.org/wiki/Alfonso_Rueda",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Captura_de_pantalla_2025-08-18_034751.png/330px-Captura_de_pantalla_2025-08-18_034751.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Ana Pontón",
+          "role": "Portavoz nacional del BNG",
+          "desc": "Líder de la oposición en el Parlamento de Galicia, quien exigió explicaciones al presidente autonómico durante el pleno.",
+          "wiki": "https://es.wikipedia.org/wiki/Ana_Pont%C3%B3n",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ana_Pont%C3%B3n_2022_%28cropped%29.jpg/330px-Ana_Pont%C3%B3n_2022_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>Pactos de conformidad:</strong> En el derecho penal español, la conformidad permite que la defensa y el Ministerio Fiscal acuerden una pena antes o al inicio del juicio oral si la persona acusada reconoce su participación y colabora o repara el daño, evitando vistas largas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — David Pérez Lago y la operación Nemiña",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/16/david-perez-lago-narcotrafico-pactos-fiscalia-contador-cero-ley/0003_202612G16P2_COPY993.htm"
+        },
+        {
+          "name": "elDiario.es Galicia — Detenido un concejal del PP en Ribeira",
+          "url": "https://www.eldiario.es/galicia/detenido-concejal-pp-ribeira-coruna-operacion-cayo-sito-minanco_1_13736662.html"
+        },
+        {
+          "name": "elDiario.es Galicia — Suspensión de militancia al edil",
+          "url": "https://www.eldiario.es/galicia/pp-suspende-militancia-amenaza-expulsion-concejal-detenido-operacion-sito-minanco_1_13737167.html"
+        },
+        {
+          "name": "elDiario.es Galicia — Debate en el Parlamento gallego",
+          "url": "https://www.eldiario.es/galicia/rueda-elude-preguntas-parlamento-detencion-narcotrafico-concejal-pp-ribeira_1_13737372.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/flXtQWCM9VOATvM3eIMD4qizhnc=/768x/2026/12/15/00121797366063943340545/Foto/P10F5719.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "Raquel Arias releva a Miguel Santalices al frente de una Mesa del Parlamento integrada solo por mujeres",
+      "shortSummary": "Raquel Arias asume la presidencia del Parlamento de Galicia tras la despedida de Miguel Santalices, el presidente más longevo de la institución. La nueva dirección de la Cámara autonómica contará además con Paula Prado en la secretaría y Noelia Pérez en la vicepresidencia, conformando por primera vez una Mesa integrada solo por mujeres.",
+      "longTitle": "Relevo histórico en O Hórreo: Raquel Arias sucede a Santalices en la presidencia del Parlamento de Galicia",
+      "longLead": "La Cámara autonómica despide al dirigente ourensano que más años ha ocupado el cargo y abre una nueva etapa institucional con una Mesa integrada exclusivamente por diputadas.",
+      "longParagraphs": [
+        "El Parlamento de Galicia formalizó este martes el relevo en su máxima representación institucional con la despedida de Miguel Santalices, quien cierra su etapa como el presidente más longevo en la historia de la Cámara autonómica. El acto parlamentario estuvo marcado por el reconocimiento transversal a la trayectoria del diputado ourensano al frente de los debates del Pazo do Hórreo.",
+        "<h4 class=\"article-subhead\">Nueva configuración de la Mesa</h4>El testigo lo recoge la diputada lucense Raquel Arias, quien asume la presidencia del Legislativo gallego. Junto a ella se incorporan a los puestos de dirección Paula Prado como secretaria y Noelia Pérez como vicepresidenta, dando lugar a una composición formada íntegramente por mujeres en la Mesa del Parlamento.",
+        "La Mesa es el órgano rector encargado de ordenar los trabajos parlamentarios, calificar las iniciativas legislativas y garantizar la aplicación del reglamento interno. Con este cambio, el órgano de gobierno de la Cámara renueva su cúpula manteniendo la continuidad administrativa de la legislatura."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Mesa del Parlamento?",
+        "text": "Es el equipo directivo interno de una cámara legislativa, formado por la presidencia, las vicepresidencias y las secretarías. Se encarga de organizar el calendario de plenos, admitir a trámite las propuestas de ley y velar por el orden durante las sesiones."
+      },
+      "whoIsWho": [
+        {
+          "name": "Raquel Arias",
+          "role": "Presidenta del Parlamento de Galicia",
+          "desc": "Política lucense y diputada autonómica que asume la dirección de la Cámara gallega en sustitución de Miguel Santalices.",
+          "wiki": "https://es.wikipedia.org/wiki/Raquel_Arias"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Sentido adiós a Santalices y relevo de Raquel Arias",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/16/sentido-adios-presidente-longevo/0003_202612G16P6_COPY993.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/LxrU-LPL_IukUxDHitpKsAmdPJQ=/768x/2026/12/15/00121797359883352593401/Foto/s_20261215_134203001.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-amargo",
+      "shortTitle": "La operación Karoshi investiga la venta de carne sin control sanitario en Lugo, Ourense y A Coruña",
+      "shortSummary": "El Seprona de la Guardia Civil desarrolla la operación Karoshi en Lugo, Ourense y A Coruña para investigar la presunta comercialización de carne sin control sanitario. La causa, abierta bajo secreto judicial en Ribadavia tras una alerta de la Consellería de Sanidade, incluye registros de más de ocho horas en explotaciones y mataderos.",
+      "longTitle": "Macrooperación en tres provincias gallegas contra una presunta red de carne sin control sanitario",
+      "longLead": "Agentes del Seprona ejecutan registros en empresas cárnicas, explotaciones ganaderas y mataderos de Ourense, Lugo y A Coruña en una causa coordinada desde Madrid.",
+      "longParagraphs": [
+        "El Servicio de Protección de la Naturaleza (Seprona) de la Guardia Civil —la unidad especializada en delitos medioambientales y de seguridad alimentaria— desplegó este martes la operación Karoshi con actuaciones simultáneas en las provincias de Lugo, Ourense y A Coruña, además de otros puntos de España. El dispositivo busca esclarecer la presunta comercialización de carne fuera de los circuitos oficiales de inspección veterinaria y trazabilidad sanitaria.",
+        "<h4 class=\"article-subhead\">Más de ocho horas de registro en Ourense</h4>En la ciudad de Ourense, los agentes intervinieron durante más de ocho horas en el número 13 de la rúa Samuel Eiján, sede vinculada a la empresa Carnes Viana S.L., según detalla La Región. Las diligencias, en las que se han practicado detenciones vinculadas a explotaciones ganaderas y mataderos, se coordinan desde Madrid bajo secreto de sumario decretado por el Tribunal de Instancia de Ribadavia.",
+        "De acuerdo con los datos recabados por La Voz de Galicia, el origen de la investigación partió de una alerta emitida por la Consellería de Sanidade de la Xunta de Galicia. Los inspectores autonómicos detectaron irregularidades administrativas y sanitarias que motivaron la puesta en conocimiento de la autoridad judicial para analizar el destino final del producto investigado."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Trazabilidad alimentaria y secreto de sumario:</strong> La <em>trazabilidad</em> es el sistema obligatorio que permite rastrear cada pieza de carne desde la granja hasta la carnicería para garantizar que el animal pasó controles veterinarios. El <em>secreto de sumario</em> impide hacer públicos los detalles del expediente mientras se recaban pruebas para evitar que se destruyan documentos o se alerte a posibles implicados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Macrooperación Karoshi en tres provincias",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/2026/12/15/macrooperacion-contra-comercializacion-carne-control-sanitariodeja-registros-lugo-coruna-ourense-lugares-espana/00031797341242599968744.htm"
+        },
+        {
+          "name": "La Región — Registro de ocho horas en Ourense",
+          "url": "https://www.laregion.es/ourense/registran-durante-horas-sede-empresarial-operacion-ganaderos-mataderos_1_20261215-4532135.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/AgZfi2NZ_H0UCca-2YC7Z2v_k1o=/768x/2026/12/15/00121797340562927562908/Foto/o_20261215_115117001.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Adif prevé dos cortes ferroviarios totales en la estación de Ourense a partir de septiembre de 2028",
+      "shortSummary": "Adif proyecta dos cortes ferroviarios totales en la estación de Ourense a partir de septiembre de 2028 para ejecutar las obras de remodelación. La primera interrupción durará un mes en ambas cabeceras y se prolongará dos meses hacia Madrid y Monforte, mientras queda pendiente concretar el calendario de un segundo cierre hacia Santiago.",
+      "longTitle": "Las obras de la estación intermodal obligarán a cerrar al tráfico ferroviario Ourense durante al menos tres meses en 2028",
+      "longLead": "El gestor de infraestructuras planifica dos fases de suspensión total del servicio de trenes para adaptar las vías y las cabeceras de acceso a la capital ourensana.",
+      "longParagraphs": [
+        "El Administrador de Infraestructuras Ferroviarias (Adif) —la entidad pública española encargada de construir y gestionar las vías y estaciones— ha detallado el impacto operativo que tendrán las obras de transformación de la estación de Ourense. Según la planificación técnica conocida este martes, la ciudad afrontará al menos tres meses de interrupción ferroviaria a partir de septiembre de 2028.",
+        "<h4 class=\"article-subhead\">Dos fases y trayectos afectados</h4>El primer corte total afectará durante un mes completo a ambas cabeceras de la estación, impidiendo la entrada y salida de convoyes. Posteriormente, la restricción se mantendrá durante dos meses adicionales en los enlaces ferroviarios que conectan Ourense con Madrid y con Monforte de Lemos, lo que obligará a articular planes alternativos de transporte por carretera para las personas viajeras.",
+        "A esta primera fase se sumará un segundo cierre total en dirección a Santiago de Compostela cuya duración exacta todavía no ha sido cuantificada por Adif. La planificación a medio plazo busca compatibilizar los trabajos de modernización de la playa de vías con la futura operativa de alta velocidad y media distancia en el interior de Galicia."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Cabeceras de estación y ancho de vía:</strong> Las <em>cabeceras</em> son los extremos por donde entran y salen los trenes hacia distintas direcciones. Remodelarlas requiere cortar la tensión eléctrica de las catenarias y mover desvíos ferroviarios, una maniobra incompatible con la circulación ordinaria.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Región — Ourense, sin trenes durante tres meses en 2028",
+          "url": "https://www.laregion.es/provincia/ourense-trenes-durante-tres-meses_1_20261215-4531814.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/12e0e87b-6ca1-45e4-bcc0-6fbf7fd79d3d_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía La Región"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Recuperan frente a Oia el cuerpo de la tercera víctima de la avioneta siniestrada hace diez días",
+      "shortSummary": "Los equipos de rescate han recuperado frente a la costa de Oia el cadáver del tercer tripulante de la avioneta siniestrada el pasado 6 de diciembre. Tras diez días de dispositivo marítimo y aéreo, los tres cuerpos serán trasladados al Instituto de Medicina Legal de Galicia para practicar las autopsias correspondientes.",
+      "longTitle": "Diez días de búsqueda en la costa sur de Pontevedra concluyen con el hallazgo del último tripulante de la avioneta de Oia",
+      "longLead": "La Guardia Civil confirma la recuperación del tercer cuerpo alrededor de las 15:45 horas, cerrando el operativo de rescate activado tras el accidente aéreo.",
+      "longParagraphs": [
+        "El dispositivo de búsqueda desplegado frente al litoral de Oia (Pontevedra) logró localizar, recuperar y evacuar este martes alrededor de las 15:45 horas el cadáver de la tercera y última víctima del accidente de avioneta ocurrido el pasado 6 de diciembre. El hallazgo pone fin a diez jornadas continuas de rastreo marítimo y costero en una zona de fuerte oleaje.",
+        "<h4 class=\"article-subhead\">Autopsias y peritaje de la aeronave</h4>Tras confirmarse la recuperación por parte de la Guardia Civil, los restos de los tres ocupantes de la aeronave serán trasladados al Instituto de Medicina Legal de Galicia (Imelga) para la realización de las autopsias que determinen con exactitud las causas de los fallecimientos y completen su identificación formal.",
+        "Por su parte, los restos de la avioneta siniestrada ya habían sido derivados previamente hacia el aeropuerto de Peinador, en Vigo, donde quedarán a disposición de los equipos técnicos encargados de investigar las circunstancias mecánicas o meteorológicas que provocaron el siniestro en el Atlántico."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Opinión A Coruña — Recuperan el cuerpo de la tercera víctima en Oia",
+          "url": "https://www.laopinioncoruna.es/sociedad/2026/12/15/recuperan-cuerpo-tercera-victima-accidente-137531803.html"
+        },
+        {
+          "name": "Atlántico Diario — Localizan al tercer tripulante en Oia",
+          "url": "https://www.atlantico.net/vigo/recuperado-cuerpo-tercera-victima-avioneta-estrellada-oia_1_20261215-4532685.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/6b202827-ea4a-41ba-8934-fb59e2a4b733_16-9-aspect-ratio_default_0_x1000y352.jpg",
+      "imageCaption": "Imagen vía La Opinión A Coruña"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "La Xunta recorta los plazos selectivos del servicio antiincendios para acelerar contrataciones",
+      "shortSummary": "La Xunta de Galicia reduce los plazos administrativos de los procesos selectivos del servicio de prevención y extinción de incendios forestales. El Ejecutivo autonómico pretende agilizar la incorporación de nuevos efectivos a las brigadas y salvaguardar la continuidad operativa del dispositivo antes de la próxima campaña de alto riesgo en los montes gallegos.",
+      "longTitle": "El Ejecutivo gallego agiliza las oposiciones y listas del dispositivo antiincendios para evitar vacantes operativas",
+      "longLead": "La medida pretende acortar los tiempos administrativos entre la convocatoria de plazas y la incorporación efectiva del personal a las tareas de prevención y extinción.",
+      "longParagraphs": [
+        "La Xunta de Galicia ha aprobado una reducción en los plazos de tramitación de los procesos selectivos destinados a cubrir vacantes en el servicio público de prevención y defensa contra los incendios forestales. La decisión responde al objetivo declarado de agilizar los tiempos burocráticos que separan la realización de pruebas de la toma de posesión efectiva.",
+        "<h4 class=\"article-subhead\">Continuidad en las tareas de prevención</h4>Desde el Gobierno autonómico se subraya que acortar estos márgenes temporales resulta clave para «salvaguardar la continuidad» de las labores que desempeñan las brigadas sobre el territorio. El dispositivo gallego combina trabajos de extinción durante los meses más secos con tareas de limpieza de fajas cortafuegos y vigilancia preventiva durante el invierno y la primavera.",
+        "La actualización organizativa pretende evitar cuellos de botella en los llamamientos de personal temporal y fijo-discontinuo, garantizando que los distritos forestales de las cuatro provincias cuenten con las plantillas completas con mayor antelación."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Reducen los plazos del servicio antiincendios",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/15/reducen-plazos-procesos-selectivos-servicio-antiincendios-gallego/00031797350038412742273.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/v4OOWLKqrzh7PrxG9MwdQh-zrDE=/768x/2026/03/02/00121772452442094637336/Foto/L_20250826_184121000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La Audiencia Nacional condena a 12 años de cárcel a Jorge Fernández Díaz y a su número dos por el 'caso Kitchen'",
+      "shortSummary": "La Audiencia Nacional ha condenado a 12 años y tres meses de cárcel al exministro Jorge Fernández Díaz y a su número dos, Francisco Martínez, por el caso Kitchen. El tribunal considera probado que urdieron una operación ilegal con fondos reservados para sustraer documentos a Luis Bárcenas y obstaculizar la investigación del caso Gürtel.",
+      "longTitle": "La Audiencia Nacional condena a la cúpula de Interior de la etapa de Rajoy por la operación parapolicial del 'caso Kitchen'",
+      "longLead": "El tribunal impone 12 años y tres meses de prisión al exministro Jorge Fernández Díaz y al ex secretario de Estado Francisco Martínez al probarse el uso ilícito de medios policiales y fondos públicos contra Luis Bárcenas.",
+      "longParagraphs": [
+        "La Audiencia Nacional ha dictado sentencia sobre la denominada operación Kitchen, condenando a 12 años y tres meses de cárcel al exministro del Interior Jorge Fernández Díaz y a quien fuera su secretario de Estado de Seguridad, Francisco Martínez. De los diez acusados que se sentaron en el banquillo, seis han resultado condenados y cuatro absueltos, según recoge la resolución judicial hecha pública este martes.",
+        "<h4 class=\"article-subhead\">Los hechos probados y las pruebas</h4>La sentencia declara acreditado que la cúpula de Interior ideó y puso en marcha en 2013 una estructura policial paralela —al margen de cualquier control judicial— tras la publicación periodística de los llamados papeles de Bárcenas. El objetivo de aquel operativo era localizar y sustraer documentación comprometedora en poder del extesorero del Partido Popular, Luis Bárcenas, para alterar o boicotear el curso de la investigación penal del caso Gürtel en beneficio de la formación política.",
+        "Para sustentar la condena, los magistrados se han apoyado en mensajes telefónicos (SMS) cruzados entre los responsables y en los pagos realizados con cargo a los fondos reservados del Estado. Ambos dirigentes han sido condenados como autores de dos delitos de descubrimiento y revelación de secretos (apropiarse y difundir información privada sin autorización), un delito de encubrimiento y un delito continuado de malversación de caudales públicos (uso indebido de dinero público), aplicando la circunstancia atenuante simple de dilaciones indebidas por el tiempo transcurrido durante la instrucción.",
+        "<h4 class=\"article-subhead\">Distintos enfoques y recorrido judicial</h4>Mientras cabeceras como El País y elDiario.es ponen el foco en el alcance político de la resolución calificándola de golpe al Partido Popular por prácticas de guerra sucia, diarios como El Mundo subrayan la condena a lo que describen como una cloaca policial en la etapa de Mariano Rajoy, y medios como La Vanguardia o El Periódico centran su análisis en el detalle técnico de los delitos y las pruebas documentales. En el plano procesal, el fallo no implica el ingreso inmediato en prisión: las defensas han anunciado que recurrirán ante la Sala de Apelaciones y el Tribunal Supremo."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el 'caso Kitchen' y qué papel juegan los fondos reservados?",
+        "text": "La operación Kitchen fue una investigación policial clandestina diseñada entre 2013 y 2015 sin autorización de ningún juez para vigilar y quitar documentos al extesorero del PP Luis Bárcenas. Para financiarla se utilizaron fondos reservados, que son partidas de dinero público asignadas a Interior para luchar contra el terrorismo o el crimen organizado de forma confidencial, pero cuyo uso para fines partidistas o personales es ilegal."
+      },
+      "whoIsWho": [
+        {
+          "name": "Jorge Fernández Díaz",
+          "role": "Exministro del Interior (2011-2016)",
+          "desc": "Responsable político del Ministerio del Interior durante los hechos juzgados; condenado en primera instancia a 12 años y tres meses de prisión.",
+          "wiki": "https://es.wikipedia.org/wiki/Jorge_Fern%C3%A1ndez_D%C3%ADaz",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%28Jorge_Fern%C3%A1ndez_D%C3%ADaz%29_S%C3%A1enz_de_Santamar%C3%ADa_y_el_ministro_del_Interior_reciben_al_vicepresidente_del_Consejo_de_Ministros_y_ministro_del_Interior_del_Gobierno_de_Italia._Pool_Moncloa._25_de_noviembre_de_2013_%28cropped%29.jpeg/330px-thumbnail.jpeg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Francisco Martínez",
+          "role": "Ex secretario de Estado de Seguridad",
+          "desc": "Número dos del Ministerio del Interior en la misma etapa y superior directo de los mandos policiales; ha recibido la misma pena que el exministro.",
+          "wiki": "https://es.wikipedia.org/wiki/Francisco_Mart%C3%ADnez_V%C3%A1zquez",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%28Francisco_Mart%C3%ADnez_V%C3%A1zquez%29_Rajoy_asiste_al_debate_de_la_moci%C3%B3n_de_censura_al_Gobierno_%2831-05-2018%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        },
+        {
+          "name": "Luis Bárcenas",
+          "role": "Extesorero del Partido Popular",
+          "desc": "Principal investigado en la pieza central del caso Gürtel y objetivo de la operación policial que buscaba arrebatarle archivos sobre la contabilidad del partido.",
+          "wiki": "https://es.wikipedia.org/wiki/Luis_B%C3%A1rcenas"
+        }
+      ],
+      "moreContext": "<p><strong>¿Por qué no entran ya en prisión?</strong> En el sistema penal español, una condena de la Audiencia Nacional en primera instancia puede recurrirse ante la Sala de Apelaciones de la propia Audiencia y, posteriormente, en casación ante el Tribunal Supremo. Hasta que esos recursos se resuelvan y la sentencia sea firme, los tribunales suelen permitir que los condenados permanezcan en libertad salvo que aprecien un riesgo elevado de fuga.</p><p><strong>¿Qué significan las dilaciones indebidas?</strong> Es una regla jurídica que rebaja ligeramente la pena cuando un procedimiento judicial se alarga mucho más de lo razonable sin culpa de los acusados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Condena a 12 años de cárcel a Fernández Díaz",
+          "url": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html"
+        },
+        {
+          "name": "El Mundo — La Justicia condena a la cúpula de Interior",
+          "url": "https://www.elmundo.es/espana/2026/12/15/6b21b1c3e4d4d81f608b45a5.html"
+        },
+        {
+          "name": "elDiario.es — Consulta la sentencia sobre la operación Kitchen",
+          "url": "https://www.eldiario.es/politica/consulta-sentencia-operacion-kitchen-cupula-interior-ideo-operacion-obtener-pruebas-barcenas_1_13738267.html"
+        },
+        {
+          "name": "elDiario.es — Preguntas y respuestas de la operación Kitchen",
+          "url": "https://www.eldiario.es/politica/entrar-carcel-exministro-fernandez-diaz-preguntas-respuestas-operacion-kitchen_1_13738369.html"
+        },
+        {
+          "name": "La Vanguardia — Los SMS y pagos que apuntalan la condena",
+          "url": "https://www.lavanguardia.com/politica/20261215/11709301/sms-pagos-fondos-reservados-apuntalan-condena-fernandez-diaz.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/WE25WZGFCNB73PZW2BK3DKAA3M.jpg?auth=7f9eb54c0a63e103865f2fda2ab4c9101c356fff398be8137bdc982f3340f1ff",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El PP acata la sentencia de Kitchen defendiendo la independencia judicial mientras el PSOE exige explicaciones",
+      "shortSummary": "El líder del Partido Popular, Alberto Núñez Feijóo, ha manifestado su acatamiento a la sentencia del caso Kitchen defendiendo la independencia judicial y rechazando acusaciones de persecución política. Mientras el PSOE exige explicaciones por la gestión pasada, los estatutos populares obligarán a expulsar a Fernández Díaz únicamente cuando el fallo sea firme.",
+      "longTitle": "Las reacciones políticas tras el fallo de Kitchen enfrentan al PP y al PSOE sobre la rendición de cuentas",
+      "longLead": "Feijóo remarca que en España los jueces son independientes y no existe 'lawfare', al tiempo que recuerda que las sentencias no firmes pueden recurrirse y reprocha al PSOE sus críticas.",
+      "longParagraphs": [
+        "La publicación de la sentencia del caso Kitchen ha provocado un inmediato intercambio de posiciones entre los dos principales partidos del arco parlamentario. A su llegada a la cena navideña del PP de Madrid, Alberto Núñez Feijóo afirmó que \"las decisiones judiciales se respetan, se acatan\" y defendió la existencia de plena independencia judicial en España, desmarcándose de cualquier cuestionamiento a los tribunales.",
+        "<h4 class=\"article-subhead\">Estatutos del partido y respuesta al PSOE</h4>Desde la dirección nacional del Partido Popular en Génova transmitieron un mensaje en la misma línea poco después de conocerse la resolución, recalcando que \"no somos el partido del 'lawfare'\". No obstante, Feijóo precisó que aquellas resoluciones que todavía no tienen carácter definitivo están sujetas a recurso ante instancias superiores, y replicó a los socialistas señalando que, ante los antecedentes propios, \"lo que podría hacer [el PSOE] es callarse\".",
+        "Por su parte, el Partido Socialista ha reclamado explicaciones públicas al líder popular por la responsabilidad política de su formación en una trama que, según los hechos probados por la Audiencia Nacional, buscaba proteger al partido en el marco del caso Gürtel. En el plano orgánico interno, los estatutos del Partido Popular establecen la expulsión definitiva de cualquier afiliado condenado por delitos de corrupción únicamente en el momento en que la sentencia adquiera firmeza."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es el 'lawfare' y qué significa una sentencia firme?</strong> El término inglés <em>lawfare</em> (guerra judicial) alude a la acusación de utilizar los tribunales como arma para dañar a rivales políticos; Feijóo lo empleó para marcar distancias con quienes cuestionan la imparcialidad de los jueces. Por otro lado, una <strong>sentencia firme</strong> es aquella contra la que ya no cabe ningún recurso ordinario, momento a partir del cual se aplican de forma definitiva tanto las penas como las medidas internas previstas en los estatutos de un partido.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — El PP respeta el fallo mientras el PSOE exige explicaciones",
+          "url": "https://elpais.com/espana/2026-12-15/el-pp-respeta-el-fallo-de-fernandez-diaz-mientras-el-psoe-exige-explicaciones-a-feijoo.html"
+        },
+        {
+          "name": "El Mundo — Feijóo dice que el PP respeta la condena",
+          "url": "https://www.elmundo.es/espana/2026/12/15/6b214672e85ece78578b4595.html"
+        },
+        {
+          "name": "ABC — Génova tras la condena: En España no hay 'lawfare'",
+          "url": "https://www.abc.es/espana/genova-tras-condena-jorge-fernandez-diaz-respetamos-20261215163456-nt.html"
+        },
+        {
+          "name": "El Confidencial — Feijóo defiende la independencia de los jueces",
+          "url": "https://www.elconfidencial.com/espana/2026-12-15/pp-psoe-sentencia-caso-kitchen-lawfare_4484989/"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/FBURWIHEHJD4JC5RVFMNYFDSHY.jpg?auth=561eed43aaf3c3d18426a7db4a23eef7bfab853953642ef3c467d59bfd345cd2",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Cataluña despide con honores institucionales a Pasqual Maragall en el Palau de la Generalitat",
+      "shortSummary": "El Palau de la Generalitat acoge la capilla ardiente de Pasqual Maragall tras un solemne acto de despedida frente al Parlament de Catalunya. Los ciudadanos podrán rendir homenaje este miércoles al expresident catalán y exalcalde de Barcelona dentro de unas exequias institucionales que se prolongarán hasta la jornada del jueves.",
+      "longTitle": "La Generalitat y el Parlament rinden homenaje a Pasqual Maragall en unas exequias abiertas a la ciudadanía",
+      "longLead": "Tras la recepción solemne del féretro ante el Parlament, la capilla ardiente instalada en el Palau de la Generalitat permite hoy el último adiós al expresident y exalcalde de Barcelona.",
+      "longParagraphs": [
+        "Las instituciones catalanas han iniciado los actos oficiales de despedida a Pasqual Maragall, expresident de la Generalitat de Catalunya y antiguo alcalde de Barcelona. Las exequias arrancaron con una recepción breve y solemne del féretro a las puertas del Parlament de Catalunya, desde donde la comitiva trasladó los restos mortales al Palau de la Generalitat para dejar instalada la capilla ardiente.",
+        "<h4 class=\"article-subhead\">Agenda de despedida y legado político</h4>Durante toda la jornada de este miércoles, la capilla ardiente permanecerá abierta al público para que los ciudadanos puedan acercarse a mostrar sus respetos, mientras que los actos institucionales de homenaje se extenderán hasta el jueves. Representantes de distintos signos políticos han acudido a la sede del Ejecutivo catalán para acompañar a la familia en un acto marcado por la solemnidad.",
+        "Las crónicas de distintos medios destacan tanto la huella transformadora de Maragall al frente del Ayuntamiento de Barcelona como la complejidad de su trayectoria política posterior. Desde El Mundo se apunta que el exmandatario pagó en ocasiones con el aislamiento su independencia respecto a las disciplinas partidistas más rígidas, mientras que La Vanguardia subraya su estrecha vinculación personal y urbanística con la capital catalana."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Pasqual Maragall",
+          "role": "Expresident de la Generalitat y exalcalde de Barcelona",
+          "desc": "Dirigente socialista clave en la transformación moderna de Barcelona durante la etapa olímpica y presidente autonómico catalán entre 2003 y 2006.",
+          "wiki": "https://es.wikipedia.org/wiki/Pasqual_Maragall",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Pasqual_Maragall_-_Fotografia_oficial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La Generalitat y el Parlament despiden con honores a Maragall",
+          "url": "https://www.elmundo.es/cataluna/2026/12/15/6b21738621efa0550c8b458c.html"
+        },
+        {
+          "name": "La Vanguardia — Capilla ardiente de Maragall en el Palau de la Generalitat",
+          "url": "https://www.lavanguardia.com/politica/20261215/11709292/recepcion-feretro-maragall-parlament-abre-actos-despedida.html"
+        },
+        {
+          "name": "La Vanguardia — Pasqual Maragall, una manera de amar Barcelona",
+          "url": "https://www.lavanguardia.com/politica/20261215/11709299/pasqual-maragall-manera-amar-barcelona.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973561285853.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Tensión entre Delcy Rodríguez y Feijóo por las sanciones y el futuro de las inversiones españolas en Venezuela",
+      "shortSummary": "La presidenta encargada de Venezuela, Delcy Rodríguez, advirtió a Alberto Núñez Feijóo de que mantener sanciones contra Caracas podría comprometer las inversiones españolas en el país. El ganador de las elecciones generales replicó defendiendo su compromiso con unas elecciones libres en Venezuela tras la reciente liberación de trescientos presos políticos.",
+      "longTitle": "Delcy Rodríguez avisa sobre las empresas españolas en Venezuela y Feijóo reitera su exigencia de elecciones libres",
+      "longLead": "El cruce de declaraciones se produce mientras el líder del PP negocia su investidura tras los comicios del 29N y Caracas conmemora el vigésimo aniversario del partido gobernante.",
+      "longParagraphs": [
+        "Las relaciones futuras entre Madrid y Caracas han irrumpido en el debate político español tras unas declaraciones de la presidenta encargada de Venezuela, Delcy Rodríguez. Durante el acto de celebración por los veinte años del Partido Socialista Unido de Venezuela (PSUV), la dirigente venezolana se dirigió directamente a Alberto Núñez Feijóo —vencedor de las elecciones del pasado 29 de noviembre que actualmente negocia su investidura en Madrid— para advertirle de que no ponga en riesgo las inversiones españolas asentadas en el país sudamericano.",
+        "<h4 class=\"article-subhead\">Reproches cruzados sobre sanciones y democracia</h4>Rodríguez calificó la insistencia en mantener medidas sancionadoras contra Venezuela como una política de \"chantaje\" y de corte colonialista. La respuesta del líder popular llegó horas después desde Madrid, durante la cena navideña de su formación en la capital, donde reafirmó su postura internacional ante los suyos.",
+        "\"Mantengo mi compromiso con una Venezuela libre\", señaló Feijóo, quien recalcó que el objetivo prioritario tras haberse producido la liberación de 300 presos políticos debe ser la convocatoria de unas elecciones libres en el país caribeño. El intercambio evidencia las diferencias sobre cómo equilibrar la defensa de los intereses económicos de las compañías españolas en el exterior con la presión diplomática en materia de derechos y libertades."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué implican las sanciones internacionales y la seguridad de las inversiones?",
+        "text": "Las sanciones económicas son restricciones comerciales o financieras que países o bloques como la Unión Europea imponen a un gobierno para presionarlo políticamente. Cuando un dirigente advierte sobre las inversiones extranjeras, sugiere que las empresas de ese país que operan allí (por ejemplo, en energía, banca o telecomunicaciones) podrían sufrir trabas legales, pérdida de licencias o expropiaciones si el conflicto diplomático escala."
+      },
+      "whoIsWho": [
+        {
+          "name": "Delcy Rodríguez",
+          "role": "Presidenta encargada de Venezuela",
+          "desc": "Dirigente del Partido Socialista Unido de Venezuela que encabeza actualmente el Ejecutivo venezolano.",
+          "wiki": "https://es.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped%29.jpg/330px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Delcy Rodríguez advierte a Feijóo sobre las inversiones españolas",
+          "url": "https://www.abc.es/espana/delcy-rodriguez-amenaza-feijoo-ponga-riesgo-inversiones-20261215200529-nt.html"
+        },
+        {
+          "name": "El Periódico — Advertencia sobre las sanciones y las inversiones en Venezuela",
+          "url": "https://www.elperiodico.com/es/politica/20261215/delcy-rodriguez-advierte-feijoo-insistencia-sanciones-peligro-inversiones-espanolas-venezuela-137528471?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "La Vanguardia — Feijóo mantiene su compromiso con una Venezuela libre",
+          "url": "https://www.lavanguardia.com/politica/20261215/11709468/feijoo-replica-delcy-rodriguez-mantengo-mi-compromiso-venezuela-libre.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/15/Clipboard-0541-kk9H-U40891898644e0-1200x840@diario_abc.png",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Detenido y cesado un concejal de Ribeira en una operación vinculada a la red de Sito Miñanco",
+      "shortSummary": "El concejal de Ribeira Eladio Muñiz ha sido cesado de sus funciones municipales tras ser detenido en una operación policial vinculada a la red de narcotráfico de Sito Miñanco. La alcaldesa de la localidad coruñesa decidió apartarlo de inmediato después de que el arresto provocara sorpresa en el consistorio.",
+      "longTitle": "El Ayuntamiento de Ribeira cesa a un edil detenido en una investigación relacionada con la red de Sito Miñanco",
+      "longLead": "El arresto de Eladio Muñiz Muñiz, hasta ahora responsable municipal de Medio Rural y Bienestar Animal, generó estupor en la agrupación local y motivó su relevo inmediato.",
+      "longParagraphs": [
+        "La detención de Eladio Muñiz Muñiz en el marco de una operación policial vinculada al entramado de José Ramón Prado Bugallo, conocido como Sito Miñanco, ha sacudido la vida municipal de Ribeira (A Coruña). Según informa El Periódico, el arresto del hasta ahora concejal cayó este martes como un jarro de agua fría en el Partido Popular local, donde la noticia fue recibida con sorpresa y estupor.",
+        "<h4 class=\"article-subhead\">Reacción municipal y perfil del detenido</h4>Ante la gravedad de las diligencias policiales, la alcaldesa de Ribeira, María Sampedro, procedió este mismo martes a cesar a Muñiz de sus responsabilidades al frente de las áreas de Xestión e Relacións Veciñais no Medio Rural y Benestar Animal.",
+        "Muñiz, mecánico de profesión, mantenía hasta su detención un perfil político discreto dentro del consistorio coruñés, al que había accedido años atrás en el equipo del anterior regidor. Las actuaciones policiales continúan abiertas para esclarecer el grado exacto de vinculación de los detenidos con la organización investigada."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — La detención del edil de Ribeira en la red de Sito Miñanco",
+          "url": "https://www.elperiodico.com/es/politica/20261215/mecanico-profesion-concejal-perfil-vida-eladio-muniz-edil-pp-red-sito-minanco-137531382?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/5ea97f21-ff12-477f-87bb-1d1e303a1c4f_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Moncloa mantiene abierta la posibilidad de indultar al ex fiscal general en su próximo Consejo de Ministros",
+      "shortSummary": "La Moncloa mantiene abierta la posibilidad de conceder el indulto al ex fiscal general antes de que concluya el mandato del actual Ejecutivo. Desde el entorno gubernamental continúan defendiendo su inocencia y señalan que todavía resta un Consejo de Ministros en el que podría abordarse formalmente esta medida de gracia.",
+      "longTitle": "El Ejecutivo defiende la inocencia del ex fiscal general y no descarta aprobar su indulto antes del relevo de gobierno",
+      "longLead": "Fuentes de Moncloa recuerdan que aún queda una reunión ordinaria del Consejo de Ministros pendiente mientras se negocia la investidura en el Congreso.",
+      "longParagraphs": [
+        "El Palacio de la Moncloa mantiene sobre la mesa la opción de conceder una medida de gracia al ex fiscal general del Estado. Según publica El Mundo, el Ejecutivo sigue defendiendo públicamente la inocencia de quien estuvo al frente del Ministerio Público y evita cerrar la puerta a tramitar su indulto antes de abandonar sus funciones.",
+        "<h4 class=\"article-subhead\">El margen del Consejo de Ministros</h4>Desde el entorno gubernamental se ha subrayado que todavía \"queda un próximo Consejo de Ministros\", dejando entrever que la cuestión podría incluirse en el orden del día de la última reunión del Gabinete.",
+        "La eventual aprobación de esta medida genera debate jurídico y político al producirse en el tramo final de la legislatura, cuando el vencedor de las recientes elecciones generales negocia los apoyos parlamentarios necesarios para su investidura."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es un indulto y quién lo concede?</strong> El indulto es una medida de gracia excepcional prevista en la ley española mediante la cual el Gobierno (a través del Consejo de Ministros) perdona total o parcialmente el cumplimiento de una pena impuesta por los tribunales. No borra el delito ni declara inocente al condenado, sino que extingue o reduce el castigo, y requiere un informe previo —no vinculante— del tribunal que dictó la sentencia.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Moncloa mantiene la puerta abierta al indulto",
+          "url": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973373968233.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Vox pide al Tribunal Supremo la repetición de las elecciones en Melilla por supuestas irregularidades",
+      "shortSummary": "Vox ha presentado un recurso ante el Tribunal Supremo para solicitar la repetición de las elecciones celebradas en Melilla alegando supuestas irregularidades graves en el proceso. La formación fundamenta su petición en discrepancias detectadas durante el escrutinio, recalificaciones de votos nulos y un incremento anómalo de la participación y el voto exterior.",
+      "longTitle": "Vox acude al Tribunal Supremo para impugnar el resultado electoral de Melilla y reclamar una nueva votación",
+      "longLead": "El partido sostiene en su escrito que se produjeron anomalías en el recuento, el tratamiento de los votos nulos y la evolución del voto procedente del extranjero.",
+      "longParagraphs": [
+        "La dirección de Vox ha formalizado ante el Tribunal Supremo una petición para que se anulen y repitan las elecciones en la ciudad autónoma de Melilla. Según recoge La Vanguardia, el partido argumenta que durante la jornada electoral y el posterior recuento se registraron \"graves irregularidades\" capaces de alterar el resultado final en la circunscripción.",
+        "<h4 class=\"article-subhead\">Los argumentos del recurso electoral</h4>Entre los motivos expuestos ante el alto tribunal, la formación señala una supuesta recalificación inmotivada de votos que inicialmente habían sido declarados nulos, así como discrepancias numéricas en el escrutinio general.",
+        "Asimismo, el escrito denuncia un aumento que califica de desproporcionado tanto en el porcentaje global de participación como en el volumen del voto exterior. Corresponde ahora a la Sala correspondiente del Tribunal Supremo examinar las pruebas aportadas por el partido recurrente para decidir si existen indicios suficientes para invalidar los comicios o si confirma la validez del escrutinio."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo se impugnan unos resultados electorales en España?",
+        "text": "Cuando un partido cree que ha habido fallos graves en una votación o en el recuento, primero presenta reclamaciones ante las Juntas Electorales. Si estas las rechazan, puede interponer un recurso contencioso-electoral ante los tribunales superiores o el Tribunal Supremo, que revisan las actas y solo ordenan repetir las elecciones si las irregularidades probadas son tan grandes que podrían cambiar el reparto de escaños."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Vox pide al Supremo repetir las elecciones en Melilla",
+          "url": "https://www.lavanguardia.com/politica/20261215/11709221/vox-pide-tribunal-supremo-repita-elecciones-melilla-graves-irregularidades.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/11/6b1c7d6dec4c3.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "La Guardia Civil desarticula un punto de venta de drogas en Cieza con tres detenidos",
+      "shortSummary": "La Guardia Civil ha desarticulado un punto de venta de sustancias estupefacientes en la localidad murciana de Cieza en una operación saldada con tres personas detenidas. Durante los registros realizados en tres viviendas del municipio, los agentes lograron incautar más de dos kilos y medio de marihuana junto con cocaína, hachís y metanfetamina.",
+      "longTitle": "Tres detenidos en Cieza tras desmantelar la Guardia Civil una red local de distribución de estupefacientes",
+      "longLead": "Los agentes registraron tres inmuebles en el municipio murciano e intervinieron marihuana, cocaína, hachís y metanfetamina listas para su venta.",
+      "longParagraphs": [
+        "Agentes de la Guardia Civil han completado una operación contra el tráfico de drogas al menudeo en el municipio de Cieza (Región de Murcia), logrando desmantelar un punto activo de distribución de sustancias ilícitas. El despliegue policial culminó con el arresto de tres personas presuntamente implicadas en la actividad delictiva.",
+        "<h4 class=\"article-subhead\">Registros simultáneos e incautación</h4>Con la correspondiente autorización judicial, los efectivos del instituto armado llevaron a cabo entradas y registros en tres viviendas distintas situadas en la localidad, donde se sospechaba que se almacenaban y preparaban las dosis.",
+        "En el interior de los domicilios, los investigadores hallaron más de 2,5 kilogramos de marihuana, además de distintas cantidades de cocaína, hachís y metanfetamina. Los detenidos y el material intervenido han quedado a disposición de la autoridad judicial competente."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Desarticulado en Cieza un punto de venta de drogas",
+          "url": "https://www.elconfidencial.com/espana/2026-12-15/guardia-civil-desarticula-grupo-drogas-1tna-1tps_4484945/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/FBxUkUubEu1c2BVk6lIInkNiBfM=/0x0:874x660/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F6af%2F8cb%2F37f%2F6af8cb37feb72e83ab434ff92a695b68.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Rusia y Ucrania inician en Bielorrusia el mayor canje de prisioneros de la guerra",
+      "shortSummary": "Rusia y Ucrania han iniciado en Bielorrusia el mayor intercambio de prisioneros de guerra desde el inicio del conflicto, con más de 3.000 personas previstas. El canje, pactado en negociaciones celebradas en Abu Dabi con mediación de Estados Unidos, busca aliviar la situación humanitaria mientras continúan los combates.",
+      "longTitle": "Más de 3.000 prisioneros regresarán a casa en el mayor intercambio entre Moscú y Kiev tras meses de mediación",
+      "longLead": "La primera fase del canje se completó este martes en territorio bielorruso como resultado de un acuerdo alcanzado en noviembre en Emiratos Árabes Unidos.",
+      "longParagraphs": [
+        "Rusia y Ucrania han puesto en marcha la operación de intercambio de prisioneros de guerra más amplia desde el estallido del conflicto a gran escala. La entrega inicial tuvo lugar este martes en Bielorrusia, un país que ejerce habitualmente como punto de tránsito fronterizo para este tipo de traslados logísticos entre ambos bandos, según informaron cadenas internacionales como la BBC y The New York Times.",
+        "De acuerdo con los términos del entendimiento, el proceso completo prevé el retorno a sus respectivos países de más de 3.000 cautivos. Para alcanzar este pacto fueron necesarias conversaciones discretas celebradas el mes pasado en Abu Dabi, capital de Emiratos Árabes Unidos, en las que Estados Unidos actuó como mediador diplomático entre las delegaciones de Moscú y Kiev.",
+        "<h4 class=\"article-subhead\">Un canal humanitario en medio del desgaste bélico</h4>Los intercambios de prisioneros de guerra —combatientes y civiles retenidos bajo custodia enemiga cuya protección regula el derecho internacional— se han convertido en uno de los pocos ámbitos en los que ambos gobiernos mantienen canales técnicos operativos pese al bloqueo en las negociaciones de paz.",
+        "Tanto las autoridades ucranianas como las rusas consideran estas operaciones prioritarias por su impacto social y moral en la retaguardia, aunque ninguna de las partes ha vinculado este acuerdo humanitario con un alto el fuego inmediato en los frentes activos."
+      ],
+      "beginnerBox": {
+        "title": "Cómo funciona un canje de prisioneros de guerra",
+        "text": "Un canje de prisioneros (conocido por sus siglas en inglés, POW, de Prisoners of War) es un acuerdo temporal entre dos países enfrentados para devolver soldados o civiles capturados. Suele negociarse a través de terceros países que actúan como mediadores neutrales —en este caso Estados Unidos y Emiratos Árabes Unidos— y se ejecuta en fronteras seguras como la bielorrusa para evitar incidentes militares durante el traslado."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Convenios de Ginebra:</strong> Son los tratados internacionales que establecen las normas mínimas de humanidad en tiempos de guerra. El Tercer Convenio obliga a los Estados a tratar con dignidad a los prisioneros de guerra, garantizar su atención médica y facilitar su repatriación cuando cesan las hostilidades o mediante acuerdos mutuos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — Russia and Ukraine begin largest prisoner exchange",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times — Russia and Ukraine Swap Record Number of POWs",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "El G20 de Miami cierra con una declaración prudente y un giro hacia el diálogo bilateral sobre IA",
+      "shortSummary": "La cumbre del G20 celebrada en Miami concluyó con una declaración de mínimos para sortear las divisiones entre las grandes potencias. Paralelamente, el presidente estadounidense Donald Trump abrió la puerta a negociar límites y salvaguardas para la inteligencia artificial de forma bilateral con su homólogo chino, Xi Jinping.",
+      "longTitle": "Entre el consenso mínimo del G20 y la cena bilateral en Florida: Trump y Xi abordan la regulación de la IA",
+      "longLead": "Las delegaciones lograron evitar el bloqueo total de la cumbre en Doral rebajando las fricciones geopolíticas en el texto final mientras el debate tecnológico centraba la agenda.",
+      "longParagraphs": [
+        "La reunión de líderes del G20 celebrada durante dos jornadas en Doral, a las afueras de Miami, se cerró con la aprobación de una declaración conjunta que varias delegaciones llegaron a dar por perdida debido a las profundas diferencias entre bloques. Diversos medios estadounidenses y europeos coinciden en señalar que el documento final adoptó un tono deliberadamente prudente para asegurar el consenso.",
+        "Mientras crónicas como las del diario ABC subrayan que el texto esquivó los debates más espinosos sobre conflictos armados y ofreció gestos conciliadores hacia la presidencia anfitriona de Estados Unidos, fuentes estadounidenses destacan que la mera publicación de una declaración unificada evitó una fractura abierta en el foro económico más relevante del planeta.",
+        "<h4 class=\"article-subhead\">El pulso por las reglas de la inteligencia artificial</h4>Más allá del comunicado colectivo, el foco estratégico de la jornada se desplazó hacia la inteligencia artificial. Según declaró Donald Trump ante la prensa al término de la cumbre y recogieron tanto The New York Times como ABC, el mandatario estadounidense se mostró dispuesto a estudiar ciertas salvaguardas regulatorias para esta tecnología, aunque precisó que pretende abordarlas directamente en su cena bilateral con el presidente chino, Xi Jinping.",
+        "Este matiz supone una apertura relevante respecto a posturas anteriores más reticentes a cualquier marco regulador, pero refleja al mismo tiempo una preferencia por la negociación bilateral entre las dos mayores potencias tecnológicas frente a los tratados multilaterales impulsados por Europa o Naciones Unidas."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el G20 y por qué importa su declaración final",
+        "text": "El G20 (Grupo de los Veinte) reúne a las 19 mayores economías del mundo más la Unión Europea y la Unión Africana. Sus declaraciones finales no son leyes obligatorias, pero marcan la hoja de ruta política y económica global. Cuando los países están muy divididos, suelen firmar textos más generales ('de mínimos') para mantener abierto el canal de diálogo."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Anfitrión de la cumbre del G20 en Florida; impulsa negociaciones bilaterales directas en materia comercial y tecnológica.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Xi Jinping",
+          "role": "Presidente de China",
+          "desc": "Líder de la segunda economía mundial y principal interlocutor de Washington en la carrera por la inteligencia artificial.",
+          "wiki": "https://es.wikipedia.org/wiki/Xi_Jinping"
+        }
+      ],
+      "moreContext": "<p><strong>Salvaguardas de IA (AI guardrails):</strong> Son los límites técnicos y legales diseñados para evitar que los sistemas de inteligencia artificial causen daños graves, como ciberataques autónomos, desinformación masiva o fallos en infraestructuras críticas como redes eléctricas y armamento.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Internacional — El G20 de Trump se cierra con una declaración blanda",
+          "url": "https://www.abc.es/internacional/g20-publica-declaracion-apoyo-brasil-mencionar-guerras-20261215223422-nt.html"
+        },
+        {
+          "name": "ABC Internacional — Trump abre la puerta a cierta regulación de la IA",
+          "url": "https://www.abc.es/internacional/trump-jinping-negocian-tregua-evitar-nueva-guerra-20261215214105-nt.html"
+        },
+        {
+          "name": "The New York Times — G20 Live Updates: AI Guardrails at Xi Dinner",
+          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/15/1521651982-kCM-U40894100590fR-1200x840@diario_abc.JPG",
+      "imageCaption": "Imagen vía ABC Internacional"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Venezuela libera a los primeros presos tras el indulto masivo mientras choca con la UE",
+      "shortSummary": "La presidenta encargada de Venezuela, Delcy Rodríguez, anunció un indulto para más de mil personas vinculadas al conflicto político, cuyas primeras excarcelaciones ya comenzaron en Caracas. La medida coincide con un choque diplomático con la Unión Europea, que aplazó el debate sobre el levantamiento de sanciones.",
+      "longTitle": "Excarcelaciones en Caracas bajo el indulto de Rodríguez y nueva fricción diplomática con Bruselas",
+      "longLead": "Familiares y antiguos detenidos celebraron las primeras salidas de prisión, aunque varios beneficiados cuestionan la figura del perdón y la Unión Europea mantiene en pausa la revisión de sus sanciones.",
+      "longParagraphs": [
+        "Las plazas de Caracas y otras ciudades venezolanas vivieron escenas de reencuentro tras iniciarse el traslado en autobuses de las primeras personas beneficiadas por el indulto anunciado por la presidenta encargada, Delcy Rodríguez. La medida alcanza a más de 1.000 ciudadanos vinculados al conflicto político, entre ellos militares y el abogado de la dirigente opositora María Corina Machado, según informó El País.",
+        "Mientras el Ejecutivo interino presentó la decisión como la medida de gracia más amplia en la historia contemporánea del país, varios de los excarcelados marcaron distancias con el significado jurídico del decreto: «Dicen que me dan un perdón, pero yo no cometí ningún delito», expresó uno de los liberados al recuperar la libertad.",
+        "<h4 class=\"article-subhead\">El pulso abierto con la Unión Europea</h4>En paralelo a las liberaciones, la relación con Europa registró un nuevo episodio de tensión. Según detalló el diario ABC, el bloque comunitario decidió este lunes aplazar —a petición de España— el debate sobre un eventual levantamiento de las sanciones vigentes contra Rodríguez y otros altos cargos.",
+        "En respuesta, la mandataria encargada exigió públicamente a la Unión Europea que retire a Venezuela de su agenda de deliberaciones e instruyó a su Ministerio de Relaciones Exteriores para articular una protesta formal ante lo que considera una injerencia en sus asuntos internos."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una sanción internacional y en qué se diferencia del indulto",
+        "text": "Las sanciones de la Unión Europea suelen ser restricciones específicas —como la congelación de cuentas en bancos europeos o la prohibición de viajar a territorio comunitario— aplicadas a dirigentes para presionar por cambios democráticos. Por su parte, un indulto es una medida del Gobierno que perdona la pena de prisión, pero sin anular el proceso judicial previo."
+      },
+      "whoIsWho": [
+        {
+          "name": "Delcy Rodríguez",
+          "role": "Presidenta encargada de Venezuela",
+          "desc": "Dirigente chavista que asumió la jefatura interina del Ejecutivo y ha impulsado el reciente decreto de indulto masivo.",
+          "wiki": "https://es.wikipedia.org/wiki/Delcy_Rodr%C3%ADguez",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped%29.jpg/330px-Delcy_Rodr%C3%ADguez_-_02_%2819-01-2026%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "María Corina Machado",
+          "role": "Líder de la oposición venezolana",
+          "desc": "Principal referente opositora del país; su abogado figura entre los primeros excarcelados tras la medida anunciada por el Gobierno.",
+          "wiki": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Corina_Machado",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Nobel_Peace_Prize_2025_-_Mar%C3%ADa_Corina_Machado_press_conference_%283x4_cropped%29.jpg/330px-Nobel_Peace_Prize_2025_-_Mar%C3%ADa_Corina_Machado_press_conference_%283x4_cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>Indulto frente a absolución:</strong> En derecho penal, la absolución declara que la persona es inocente porque no cometió delito alguno. El indulto, en cambio, perdona total o parcialmente el cumplimiento de la condena impuesta, motivo por el cual muchos presos políticos rechazan asumir que existiera culpabilidad previa.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Indulto para más de 1.000 personas en Venezuela",
+          "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html"
+        },
+        {
+          "name": "El País — Noche de abrazos tras la liberación de presos políticos",
+          "url": "https://elpais.com/america/2026-12-15/noche-de-abrazos-en-las-plazas-de-caracas-tras-la-liberacion-de-presos-politicos-dicen-que-me-dan-un-perdon-pero-yo-no-cometi-ningun-delito.html"
+        },
+        {
+          "name": "ABC Internacional — Delcy Rodríguez pide a la UE retirar a Venezuela de su agenda",
+          "url": "https://www.abc.es/internacional/delcy-rodriguez-pide-ue-retirar-venezuela-agenda-20261215234647-nt.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/JADKZWXRLVBYRCEFNJDCK7C2QU.jpg?auth=cb2eb41ae2c9efba46755ec8269f112540e695f2d5db2c48dc78208334a22018",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "La deuda pública de México alcanza su máximo en 35 años y despierta alertas fiscales",
+      "shortSummary": "La deuda pública de México alcanzó su nivel más alto en los últimos 35 años, según un análisis que compara su trayectoria con la de otras economías de América Latina. El repunte financiero reaviva las alertas sobre el margen fiscal del país si el ritmo de endeudamiento persiste.",
+      "longTitle": "Por qué la deuda pública mexicana marca un récord en tres décadas y cómo se sitúa frente a América Latina",
+      "longLead": "El incremento del endeudamiento estatal abre el debate entre economistas sobre la sostenibilidad de las cuentas públicas y el peso creciente del pago de intereses en el presupuesto.",
+      "longParagraphs": [
+        "La deuda pública de México —es decir, el dinero total que el Estado debe a bancos, fondos de inversión y organismos nacionales o extranjeros— ha escalado hasta su nivel más elevado en 35 años. Según detalla un informe analizado por BBC Mundo, este máximo histórico ha activado las advertencias de especialistas financieros sobre la trayectoria fiscal a medio plazo.",
+        "El debate no gira únicamente en torno a la cifra absoluta actual, sino a la velocidad a la que ha crecido el pasivo en los últimos ejercicios para financiar proyectos públicos, programas sociales y el servicio de deudas anteriores en un entorno de tipos de interés todavía exigentes.",
+        "<h4 class=\"article-subhead\">Comparativa regional y margen de maniobra</h4>Al poner los datos mexicanos en perspectiva frente a otras grandes economías latinoamericanas como Brasil, Colombia o Chile, los analistas observan que el nivel de endeudamiento relativo de México sigue siendo manejable respecto a países históricamente más apalancados, pero advierten de que su ventaja tradicional de austeridad fiscal se ha ido estrechando.",
+        "Cuando un Estado dedica una proporción mayor de sus ingresos fiscales a pagar intereses de la deuda, dispone de menos recursos automáticos para sanidad, educación o infraestructuras, y queda más expuesto a posibles subidas de costes de financiación en los mercados internacionales."
+      ],
+      "beginnerBox": {
+        "title": "Qué es la deuda pública y cómo se mide si es peligrosa",
+        "text": "La deuda pública es la suma de todos los préstamos que un Gobierno ha pedido para cubrir sus gastos cuando los impuestos recaudados no alcanzan. Para saber si es alta o baja no basta mirar la cifra en dinero, sino compararla con el tamaño de la economía del país, llamado Producto Interior Bruto (PIB). Es como comparar la hipoteca de una familia con su sueldo anual."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Ratio deuda/PIB y servicio de la deuda:</strong> El ratio deuda/PIB expresa qué porcentaje de la riqueza anual de un país equivale a lo que debe su Estado. El 'servicio de la deuda', por su parte, es la cuota anual de intereses y devolución de capital que el Gobierno tiene que abonar a sus acreedores antes de financiar otros gastos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC Mundo — Por qué la deuda de México alcanzó su mayor nivel en décadas",
+          "url": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ec5a/live/6f61a230-f88e-11f1-8151-419de05b428f.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Europa aprueba el primer paso para construir su propia nave espacial tripulada",
+      "shortSummary": "Los veintitrés países miembros de la Agencia Espacial Europea acordaron dar el primer paso hacia el desarrollo de una nave espacial tripulada propia. La iniciativa busca dotar a Europa de autonomía estratégica para enviar astronautas al espacio sin depender de cápsulas de Estados Unidos ni de otros socios.",
+      "longTitle": "La Agencia Espacial Europea sienta las bases de una cápsula europea para enviar astronautas al espacio",
+      "longLead": "El acuerdo alcanzado por los 23 Estados miembros marca un giro histórico para la industria aeroespacial del continente, hasta ahora dependiente de naves estadounidenses o rusas.",
+      "longParagraphs": [
+        "Los 23 países que integran la Agencia Espacial Europea (ESA) han dado luz verde inicial a un proyecto estratégico largamente debatido: el desarrollo de una nave espacial europea capaz de transportar astronautas al espacio exterior de forma autónoma, según informó El País.",
+        "Hasta la fecha, Europa ha contado con cohetes de carga propios de gran fiabilidad, como la familia Ariane, capaces de poner satélites y sondas en órbita, pero nunca ha dispuesto de una cápsula certificada para el vuelo humano. Esto ha obligado históricamente a los astronautas europeos a viajar a la Estación Espacial Internacional a bordo de naves estadounidenses —como la Crew Dragon de SpaceX— o de cápsulas rusas Soyuz.",
+        "<h4 class=\"article-subhead\">Autonomía estratégica en órbita baja</h4>El consenso alcanzado responde a la creciente convicción entre los gobiernos europeos de que la exploración espacial y el acceso a la órbita baja terrestre —la franja situada a unos cientos de kilómetros de altura donde operan las estaciones espaciales— forman parte de las infraestructuras críticas del futuro.",
+        "Construir una nave tripulada exige estándares de ingeniería mucho más estrictos que los de un vehículo de carga, ya que requiere sistemas redundantes de soporte vital, escudos térmicos avanzados para soportar la reentrada atmosférica y mecanismos automáticos de eyección de emergencia."
+      ],
+      "beginnerBox": {
+        "title": "Por qué es tan difícil pasar de lanzar satélites a lanzar personas",
+        "text": "Enviar un satélite requiere un cohete potente y precisión orbital. Enviar personas añade el reto de mantener una atmósfera respirable, controlar la temperatura extrema y garantizar que la cápsula pueda frenar suavemente al regresar a la Tierra atravesando la atmósfera a más de 25.000 kilómetros por hora, con margen de error casi nulo."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Vehículo tripulado vs. lanzador de carga:</strong> El lanzador es el cohete propulsor que vence la gravedad terrestre; la cápsula tripulada es el módulo superior presurizado donde viaja la tripulación y el único elemento diseñado para regresar intacto y amerizar o aterrizar con los astronautas a salvo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — Europa da el primer paso para tener su propia nave espacial tripulada",
+          "url": "https://elpais.com/ciencia/2026-12-15/europa-da-el-primer-paso-para-tener-su-propia-nave-espacial-tripulada.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/5D244ARXVBMHRINNHGAIST4VDM.jpg?auth=399886d0776129809fd226e364c1eb5364fcbe066db8d22e63e33f166b4d2471",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "Las nubes tropicales aparecen cada vez más de noche y aceleran el calentamiento",
+      "shortSummary": "Un estudio climático advierte de que las nubes tropicales aparecen cada vez con mayor frecuencia durante la noche y menos durante el día. Esta alteración permite que entre más radiación solar diurna y dificulta que la superficie terrestre disipe ese calor hacia el espacio al caer el sol.",
+      "longTitle": "El cambio de horario de las nubes en el trópico agrava el balance térmico del planeta",
+      "longLead": "La menor nubosidad diurna deja pasar más energía del Sol hacia el suelo y los océanos, mientras que el manto nuboso nocturno actúa como una manta térmica que retiene el calor.",
+      "longParagraphs": [
+        "No todas las nubes influyen del mismo modo en la temperatura de la Tierra: el momento del día en que se forman resulta decisivo. Un estudio recogido por El País revela que en las regiones tropicales la cobertura nubosa está desplazando su ciclo hacia las horas nocturnas, un fenómeno que actúa como un multiplicador inesperado del calentamiento global.",
+        "Durante el día, las nubes cumplen una función refrigerante esencial porque sus capas superiores reflejan parte de la luz solar de vuelta hacia el espacio antes de que llegue a calentar los océanos y continentes. Si la nubosidad diurna disminuye, una mayor cantidad de radiación solar alcanza directamente la superficie terrestre.",
+        "<h4 class=\"article-subhead\">El efecto manta tras la puesta de sol</h4>Por la noche ocurre el proceso inverso. Sin luz solar entrante, la Tierra necesita liberar hacia el espacio parte del calor acumulado durante la jornada en forma de radiación infrarroja. Cuando el cielo tropical está cubierto por nubes nocturnas, ese vapor de agua intercepta el calor ascendente y lo devuelve hacia abajo.",
+        "Esta doble pinza —más calor entrando de día y menos calor escapando de noche— refuerza la acumulación energética del planeta y ayuda a explicar por qué ciertos modelos climáticos observan aumentos térmicos más rápidos de lo previsto en las zonas tropicales."
+      ],
+      "beginnerBox": {
+        "title": "Por qué una nube enfría de día pero calienta de noche",
+        "text": "Piensa en una nube como en una sombrilla y una manta a la vez. A mediodía funciona como una sombrilla blanca que rebota los rayos del Sol y da sombra fresca. Por la noche, cuando ya no hay Sol, esa misma nube funciona como una manta sobre la cama: impide que el calor que desprende el suelo escape hacia el cielo despejado."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Retroalimentación climática (climate feedback):</strong> Es un proceso en cadena mediante el cual un cambio inicial en el clima provoca alteraciones secundarias —como cambios en las nubes o en el deshielo— que amplifican (retroalimentación positiva) o amortiguan (negativa) el calentamiento original.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — Las nubes tropicales salen cada vez más de noche",
+          "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-15/las-nubes-tropicales-salen-cada-vez-mas-de-noche-y-eso-no-es-bueno-para-el-planeta.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/BCXNHRCIJRHR5EBTPSDXLTJF3Y.jpg?auth=0fdeaa7cffd23c86f35adfb593f98c109feb7077a4aae0243cdc0da83d383ddf",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "Tu cerebro no fotografía el mundo: primero lo adivina y luego corrige los errores",
+      "shortSummary": "La neurociencia contemporánea demuestra que el cerebro no fotografía la realidad de forma pasiva, sino que la construye anticipando qué va a ocurrir. Este mecanismo de procesamiento predictivo explica por qué vemos caras en las nubes o por qué el oído se deja engañar por los labios.",
+      "longTitle": "La máquina de predecir: por qué percibimos el mundo de dentro hacia fuera",
+      "longLead": "Lejos de ser una cámara que graba estímulos externos, la corteza cerebral funciona como un simulador veloz que ahorra energía contrastando solo lo que rompe sus expectativas.",
+      "longParagraphs": [
+        "Durante décadas se pensó que la percepción funcionaba en una sola dirección: la luz entraba por los ojos, el sonido por los oídos y el cerebro ensamblaba esas piezas hasta formar una imagen fiel del exterior. Sin embargo, la neurociencia cognitiva actual sostiene un modelo mucho más fascinante conocido como procesamiento predictivo.",
+        "Según este enfoque, el cerebro genera de forma constante un mapa anticipado de lo que espera encontrar en cada milisegundo basándose en experiencias pasadas. Las señales que llegan desde los sentidos no construyen la realidad desde cero, sino que actúan principalmente como mensajes de corrección cuando algo no encaja con la predicción.",
+        "<h4 class=\"article-subhead\">Cuando la expectativa pesa más que el dato</h4>Un experimento clásico que delata este atajo es el efecto McGurk: si ves un vídeo de alguien pronunciando la sílaba 'ga' con los labios, pero el audio reproduce claramente 'ba', tu cerebro fusiona ambos datos y te hace escuchar 'da', un sonido que nunca existió en la grabación. La vista ha corregido al oído antes de que seas consciente.",
+        "Algo similar sucede con la pareidolia —ver rostros en enchufes, tostadas o nubes—: para nuestros antepasados resultaba más seguro asumir por error que había alguien escondido entre los arbustos que pasar por alto a un depredador real. Tu percepción cotidiana no es una copia literal del mundo, sino la mejor hipótesis disponible para sobrevivir en él."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el procesamiento predictivo en neurociencia",
+        "text": "Es una teoría científica que explica que el cerebro consume mucha energía y por eso prefiere anticipar qué va a ver o escuchar antes de analizar cada detalle desde cero. Solo presta atención intensa cuando la realidad sorprende a su predicción, lo que se llama 'error de predicción'."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "k-afe",
+      "shortTitle": "«El bosque secreto» (Netflix): el thriller judicial coreano donde la falta de emociones destapa la verdad",
+      "shortSummary": "Esta aclamada serie surcoreana disponible en Netflix sigue a un fiscal incapaz de sentir empatía tras una cirugía cerebral y a una detective tenaz que investigan una cadena de asesinatos. A través de un guion milimétrico, el relato destapa una red de corrupción dentro del propio sistema judicial.",
+      "longTitle": "«El bosque secreto» (Stranger): un reloj suizo de intriga judicial y psicología criminal en Netflix",
+      "longLead": "Sin concesiones al melodrama ni giros artificiales, este drama coreano demuestra que la tensión más adictiva nace de la lógica implacable y la ética frente al poder.",
+      "longParagraphs": [
+        "Si buscas una serie surcoreana de investigación judicial y suspense psicológico que te atrape por la inteligencia de su guion más que por la violencia gratuita, 'El bosque secreto' ('Stranger' en su título internacional, disponible en Netflix) es una joya imprescindible que a menudo pasa desapercibida frente a estrenos más ruidosos.",
+        "La historia gira en torno a Hwang Si-mok, un fiscal brillante pero completamente aislado de sus compañeros porque una operación cerebral en su infancia anuló su capacidad de procesar emociones como el miedo, la ira o la empatía. Esa frialdad clínica, que lo vuelve incorruptible ante los sobornos y las presiones jerárquicas, lo convierte en el peor enemigo de una fiscalía acostumbrada a tapar escándalos.",
+        "<h4 class=\"article-subhead\">Una alianza improbable frente a las cloacas del poder</h4>Cuando un hombre vinculado a varios altos cargos aparece asesinado, Si-mok cruza su camino con Han Yeo-jin, una detective de homicidios tan cálida, intuitiva y humana como él es racional. El contraste entre ambos protagonistas sostiene toda la serie sin caer nunca en tópicos románticos.",
+        "Con dos temporadas de ritmo pausado pero hipnótico, cada pista pequeña acaba encajando en un rompecabezas institucional mayor. Es ideal para disfrutar con calma si te fascinan los juegos mentales, los interrogatorios tensos y los dramas legales donde cada silencio cuenta."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "«El gafe (The Jinx)» en Max: la investigación documental que reabrió un caso real ante las cámaras",
+      "shortSummary": "Considerado un hito del documental de investigación criminal, este título disponible en Max sigue durante años al excéntrico heredero Robert Durst, vinculado a tres desapariciones y homicidios sin resolver. La propia investigación de los cineastas y una grabación inesperada acabaron provocando un giro judicial histórico en la vida real.",
+      "longTitle": "«El gafe (The Jinx)»: cuando un equipo de documentalistas halló la prueba que la policía no encontró",
+      "longLead": "Disponible en Max, esta miniserie de no ficción reconstruye tres décadas de crímenes impunes en torno a un millonario neoyorquino que accedió voluntariamente a sentarse frente al micrófono.",
+      "longParagraphs": [
+        "Pocos títulos dentro del género 'true crime' han tenido un impacto tan directo en los tribunales reales como 'El gafe: la vida y muertes de Robert Durst' ('The Jinx'), la docuserie de HBO disponible en Max. La historia comienza cuando el propio Robert Durst, miembro de una de las dinastías inmobiliarias más ricas de Nueva York, contacta con el director Andrew Jarecki tras ver una película inspirada en su vida y se ofrece a contar su versión.",
+        "Durante décadas, Durst estuvo rodeado por la sospecha en tres casos distintos: la desaparición sin rastro de su primera esposa Kathleen en 1982, el asesinato de su amiga y portavoz Susan Berman en Los Ángeles en el año 2000, y el descuartizamiento de un vecino en Texas en 2001, caso del que había logrado salir absuelto alegando defensa propia.",
+        "<h4 class=\"article-subhead\">Periodismo de archivo y un micrófono abierto</h4>Lejos de limitarse a entrevistar al protagonista, el equipo documental dedicó años a rastrear hemerotecas, analizar caligrafías en sobres antiguos y localizar testigos olvidados. Su investigación reveló contradicciones imposibles de sostener en el relato de Durst.",
+        "La primera temporada culmina con una de las secuencias documentales más comentadas de la televisión contemporánea, cuando un micrófono inalámbrico que seguía encendido fuera de plano desencadenó consecuencias judiciales inmediatas. Además, la segunda entrega estrenada años después completa el seguimiento del juicio definitivo."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Del macroestadio al teatro sin móviles: el repliegue íntimo de cantantes y actores",
+      "shortSummary": "Cada vez más cantantes y actores de primer nivel optan por giras en teatros íntimos, conciertos sin teléfonos móviles y boletines privados frente a los macroestadios y la sobreexposición digital. Este repliegue hacia formatos cercanos abre el debate sobre cómo prefieren conectar los artistas con su público.",
+      "longTitle": "Menos pantallas y aforos más pequeños: por qué muchas estrellas reivindican el directo íntimo",
+      "longLead": "De las residencias acústicas a las salas con fundas selladas para teléfonos, artistas y creadores buscan recuperar la complicidad perdida entre miles de flashes y algoritmos.",
+      "longParagraphs": [
+        "En los últimos años se ha consolidado una corriente silenciosa pero firme entre figuras consagradas de la música y la interpretación: frente al desgaste físico y emocional de las grandes giras de estadios, cada vez más artistas eligen formatos reducidos, residencias fijas en una sola ciudad o encuentros en teatros históricos donde puedan mirar a los ojos a las primeras filas.",
+        "Cantantes como Adele o Bruno Mars han demostrado el atractivo de instalarse durante meses en un mismo recinto diseñado a medida, evitando la fatiga de cruzar continentes cada semana, mientras músicos como Jack White o comediantes y actores de la talla de Chris Rock y John Mulaney popularizaron el uso de fundas bloqueadoras para guardar los teléfonos móviles durante la función.",
+        "<h4 class=\"article-subhead\">Cercanía real frente al escaparate permanente</h4>El fenómeno también se extiende fuera de los escenarios. Actores como Cillian Murphy o Emma Stone mantienen una distancia férrea respecto a las redes sociales tradicionales, y numerosos creadores y músicos prefieren comunicarse mediante boletines escritos o grabaciones en crudo enviadas directamente a sus seguidores más fieles.",
+        "Para parte del público, guardar el teléfono durante dos horas y pagar por una experiencia irrepetible devuelve la magia al espectáculo en vivo; para otros, en cambio, los precios más altos de los aforos pequeños y la imposibilidad de conservar un recuerdo en vídeo restan accesibilidad a sus ídolos."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": []
+    },
+    {
+      "id": "cib-yt-jN4TiutXldU",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "jN4TiutXldU",
+        "title": "Nos vamos a un lugar a -20°C y no me esperaba esto…🥹",
+        "channelName": "danielagartija",
+        "handle": "@amordelbueno8_",
+        "url": "https://www.youtube.com/watch?v=jN4TiutXldU",
+        "publishedMadrid": "14/12 a las 20:00"
+      },
+      "shortTitle": "danielagartija (@amordelbueno8_): «Nos vamos a un lugar a -20°C y no me esperaba esto…🥹»",
+      "shortSummary": "Nuevo vídeo subido el 14/12 a las 20:00 por danielagartija (@amordelbueno8_). ¡Nos vamos de viaje! ✈️❄️ En el vlog de hoy os cuento cuál será nuestro próximo destino y os llevo conmigo en el caos de preparar las maletas para sobrevivir a temperaturas de hasta -20 grados. Además, mi madre me hace un regalo que jamás…",
+      "longTitle": "Nuevo vídeo en YouTube de danielagartija (@amordelbueno8_): «Nos vamos a un lugar a -20°C y no me esperaba esto…🥹»",
+      "longLead": "danielagartija (@amordelbueno8_) ha publicado nuevo vídeo el 14/12 a las 20:00.",
+      "longParagraphs": [
+        "¡Nos vamos de viaje! ✈️❄️ En el vlog de hoy os cuento cuál será nuestro próximo destino y os llevo conmigo en el caos de preparar las maletas para sobrevivir a temperaturas de hasta -20 grados. Además, mi madre me hace un regalo que jamás…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — danielagartija (@amordelbueno8_)",
+          "url": "https://www.youtube.com/watch?v=jN4TiutXldU"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-qjo5gvWYFbc",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "qjo5gvWYFbc",
+        "title": "El pastor se encontró a su mujer embarazada inconsciente en la bañera Y NO HIZO NADA",
+        "channelName": "Martha Caballero",
+        "handle": "@MarthaCaballero",
+        "url": "https://www.youtube.com/watch?v=qjo5gvWYFbc",
+        "publishedMadrid": "14/12 a las 18:00"
+      },
+      "shortTitle": "Martha Caballero (@MarthaCaballero): «El pastor se encontró a su mujer embarazada inconsciente en la bañera Y NO HIZO NADA»",
+      "shortSummary": "Nuevo vídeo subido el 14/12 a las 18:00 por Martha Caballero (@MarthaCaballero).",
+      "longTitle": "Nuevo vídeo en YouTube de Martha Caballero (@MarthaCaballero): «El pastor se encontró a su mujer embarazada inconsciente en la bañera Y NO HIZO NADA»",
+      "longLead": "Martha Caballero (@MarthaCaballero) ha publicado nuevo vídeo el 14/12 a las 18:00.",
+      "longParagraphs": [
+        "Ya tienes disponible en YouTube el nuevo vídeo de Martha Caballero (@MarthaCaballero): «El pastor se encontró a su mujer embarazada inconsciente en la bañera Y NO HIZO NADA»."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Martha Caballero (@MarthaCaballero)",
+          "url": "https://www.youtube.com/watch?v=qjo5gvWYFbc"
+        }
+      ]
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Estreno de hoy viernes con diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto al final de la semana.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona de la noche a la mañana al quedar en el punto de mira del Estado.",
+      "why": "Una de las películas europeas más premiadas de 2026, con tensión dramática sostenida y actuaciones milimétricas ideales para ver en VOSE.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller dramático dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda y desarrollo personal cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga psicológica contemporánea de ritmo muy cuidado que engancha desde el primer minuto y se disfruta al máximo en versión original.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "El nuevo drama histórico de Pawel Pawlikowski («Cold War», «Ida»), que cierra su trilogía de la Guerra Fría tomando como punto de partida la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Señalada por la crítica como una de las grandes películas de 2026; su contención emocional y su cuidada puesta en escena se disfrutan especialmente en VOSE y butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Estreno",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los conflictos de sus personajes.",
+      "why": "Una de las propuestas autorales más celebradas de este final de año, ideal para ver en versión original subtitulada y saborear cada réplica del guion.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Estreno · Digital",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Salen las lobas",
+      "synopsis": "Drama social español dirigido por Claudia Estrada y protagonizado por Luna, una joven que ingresa en un centro de internamiento tras ser acusada por su padre y descubre en la música y en sus compañeras una familia elegida.",
+      "why": "Cine español cercano, honesto y muy bien valorado por su autenticidad emocional, perfecto para una sesión tranquila de tarde.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Burundanga",
+      "synopsis": "Comedia española dirigida por José Corbacho y protagonizada por Adriana Torrebejano y Carol Rovira: una joven recurre al «suero de la verdad» para saber si su pareja la quiere, destapando una cadena de secretos disparatados.",
+      "why": "Adaptación ágil del gran éxito teatral madrileño, ideal para una noche ligera de risas inteligentes sin pretensiones.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · Laser Ultra",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Noche de paz 2",
+      "synopsis": "Secuela de acción y comedia gamberra dirigida por Tommy Wirkola con David Harbour y Kristen Bell, en la que un peculiar Papá Noel vuelve a entrar en acción para proteger un centro comercial frente a una red criminal.",
+      "why": "Entretenimiento adulto desenfadado y con buen ritmo, ideal para aprovechar las salas 4DX o Laser Ultra de Ciudad de la Imagen.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida real de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que hicieron posible su obra antes de su olvido final.",
+      "why": "Una joya visual y musical con un diseño sonoro extraordinario para disfrutar sin prisas en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, empoderamiento y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en sus últimas semanas de cartelera antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un adolescente con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que está agotando entradas en plena Gran Vía; perfecta para desconectar a carcajadas.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver entradas ↗",
+      "url": "https://teatromadrid.com/"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios imposibles y una cuidada estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Mercado Navideño Fantasía en Pinto",
+      "synopsis": "Desde hoy viernes 11 hasta el domingo 13 de diciembre, el centro de Pinto estrena su programación con el Mercado Navideño Fantasía, un recorrido al aire libre entre puestos artesanales, acróbatas, música coral y el Tren Fantasía.",
+      "why": "Una excursión cercana en Cercanías para cambiar de aires este fin de semana y pasear sin prisas por un mercado distinto en la recta final del otoño.",
+      "place": "Centro urbano de Pinto (Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Ver programación del mercado ↗",
+      "url": "https://madridsecreto.co/talleres-villancicos-acrobatas-tren-navideno-mercado-fantasia-pinto-madrid/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil se reúnen a lo largo del Paseo de Recoletos en una cita cultural al aire libre centrada en el diseño hecho a mano.",
+      "why": "Plan tranquilo de paseo otoñal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales sin aglomeraciones de centro comercial.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo y pausado de otoño, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "🍂 Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Jornada de cultura urbana, café y música en Dr. Martens Fuencarral",
+      "synopsis": "Este sábado 12 de diciembre, la tienda de Dr. Martens en el número 37 de la calle Fuencarral organiza una jornada especial de puertas abiertas centrada en la creatividad, el café de especialidad y la música en directo en horario diurno.",
+      "why": "Un plan diferente de sábado por la tarde en pleno centro, con buen café de especialidad, ambiente cultural relajado y cero alcohol.",
+      "place": "C/ de Fuencarral, 37 (Centro, Madrid)",
+      "price": "Entrada libre",
+      "cta": "🍂 Ver detalles del encuentro ↗",
+      "url": "https://madridsecreto.co/dr-martens-reune-cultura-urbana-cafe-y-musica-en-su-tienda-de-fuencarral/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde sin prisas y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos y sin actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en el corazón de Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    }
+  ]
+}
