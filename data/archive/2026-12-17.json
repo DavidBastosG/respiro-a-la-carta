@@ -1,0 +1,1432 @@
+{
+  "meta": {
+    "dateFull": "Jueves, 17 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "otono",
+    "seasonIcon": "🍂",
+    "seasonLabel": "Novedades de otoño"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Madrid estrena el nuevo túnel de la Castellana para soterrar más de 90.000 vehículos diarios e inyecta 23,5 millones extraordinarios a Metro por la subida eléctrica, en una jornada gris y fresca previa a la lluvia del viernes."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "La Audiencia Nacional condena a 12 años y tres meses de cárcel a Jorge Fernández Díaz por el caso Kitchen el mismo día en que reabre el AVE entre Andalucía y Madrid tras seis semanas cortado y el Tribunal Constitucional cumple un año sin renovación."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "La ONU se aboca a un liderazgo interino tras el undécimo bloqueo en el Consejo de Seguridad y lamenta la muerte de cuatro cascos azules en los Altos del Golán, mientras Trump veta desclasificar más archivos de Epstein y Argentina entra en recesión técnica."
+    }
+  ],
+  "charts": {
+    "chartMetroElectricidad": {
+      "title": "⚡ Impacto eléctrico en Metro de Madrid",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " M€",
+      "labels": [
+        "Gasto eléctrico estimado",
+        "Inyección extraordinaria",
+        "Alza frente al curso previo"
+      ],
+      "values": [
+        92.5,
+        23.5,
+        20
+      ],
+      "colors": [
+        "#664891",
+        "#8f5c38",
+        "#c27d38"
+      ]
+    },
+    "chartTiempoMadrid": {
+      "title": "🌡️ Temperaturas previstas hoy en Madrid",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " °C",
+      "labels": [
+        "Temperatura máxima",
+        "Temperatura mínima"
+      ],
+      "values": [
+        11,
+        5
+      ],
+      "colors": [
+        "#c27d38",
+        "#5b84b1"
+      ]
+    },
+    "chartPenasNarcoCyL": {
+      "title": "⚖️ Condenas en la trama narco de Castilla y León",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " años",
+      "labels": [
+        "Pena máxima impuesta",
+        "Pena mínima impuesta"
+      ],
+      "values": [
+        15,
+        10
+      ],
+      "colors": [
+        "#8f5c38",
+        "#664891"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Abre el nuevo túnel de la Castellana para soterrar más de 90.000 vehículos al día",
+      "shortSummary": "El Ayuntamiento de Madrid ha puesto en servicio el túnel de 571 metros bajo el paseo de la Castellana, concebido para desviar bajo tierra el tráfico rodado entre las Cinco Torres y La Paz. La intervención concluye tras 17 meses de obras y da paso a la urbanización del futuro parque en superficie.",
+      "longTitle": "Abre al tráfico el túnel de Parque Castellana para derivar al subsuelo 90.000 vehículos diarios",
+      "longLead": "La nueva infraestructura subterránea de 571 metros conecta los accesos al hospital de La Paz y el área financiera del norte de la capital tras diecisiete meses de trabajos. La galería servirá además de banco de pruebas tecnológico antes de completar el parque peatonal en superficie.",
+      "longParagraphs": [
+        "A las seis de la mañana de este jueves ha quedado abierto al tráfico el nuevo túnel de Parque Castellana, la infraestructura subterránea construida en el extremo norte del paseo de la Castellana. La galería, con una longitud de 571 metros construida mediante el hincado de dos mil pilotes de hormigón, asume la canalización del tráfico rodado procedente de los nudos viarios de la M-30, la M-607 y el entorno de las Cuatro Torres, con una previsión de paso situada entre 90.000 y 100.000 vehículos al día.",
+        "<h4 class=\"article-subhead\">Sensores térmicos y cobertura subterránea</h4>El trazado bajo rasante incorpora dispositivos tecnológicos pioneros dentro del inventario viario municipal. Entre ellos destacan cámaras con termografía continua para alertar de anomalías térmicas en los vehículos antes de que originen incendios, luminarias LED autorregulables según la visibilidad exterior y repetidores que garantizan la recepción de señal telefónica y posicionamiento por satélite a lo largo de todo el recorrido.",
+        "La culminación del paso soterrado marca el cierre de la primera fase civil tras diecisiete meses de intervención continua por parte de cerca de doscientos operarios. Los trabajos pasan ahora a la cota superficial, donde el consistorio proyecta la habilitación de un área verde de 70.000 metros cuadrados dotada de láminas de agua, pérgolas arboladas e itinerarios estanciales que enlazarán la Colonia San Cristóbal con los equipamientos hospitalarios y las futuras parcelas de Madrid Nuevo Norte.",
+        "Las previsiones técnicas del área de Obras municipal sitúan la finalización completa del espacio peatonal sobre la losa para la primavera de 2027, momento en el que se integrarán los desvíos peatonales provisionales habilitados durante el transcurso de la perforación."
+      ],
+      "beginnerBox": {
+        "title": "Muro de pilotes",
+        "text": "Estructura de contención subterránea formada por columnas cilíndricas de hormigón armado perforadas en el terreno una junto a otra. Permite excavar túneles urbanos sin riesgo de derrumbe en los edificios y viales colindantes."
+      },
+      "whoIsWho": [
+        {
+          "name": "José Luis Martínez-Almeida",
+          "role": "Alcalde de Madrid",
+          "desc": "Regidor municipal responsable de la supervisión de las obras de transformación viaria y zonas verdes en el eje norte de la capital.",
+          "wiki": "https://es.wikipedia.org/wiki/Jos%C3%A9_Luis_Mart%C3%ADnez-Almeida"
+        }
+      ],
+      "moreContext": "<p><strong>Impacto en la movilidad metropolitana:</strong> La infraestructura busca suprimir la barrera superficial entre el distrito de Fuencarral-El Pardo y Chamartín, canalizando el flujo de entrada de la carretera de Colmenar y reduciendo la dispersión de emisiones acústicas en las inmediaciones del Hospital Universitario La Paz.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Despierta el túnel más seguro de Madrid",
+          "url": "https://www.elmundo.es/madrid/2026/12/17/6b22dd8221efa0e0648b4575.html"
+        },
+        {
+          "name": "ABC Madrid — 17 meses, 170 operarios y 2.000 pilotes: el túnel de la Castellana abre este jueves",
+          "url": "https://www.abc.es/espana/madrid/tunel-castellana-norte-abre-jueves-tras-meses-20261216182038-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — El túnel de Castellana abre este jueves: 571 metros para meter 90.000 vehículos diarios bajo tierra",
+          "url": "https://www.20minutos.es/madrid/tunel-castellana-abre-este-jueves-571-metros-para-meter-90-000-vehiculos-diarios-bajo-tierra-devolver-superficie-peaton_7074225_0.html"
+        },
+        {
+          "name": "elDiario.es Madrid — Abre el túnel de Castellana Norte y desaparecen 100.000 coches",
+          "url": "https://www.eldiario.es/madrid/somos/abre-tunel-castellana-norte-desaparecen-100-000-coches-frente-nuevo-centro-financiero-madrid_1_13739924.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974468821156.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Desarticulan una trama que estafó dos millones de euros a bancos con identidades de fallecidos",
+      "shortSummary": "La Policía Judicial ha intervenido una red radicada en Madrid que obtuvo créditos y pólizas bancarias fraudulentas por dos millones de euros. El entramado utilizaba sociedades instrumentales vinculadas a clínicas dentales y registraba como supuestos trabajadores a personas fallecidas o indigentes mediante documentación falsificada.",
+      "longTitle": "Desmantelada una red en Madrid que estafó dos millones a entidades bancarias usando identidades de personas fallecidas",
+      "longLead": "La organización mercantil empleaba clínicas dentales y sociedades instrumentales para dar de alta en la Seguridad Social contratos simulados con los que solicitaban pólizas crediticias y líneas de financiación comercial.",
+      "longParagraphs": [
+        "Agentes de la Policía Nacional han arrestado a los principales integrantes de un grupo delictivo especializado en el desfalco continuado a entidades financieras en la Comunidad de Madrid. El importe total defraudado asciende a dos millones de euros a través de la formalización de créditos mercantiles, pólizas de crédito al consumo y operaciones de descuento de pagarés sin soporte comercial verídico.",
+        "<h4 class=\"article-subhead\">Empresas instrumentales y contratos ficticios</h4>El método operativo se articulaba sobre mercantiles registradas legalmente, entre las que figuraban varios centros de atención odontológica sin actividad real sostenida. En estas mercantiles se daban de alta relaciones contractuales ficticias asignadas a ciudadanos ya fallecidos o a personas vulnerables captadas como testaferros, generando nóminas y justificantes de cotización falsificados.",
+        "Con dichos justificantes en regla ante la apariencia formal de solvencia, los gestores de la trama tramitaban préstamos ante diferentes sucursales bancarias de la región. El dinero obtenido se transfería con celeridad a cuentas bancarias secundarias controladas por personas interpuestas y finalmente se retiraba en metálico o se convertía en bienes de rápida amortización.",
+        "Las diligencias practicadas por el juzgado de instrucción correspondiente investigan a los implicados por los presuntos delitos de pertenencia a organización criminal, estafa continuada en cuantía de notoria gravedad, falsedad documental y usurpación del estado civil."
+      ],
+      "beginnerBox": {
+        "title": "Sociedad instrumental (o pantalla)",
+        "text": "Empresa mercantil creada sin instalaciones reales ni producción tangible, cuyo fin primordial es servir de cobertura formal para mover flujos de capital o enmascarar a los auténticos beneficiarios de una operación."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Operativa de detección bancaria:</strong> Los protocolos antifraude de las entidades saltaron al constatar que las cuotas de devolución de varios créditos acumulados vencían simultáneamente en cuentas cuyos titulares constaban dados de baja en el Registro Civil por defunción previa a la firma del préstamo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Estafan dos millones a los bancos presentando documentos con nombres de empleados muertos",
+          "url": "https://www.elmundo.es/madrid/2026/12/17/6b22dde8e4d4d8aa4b8b4599.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974483945251.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "te-economico",
+      "shortTitle": "La Comunidad inyecta 23,5 millones extraordinarios a Metro por el alza del coste eléctrico",
+      "shortSummary": "El Consejo de Gobierno ha autorizado una partida adicional de 23,5 millones de euros para equilibrar la cuenta operativa de Metro de Madrid. La empresa pública estima que cerrará el ejercicio con un gasto en electricidad de 92,5 millones de euros, veinte millones más que el curso precedente.",
+      "longTitle": "La Comunidad de Madrid destina 23,5 millones extraordinarios a Metro tras dispararse su gasto en electricidad",
+      "longLead": "El suburbano madrileño calcula una factura energética anual cercana a los 92,5 millones de euros debido a la volatilidad del mercado mayorista, lo que ha obligado a una compensación presupuestaria directa.",
+      "longParagraphs": [
+        "El Consejo de Gobierno de la Comunidad de Madrid ha acordado este miércoles la transferencia de una dotación extraordinaria de 23,5 millones de euros con destino a la empresa pública Metro de Madrid S.A. El objetivo de la medida consiste en compensar el encarecimiento sobrevenido del suministro eléctrico necesario para mover la red de trenes e iluminar las casi trescientas estaciones del suburbano.",
+        "<h4 class=\"article-subhead\">Evolución del coste del megavatio hora</h4>Según las memorias financieras remitidas por la dirección de Metro, el coste global de la factura eléctrica alcanzará a finales de este mes los 92,5 millones de euros. Dicha magnitud supone un incremento cercano a los veinte millones de euros respecto al gasto total devengado a lo largo de 2025, atribuido a los precios de casación en los mercados de futuros y en el operador del mercado ibérico.",
+        "La compañía metropolitana figura entre los mayores consumidores unitarios de energía eléctrica de la región, con un volumen anual que ronda los seiscientos gigavatios hora. Desde la dirección de transportes señalan que la compensación económica salvaguarda la estabilidad de las tarifas a los usuarios y asegura el mantenimiento ordinario de las frecuencias sin aplicar ajustes operativos.",
+        "El ente público mantiene en desarrollo planes de eficiencia técnica, entre los que figuran la recuperación de energía cinética mediante frenado regenerativo en las unidades móviles y la instalación de células fotovoltaicas en las cubiertas de cocheras y talleres centrales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Frenado regenerativo:</strong> Tecnología ferroviaria que aprovecha el esfuerzo de retención de los motores eléctricos de los trenes para generar electricidad e inyectarla de vuelta a la catenaria, permitiendo que otros convoyes cercanos utilicen esa corriente en sus aceleraciones.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — El precio de la electricidad vuelve a disparar la factura de Metro de Madrid y obliga a inyectarle 23,5 millones",
+          "url": "https://www.20minutos.es/madrid/precio-electricidad-vuelve-disparar-factura-metro-madrid-obliga-comunidad-inyectarle-23-5-millones_7074415_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/07/24/6a635c2774cb09-63229034.webp",
+      "imageCaption": "Imagen vía 20minutos Madrid",
+      "chartId": "chartMetroElectricidad"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Los autobuses interurbanos de la A-5 volverán al intercambiador de Príncipe Pío el 23 de diciembre",
+      "shortSummary": "El Consorcio Regional de Transportes restablecerá las cabeceras habituales de los autobuses procedentes del suroeste madrileño en el intercambiador de Príncipe Pío a partir del miércoles 23 de diciembre, tras finalizar una fase determinante del soterramiento de la autovía A-5 a su paso por la capital.",
+      "longTitle": "Los autobuses del corredor de la A-5 recuperan su cabecera en Príncipe Pío el próximo 23 de diciembre",
+      "longLead": "La culminación del tramo central subterráneo en la autovía del suroeste permite reordenar el servicio interurbano de municipios como Alcorcón, Móstoles y Navalcarnero, que recuperan su nodo modal directo.",
+      "longParagraphs": [
+        "Las líneas interurbanas de autobús que conectan Madrid con las localidades del corredor suroeste volverán a tener su punto de origen y destino en el intercambiador subterráneo de Príncipe Pío desde el miércoles 23 de diciembre. La medida pone fin a varios meses de traslados temporales hacia cabeceras periféricas implementadas con motivo de las obras de soterramiento viario.",
+        "<h4 class=\"article-subhead\">Normalización de recorridos metropolitanos</h4>La decisión administrativa responde a la reapertura del enlace en túnel de la A-5, que recupera capacidad de absorción circulatoria tras completarse la losa de hormigonado en superficie. Líneas de alta afluencia que dan servicio regular a municipios metropolitanos como Alcorcón, Móstoles, Navalcarnero y Arroyomolinos dejarán de descargar pasaje en los nudos provisionales de Cuatro Vientos y Aluche.",
+        "El Consorcio Regional de Transportes ha indicado que los itinerarios y frecuencias quedarán sincronizados con las líneas 6 y 10 de Metro y con el núcleo de Cercanías Renfe en la estación intermodal, facilitando los traslados diarios en un periodo que coincide con los picos de desplazamiento característicos de las fiestas de final de año.",
+        "Los operarios municipales continúan mientras tanto las labores complementarias de señalización horizontal, canalizaciones de desagüe y adaptación de pantallas fonoabsorbentes en los márgenes de la autovía para no interferir en las circulaciones de transporte colectivo."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Los buses interurbanos recuperan la conexión con Príncipe Pío el próximo miércoles",
+          "url": "https://www.abc.es/espana/madrid/buses-interurbanos-recuperan-conexion-principe-pio-proximo-20261216010818-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — Los buses del corredor de la A-5 volverán a tener cabecera en Príncipe Pío el 23 de diciembre",
+          "url": "https://www.20minutos.es/madrid/los-buses-interurbanos-corredor-5-volveran-tener-cabecera-principe-pio-23-diciembre-con-apertura-tunel_7073899_0.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/15/bus-RdZDtsFQmzvRPbDeCEHEISL-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "Sanidad crea seis nuevas categorías profesionales en el SERMAS orientadas a salud mental e investigación",
+      "shortSummary": "La Consejería de Sanidad madrileña formaliza seis nuevas categorías de personal estatutario para el Servicio Madrileño de Salud. Las plazas especializadas cubrirán áreas de salud mental infantojuvenil, ingeniería biomédica, investigación clínica, diagnóstico de laboratorio y unidades avanzadas de cuidados paliativos.",
+      "longTitle": "El Servicio Madrileño de Salud crea seis nuevas categorías profesionales para reforzar salud mental e investigación clínica",
+      "longLead": "La medida busca adecuar los perfiles del personal estatutario a las demandas asistenciales contemporáneas, con especial énfasis en psiquiatría de niños y adolescentes y tecnologías de bioingeniería hospitalaria.",
+      "longParagraphs": [
+        "El Servicio Madrileño de Salud (SERMAS) incorporará en los próximos meses seis nuevas categorías profesionales dentro de su plantilla estatutaria. La reestructuración, aprobada en sede administrativa, pretende responder a la diversificación de cometidos clínicos y técnicos que hasta ahora carecían de una delimitación funcional homogénea en la red hospitalaria pública.",
+        "<h4 class=\"article-subhead\">Especialización técnica y asistencial</h4>Entre las categorías aprobadas figura la de especialista en psiquiatría infantil y de la adolescencia, orientada a consolidar las plantillas de los centros de salud mental y de los hospitales universitarios ante el incremento en la demanda asistencial entre los menores de dieciocho años. También se integran formalmente facultativos de cuidados paliativos pediátricos y adultos.",
+        "En el terreno científico y tecnológico, la normativa crea plazas específicas para investigación clínica, facultativos de diagnóstico de laboratorio avanzado y titulados en ingeniería biomédica. Estos últimos tendrán asignada la gestión técnica, mantenimiento preventivo y evaluación de seguridad de los equipamientos de alta tecnología médica y robótica quirúrgica.",
+        "Las organizaciones profesionales han valorado la medida como un paso organizativo relevante que permitirá ordenar los baremos de contratación temporal, convocatorias de empleo público y reconocimiento de la carrera profesional en disciplinas que anteriormente dependían de figuras contractuales genéricas."
+      ],
+      "beginnerBox": {
+        "title": "Ingeniería biomédica en sanidad",
+        "text": "Disciplina técnica que aplica los fundamentos de la ingeniería eléctrica, mecánica y computacional al desarrollo, calibración y supervisión de equipos médicos complejos, desde aceleradores de partículas oncológicos hasta sistemas de soporte vital."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Madrid apuesta por la salud mental en las nuevas categorías profesionales de la sanidad pública",
+          "url": "https://www.abc.es/espana/madrid/madrid-apuesta-salud-mental-nuevas-categorias-profesionales-20261216181841-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/consejera-sanidad-RLwWb38AsE43DjvHs48CruK-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Queda desierto el concurso para rehabilitar y explotar el Palacio de Congresos de la Castellana",
+      "shortSummary": "El concurso público convocado por el Ministerio de Industria y Turismo para reformar y gestionar el Palacio de Congresos de Madrid ha concluido sin ofertas. Los grupos constructores interesados descartaron presentarse al estimar que las condiciones económicas y los costes de obra no garantizaban la viabilidad del proyecto.",
+      "longTitle": "La licitación para rehabilitar y gestionar el Palacio de Congresos de Madrid queda desierta por falta de ofertas",
+      "longLead": "Las constructoras interesadas optaron por no concurrir al procedimiento de adjudicación al considerar insuficiente la rentabilidad financiera exigida frente al volumen de inversión necesario.",
+      "longParagraphs": [
+        "El procedimiento de licitación abierto para acometer la rehabilitación integral y explotación comercial del histórico Palacio de Congresos de Madrid, ubicado en el número 99 del paseo de la Castellana, ha quedado desierto. El inmueble, que permanece cerrado sin actividad ordinaria desde 2012, no ha recibido propuestas vinculantes tras el periodo de consulta pública.",
+        "<h4 class=\"article-subhead\">Falta de equilibrio económico en los pliegos</h4>Grandes grupos de infraestructuras y servicios que habían estudiado previamente el expediente declinaron formular plica formal al concluir que el esquema de concesión no aseguraba un retorno razonable de los fondos exigidos. La reforma requería desembolsos sustanciales para subsanar deficiencias estructurales, actualizar sistemas de seguridad contra incendios y adaptar el auditorio principal a las normas técnicas actuales.",
+        "Asociaciones del ámbito mercantil y hotelero de la capital han expresado su preocupación por el desenlace del proceso, al considerar que la parálisis continuada de un recinto ferial de primer orden en el eje financiero priva a Madrid de capacidad para acoger congresos internacionales de formato medio y actividades complementarias.",
+        "Desde la Administración central deberán evaluar ahora si proceden a una revisión de las cláusulas del pliego de condiciones, modificando los plazos de la concesión o ajustando los cánones de explotación para lanzar una nueva convocatoria durante el próximo ejercicio."
+      ],
+      "beginnerBox": {
+        "title": "Concesión de obra y explotación",
+        "text": "Contrato administrativo en el que una empresa privada asume el coste de rehabilitar un edificio público a cambio de explotar sus servicios y cobrar sus rendimientos comerciales durante un número fijado de años."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — La licitación para rehabilitar y explotar el Palacio de Congresos de Madrid queda desierta",
+          "url": "https://www.abc.es/espana/madrid/licitacion-rehabilitar-explotar-palacio-congresos-madrid-queda-20261216174653-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/1470428776-RcfsavDLyqbfj6tyxnqxJNP-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "El tiempo en Madrid: ambiente gris y fresco hoy con máximas de 11°C antes de la lluvia del viernes",
+      "shortSummary": "Jornada invernal estable y sin precipitaciones en la capital, con cielo nuboso, viento en calma y una oscilación térmica entre los 5°C de mínima y los 11°C de máxima. Un frente atlántico traerá lluvias generalizadas a partir de mañana viernes.",
+      "longTitle": "Madrid mantiene cielos cubiertos y ambiente frío a la espera de un frente lluvioso el fin de semana",
+      "longLead": "Los termómetros registrarán hoy valores templados para la estación con 11°C de máxima y ausencia de precipitaciones, antes de la entrada de precipitaciones generalizadas a partir del viernes.",
+      "longParagraphs": [
+        "Madrid amanece este jueves con cielo predominantemente nuboso y una temperatura matinal en torno a los 6°C (sensación térmica de 5°C), acompañada de brisas débiles que apenas superan los 3 km/h. Durante las horas centrales, los termómetros ascenderán suavemente hasta alcanzar los 11°C de máxima sin riesgo de precipitación a lo largo de todo el término municipal.",
+        "El panorama meteorológico cambiará de forma notable a partir de mañana viernes: la llegada de una borrasca atlántica elevará la probabilidad de lluvia hasta el 90% y alcanzará el 95% el sábado, con chubascos persistentes y temperaturas que oscilarán entre los 5°C y los 13°C. La Agencia Estatal de Meteorología mantiene para hoy el nivel verde sin alertas activas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "6°C",
+        "nowIcon": "☁️",
+        "nowCondition": "Nuboso",
+        "feelsLike": "5°C",
+        "maxTemp": "11°C",
+        "minTemp": "5°C",
+        "rain": "0 mm",
+        "wind": "3 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Vie 18",
+            "icon": "🌦️",
+            "max": "10°",
+            "min": "6°",
+            "rain": "90%"
+          },
+          {
+            "day": "Sáb 19",
+            "icon": "🌦️",
+            "max": "13°",
+            "min": "5°",
+            "rain": "95%"
+          },
+          {
+            "day": "Dom 20",
+            "icon": "☁️",
+            "max": "11°",
+            "min": "4°",
+            "rain": "12%"
+          },
+          {
+            "day": "Lun 21",
+            "icon": "☁️",
+            "max": "8°",
+            "min": "5°",
+            "rain": "5%"
+          },
+          {
+            "day": "Mar 22",
+            "icon": "☁️",
+            "max": "14°",
+            "min": "6°",
+            "rain": "8%"
+          },
+          {
+            "day": "Mié 23",
+            "icon": "☁️",
+            "max": "13°",
+            "min": "5°",
+            "rain": "5%"
+          }
+        ]
+      },
+      "chartId": "chartTiempoMadrid"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "España y Portugal se convierten en el primer frente contra el tsunami de cocaína que amenaza Europa",
+      "shortSummary": "Un informe reciente advierte que el tráfico de cocaína desde Sudamérica está a punto de superar los umbrales críticos para Europa, y España y Portugal, como principales puertas de entrada del Atlántico, se coordinan para enfrentar este riesgo inminente que podría desestabilizar la seguridad y la salud pública del continente.",
+      "longTitle": "España y Portugal se convierten en el primer frente contra el tsunami de cocaína que amenaza Europa",
+      "longLead": "El informe de la UE alerta sobre una inminente oleada de cocaína que podría colapsar los sistemas de salud y seguridad de Europa. España y Portugal, como principales puertas de entrada del Atlántico, se preparan para confrontar este desafío con una cooperación sin precedentes.",
+      "longParagraphs": [
+        "El informe del Observatorio Europeo de Drogas, publicado el 16 de diciembre, señala que la cantidad de cocaína interceptada en el Atlántico ha aumentado un 35% respecto al año anterior, lo que indica una tendencia al alza que requiere una respuesta coordinada.",
+        "<h4 class=\"article-subhead\">Coordinación bilateral</h4> Los dos países han establecido un grupo de trabajo conjunto que incluye a autoridades de seguridad, aduanas y intelligence services, con el objetivo de compartir información en tiempo real y coordinar operaciones de interdicción contra el tráfico de cocaína.",
+        "Se ha intensificado la vigilancia en los puertos de Vigo y Lisboa, donde se han desplegado unidades especiales y se utilizan drones para monitorizar las rutas marítimas sospechosas, mientras se refuerzan los controles en la frontera terrestre.",
+        "<h4 class=\"article-subhead\">Implicaciones para la seguridad</h4> La posible llegada masiva de cocaína obliga a los gobiernos a reforzar los tratamientos de salud pública, a aumentar la capacidad de los centros de desintoxicación y a preparar estrategias de prevención en la población general."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — España y Portugal frente al tsunami de cocaína",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/16/espana-portugal-primer-frente-tsunami-cocaina-amenaza-europa/00031797440616587165587.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/MY60vMC4h5yrjfoBadEQjwG4w2U=/768x/2026/12/16/00121797440641831801345/Foto/j_20250831_200957000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Un exciclista se enreda en la trama de cocaína de Sito Miñanco",
+      "shortSummary": "Isaac Godoy, exciclista de la zona, fue detenido por la Guardia Civil tras descubrir que alojaba a un notario serbio implicado en la logística de la cocaína que Sito Miñanco introdujo en la región, evidenciando la red de apoyo logístico que rodea al capo del narcotráfico.",
+      "longTitle": "El exciclista Isaac Godoy y la red logística que respalda la operación de Sito Miñanco",
+      "longLead": "La detención de Godoy revela la compleja red de colaboradores que facilitan el tráfico de drogas desde la zona de Sito Miñanco, mostrando cómo el narcotráfico se apoya en figuras locales para su desarrollo.",
+      "longParagraphs": [
+        "Isaac Godoy, exciclista de la zona, fue detenido por la Guardia Civil tras descubrir que alojaba a un notario serbio implicado en la logística de la cocaína que Sito Miñanco introdujo en la región, evidenciando la red de apoyo logístico que rodea al capo del narcotráfico.",
+        "<h4 class=\"article-subhead\">Red de apoyo logístico</h4> Las fuentes policiales indican que el notario serbio, residente en la localidad de Cambados, facilitaba la recepción de paquetes de droga mediante su posición de confianza dentro del círculo cercano a Miñanco, lo que permitía el traslado sin sospecha.",
+        "La investigación también reveló que Godoy utilizaba su bicicleta como medio de transporte para mover los paquetes entre la zona rural y el puerto, lo que dificultó la detección por los agentes de patrulla.",
+        "<h4 class=\"article-subhead\">Consecuencias judiciales</h4> El caso ha sido remitido a la Audiencia Nacional, que está evaluando la posible aplicación de medidas de prevención del delito y el endurecimiento de las penas para los colaboradores de organizaciones narcotraficantes."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Exciclista enreda en trama de Sito Miñanco",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/17/exciclista-enreda-alijo-guarda/0003_202612G17P6993.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/BO6tKSJZPcCN2wCN-zSCYch-EX0=/768x/2026/12/16/00121797449703390236353/Foto/i_20261210_115256001.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Cárcel para los autores de la mayor trama de narcotráfico en Castilla y León",
+      "shortSummary": "Los jueces han condenado a cinco personas a penas de entre diez y quince años tras desarticular una organización que importaba hasta 59 kilos de cocaína desde Galicia, con un valor tasado de seis millones de euros, lo que evidencia la magnitud del tráfico y la gravedad de los delitos cometidos.",
+      "longTitle": "Sentencia histórica: cinco condenados por una trama de 59 kilos de cocaína que operaba entre Castilla y León y Galicia",
+      "longLead": "La sentencia, basada en pruebas de interceptación y testimonios, subraya la gravedad del delito y la necesidad de reforzar la cooperación internacional para combatir el narcotráfico que se nutre de la oferta gallega.",
+      "longParagraphs": [
+        "En una operación conjunta entre la Guardia Civil y la Policía Nacional, se incautaron 59 kilos de cocaína, lo que representa una de las mayores capturas de este estupefaciente en la zona norte de la península.",
+        "<h4 class=\"article-subhead\">Estrategia de la organización</h4> Los detenidos utilizaban rutas marítimas clandestinas y redes de contactos en la costa gallega para recibir la droga, que luego distribuían a través de empresas fachada en Castilla y León, lo que permitió el financiamiento de su actividad ilícita.",
+        "Las autoridades destacaron la importancia de la colaboración interautonómica y la utilización de técnicas de vigilancia avanzada para desmantelar la estructura.",
+        "<h4 class=\"article-subhead\">Consecuencias judiciales</h4> Los tribunales han impuesto penas de entre diez y quince años, enviando un mensaje claro de que el tráfico de drogas a gran escala será perseguido con firmeza."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Cárcel para autores de trama de narcotráfico",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/16/condenados-5-10-anos-detenidos-operacion-churruca-proveia-droga-castilla-leon-galicia/00031797452386848889337.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/7289SbdQPY0JzCm2s3u34nckUMY=/768x/2025/05/24/00121748088121639783692/Foto/eup_20250524_111302503.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia",
+      "chartId": "chartPenasNarcoCyL"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Un año sin renovar el Tribunal Constitucional: deberes cumplidos y búsqueda de mayorías",
+      "shortSummary": "El Tribunal Constitucional cumple un año sin renovación, lo que ha generado un vacío institucional mientras el Senado y el Gobierno intentan encontrar consenso para nombrar nuevos magistrados, evidenciando la polarización entre conservadores y progresistas y la dificultad de alcanzar mayorías necesarias para reformar la Corte.",
+      "longTitle": "El Tribunal Constitucional permanece sin renovar un año, evidenciando la estancada negociación política y la creciente fragmentación del arco conservador en la designación de magistrados",
+      "longLead": "El 17 de diciembre marca el primer aniversario de la suspensión del proceso de renovación del Tribunal Constitucional, un periodo que ha intensificado la confrontación entre los partidos y ha dejado sin resolver la composición futura de la máxima autoridad judicial española.",
+      "longParagraphs": [
+        "El 17 de diciembre de 2025 se cumplió el plazo legal para la renovación del Tribunal Constitucional, pero la falta de acuerdo entre el PSOE y el PP ha dejado el cargo de presidente y los cuatro magistrados en suspenso, generando incertidumbre institucional.",
+        "<h4 class=\"article-subhead\">Desafío de la renovación</h4> El proceso requiere una mayoría cualificada en el Senado, pero la escasa comunicación entre los partidos ha obstaculizado la presentación de candidatos y ha prolongado el vacío de autoridad en la Corte.",
+        "La situación ha generado críticas de observadores que advierten sobre la vulnerabilidad de los derechos fundamentales ante una Corte incompleta, mientras los partidos buscan estrategias para ganar apoyo político.",
+        "<h4 class=\"article-subhead\">Implicaciones para la democracia</h4> La prolongada ausencia de renovación pone en riesgo la legitimidad del sistema judicial y subraya la necesidad de superar la crispación partidista para restablecer el funcionamiento normal de la institución."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el Tribunal Constitucional?",
+        "text": "El Tribunal Constitucional es el órgano español encargado de controlar la constitucionalidad de las leyes y de resolver los conflictos de competencias entre los poderes del Estado, asegurando que todas las normas respeten la Constitución."
+      },
+      "whoIsWho": [
+        {
+          "name": "Cándido Conde-Pumpido",
+          "role": "Presidente del Tribunal Constitucional",
+          "desc": "Magistrado que lidera el Tribunal Constitucional desde 2023, responsable de la renovación del órgano.",
+          "wiki": "https://es.wikipedia.org/wiki/Cándido_Conde-Pumpido"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Faro de Vigo — Un año sin renovar el Tribunal Constitucional",
+          "url": "https://www.farodevigo.es/espana/2026/12/17/deberes-cumplidos-falta-renovacion-un-ano-tc-137580039.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/5478b430-3d94-4a2f-a8e9-520e9bb1a5ca_16-9-aspect-ratio_default_0_x1000y444.jpg",
+      "imageCaption": "Imagen vía Faro de Vigo"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-maquina",
+      "shortTitle": "Adif prevé cerrar la estación de A Ponte y dejar a Galicia aislada en 2028",
+      "shortSummary": "Adif ha anunciado que la estación intermodal de A Ponte será cerrada durante tres meses a partir de septiembre de 2028, lo que dejaría a Galicia sin conexión ferroviaria directa y obligaría a los usuarios a depender del transporte por carretera, con el autobús como única alternativa viable para mantener la movilidad regional.",
+      "longTitle": "Adif anuncia el cierre de la estación de A Ponte en 2028, generando aislamiento ferroviario para Galicia y dependencia del transporte por carretera",
+      "longLead": "El plan de Adif, que contempla obras de modernización en la intermodal de Ourense, implica la interrupción total del tráfico ferroviario en la estación de A Ponte durante tres meses, lo que obligará a los viajeros a buscar alternativas terrestres.",
+      "longParagraphs": [
+        "Según el calendario de Adif, la estación de A Ponte, clave para la conexión entre Ourense y el resto de Galicia, será cerrada durante tres meses a partir de septiembre de 2028, lo que interrumpirá todas las circulaciones ferroviarias que atraviesan la ciudad.",
+        "<h4 class=\"article-subhead\">Impacto en la movilidad</h4> Los usuarios deberán cambiar a buses interurbanos y servicios de carretera, lo que incrementará los tiempos de desplazamiento y generará congestión en las rutas principales, especialmente en los tramos hacia Madrid y Monforte.",
+        "Las autoridades locales han señalado la necesidad de reforzar el servicio de autobús y de estudiar opciones de transporte temporal para mitigar el efecto sobre los ciudadanos y el comercio local.",
+        "<h4 class=\"article-subhead\">Plan B y alternativas</h4> El autobús, aunque limitado, se presenta como la única solución práctica para mantener la conectividad mientras se finalizan los trabajos de infraestructura y se evalúan futuras licitaciones para la gestión de la estación."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Región — Adif prevé cerrar estación de A Ponte",
+          "url": "https://www.laregion.es/ourense/adif-preve-cerrar-estacion-ponte_1_20261216-4533233.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/82680a95-037e-41c3-9f43-db64818e7eed_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía La Región"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Frenazo inmobiliario en Pontevedra: la compraventa cae casi un 25%",
+      "shortSummary": "En octubre, la comunidad registró 2.192 operaciones de compraventa, lo que representa una caída del 24,8% respecto al mes anterior, marcando el descenso más pronunciado en los últimos tres años y afectando a todas las provincias, siendo Pontevedra la más golpeada por la reducción de la actividad inmobiliaria y la disminución de la confianza del mercado.",
+      "longTitle": "Frenazo inmobiliario en Pontevedra: la compraventa cae un 25% en octubre, el mayor retroceso en tres años",
+      "longLead": "El mercado inmobiliario gallego muestra signos de enfriamiento, con la comunidad registrando 2.192 operaciones en octubre, un descenso del 24,8% que sitúa a Pontevedra como la provincia más afectada y refleja una desaceleración general del sector.",
+      "longParagraphs": [
+        "Los datos de la registrar de la propiedad indican que en octubre se registraron 2.192 transacciones de compraventa, lo que supone una disminución del 24,8% respecto a septiembre y el mayor retroceso registrado en los últimos tres años.",
+        "<h4 class=\"article-subhead\">Cae la actividad en todas las provincias</h4> La caída afecta a las cuatro provincias gallegas, aunque Pontevedra registra la mayor reducción, seguida de Lugo, A Coruña y Ourense, lo que indica una tendencia generalizada de enfriamiento del mercado.",
+        "Esta contracción se atribuye a la combinación de factores macroeconómicos, como la inflación y la subida de tipos de interés, y a la incertidumbre política que ha generado cautela entre compradores y vendedores.",
+        "<h4 class=\"article-subhead\">Factores que influyen</h4> Además, la reducción de la oferta de viviendas en el mercado secundario y la mayor oferta de inmuebles nuevos han contribuido a la desaceleración, mientras que la falta de financiación atractiva ha limitado la demanda."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — Frenazo inmobiliario en Pontevedra",
+          "url": "https://www.atlantico.net/pontevedra/frenazo-inmobiliario-pontevedra-compraventa-cae_1_20261216-4533499.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/ea3b8092-59cc-4201-a2f8-f688cab5a819_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Condena de 12 años a Fernández Díaz por Kitchen y nuevo pulso político por el legado de Rajoy",
+      "shortSummary": "La Audiencia Nacional condena a 12 años y tres meses de cárcel al exministro Jorge Fernández Díaz y a su número dos, Francisco Martínez, por la operación parapolicial Kitchen. Mientras el condenado anuncia recurso, el PSOE pide su ingreso en prisión y dirigentes populares reclaman una respuesta más contundente.",
+      "longTitle": "La sentencia del caso Kitchen condena a la cúpula de Interior de Rajoy y reabre el debate sobre las responsabilidades políticas",
+      "longLead": "El fallo de la Audiencia Nacional acredita una operación parapolicial para obstaculizar la investigación de la caja B del PP, provocando reacciones opuestas entre los partidos y una llamada a la autocrítica dentro de las filas populares.",
+      "longParagraphs": [
+        "La Audiencia Nacional ha dictado una condena de doce años y tres meses de prisión contra el exministro del Interior Jorge Fernández Díaz y contra quien fuera su secretario de Estado de Seguridad, Francisco Martínez, por su papel en la denominada operación Kitchen. Según los hechos probados de la resolución judicial, desde la cúpula ministerial se articuló un operativo parapolicial —es decir, una estructura que actuó al margen de los controles legales y judiciales— con el objetivo de sabotear la investigación sobre la presunta contabilidad paralela o caja B del Partido Popular.",
+        "<h4 class=\"article-subhead\">Las pruebas de Villarejo y las incógnitas abiertas</h4>El tribunal ha sustentado buena parte de su fallo en tres pilares probatorios: las grabaciones realizadas por el excomisario José Manuel Villarejo, diversa documentación en papel y 155 anotaciones manuscritas en sus agendas, a las que la Sala otorga veracidad. No obstante, la propia sentencia deja sin resolver varios episodios ocurridos hace trece años que no lograron esclarecerse plenamente durante la instrucción, entre ellos la irrupción de un falso sacerdote o determinadas actuaciones en torno al inspector Manuel Morocho.",
+        "La figura del expresidente del Gobierno Mariano Rajoy vuelve a aparecer como telón de fondo en el relato judicial, si bien nunca fue imputado en la causa y declaró en calidad de testigo en tres procedimientos distintos desde Gürtel hasta Kitchen. En el fallo se le señala como beneficiario político de la maniobra sin atribuirle responsabilidad penal directa. Tras conocerse la resolución, Rajoy manifestó que respeta la decisión judicial «le parezca bien o mal», mientras que la defensa de Fernández Díaz confirmó que interpondrá un recurso.",
+        "<h4 class=\"article-subhead\">Reacciones encontradas en PSOE y PP</h4>Desde el Partido Socialista, que ejerce la acusación popular en la pieza 34 del caso Villarejo, se ha anunciado que solicitará el ingreso inmediato en prisión de los condenados alegando riesgo de fuga, al tiempo que sus servicios jurídicos estudian pedir la imputación de Mariano Rajoy y de María Dolores de Cospedal a partir del último atestado policial y de nuevas grabaciones incorporadas al sumario del caso Tándem. En el Partido Popular, la dirección nacional ha optado por situar los hechos en una etapa pasada mientras negocia su investidura, aunque varios dirigentes internos han reclamado públicamente una condena moral más firme bajo la premisa de que el partido no debe «titubear» ante estas prácticas."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué fue la operación Kitchen y qué significa que la sentencia no sea firme?",
+        "text": "La operación Kitchen fue un dispositivo policial desarrollado entre 2013 y 2015 al margen de los jueces para sustraer documentos comprometedores al extesorero del PP Luis Bárcenas. Al ser una sentencia en primera instancia de la Audiencia Nacional, todavía no es firme: los condenados pueden recurrir ante el Tribunal Supremo para intentar anularla o rebajar la pena."
+      },
+      "whoIsWho": [
+        {
+          "name": "Jorge Fernández Díaz",
+          "role": "Exministro del Interior (2011-2016)",
+          "desc": "Responsable político de las fuerzas de seguridad durante el primer Gobierno de Mariano Rajoy; condenado ahora a 12 años y tres meses.",
+          "wiki": "https://es.wikipedia.org/wiki/Jorge_Fern%C3%A1ndez_D%C3%ADaz",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%28Jorge_Fern%C3%A1ndez_D%C3%ADaz%29_S%C3%A1enz_de_Santamar%C3%ADa_y_el_ministro_del_Interior_reciben_al_vicepresidente_del_Consejo_de_Ministros_y_ministro_del_Interior_del_Gobierno_de_Italia._Pool_Moncloa._25_de_noviembre_de_2013_%28cropped%29.jpeg/330px-thumbnail.jpeg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Francisco Martínez",
+          "role": "Ex secretario de Estado de Seguridad",
+          "desc": "Número dos del Ministerio del Interior entre 2013 y 2016, condenado a la misma pena que el exministro.",
+          "wiki": "https://es.wikipedia.org/wiki/Francisco_Mart%C3%ADnez_V%C3%A1zquez"
+        },
+        {
+          "name": "Mariano Rajoy",
+          "role": "Expresidente del Gobierno (2011-2018)",
+          "desc": "Testificó en tres ocasiones en causas vinculadas a su partido y a su Ejecutivo sin resultar imputado.",
+          "wiki": "https://es.wikipedia.org/wiki/Mariano_Rajoy"
+        }
+      ],
+      "moreContext": "<p><strong>Prisión por riesgo de fuga:</strong> Cuando una condena es elevada pero aún está recurrida, las acusaciones pueden pedir al tribunal una vista de medidas cautelares para que el condenado entre en prisión provisional de inmediato si consideran que podría intentar escapar del país antes de que el Tribunal Supremo resuelva el recurso.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Rajoy, testigo y telón de fondo en 'Kitchen'",
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22efa2e4d4d8af348b4591.html"
+        },
+        {
+          "name": "La Vanguardia — Fernández Díaz recurrirá la condena de 12 años",
+          "url": "https://www.lavanguardia.com/politica/20261217/11710413/exministro-interior-jorge-fernandez-diaz-recurrira-condena-12-anos-operacion-kitchen.html"
+        },
+        {
+          "name": "El Periódico — Las 155 anotaciones de Villarejo",
+          "url": "https://www.elperiodico.com/es/politica/20261217/155-anotaciones-villarejo-ahora-audiencia-137565981?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "ABC — Dirigentes del PP piden una crítica más dura",
+          "url": "https://www.abc.es/espana/dirigentes-pp-piden-critica-dura-tras-condena-20261217015328-nt.html"
+        },
+        {
+          "name": "elDiario.es — El PSOE estudia pedir la imputación de Rajoy y Cospedal",
+          "url": "https://www.eldiario.es/politica/psoe-estudia-pedir-imputacion-rajoy-cospedal-caso-villarejo_1_13741114.html"
+        },
+        {
+          "name": "El País — De 'Gürtel' a Kitchen: las tres declaraciones de Rajoy",
+          "url": "https://elpais.com/espana/2026-12-17/de-gurtel-a-kitchen-mariano-rajoy-declaro-tres-veces-por-la-corrupcion-de-su-gobierno-y-de-su-partido-eludiendo-la-imputacion.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/16/17974516595487.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La Fiscalía Europea pide levantar la inmunidad a Jorge Buxadé para investigar contratos de Vox",
+      "shortSummary": "El Parlamento Europeo ha recibido la solicitud de la Fiscalía Europea para retirar la inmunidad parlamentaria al eurodiputado de Vox Jorge Buxadé. El organismo comunitario investiga presuntas irregularidades en la contratación de asistentes pagados con fondos europeos, mientras el partido sostiene que los contratos fueron legales.",
+      "longTitle": "Bruselas abre el trámite para retirar la inmunidad a Buxadé por el escrutinio sobre los asesores de Vox en la Eurocámara",
+      "longLead": "La presidenta del Parlamento Europeo, Roberta Metsola, ha comunicado la petición formal de la Fiscalía Europea, que examina dos contrataciones bajo sospecha dentro de la delegación española.",
+      "longParagraphs": [
+        "La Fiscalía Europea ha dado un paso formal en sus pesquisas sobre el uso de fondos comunitarios al solicitar al Parlamento Europeo el levantamiento de la inmunidad parlamentaria —procedimiento conocido técnicamente como suplicatorio— del eurodiputado de Vox Jorge Buxadé. La presidenta de la Cámara, Roberta Metsola, informó al pleno de la recepción de la solicitud, que ahora deberá seguir el trámite reglamentario interno en la comisión de Asuntos Jurídicos antes de ser votada.",
+        "<h4 class=\"article-subhead\">El foco sobre las contrataciones de asistentes</h4>Las diligencias de los fiscales europeos se centran en presuntas irregularidades en al menos dos contrataciones de asesores parlamentarios asignados a la delegación de Vox, cuyos salarios sufraga el presupuesto de la Eurocámara. Según las informaciones publicadas, la investigación examina el listado de 29 asistentes vinculados al grupo, entre los que figuran perfiles como un historiador revisionista del Holocausto y una ayudante que trabajaba para el diputado nacional José María Figaredo en la oficina económica del partido en Madrid.",
+        "La normativa del Parlamento Europeo exige que los asistentes parlamentarios acreditados o locales desarrollen tareas estrictamente vinculadas a la labor legislativa y de representación en la institución comunitaria, prohibiendo que el dinero público europeo financie actividades de política nacional o de aparato interno de los partidos. Determinar si existió desviación de esos fondos es el objeto principal de la pesquisa abierta.",
+        "<h4 class=\"article-subhead\">La respuesta de la formación</h4>Desde Vox han rechazado cualquier irregularidad y han defendido que todas las contrataciones de personal en Bruselas se realizaron de manera «legal» y conforme a los cauces establecidos. Asimismo, la dirección del partido ha enmarcado la iniciativa judicial en una supuesta maniobra política, calificándola públicamente como «el último coletazo de persecución del Gobierno de Sánchez» contra su formación."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Fiscalía Europea y para qué sirve el suplicatorio?",
+        "text": "La Fiscalía Europea (EPPO) es un organismo judicial independiente de la Unión Europea encargado de investigar delitos que perjudican el presupuesto comunitario, como el fraude o la malversación. Como los eurodiputados tienen inmunidad para no ser detenidos ni juzgados por su actividad política, la Fiscalía debe pedir permiso al Parlamento Europeo (un suplicatorio) para poder investigar formalmente a uno de sus miembros."
+      },
+      "whoIsWho": [
+        {
+          "name": "Jorge Buxadé",
+          "role": "Eurodiputado y dirigente de Vox",
+          "desc": "Jefe de la delegación de Vox en el Parlamento Europeo y figura clave en la estrategia jurídica e ideológica del partido.",
+          "wiki": "https://es.wikipedia.org/wiki/Jorge_Buxad%C3%A9"
+        },
+        {
+          "name": "Roberta Metsola",
+          "role": "Presidenta del Parlamento Europeo",
+          "desc": "Política maltesa encargada de anunciar en el pleno las solicitudes de suplicatorio remitidas por autoridades judiciales.",
+          "wiki": "https://es.wikipedia.org/wiki/Roberta_Metsola"
+        }
+      ],
+      "moreContext": "<p><strong>Asistentes locales frente a acreditados:</strong> En la Eurocámara existen asistentes acreditados que trabajan en Bruselas o Estrasburgo y asistentes locales contratados en el país de origen del eurodiputado. En ambos casos, su trabajo debe apoyar el mandato europeo y no la estructura nacional del partido.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — La Fiscalía Europea pone bajo lupa a los asistentes de Vox",
+          "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-pone-bajo-lupa-a-los-asistentes-de-vox-que-paga-el-parlamento-europeo.html"
+        },
+        {
+          "name": "El Mundo — Petición para levantar la inmunidad de Buxadé",
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html"
+        },
+        {
+          "name": "El País — Perfil de Jorge Buxadé ante la investigación",
+          "url": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/C55NY2U74VJU3LUGVKJM7MVGUM.jpg?auth=d3f4ceda731d22413a4ac3166fee78f96fdd3170efc340d3edcc950bb546661f",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "PP y Vox reconducen el diálogo de investidura mientras Sánchez se despide en Bruselas",
+      "shortSummary": "Las delegaciones del Partido Popular y de Vox han superado los primeros escollos sobre política migratoria y alianzas europeas en sus conversaciones para formar Gobierno, en paralelo a la aprobación de presupuestos en Castilla y León. Al mismo tiempo, Pedro Sánchez cerró su etapa ante el Consejo Europeo.",
+      "longTitle": "Los bloques avanzan en el relevo institucional: PP y Vox encauzan la investidura tras el adiós europeo de Sánchez",
+      "longLead": "Mientras los equipos negociadores de la derecha superan las fricciones iniciales en materia de inmigración y pactos comunitarios, el presidente en funciones hace balance de la influencia española en las instituciones de la Unión.",
+      "longParagraphs": [
+        "Las negociaciones entre el Partido Popular y Vox para articular una mayoría que facilite la investidura de Alberto Núñez Feijóo han entrado en una fase más fluida tras solventar un primer bache programático. Según fuentes cercanas a las conversaciones, ambos partidos mantienen discreción sobre la composición exacta de sus equipos negociadores, pero han logrado acercar posturas respecto a las exigencias de Vox en materia de «remigración» —concepto utilizado por esta formación para proponer el retorno de migrantes— y sobre el encaje de los acuerdos europeos de sus respectivas familias políticas.",
+        "<h4 class=\"article-subhead\">Primeros pactos presupuestarios y traspaso</h4>La sintonía en el ámbito estatal coincide con avances concretos en el plano autonómico y logístico. Castilla y León se ha convertido en la primera comunidad gobernada en sintonía por ambos partidos en sacar adelante sus Presupuestos tras rechazar unas 1.500 enmiendas presentadas por la oposición. Al mismo tiempo, populares y representantes de Vox mantienen la coordinación técnica de cara a un eventual traspaso de poderes en la Administración central.",
+        "<h4 class=\"article-subhead\">Despedida agridulce en el Consejo Europeo</h4>En el otro polo del tablero, el presidente del Gobierno en funciones, Pedro Sánchez, participó este miércoles en su última cumbre del Consejo Europeo en Bruselas antes de dejar el cargo. Desde su entorno trasladan que la despedida estuvo marcada por la reivindicación del peso ganado por España en puestos clave comunitarios —como el nombramiento del exgobernador del Banco de España Pablo Hernández de Cos para presidir el Banco Central Europeo—, aunque deja sin culminar objetivos como el reconocimiento oficial del catalán en las instituciones de la Unión."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué implica un Gobierno en funciones?",
+        "text": "Tras unas elecciones generales y hasta que el Congreso inviste a un nuevo presidente, el Ejecutivo saliente permanece «en funciones». Esto significa que debe limitarse al despacho ordinario de los asuntos públicos y a atender urgencias, sin poder aprobar proyectos de ley ni comprometer grandes decisiones políticas futuras."
+      },
+      "whoIsWho": [
+        {
+          "name": "Pablo Hernández de Cos",
+          "role": "Futuro presidente del Banco Central Europeo",
+          "desc": "Economista español y exgobernador del Banco de España elegido para dirigir la máxima autoridad monetaria de la eurozona.",
+          "wiki": "https://es.wikipedia.org/wiki/Pablo_Hern%C3%A1ndez_de_Cos"
+        }
+      ],
+      "moreContext": "<p><strong>El vocabulario de la negociación:</strong> Términos como «remigración» (retorno voluntario o forzoso de población extranjera) o «desregulación» (reducción de normas y requisitos administrativos para empresas) forman parte del marco programático que Vox intenta incorporar a los acuerdos de gobierno con el Partido Popular.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — PP y Vox reconducen las negociaciones",
+          "url": "https://www.elperiodico.com/es/politica/20261217/pp-vox-reconducen-negociaciones-superar-137573350?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "El Periódico — Sánchez se despide de Bruselas",
+          "url": "https://www.elperiodico.com/es/politica/20261217/sanchez-despide-bruselas-legado-agridulce-137566653?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "El Mundo — Castilla y León aprueba sus Presupuestos",
+          "url": "https://www.elmundo.es/espana/2026/12/16/6b22d703fc6c8363048b4597.html"
+        },
+        {
+          "name": "elDiario.es — Negociación para la investidura",
+          "url": "https://www.eldiario.es/politica/pp-vox-ignoran-sentencia-cloacas-siguen-negociacion-investidura_1_13741280.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/36d96f6c-e546-499c-be69-2631266bed6f_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Tribunal Constitucional cumple un año con cuatro magistrados pendientes de renovación",
+      "shortSummary": "Este 17 de diciembre se cumple un año desde que venció el mandato de cuatro magistrados del Tribunal Constitucional designados por el Senado, incluido su presidente, Cándido Conde-Pumpido. La falta de pacto entre PSOE y PP y las diferencias internas bloquean el relevo.",
+      "longTitle": "Un año de bloqueo en el Senado deja al Tribunal Constitucional con un tercio de sus miembros con el mandato caducado",
+      "longLead": "Desde el 17 de diciembre de 2025, la Cámara Alta no ha logrado reunir la mayoría necesaria para sustituir a Cándido Conde-Pumpido, María Luisa Balaguer, Ricardo Enríquez y José María Macías.",
+      "longParagraphs": [
+        "El Tribunal Constitucional alcanza este jueves exactamente un año sin que se haya ejecutado la renovación parcial que corresponde por turno al Senado. El pasado 17 de diciembre de 2025 expiró el mandato legal de nueve años de cuatro de sus doce integrantes: el actual presidente de la corte de garantías, Cándido Conde-Pumpido, junto con los magistrados María Luisa Balaguer, Ricardo Enríquez y José María Macías.",
+        "<h4 class=\"article-subhead\">Mayorías cualificadas y desencuentro político</h4>La Constitución exige una mayoría reforzada de tres quintos en el Senado para designar a estos cuatro juristas, lo que obliga en la práctica a un acuerdo entre los dos principales grupos parlamentarios. Sin embargo, durante estos doce meses la ausencia de entendimiento entre el PSOE y el PP, sumada a tensiones internas en el seno del propio bloque conservador respecto a los candidatos y equilibrios del órgano, ha impedido siquiera acercar una lista de consenso.",
+        "Mientras el relevo no se materialice, los cuatro magistrados afectados permanecen en el ejercicio de sus funciones para evitar la parálisis de la institución, tal y como prevé la ley orgánica del tribunal. Este escenario prolonga la interinidad en la cúpula de la justicia constitucional en un momento de intensa actividad normativa y cambio de ciclo político en las Cortes Generales."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo funciona y cómo se renueva el Tribunal Constitucional?",
+        "text": "Es el máximo intérprete de la Constitución en España (no forma parte del Poder Judicial ordinario) y decide si las leyes respetan los derechos fundamentales. Está formado por 12 magistrados con mandatos de 9 años y se renueva por tercios (de 4 en 4) cada tres años, correspondiendo elegir un turno al Congreso, otro al Senado y otro compartido entre Gobierno y Consejo General del Poder Judicial."
+      },
+      "whoIsWho": [
+        {
+          "name": "Cándido Conde-Pumpido",
+          "role": "Presidente del Tribunal Constitucional",
+          "desc": "Exfiscal general del Estado y magistrado del TC desde 2017; preside la institución desde 2023 y su mandato venció en diciembre de 2025.",
+          "wiki": "https://es.wikipedia.org/wiki/C%C3%A1ndido_Conde-Pumpido"
+        },
+        {
+          "name": "María Luisa Balaguer",
+          "role": "Magistrada del Tribunal Constitucional",
+          "desc": "Catedrática de Derecho Constitucional designada por el Senado en 2017 cuyo relevo sigue pendiente.",
+          "wiki": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Luisa_Balaguer"
+        }
+      ],
+      "moreContext": "<p><strong>¿Qué es una mayoría de tres quintos?</strong> Para elegir altos cargos constitucionales no basta con la mitad más uno de los votos; se exige el apoyo del 60 % de la cámara para garantizar que los magistrados cuenten con un consenso transversal y no respondan únicamente a la mayoría gubernamental de turno.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — Un año sin renovar el Tribunal Constitucional",
+          "url": "https://www.elperiodico.com/es/politica/20261217/deberes-cumplidos-falta-renovacion-un-ano-tc-137569337?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/5478b430-3d94-4a2f-a8e9-520e9bb1a5ca_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "Reabre la línea de AVE entre Andalucía y Madrid tras mes y medio cortada por el accidente de Urda",
+      "shortSummary": "El primer tren de alta velocidad procedente de Andalucía con destino a Madrid ha partido a las 6:05 horas de este jueves, restableciendo la conexión ferroviaria tras seis semanas de suspensión por el accidente ocurrido en Urda (Toledo). Las operadoras recuperarán sus frecuencias de forma progresiva.",
+      "longTitle": "La alta velocidad entre Madrid y Andalucía vuelve a circular tras seis semanas de interrupción por el siniestro de Urda",
+      "longLead": "El convoy inaugural salió a primera hora de la mañana y abre una desescalada operativa en la que las compañías ferroviarias irán reponiendo sus servicios habituales.",
+      "longParagraphs": [
+        "El corredor ferroviario de alta velocidad que une Andalucía con Madrid ha recuperado la circulación comercial a primera hora de este jueves con la salida del primer tren AVE a las 6:05 de la mañana. La reapertura pone fin a mes y medio de interrupción total en uno de los ejes de transporte de viajeros más transitados del país.",
+        "<h4 class=\"article-subhead\">Recuperación gradual de frecuencias</h4>El tráfico quedó suspendido a raíz del accidente ferroviario registrado en el término municipal de Urda, en la provincia de Toledo, que obligó a ejecutar complejas tareas de retirada, reparación de la infraestructura y verificación técnica de seguridad en la vía. Con el visto bueno para reanudar la marcha, las distintas operadoras ferroviarias que prestan servicio en el corredor han anunciado que irán restableciendo de manera escalonada su oferta habitual de frecuencias y plazas durante los próximos días."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Sale el primer AVE de Andalucía a Madrid tras Urda",
+          "url": "https://www.elconfidencial.com/espana/2026-12-17/alta-velocidad-andalucia-madrid-reabre-1tps_4486213/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/xtCOwOgcW0bXjuGaauxgo8_ylyY=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F092%2Fa6e%2F795%2F092a6e7958fbd886e9b5291f582dbf2f.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Una ceremonia institucional cierra hoy los tres días de actos funerarios por Pasqual Maragall",
+      "shortSummary": "Barcelona acoge hoy jueves el acto final de despedida al expresident de la Generalitat y exalcalde Pasqual Maragall tras tres jornadas de homenaje público. El historiador Josep Maria Muñoz i Lloret pronunciará la glosa central sobre su legado político, humano e intelectual.",
+      "longTitle": "El último adiós a Pasqual Maragall culmina tres días de homenaje unánime a su trayectoria política y ciudadana",
+      "longLead": "La ceremonia de clausura reunirá simbolismo institucional y el recuerdo a una figura clave de la transformación de Barcelona y del autogobierno catalán.",
+      "longParagraphs": [
+        "Los actos fúnebres en memoria de Pasqual Maragall concluyen este jueves con una ceremonia cargada de simbolismo institucional destinada a cerrar tres jornadas de duelo y homenaje ciudadano. Quien fuera alcalde de Barcelona durante los Juegos Olímpicos de 1992 y posteriormente presidente de la Generalitat ha recibido durante estos días el reconocimiento de representantes políticos y sociales de distinto signo.",
+        "<h4 class=\"article-subhead\">Glosa sobre su legado y protocolo elogiado</h4>El eje central del acto de hoy correrá a cargo del historiador Josep Maria Muñoz i Lloret, encargado de pronunciar la glosa que repasará tanto la vertiente humana como la trayectoria política e intelectual de Maragall. El diseño protocolario de estas tres jornadas de despedida, caracterizado por un tono sobrio y solemne, ha cosechado valoraciones unánimes por su equilibrio entre el respeto institucional y el reconocimiento a una figura que marcó la historia reciente de Cataluña y del conjunto de España."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Pasqual Maragall",
+          "role": "Exalcalde de Barcelona y expresident de la Generalitat",
+          "desc": "Dirigente socialista catalán que gobernó Barcelona entre 1982 y 1997 y presidió la Generalitat de Cataluña de 2003 a 2006.",
+          "wiki": "https://es.wikipedia.org/wiki/Pasqual_Maragall",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Pasqual_Maragall_-_Fotografia_oficial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+        },
+        {
+          "name": "Josep Maria Muñoz i Lloret",
+          "role": "Historiador y periodista",
+          "desc": "Director de la revista L'Avenç y autor de la glosa oficial en la ceremonia de despedida a Pasqual Maragall.",
+          "wiki": "https://es.wikipedia.org/wiki/Josep_Maria_Mu%C3%B1oz_i_Lloret"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Ceremonia simbólica cierra los actos por Maragall",
+          "url": "https://www.lavanguardia.com/politica/20261217/11710406/ceremonia-llena-detalles-simbolicos-cierra-hoy-actos-funerarios-maragall.html"
+        },
+        {
+          "name": "La Vanguardia — Elogio unánime al protocolo de despedida",
+          "url": "https://www.lavanguardia.com/politica/20261217/11710421/sobrio-solemne-protocolo-despedida-pasqual-maragall-recibe-elogio-unanime.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/16/6b22e618c7d06.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La Junta de Andalucía exige al Gobierno paralizar los rellenos de Gibraltar en Eastside",
+      "shortSummary": "El Ejecutivo andaluz ha requerido formalmente al Gobierno central en funciones la paralización cautelar de los rellenos marítimos que Gibraltar ejecuta en la zona oriental del Peñón. Las obras pretenden ganar terreno al mar en aguas que España reclama como propias para levantar una macrourbanización.",
+      "longTitle": "Andalucía reclama la suspensión cautelar de las obras de Gibraltar sobre aguas españolas en Eastside",
+      "longLead": "La Junta solicita al Ejecutivo de Pedro Sánchez que intervenga de forma inmediata ante los vertidos y rellenos destinados a un complejo urbanístico de lujo en la cara este del Peñón.",
+      "longParagraphs": [
+        "La Junta de Andalucía ha remitido un requerimiento formal al Gobierno de España, actualmente en funciones, para exigir la «paralización cautelar» de los rellenos marítimos que las autoridades de Gibraltar están llevando a cabo en la zona de Eastside, en la franja costera oriental del Peñón.",
+        "<h4 class=\"article-subhead\">Un proyecto inmobiliario en aguas disputadas</h4>Según expone la administración autonómica, los trabajos implican el vertido de materiales para ganar superficie firme al mar sobre unas aguas que España considera de soberanía española. El objetivo de la actuación promovida por las autoridades gibraltareñas es habilitar terreno suficiente para desarrollar una macrourbanización de lujo.",
+        "La reclamación andaluza reabre la controversia jurídica, medioambiental y diplomática en torno a los límites marítimos del Peñón, ya que España no reconoce soberanía británica sobre las aguas circundantes más allá de lo estrictamente cedido en el Tratado de Utrecht de 1713."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué hay conflicto por las aguas que rodean Gibraltar?",
+        "text": "En el Tratado de Utrecht (1713), España cedió a Gran Bretaña la ciudad y el castillo de Gibraltar junto con su puerto, pero Madrid sostiene que el acuerdo no incluyó las aguas marítimas adyacentes ni el istmo. Por eso, cualquier obra de Gibraltar para ganar terreno al mar en esa zona genera protestas diplomáticas y ambientales por parte de España."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Paralización cautelar:</strong> Es una medida preventiva que solicita detener unas obras de forma inmediata antes de que concluya el procedimiento legal o diplomático definitivo, con el fin de evitar daños irreversibles en el entorno marino mientras se resuelve el litigio.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Andalucía exige paralizar los rellenos de Gibraltar",
+          "url": "https://www.abc.es/espana/andalucia/junta-andalucia-exige-gobierno-paralizar-rellenos-gibraltar-20261217065057-nts.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/reelleno-Rnym6pZb19cJTnGsgLES8oJ-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Un directivo de Cosco señalado en pinchazos al narco presidirá la estiba en Valencia",
+      "shortSummary": "Las grandes navieras que operan en el puerto de Valencia han elegido a un ejecutivo de la compañía china Cosco como nuevo presidente del Centro de Empleo de la estiba. Intervenciones telefónicas a estibadores investigados por narcotráfico revelaron su inquietud por evitar el control de este directivo.",
+      "longTitle": "Las navieras eligen al nuevo jefe de la estiba valenciana tras aflorar en escuchas policiales el recelo de redes del narco",
+      "longLead": "El acuerdo entre Cosco, MSC, APM, Grimaldi y Balearia coloca al frente de la contratación portuaria a un directivo al que los sospechosos intentaban esquivar, aunque sí conoció un intento de enchufe pasado.",
+      "longParagraphs": [
+        "El consorcio de grandes navieras y operadores con presencia en el puerto de Valencia —integrado por el gigante estatal chino Cosco, MSC, APM, Grimaldi y Balearia— ha designado al nuevo presidente del Centro Portuario de Empleo, el organismo clave que gestiona la organización y contratación de los estibadores encargados de la carga y descarga de contenedores.",
+        "<h4 class=\"article-subhead\">El eco de las escuchas policiales en el puerto</h4>La elección recae en un directivo de Cosco cuyo nombre apareció en pinchazos telefónicos ordenados en investigaciones contra el narcotráfico en el recinto portuario valenciano. Según las grabaciones policiales citadas por El Confidencial, varios estibadores detenidos expresaban su preocupación por operar lejos de su supervisión con la consigna de «que no se entere Elías», evidenciando que su presencia incomodaba a quienes trataban de introducir droga aprovechando la logística portuaria.",
+        "No obstante, la documentación de la investigación también refleja un episodio distinto en el ámbito de la gestión laboral interna: el mismo ejecutivo sí tuvo conocimiento de una tentativa de contratación irregular atribuida a la expresidenta de Puertos del Estado, un detalle que vuelve a situar la gobernanza y los controles de acceso en el mayor puerto de contenedores de España bajo el foco público."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es la estiba portuaria?</strong> Es la actividad de cargar, descargar, distribuir y asegurar las mercancías y contenedores en los buques. Debido a que los estibadores tienen acceso directo a los contenedores que llegan por mar, la seguridad y transparencia en sus centros de empleo son consideradas estratégicas para frenar el narcotráfico.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Un directivo de Cosco dirigirá la estiba en Valencia",
+          "url": "https://www.elconfidencial.com/espana/comunidad-valenciana/2026-12-17/navieras-estiba-cosco-valencia-directivo-detenidos-narco_4485661/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/KO8GSAs6mxfgr6uusvRpDX_f828=/0x0:1348x886/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F225%2Fe38%2F336%2F225e383365ca806c6f3a5158348c8f46.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "La ONU se aboca a un liderazgo interino tras el undécimo bloqueo en el Consejo de Seguridad",
+      "shortSummary": "El Consejo de Seguridad fracasó este miércoles en su undécimo intento por elegir sucesor para António Guterres antes del 1 de enero. El veto británico a la emiratí Lana Nusseibeh y el rechazo estadounidense y ruso a la costarricense Rebeca Grynspan abocan a la organización a una dirección provisional.",
+      "longTitle": "Sin acuerdo antes de enero: la parálisis entre las grandes potencias deja a la ONU al borde de un mandato interino",
+      "longLead": "La sucesión de António Guterres al frente de Naciones Unidas entra en terreno inédito tras fracasar la undécima votación en el Consejo de Seguridad, sin ningún candidato capaz de reunir el consenso mínimo.",
+      "longParagraphs": [
+        "El máximo órgano ejecutivo de Naciones Unidas concluyó la ronda de votaciones de este miércoles sin desbloquear el relevo en la Secretaría General, cuyo mandato actual expira el próximo 31 de diciembre. Con el calendario agotado a escasos días del cambio de año, la institución se encamina hacia una fórmula de liderazgo interino para evitar un vacío administrativo en enero.",
+        "<h4 class=\"article-subhead\">Vetos cruzados entre potencias</h4>El estancamiento responde a bloqueos directos ejercidos por miembros permanentes del Consejo de Seguridad sobre las principales aspirantes. Según la cobertura internacional, Reino Unido vetó la candidatura de la diplomática emiratí Lana Nusseibeh en medio de la controversia sobre el papel de Emiratos Árabes Unidos en la guerra de Sudán, mientras que Estados Unidos y Rusia bloquearon conjuntamente la postulación de la economista costarricense Rebeca Grynspan.",
+        "<h4 class=\"article-subhead\">Un organismo al límite del calendario</h4>Diversos medios coinciden en señalar la excepcionalidad de llegar a mediados de diciembre sin un nombre consensuado ante la Asamblea General, órgano encargado de ratificar formalmente la propuesta del Consejo. Aunque los reglamentos internos contemplan mecanismos de continuidad operativa bajo un secretario general en funciones, la ausencia de un titular con respaldo político pleno complica la gestión de las misiones humanitarias y diplomáticas al inicio de 2027."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo se elige al secretario general de la ONU?",
+        "text": "El Consejo de Seguridad —integrado por quince países, cinco de ellos con asiento permanente y derecho de veto (EE. UU., Rusia, China, Francia y Reino Unido)— debe proponer a un único candidato sin que ninguno de los cinco miembros permanentes vote en contra. Después, la Asamblea General aprueba el nombramiento."
+      },
+      "whoIsWho": [
+        {
+          "name": "António Guterres",
+          "role": "Secretario general saliente de la ONU",
+          "desc": "Ex primer ministro portugués que ocupa la Secretaría General de Naciones Unidas desde 2017 y concluye su segundo mandato el 31 de diciembre de 2026.",
+          "wiki": "https://es.wikipedia.org/wiki/Ant%C3%B3nio_Guterres"
+        },
+        {
+          "name": "Rebeca Grynspan",
+          "role": "Candidata costarricense y alta funcionaria de la ONU",
+          "desc": "Economista y exvicepresidenta de Costa Rica que dirige la agencia de comercio y desarrollo de la ONU (UNCTAD) y figuraba entre las principales aspirantes.",
+          "wiki": "https://es.wikipedia.org/wiki/Rebeca_Grynspan",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Rebeca_Grynspan_during_the_5th_United_Nations_Ocean_Forum_%28cropped_version%29.jpg/330px-Rebeca_Grynspan_during_the_5th_United_Nations_Ocean_Forum_%28cropped_version%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>¿Qué implica un liderazgo interino?</strong> En el derecho institucional de Naciones Unidas, una dirección provisional garantiza la firma de presupuestos corrientes y el mantenimiento de las operaciones en curso, pero carece del mandato político completo que otorga la elección formal de la Asamblea General para mediar en crisis internacionales de primer orden.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Internacional — La ONU hacia un liderazgo interino",
+          "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html"
+        },
+        {
+          "name": "ABC Internacional — Bloqueo en el Consejo de Seguridad",
+          "url": "https://www.abc.es/internacional/consejo-seguridad-onu-vota-desbloquear-nombramiento-nuevo-20261216225450-nt.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/V6KMPICFKRL4ZKWAMAN7DV3BUY.jpg?auth=4b5d8373c37c012213d0819cf97e52f805b0d0ce3ee64cf4e4d521fe0eabe1d0",
+      "imageCaption": "Imagen vía El País Internacional"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Cuatro cascos azules de la ONU mueren por artillería israelí en los Altos del Golán",
+      "shortSummary": "Cuatro soldados nepalíes integrados en la fuerza de paz de Naciones Unidas fallecieron este miércoles tras impactar fuego de artillería israelí contra una posición de la ONU en los Altos del Golán. El ejército israelí calificó el disparo de involuntario mientras Naciones Unidas exige esclarecer lo ocurrido.",
+      "longTitle": "Impacto mortal en una zona desmilitarizada: cuatro cascos azules nepalíes pierden la vida en los Altos del Golán",
+      "longLead": "Un proyectil de artillería lanzado por las fuerzas israelíes alcanzó una base de observación de Naciones Unidas en el sur de Siria, causando la muerte de cuatro efectivos de mantenimiento de la paz.",
+      "longParagraphs": [
+        "La misión de observación de Naciones Unidas en los Altos del Golán confirmó el fallecimiento de cuatro cascos azules de nacionalidad nepalí tras registrarse un impacto de artillería en una de sus posiciones situadas en la zona de separación con el sur de Siria. El suceso tuvo lugar en una jornada de intensa actividad militar en la franja fronteriza.",
+        "<h4 class=\"article-subhead\">Versión militar y exigencia de investigación</h4>Las Fuerzas de Defensa de Israel reconocieron la autoría del disparo y sostuvieron en un comunicado que el proyectil alcanzó la instalación de la ONU de manera involuntaria durante operaciones en el área. Por su parte, portavoces de Naciones Unidas subrayaron que las coordenadas de las bases de paz son públicas y conocidas por todas las partes, por lo que reclamaron una investigación exhaustiva para determinar las responsabilidades.",
+        "<h4 class=\"article-subhead\">Una misión bajo presión creciente</h4>El despliegue internacional en los Altos del Golán supervisa desde hace décadas el alto el fuego en una meseta estratégica de gran sensibilidad militar. La muerte de estos cuatro efectivos vuelve a situar en el centro del debate la vulnerabilidad del personal de mantenimiento de la paz cuando operan en entornos con intercambio frecuente de fuego pesado."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué son los cascos azules y dónde están los Altos del Golán?",
+        "text": "Los cascos azules son fuerzas militares y policiales aportadas por distintos países —en este caso Nepal— que actúan bajo bandera de la ONU para vigilar acuerdos de alto el fuego. Los Altos del Golán son una meseta estratégica situada en la frontera entre Siria e Israel, donde opera una fuerza de observación internacional desde 1974."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Protección bajo el derecho internacional:</strong> En el derecho internacional humanitario (el conjunto de normas que regulan los conflictos armados), el personal y las instalaciones de mantenimiento de la paz de la ONU gozan de estatus protegido siempre que no participen directamente en las hostilidades, y cualquier ataque contra ellos obliga a abrir investigaciones independientes.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC Mundo — Mueren 4 cascos azules en los Altos del Golán",
+          "url": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC World — Four UN peacekeepers killed in southern Syria",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Trump veta a última hora la ley para desclasificar más archivos del caso Epstein",
+      "shortSummary": "El presidente estadounidense Donald Trump vetó minutos antes de la medianoche el proyecto de ley que habría obligado a su Administración a difundir documentos adicionales sobre Jeffrey Epstein. La norma también permitía a las víctimas acceder a sus expedientes completos del FBI.",
+      "longTitle": "Veto presidencial al filo de la medianoche: la Casa Blanca frena la nueva ley de transparencia sobre el caso Epstein",
+      "longLead": "Donald Trump bloqueó en el último momento una iniciativa legislativa aprobada por el Congreso que ampliaba la publicación de archivos oficiales vinculados al fallecido delincuente sexual.",
+      "longParagraphs": [
+        "A escasos minutos de que venciera el plazo constitucional para promulgarla o devolverla al Capitolio, el presidente Donald Trump formalizó su veto contra la ley sobre los archivos del caso Jeffrey Epstein. De no haber intervenido el mandatario antes de la medianoche, el texto habría entrado en vigor automáticamente.",
+        "<h4 class=\"article-subhead\">Qué contemplaba la norma vetada</h4>Según detallaron medios británicos y cataríes, la legislación habría obligado al Gobierno federal a hacer públicos nuevos lotes de documentos relacionados con la red de Epstein. Además, el articulado reconocía de forma expresa el derecho de las víctimas a obtener copias íntegras de los registros que obran sobre ellas en agencias federales, incluidos informes elaborados por el FBI.",
+        "<h4 class=\"article-subhead\">El recorrido pendiente en el Congreso</h4>Con el veto sobre la mesa, la iniciativa regresa a la Cámara de Representantes y al Senado, las dos cámaras que integran el poder legislativo estadounidense. Para anular la decisión presidencial y convertir la ley en vinculante sin la firma de la Casa Blanca, los legisladores necesitarían reunir una mayoría cualificada de dos tercios en ambas cámaras, un umbral políticamente complejo en el actual reparto de escaños."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo funciona el veto presidencial en Estados Unidos?",
+        "text": "Cuando el Congreso aprueba una ley, el presidente dispone de un plazo limitado (diez días, excluyendo domingos) para firmarla o rechazarla mediante un veto. Si la veta antes de que expire el plazo, la ley queda bloqueada salvo que tanto la Cámara de Representantes como el Senado vuelvan a votarla y logren al menos dos tercios de los votos."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Mandatario estadounidense que ejerció su facultad constitucional de veto minutos antes de que la ley de archivos entrara en vigor.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>Acceso a expedientes reservados:</strong> En Estados Unidos, la entrega de informes policiales y federales —como los archivos del FBI— suele estar restringida por normas de privacidad y secreto sumarial. La ley vetada pretendía crear una excepción específica para facilitar la desclasificación (hacer público un documento oficial reservado) y garantizar a las afectadas la consulta directa de sus propios expedientes.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — Trump vetoes Epstein files bill",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera — Trump vetoes Epstein Bill before deadline",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "Argentina entra en recesión técnica en medio de una economía a dos velocidades",
+      "shortSummary": "Los datos oficiales publicados este miércoles confirman que Argentina entró en recesión técnica en el segundo trimestre de 2026 tras encadenar dos caídas seguidas de su actividad. El retroceso coincide con la aprobación en el Congreso de la reforma electoral impulsada por Javier Milei.",
+      "longTitle": "Contracción en dos trimestres consecutivos: los contrastes sectoriales llevan a Argentina a una recesión técnica",
+      "longLead": "Las cifras oficiales corroboran el enfriamiento de la economía argentina bajo un patrón desigual entre sectores exportadores y consumo interno, mientras el oficialismo logra sacar adelante cambios en las reglas electorales.",
+      "longParagraphs": [
+        "El instituto estadístico argentino divulgó este miércoles los resultados de actividad correspondientes al segundo trimestre de 2026, confirmando la entrada oficial del país en recesión técnica. El diagnóstico se produce al registrarse dos trimestres consecutivos de contracción del producto interior bruto (PIB), el indicador que mide el valor total de los bienes y servicios producidos en una economía.",
+        "<h4 class=\"article-subhead\">Una recuperación desigual por sectores</h4>El análisis económico apunta a una dinámica conocida como economía a dos velocidades: mientras ramas vinculadas a la exportación primaria o energética muestran mayor resistencia, sectores dependientes del mercado doméstico —como el comercio minorista, la construcción o parte de la industria manufacturera— acusan el impacto de la caída del consumo y del ajuste fiscal.",
+        "<h4 class=\"article-subhead\">Reforma política en paralelo</h4>La publicación del dato macroeconómico coincidió con un movimiento relevante en el plano institucional. El Congreso argentino aprobó la reforma electoral promovida por el Gobierno de Javier Milei, que suspende las elecciones primarias abiertas, simultáneas y obligatorias (conocidas como PASO) previstas para 2027 e introduce modificaciones en el régimen de candidaturas, propaganda y debates presidenciales."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una recesión técnica y qué significa economía a dos velocidades?",
+        "text": "Hablamos de recesión técnica cuando el producto interior bruto (PIB) —la suma de todo lo que produce un país— cae durante dos trimestres seguidos frente a los periodos anteriores. Una economía a dos velocidades ocurre cuando unos sectores crecen o resisten bien mientras otros se contraen con fuerza al mismo tiempo."
+      },
+      "whoIsWho": [
+        {
+          "name": "Javier Milei",
+          "role": "Presidente de Argentina",
+          "desc": "Economista y jefe del Estado argentino desde diciembre de 2023; impulsa un programa de ajuste fiscal y reformas institucionales.",
+          "wiki": "https://es.wikipedia.org/wiki/Javier_Milei"
+        }
+      ],
+      "moreContext": "<p><strong>Qué eran las primarias PASO:</strong> Las elecciones Primarias, Abiertas, Simultáneas y Obligatorias eran una votación nacional previa a las elecciones generales en la que todos los ciudadanos elegían qué candidatos de cada partido competirían finalmente. Su suspensión para 2027 elimina esa primera ronda obligatoria y modifica la organización interna de las campañas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC Mundo — Cómo Argentina acabó entrando en recesión",
+          "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24 Español — Milei logra aprobar su reforma electoral",
+          "url": "https://www.france24.com/es/video/20261217-informe-desde-buenos-aires-milei-logra-aprobar-su-reforma-electoral"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/678a/live/f8d991c0-f989-11f1-83aa-1be806eb3ef7.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "‘Nature’ retira un estudio de terapia génica tras la muerte de una niña en China",
+      "shortSummary": "La revista científica Nature retractó el artículo que presentaba como un éxito una terapia génica experimental aplicada en China después de fallecer una menor participante. El responsable principal del ensayo, que cobró dinero a la familia, ha sido despedido e inhabilitado cinco años.",
+      "longTitle": "Freno ético en biomedicina: ‘Nature’ anula el estudio de una terapia génica que ocultó el fallecimiento de una paciente",
+      "longLead": "Una de las cabeceras científicas más influyentes del mundo retira formalmente un trabajo sobre modificación genética tras destaparse graves irregularidades éticas y clínicas en China.",
+      "longParagraphs": [
+        "La dirección editorial de la revista científica Nature anunció la retractación oficial —la anulación pública de un estudio ya publicado por perder su validez científica o ética— del artículo que defendía la eficacia de una terapia génica experimental realizada en China. La decisión llega tras confirmarse que una niña tratada dentro de ese ensayo falleció a consecuencia del procedimiento.",
+        "<h4 class=\"article-subhead\">Irregularidades económicas y sanciones</h4>La investigación interna de los hechos reveló que el investigador principal a cargo del ensayo clínico había recibido pagos directos por parte de la familia de la menor para administrarle el tratamiento experimental, una práctica contraria a los protocolos internacionales que prohíben cobrar a los pacientes por participar en pruebas médicas no validadas. Como consecuencia, las autoridades competentes han procedido a su despido inmediato y a su inhabilitación profesional durante cinco años.",
+        "<h4 class=\"article-subhead\">El valor de la revisión científica</h4>En biomedicina, la publicación en revistas revisadas por pares constituye la principal garantía para que otros médicos confíen en un tratamiento nuevo. La retirada del artículo envía una señal de alerta a toda la comunidad científica para que ningún laboratorio replique el protocolo ni lo considere seguro, recordando la necesidad de una supervisión independiente estricta en ensayos con humanos."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una terapia génica y qué significa que una revista retracte un estudio?",
+        "text": "La terapia génica es un tratamiento experimental que intenta corregir una enfermedad modificando o sustituyendo fragmentos del ADN (el libro de instrucciones genéticas de nuestras células). Cuando una revista científica retracta un artículo, lo marca oficialmente como nulo para advertir a médicos e investigadores de que sus conclusiones no son fiables."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Comités de ética y ensayos clínicos:</strong> Antes de probar un medicamento o terapia nueva en personas, cualquier equipo debe recibir permiso de un comité independiente que evalúa si los beneficios justifican los riesgos y verifica que el paciente reciba el tratamiento de forma gratuita y con consentimiento informado, sin presiones ni cobros.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — Nature retira el estudio de terapia génica",
+          "url": "https://elpais.com/ciencia/2026-12-16/nature-retira-el-estudio-que-vendio-como-un-exito-la-terapia-genica-que-mato-a-una-nina-en-china.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/ECKWC7ABWVCMDOK6OWXAVHD62U.jpg?auth=2d1694bbf3f8e3c4efcbb3f4ea8533f2fc1987bc4498690d78d3e1a86dcbf86e",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Una inteligencia artificial ayuda a diseñar una aleación resistente a casi 2.000 grados",
+      "shortSummary": "Investigadores han empleado herramientas de inteligencia artificial para formular una nueva aleación metálica capaz de conservar su resistencia mecánica cerca de los 2.000 grados centígrados. El hallazgo resuelve la difícil paradoja entre facilitar el moldeado en taller y soportar calor extremo en motores.",
+      "longTitle": "Metalurgia asistida por algoritmos: logran una aleación dúctil en fábrica e indestructible a casi 2.000 grados",
+      "longLead": "Modelos de inteligencia artificial aceleran la búsqueda de combinaciones atómicas capaces de unir dos propiedades que hasta ahora parecían incompatibles en la ingeniería aeroespacial.",
+      "longParagraphs": [
+        "En la ingeniería de materiales existe un dilema clásico difícil de resolver mediante ensayos tradicionales de prueba y error: las piezas destinadas al interior de un motor de avión deben permanecer rígidas e intactas bajo temperaturas extremas, pero para fabricarlas en el taller hace falta que el metal sea lo bastante maleable como para doblarse y moldearse sin fracturarse.",
+        "<h4 class=\"article-subhead\">Cómo entra en juego la inteligencia artificial</h4>Un equipo científico ha recurrido a algoritmos de inteligencia artificial entrenados con datos físicos para explorar millones de posibles proporciones entre distintos elementos químicos. En lugar de fundir y probar miles de muestras físicas durante años, el modelo predijo qué mezcla concreta mantendría estabilidad estructural cerca de los 2.000 grados centígrados sin volverse quebradiza durante su fabricación.",
+        "<h4 class=\"article-subhead\">Impacto en aviación y energía</h4>Las aleaciones refractarias —metales preparados para resistir temperaturas altísimas sin fundirse ni deformarse— son fundamentales para aumentar la eficiencia de turbinas y propulsores. Cuanto mayor es el calor que soporta un motor sin deteriorarse, menor cantidad de combustible necesita para generar el mismo empuje, lo que abre la puerta a diseños industriales más eficientes."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una aleación metálica y por qué la IA acelera su descubrimiento?",
+        "text": "Una aleación es una mezcla de dos o más elementos, al menos uno de ellos un metal, combinados para obtener propiedades mejores (como el acero, que une hierro y carbono). Como hay infinitas recetas posibles, la inteligencia artificial calcula por ordenador qué mezclas tienen más posibilidades de funcionar antes de fabricarlas en el laboratorio."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Ductilidad frente a resistencia térmica:</strong> La ductilidad es la capacidad de un material para deformarse o estirarse sin romperse al trabajarlo. Lograr que una aleación sea dúctil a temperatura ambiente pero conserve su dureza cerca de los 2.000 grados permite mecanizar piezas complejas que antes resultaban imposibles de tallar.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Muy Interesante — Aleación metálica que resiste 2.000 grados",
+          "url": "https://muyinteresante.okdiario.com/ciencia/inteligencia-artificial-aleacion-metalica-resiste-2000-grados.html"
+        }
+      ],
+      "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/inteligencia-artificial-aleacion-metalica-resiste-2000-grados-og.jpg",
+      "imageCaption": "Imagen vía Muy Interesante"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "El enigma de los huesos neandertales procesados en una cueva del sur de Francia",
+      "shortSummary": "Un yacimiento prehistórico en el sur de Francia ha sacado a la luz decenas de huesos neandertales con marcas precisas de cortes para extraer carne y masa cerebral. Aunque parece un caso de canibalismo, los arqueólogos debaten si respondía al hambre o a un rito funerario.",
+      "longTitle": "¿Supervivencia extrema o ritual funerario? El misterio arqueológico de los neandertales que descarnaban a los suyos",
+      "longLead": "El hallazgo de decenas de restos humanos cuidadosamente manipulados con herramientas de piedra en Francia reabre una de las grandes incógnitas sobre el comportamiento simbólico de nuestros parientes extintos.",
+      "longParagraphs": [
+        "En un abrigo rocoso del sur de Francia, un equipo de paleoantropólogos ha documentado una concentración extraordinaria de huesos pertenecientes a individuos neandertales que muestran señales inequívocas de haber sido procesados de manera sistemática. Las fracturas intencionadas y las finas incisiones dejadas por útiles de sílex indican que alguien separó metódicamente los músculos y abrió los cráneos para acceder al interior.",
+        "<h4 class=\"article-subhead\">Más allá de la explicación alimentaria</h4>A primera vista, un hallazgo de estas características evoca la idea de una carnicería prehistórica motivada por la falta de caza. Sin embargo, los investigadores observan patrones que no encajan con un mero aprovechamiento alimentario de emergencia: en otros yacimientos contemporáneos con abundancia de fauna disponible también aparecen gestos similares, y la precisión de los cortes sugiere en ocasiones una manipulación cuidadosa de los cuerpos.",
+        "<h4 class=\"article-subhead\">La hipótesis del duelo prehistórico</h4>La arqueología moderna contempla que algunos grupos neandertales practicaran el llamado canibalismo funerario o descarnamiento ritual, un comportamiento documentado también en sociedades antiguas de *Homo sapiens* para despedir a sus muertos o conservar ciertas partes óseas. Lejos de ofrecer una respuesta cerrada, los huesos franceses recuerdan lo complejo y diverso que fue el mundo interior de los neandertales."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo saben los arqueólogos qué pasó hace decenas de miles de años?",
+        "text": "Mediante la tafonomía, una disciplina que estudia las huellas microscópicas dejadas en los huesos fósiles. Un corte hecho con una herramienta de piedra afilada deja una marca en forma de uve muy distinta a la mordedura redondeada de un animal carroñero o a una rotura natural por el paso del tiempo."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — El misterio de los cazadores neandertales",
+          "url": "https://elpais.com/ciencia/2026-12-16/canibales-o-algo-mas-el-misterio-de-los-cazadores-neandertales-que-arrancaban-la-carne-y-el-cerebro-de-sus-semejantes.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/YYS2SIJULRA4LCKNNPLH5MEJ6M.jpg?auth=b115bab6a0d0d5db6c819d19de522b6a11346d61d84e753ebedd4a34a1980a4c",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "‘Pesadilla de un secuestro en California’: el crimen real que la policía creyó inventado",
+      "shortSummary": "Esta miniserie documental de Netflix reconstruye en tres episodios el secuestro de Denise Huskins en 2015 en Vallejo y el posterior error policial. Convencidos de que la víctima había urdido una farsa, los agentes la acusaron públicamente hasta que una detective de otra localidad descubrió al culpable.",
+      "longTitle": "Cuando los investigadores acusan a la víctima: la historia real detrás de ‘Pesadilla de un secuestro en California’",
+      "longLead": "Tres capítulos de ritmo absorbente en Netflix diseccionan uno de los casos recientes más desconcertantes de la crónica criminal estadounidense, marcado por un grave prejuicio institucional.",
+      "longParagraphs": [
+        "En marzo de 2015, Aaron Quinn llamó a la policía de Vallejo, en California, para denunciar que unos desconocidos habían irrumpido de madrugada en su casa, los habían drogado a él y a su pareja, Denise Huskins, y se habían llevado a la joven exigiendo un rescate. Cuando Huskins reapareció con vida días después a cientos de kilómetros, la investigación dio un giro inesperado: los responsables policiales concluyeron que la historia era demasiado inverosímil para ser cierta.",
+        "<h4 class=\"article-subhead\">El peligro de los sesgos en una investigación</h4>La docuserie muestra mediante grabaciones reales de interrogatorios y ruedas de prensa cómo los investigadores se aferraron a la hipótesis de un montaje inspirado en la película Perdida (Gone Girl). Sin pruebas concluyentes que respaldaran la farsa, las autoridades llegaron a señalar públicamente a la pareja, exponiéndola al escrutinio mediático mientras el verdadero secuestrador seguía libre.",
+        "<h4 class=\"article-subhead\">Un giro gracias al trabajo metódico</h4>El caso no comenzó a resolverse hasta que una agente de policía de otra jurisdicción, Misty Carausu, conectó un robo frustrado en una localidad cercana con pistas olvidadas y pruebas de ADN y geolocalización. Sin recurrir a recreaciones sensacionalistas, la serie funciona como un estudio riguroso sobre los efectos de la visión de túnel —el error de buscar solo pruebas que confirmen una idea previa— en la investigación criminal."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Cantantes y creadores toman el control de su relato mediante documentales íntimos",
+      "shortSummary": "Cada vez más figuras de la música y el cine apuestan por producir sus propios documentales de gira y proceso creativo en lugar de conceder entrevistas convencionales. Artistas como Taylor Swift, Billie Eilish o C. Tangana marcan una tendencia que divide a sus seguidores entre autenticidad y control.",
+      "longTitle": "Del titular ajeno a la cámara propia: por qué los grandes músicos prefieren estrenar su propio documental",
+      "longLead": "El formato audiovisual en primera persona se ha consolidado como la vía predilecta de cantantes y creadores para mostrar los entresijos de sus proyectos sin intermediarios.",
+      "longParagraphs": [
+        "Durante décadas, la relación entre las grandes estrellas de la música y el público pasaba casi obligatoriamente por entrevistas pactadas en televisión o revistas especializadas. Hoy, ese esquema ha dado un vuelco: desde superestrellas globales como Taylor Swift y Billie Eilish hasta referentes en español como C. Tangana o Rosalía, los creadores optan cada vez más por abrir las puertas de sus estudios de grabación y camerinos mediante largometrajes documentales propios.",
+        "<h4 class=\"article-subhead\">Intimidad editada al milímetro</h4>Películas como Miss Americana o el reciente Esta ambición desmedida han demostrado que la audiencia responde con entusiasmo al relato de las dudas creativas, las discusiones de equipo y el desgaste físico de las giras mundiales. Para los artistas, trabajar con un director de confianza ofrece una ventaja evidente: pueden mostrar vulnerabilidad y humor cotidiano conservando el corte final sobre qué momentos salen a la luz.",
+        "<h4 class=\"article-subhead\">El debate entre el público</h4>Esta fórmula genera opiniones encontradas entre los seguidores más fieles y los críticos culturales. Mientras una parte celebra poder asomarse al proceso real de composición y montaje escénico con calidad cinematográfica, otros señalan que la ausencia de preguntas incómodas de un periodista externo convierte a menudo estas piezas en retratos demasiado amables y cuidadosamente diseñados."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": []
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Dirigida por Javier Calvo y Javier Ambrossi, esta producción española premiada en Cannes y reciente récord histórico con 20 candidaturas a los Premios Goya 2027 entrelaza memoria íntima, identidad y secretos familiares en un drama coral de gran ambición visual.",
+      "why": "Elegida por cerca de un centenar de críticos internacionales entre las mejores películas del año; una cita imprescindible del cine español reciente para disfrutar con calma en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "Drama histórico dirigido por Paweł Pawlikowski («Cold War», «Ida») y premiado en el Festival de Cannes que cierra su trilogía sobre la Guerra Fría tomando como eje la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Cine de autor sobrio, elegante y emocionalmente contenido cuya fotografía y puesta en escena brillan especialmente en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · IMAX",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Gran superproducción de Marvel Studios que reúne en el multiverso a distintas generaciones de los Vengadores, los 4 Fantásticos y veteranos de los X-Men como Ian McKellen en el papel de Magneto frente a una amenaza global.",
+      "why": "El estreno evento de la semana en taquilla; merece verse en pantalla de gran formato para apreciar la escala visual del despliegue.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · IMAX",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune 3",
+      "synopsis": "Nueva entrega de la saga de ciencia ficción épica en Arrakis que profundiza en las consecuencias políticas, espirituales y humanas del poder mesiánico en un universo al borde de la fractura.",
+      "why": "Junto con el estreno de Marvel, domina la cartelera de diciembre como gran espectáculo adulto de ciencia ficción pensado para la sala más grande posible.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona al quedar en el punto de mira del Estado.",
+      "why": "Tensión dramática sostenida e interpretaciones milimétricas en una de las películas europeas más premiadas de 2026.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller psicológico dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga contemporánea sin sustos ni violencia gratuita, sostenida por el magnetismo de su protagonista y un guion muy afilado.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los dilemas morales de sus personajes.",
+      "why": "Propuesta autoral con humor negro y réplicas brillantes ideal para saborear en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que dieron vida a sus partituras antes del olvido final del compositor.",
+      "why": "Una joya visual con un diseño sonoro extraordinario para disfrutar sin prisas en butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto en una sesión de tarde o noche.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, ironía histórica y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en la recta final de su temporada madrileña antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un joven con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía y la soledad en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que sigue agotando localidades en plena Gran Vía antes del estreno de su próximo montaje.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver agenda teatral ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios y estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Naturaleza Encendida: Alicia en el Jardín Botánico de la Complutense",
+      "synopsis": "Paseo nocturno iluminado inspirado en «Alicia en el País de las Maravillas» que transforma hasta el 10 de enero el Real Jardín Botánico Alfonso XIII con instalaciones lumínicas y sonoras al aire libre.",
+      "why": "Una experiencia visual tranquila y diferente para caminar sin prisas bajo los árboles iluminados en la recta final del otoño madrileño.",
+      "place": "Real Jardín Botánico Alfonso XIII (Av. Complutense, s/n, Moncloa, Madrid)",
+      "price": "Desde ~14 € – 18 € según franja",
+      "cta": "🍂 Ver detalles en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/naturaleza-encendida-jardin-botanico-complutense-alicia-entradas/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil se reúnen a lo largo del Paseo de Recoletos en una cita cultural al aire libre centrada en el diseño hecho a mano.",
+      "why": "Plan sosegado de paseo otoñal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales lejos de los centros comerciales.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo y pausado de otoño, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "🍂 Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde tranquila y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos ni actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    }
+  ]
+}
