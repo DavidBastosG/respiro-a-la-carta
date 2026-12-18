@@ -1,0 +1,1459 @@
+{
+  "meta": {
+    "dateFull": "Viernes, 18 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "otono",
+    "seasonIcon": "🍂",
+    "seasonLabel": "Novedades de otoño"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "El nuevo túnel de Castellana debuta aliviando el tráfico del norte mientras el Banco de España destina 36 millones a la Quinta de Torre Arias y la Comunidad inyecta 23,5 millones a Metro por la factura eléctrica."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "La UDEF registra durante diez horas la sede de Vox tras pedir la Fiscalía Europea el suplicatorio contra Buxadé, en una jornada marcada por el regreso de Puigdemont al Parlament, el diálogo de traspaso en Moncloa y los informes sobre indemnizaciones millonarias en la AP-9."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "El Congreso de EE. UU. tumba el veto de Trump para desclasificar los archivos de Epstein mientras el TPI emite órdenes de detención contra altos mandos venezolanos y Londres plantea sustituir la Cámara de los Lores."
+    }
+  ],
+  "charts": {
+    "chartEjeAtlantico": {
+      "title": "🚆 Tráfico ferroviario diario en el Eje Atlántico",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " servicios/día",
+      "labels": [
+        "A Coruña",
+        "Vigo-Urzaiz"
+      ],
+      "values": [
+        74,
+        37
+      ],
+      "colors": [
+        "#664891",
+        "#8f5c38"
+      ]
+    },
+    "chartMetroElectricidad": {
+      "title": "⚡ Impacto eléctrico en Metro de Madrid",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " M€",
+      "labels": [
+        "Factura anual estimada",
+        "Inyección extraordinaria"
+      ],
+      "values": [
+        92.5,
+        23.5
+      ],
+      "colors": [
+        "#c05621",
+        "#d69e2e"
+      ]
+    },
+    "chartTiempoMadrid": {
+      "title": "🌡️ Temperaturas hoy en Madrid",
+      "type": "bar",
+      "horizontal": false,
+      "unit": " °C",
+      "labels": [
+        "Matinal",
+        "Máxima"
+      ],
+      "values": [
+        7,
+        11
+      ],
+      "colors": [
+        "#3182ce",
+        "#63b3ed"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "El nuevo túnel de Castellana absorbe el tráfico del norte en su estreno",
+      "shortSummary": "El soterramiento de 571 metros en el paseo de la Castellana completa sus primeras jornadas operativas con un notable incremento del flujo rodado en los accesos desde la A-1 y la M-11, reduciendo los tiempos de desplazamiento hasta diez minutos hacia el centro de la capital.",
+      "longTitle": "El túnel de Castellana echa a andar: reducción de tiempos de viaje y reordenación del tráfico en el norte de Madrid",
+      "longLead": "La infraestructura subterránea de 571 metros asume la circulación procedente del norte para despejar la superficie, donde se construirá el futuro Parque Castellana.",
+      "longParagraphs": [
+        "El nuevo túnel subterráneo bajo el tramo final del paseo de la Castellana ha completado sus primeras jornadas de servicio con variaciones sustanciales en las pautas de circulación del acceso norte de Madrid. Los informes del Centro de Gestión de Movilidad reflejan un incremento pronunciado del volumen de vehículos en los accesos directos desde la A-1 y la M-11 durante la hora punta matinal, canalizando tráfico que anteriormente se dispersaba por vías secundarias.",
+        "<h4 class=\"article-subhead\">Ahorro de tiempos y fricciones en la superficie</h4>El Consistorio madrileño sitúa el ahorro medio en determinados trayectos en hasta diez minutos, si bien la redistribución circulatoria ha generado retenciones puntuales en accesos a aparcamientos hospitalarios del entorno de La Paz y cierta desorientación entre conductores habituales ante la nueva señalización vial.",
+        "La obra civil, dotada de cobertura móvil integral y repetidores GPS a lo largo de sus 571 metros, constituye la fase subterránea previa para la construcción en superficie del Parque Castellana. Este proyecto de zonas verdes, previsto para la primavera de 2027, pretende conectar peatonalmente el entorno con los desarrollos del plan Madrid Nuevo Norte y la colonia de San Cristóbal."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Impacto en superficie:</strong> El soterramiento aspira a canalizar más de 90.000 vehículos diarios por vía subterránea, permitiendo liberar espacio peatonal en superficie entre las Cuatro Torres y el nudo norte.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Primer día del túnel de Castellana",
+          "url": "https://www.elmundo.es/madrid/2026/12/18/6b2417bfe9cf4ade3b8b4574.html"
+        },
+        {
+          "name": "ABC — Examen del túnel de Castellana",
+          "url": "https://www.abc.es/espana/madrid/primer-examen-tunel-castellana-194-trafico-norte-20261217135653-nt.html"
+        },
+        {
+          "name": "20minutos — Tráfico fluido en el estreno del túnel de Castellana",
+          "url": "https://www.20minutos.es/madrid/primer-dia-tunel-castellana-aumenta-trafico-forma-fluida-1-m-11-m-607-reduce-los-trayectos-hasta-10-minutos_7074816_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975276660280.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "El Banco de España destina 36 millones a restaurar la Quinta de Torre Arias",
+      "shortSummary": "El palacio y las caballerizas del siglo XVI en San Blas-Canillejas se transformarán en un centro de formación y museo financiero de apertura en 2030, mediante una cesión municipal por 75 años que preserva el uso público de sus 19 hectáreas de jardines.",
+      "longTitle": "La Quinta de Torre Arias renace: 36 millones del Banco de España para rehabilitar el palacio histórico y abrirlo en 2030",
+      "longLead": "El Ayuntamiento de Madrid cede las edificaciones de la finca a la entidad bancaria para crear un centro formativo, manteniendo los jardines abiertos al público.",
+      "longParagraphs": [
+        "La histórica Quinta de Torre Arias, situada en el distrito de San Blas-Canillejas, experimentará una rehabilitación integral financiada por el Banco de España tras años de parálisis y progresivo deterioro. La entidad reguladora invertirá 36 millones de euros para reconvertir el palacio señorial y sus antiguas caballerizas en el denominado Espacio Eureka, un centro formativo sobre economía y museo de finanzas.",
+        "<h4 class=\"article-subhead\">Un acuerdo demanial con acceso vecinal garantizado</h4>El convenio suscrito con el Ayuntamiento de Madrid fija una concesión demanial de los inmuebles por un plazo de 75 años. En contrapartida, la institución bancaria asume la totalidad del coste de restauración arquitectónica y garantiza que las 19 hectáreas de jardines agropecuarios e históricos continuarán siendo de libre acceso vecinal durante y después de los trabajos, programados entre 2027 y 2029.",
+        "Con esta intervención, el este de Madrid refuerza un corredor patrimonial verde y cultural que discurre en paralelo a la calle de Alcalá, articulando Torre Arias junto a los parques históricos contiguos de la Quinta de los Molinos y El Capricho en Alameda de Osuna."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es una concesión demanial?",
+        "text": "Es una autorización administrativa por la cual un organismo público cede a otra entidad el derecho a usar un bien de dominio público (como un edificio municipal) de forma temporal y exclusiva, generalmente a cambio de asumir su conservación o inversiones de interés general."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Torre Arias resucita con el Banco de España",
+          "url": "https://www.elmundo.es/madrid/2026/12/18/6b241c6cfdddffb3068b45bb.html"
+        },
+        {
+          "name": "ABC — El museo financiero en la Quinta de Torre Arias",
+          "url": "https://www.abc.es/espana/madrid/museo-financiero-quinta-torre-arias-completara-eje-20261218010738-nt.html"
+        },
+        {
+          "name": "elDiario.es — El Banco de España transformará Torre Arias en proyecto público",
+          "url": "https://www.eldiario.es/madrid/somos/banco-espana-transformara-quinta-torre-arias-proyecto-publico-abrira-2030_1_13741878.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975288834360.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "te-economico",
+      "shortTitle": "El encarecimiento eléctrico obliga a inyectar 23,5 millones en Metro de Madrid",
+      "shortSummary": "La Comunidad de Madrid aprueba una partida extraordinaria para compensar el sobrecoste de la tarifa eléctrica de la red de metro, cuya factura anual rondará los 92,5 millones de euros, casi 20 millones por encima del presupuesto del ejercicio precedente.",
+      "longTitle": "La Comunidad de Madrid aprueba una dotación extraordinaria de 23,5 millones para cubrir la factura energética de Metro",
+      "longLead": "El incremento del coste de los suministros de tracción eleva la factura de luz del suburbano por encima de las previsiones presupuestarias del ejercicio.",
+      "longParagraphs": [
+        "El Consejo de Gobierno de la Comunidad de Madrid ha acordado una aportación dineraria extraordinaria de 23,5 millones de euros destinada a equilibrar las cuentas operativas de Metro de Madrid. El operador público ha visto desbordadas sus estimaciones iniciales de costes a raíz de la volatilidad del mercado mayorista de la electricidad, insumo esencial para la tracción de convoyes y el funcionamiento de túneles y estaciones.",
+        "<h4 class=\"article-subhead\">92,5 millones de factura anual consolidada</h4>Según los cálculos presentados por la compañía, el gasto en suministro eléctrico para el presente año alcanzará los 92,5 millones de euros, lo que representa un repunte cercano a los 20 millones respecto al cierre de 2025. El suburbano consume aproximadamente el 40% de la energía eléctrica empleada por todos los servicios públicos autonómicos.",
+        "La inyección presupuestaria busca blindar la estabilidad financiera de la empresa de transporte sin repercutir los incrementos de los costes directos de explotación en las tarifas que abonan los usuarios habituales ni en las frecuencias de paso programadas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos — El precio de la electricidad dispara la factura de Metro",
+          "url": "https://www.20minutos.es/madrid/precio-electricidad-vuelve-disparar-factura-metro-madrid-obliga-comunidad-inyectarle-23-5-millones_7074415_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/07/24/6a635c2774cb09-63229034.webp",
+      "imageCaption": "Imagen vía 20minutos",
+      "chartId": "chartMetroElectricidad"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Aprobado el plan para convertir un palacete de 1880 en hotel en Salesas",
+      "shortSummary": "El Ayuntamiento de Madrid autoriza la rehabilitación de un inmueble protegido desocupado en el número 6 de Bárbara de Braganza, frente al Tribunal Supremo, que sumará un nuevo establecimiento turístico preservando su fachada y sus elementos arquitectónicos catalogados.",
+      "longTitle": "Luz verde al plan especial para transformar un palacete decimonónico de Bárbara de Braganza en alojamiento hotelero",
+      "longLead": "La Junta de Gobierno tramita la reconversión del edificio histórico de 1880 garantizando la protección estructural del patrimonio señorial del distrito Centro.",
+      "longParagraphs": [
+        "La Junta de Gobierno municipal ha otorgado su aprobación inicial al Plan Especial de Protección Urbanística para el inmueble del número 6 de la calle Bárbara de Braganza, en pleno barrio de Las Salesas. La normativa permitirá al promotor privado acometer obras de restauración estructural y adaptar los espacios interiores para implantar un nuevo hotel en un entorno de alta densidad institucional, a escasa distancia del Tribunal Supremo.",
+        "<h4 class=\"article-subhead\">Preservación patrimonial bajo supervisión técnica</h4>El palacete, edificado en 1880 y actualmente fuera de uso, cuenta con un nivel de protección patrimonial que exige salvaguardar sus elementos volumétricos, su fachada señorial de corte neoclásico y los detalles de herrería y carpintería originales. Los técnicos de la Comisión Institucional de Monumentos supervisarán cada una de las intervenciones。",
+        "La operación se enmarca en la tendencia de reconversión de inmuebles residenciales históricos en establecimientos hoteleros en el eje Salesas-Justicia, un proceso que combina la rehabilitación material de edificios deteriorados con el debate vecinal sobre la progresiva terciarización del centro madrileño."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Luz verde para hotel en palacete de Bárbara de Braganza",
+          "url": "https://www.abc.es/espana/madrid/luz-verde-transformar-hotel-palacete-protegido-abandonado-20261217143512-nt.html"
+        },
+        {
+          "name": "elDiario.es — Madrid permitirá abrir otro hotel en edificio protegido de Salesas",
+          "url": "https://www.eldiario.es/madrid/somos/chueca/ayuntamiento-madrid-permitira-abrir-hotel-edificio-protegido-salesas_1_13743464.html"
+        },
+        {
+          "name": "20minutos — Palacete de 1880 en Las Salesas será hotel",
+          "url": "https://www.20minutos.es/madrid/un-palacete-1880-desuso-barrio-las-salesas-se-transformara-un-hotel-tras-recuperar-sus-detalles-arquitectonicos_7074897_0.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/barbara-RGnzhJ2mUQk4URtj16JzNqO-1200x840@diario_abc.JPG",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Culmina la restauración integral de la fuente de la Cibeles tras medio año de obras",
+      "shortSummary": "El monumento neoclásico diseñado por Ventura Rodríguez reaparece despejado de andamios tras una intervención municipal de 260.000 euros centrada en la limpieza con láser, biocidas de piedra y el sellado de fisuras en las esculturas de mármol y piedra caliza.",
+      "longTitle": "La fuente de Cibeles concluye su restauración patrimonial tras seis meses de intervenciones especializadas",
+      "longLead": "Los operarios retiran la estructura de protección y revelan el estado consolidado de la figura escultórica y los leones tras sanear la sillería histórica.",
+      "longParagraphs": [
+        "El emblemático conjunto monumental de la fuente de la diosa Cibeles ha comenzado a quedar despejado de las estructuras metálicas y lonas que lo rodeaban desde mediados de año. Los trabajos de conservación y restauración, ejecutados bajo la tutela de la Dirección General de Patrimonio Cultural del Ayuntamiento de Madrid, han contado con un presupuesto de adjudicación próximo a los 260.000 euros.",
+        "<h4 class=\"article-subhead\">Saneamiento químico y consolidación estructural</h4>La intervención técnica se ha centrado en eliminar la costra negra de polución atmosférica acumulada sobre la piedra de Montesclaros y el mármol de Redueña, empleando proyecciones controladas a baja presión y sistemas láser en zonas especialmente vulnerables. Asimismo, los especialistas han retirado morteros cementosos incompatibles aplicados en reformas anteriores y han aplicado biocidas preventivos.",
+        "La diosa romana y su carroza tirada por Hipómenes y Atalanta recuperan su coloración pétrea natural y quedan listas para recibir el periodo navideño, en uno de los nudos viarios y peatonales más concurridos de la ciudad."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — La fuente de Cibeles descubre su mejor cara tras las obras",
+          "url": "https://www.abc.es/espana/madrid/fuente-cibeles-descubre-mejor-cara-20261217174129-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/_NK20198-RdrESYQZGAvdoaFS6xkHfhK-1200x840@diario_abc.JPG",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Desarticulada en Latina y Arganzuela una banda dedicada al robo en viviendas",
+      "shortSummary": "La Policía Nacional detiene a cuatro individuos especializados en la técnica del marcador en cerraduras para forzar domicilios vacíos, interviniendo herramientas de cerrajería avanzada y útiles de asalto durante dos actuaciones simultáneas en la capital.",
+      "longTitle": "Cuatro arrestados en Madrid por marcar puertas y forzar viviendas desocupadas en Latina y Arganzuela",
+      "longLead": "Las patrullas de Seguridad Ciudadana neutralizan a dos grupos organizados tras ser sorprendidos con ganzúas e hilos testigos en accesos a edificios residenciales.",
+      "longParagraphs": [
+        "Efectivos de la Policía Nacional han arrestado a cuatro personas en sendas intervenciones operativas en los distritos madrileños de Latina y Arganzuela por su presunta integración en un entramado delictivo especializado en el robo con fuerza en fincas urbanas. La investigación policial constató que el grupo operaba mediante la colocación de marcadores invisibles en los marcos de las puertas para monitorizar la presencia de inquilinos.",
+        "<h4 class=\"article-subhead\">Detección 'in fraganti' y requisa de herramientas</h4>En una de las intervenciones, los agentes interceptaron a los sospechosos en el rellano de un inmueble portando llaves maestras, láminas plásticas de deslizamiento, ganzúas profesionales y hilos de silicona transparente listos para su fijación en cerraduras adyacentes.",
+        "Los cuatro detenidos han sido puestos a disposición judicial acusados de pertenencia a grupo criminal y tentativa de robo continuado, en el marco del despliegue preventivo que las comisarías de distrito han reforzado ante las fechas festivas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Técnica de los marcadores:</strong> Los delincuentes colocan pequeños hilos de cola transparente o fragmentos de plástico entre la puerta y el marco; si al cabo de unos días el marcador sigue intacto, confirman que la vivienda está vacía y proceden a forzar el bombín.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Detenidos cuatro ladrones que marcaban puertas en Madrid",
+          "url": "https://www.elmundo.es/madrid/2026/12/18/6b241e1621efa0e1148b4599.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975290887006.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Viernes de lloviznas débiles y ambiente frío en Madrid antes de un sábado desapacible",
+      "shortSummary": "La capital despide la semana con 7°C matinales, cielo plomizo y precipitaciones aisladas, alcanzando máximas de 11°C y vientos moderados de 14 km/h en ausencia de avisos meteorológicos.",
+      "longTitle": "Previsión meteorológica en Madrid: paraguas para una jornada húmeda con máximas de 11 grados",
+      "longLead": "Cielos cubiertos y lloviznas dispersas acompañan el arranque del fin de semana sin que AEMET active avisos por riesgo.",
+      "longParagraphs": [
+        "Madrid amanece este viernes con termómetros en 7°C y una sensación térmica reducida a 4°C a causa de la humedad ambiental y un viento constante del suroeste de unos 14 km/h. La jornada estará dominada por la nubosidad compacta y precipitaciones intermitentes de carácter débil que dejarán acumulados discretos de 0.1 mm, con temperaturas que no rebasarán los 11°C en las horas centrales y una mínima nocturna fijada en 6°C.",
+        "De cara al sábado 19 se prevé un repunte más acusado de la inestabilidad pluvial (73% de probabilidad de lluvia) con temperaturas entre los 6°C y los 13°C, abriendo paso a un domingo seco y más fresco (mínima de 4°C) que devolverá la calma invernal a la región."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "7°C",
+        "nowIcon": "🌦️",
+        "nowCondition": "Lluvia débil",
+        "feelsLike": "4°C",
+        "maxTemp": "11°C",
+        "minTemp": "6°C",
+        "rain": "0.1 mm",
+        "wind": "14 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Sáb 19",
+            "icon": "🌦️",
+            "max": "13°",
+            "min": "6°",
+            "rain": "73%"
+          },
+          {
+            "day": "Dom 20",
+            "icon": "☁️",
+            "max": "12°",
+            "min": "4°",
+            "rain": "3%"
+          },
+          {
+            "day": "Lun 21",
+            "icon": "☁️",
+            "max": "11°",
+            "min": "5°",
+            "rain": "0%"
+          },
+          {
+            "day": "Mar 22",
+            "icon": "🌦️",
+            "max": "13°",
+            "min": "7°",
+            "rain": "8%"
+          },
+          {
+            "day": "Mié 23",
+            "icon": "☁️",
+            "max": "16°",
+            "min": "7°",
+            "rain": "2%"
+          },
+          {
+            "day": "Jue 24",
+            "icon": "🌫️",
+            "max": "14°",
+            "min": "5°",
+            "rain": "3%"
+          }
+        ]
+      },
+      "chartId": "chartTiempoMadrid"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "El laberinto legal de la AP-9: el Estado afrontará indemnizaciones millonarias ante cualquier rescate o nueva licitación",
+      "shortSummary": "Los informes jurídicos sobre la autopista gallega AP-9 señalan que el Estado deberá compensar económicamente a la concesionaria Audasa tanto si acata el dictamen europeo y anula la prórroga como si rescata el vial, mientras la empresa acumula más de 4.000 millones de euros recaudados en peajes.",
+      "longTitle": "La encrucijada jurídica de la AP-9: el Estado afrontará compensaciones a Audasa ante un rescate o nueva licitación",
+      "longLead": "El futuro de la autopista AP-9 afronta un escenario legal complejo en el que las arcas públicas deberán asumir compensaciones económicas millonarias si se revoca la concesión actual o se ejecuta un rescate anticipado.",
+      "longParagraphs": [
+        "El debate en torno al modelo de gestión de la Autopista del Atlántico (AP-9) se intensifica tras conocerse los escenarios técnicos y financieros que condicionan cualquier decisión estatal. En sus casi cinco décadas de explotación continuada, la concesionaria Audasa ha ingresado más de 4.000 millones de euros a través del cobro de peajes, con una media de ingresos diarios que ronda los 10.000 euros por hora.",
+        "<h4 class=\"article-subhead\">El impacto del dictamen de la Comisión Europea</h4>La Comisión Europea mantiene abierto un procedimiento de infracción contra España al considerar contraria al derecho comunitario la prórroga de 25 años concedida a Audasa por el Ejecutivo central en el año 2000 sin mediar concurso público. Si el Estado decide acatar el dictamen o si la Justicia europea anula formalmente dicha extensión, la administración central deberá licitar de nuevo el trazado o rescatar la infraestructura, en cuyo caso la concesionaria mantendrá su derecho a exigir una indemnización por el lucro cesante y las inversiones pendientes de amortizar.",
+        "Expertos en derecho administrativo subrayan que la resolución del conflicto no será inmediata ni gratuita para el erario público. La jurisprudencia consolidada en concesiones públicas estipula que la alteración sustancial o extinción unilateral de los contratos suscritos obliga a restablecer el equilibrio económico-financiero, lo que previsiblemente derivará en una larga batalla judicial en los tribunales ordinarios."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la responsabilidad patrimonial del Estado?",
+        "text": "Es el principio legal por el cual la Administración pública está obligada a indemnizar a particulares o empresas por los perjuicios económicos que sufran como consecuencia de decisiones de gobierno, anulación de normas o cambios unilaterales en concesiones administrativas."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>La prórroga del año 2000:</strong> La ampliación contractual de la AP-9 hasta el año 2048 fue rubricada hace más de dos décadas. Bruselas sostiene que vulneró las directivas comunitarias sobre contratación al no someterse a licitación abierta, pero rescindirla de forma unilateral activa cláusulas contractuales de resarcimiento.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Audasa, negocio dentro y fuera de la autopista: 10.000 euros a la hora",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/17/audasa-negocio-dentro-fuera-autopista-10000-euros-hora/00031797523956276192850.htm"
+        },
+        {
+          "name": "La Voz de Galicia — El Estado deberá indemnizar a Audasa aunque licite de nuevo la AP-9 o la rescate",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/17/estado-debera-indemnizar-audasa-licite-nuevo-ap-9-rescate/00031797531377912965410.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/t_FgtB4MLPH1vZObIT8lZWy-gO8=/768x/2026/12/17/00121797524643069276340/Foto/V_20250317_142915002.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Prisión provisional para cinco detenidos en la Operación Nemiña y libertad con medidas cautelares para el edil de Ribeira",
+      "shortSummary": "El Juzgado de Instrucción de Cambados ha decretado el ingreso en prisión provisional sin fianza de cinco de los diez arrestados en la segunda fase del operativo antidroga vinculado a la red de Sito Miñanco, mientras que David Pérez Lago y el concejal ribeirense Eladio Muñiz han quedado en libertad con cargos.",
+      "longTitle": "El juzgado decreta prisión para cinco detenidos en la red vinculada a Sito Miñanco y deja con cargos al edil ribeirense",
+      "longLead": "La titular del Juzgado de Instancia de Cambados ha resuelto la situación procesal de los arrestados en la segunda fase de la Operación Nemiña contra el narcotráfico y el contrabando náutico en las rías gallegas.",
+      "longParagraphs": [
+        "La investigación judicial abierta en O Salnés ha marcado un nuevo hito procesal tras la comparecencia de los diez detenidos en la fase más reciente de la causa. La instructora ha ordenado el ingreso en prisión comunicada y sin fianza de cinco de los investigados, a quienes se atribuye un papel directo en la logística marítima destinada a la introducción de sustancias ilícitas por la costa atlántica.",
+        "<h4 class=\"article-subhead\">Medidas cautelares y delitos investigados</h4>Por su parte, David Pérez Lago y el concejal del Partido Popular en la corporación municipal de Ribeira, Eladio Muñiz, han abandonado las dependencias judiciales en libertad provisional. Ambos permanecen investigados formalmente por presuntos delitos contra la salud pública de notoria gravedad, contrabando agravado de embarcaciones semirrígidas de alta velocidad y pertenencia a organización delictiva, quedando sujetos a comparecencias periódicas mensuales ante la sede judicial.",
+        "Las diligencias, que continúan bajo reserva sumarial en varios de sus folios, rastrean las conexiones operativas entre la histórica red atribuida a José Ramón Prado Bugallo y diversas infraestructuras de apoyo técnico y varada situadas en la ría de Arousa, clave para el ensamblaje de planeadoras ilegales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "David Pérez Lago",
+          "role": "Investigado judicial",
+          "desc": "Figura procesada históricamente en causas de narcotráfico en Galicia, puesto en libertad bajo comparecencias periódicas en el Juzgado de Cambados.",
+          "wiki": null
+        }
+      ],
+      "moreContext": "<p><strong>Embarcaciones de alta velocidad:</strong> Desde la aprobación del Real Decreto-ley de 2018, la tenencia, acopio y fabricación no autorizada de lanchas semirrígidas neumáticas de gran potencia conocidas como 'planeadoras' está tipificada como delito de contrabando en España, independientemente de que transporten o no estupefacientes en el momento de la incautación.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — David Pérez Lago y el edil del PP, en libertad con cargos",
+          "url": "https://www.atlantico.net/o-salnes/prision-cinco-diez-detenidos-operacion-sito-minanco_1_20261217-4535716.html"
+        },
+        {
+          "name": "elDiario.es — En libertad pero con medidas cautelares el concejal del PP de Ribeira",
+          "url": "https://www.eldiario.es/galicia/libertad-medidas-cautelares-concejal-pp-ribeira-detenido-operacion-sito-minanco_1_13743687.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/50ac3707-3956-4f35-a5b9-5345456526be_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-amargo",
+      "shortTitle": "La Fiscalía Antidroga de Ourense alerta de la expansión del «rebujito» y la proliferación de redes delictivas",
+      "shortSummary": "El ministerio público orensano ha emitido una alerta técnica sobre la venta callejera del rebujito, una combinación de heroína y cocaína fuertemente adulterada que eleva de forma drástica los índices de dependencia biológica y los riesgos clínicos entre los consumidores del interior de Galicia.",
+      "longTitle": "La Fiscalía Antidroga advierte de la proliferación del «rebujito» en Ourense y el riesgo del aumento de bandas",
+      "longLead": "Los informes de toxicología y la Fiscalía Antidroga constatan un cambio de patrón en el mercado clandestino orensano mediante la adulteración masiva de estupefacientes combinados.",
+      "longParagraphs": [
+        "La Fiscalía Antidroga de Ourense ha advertido de un repunte en la actividad de organizaciones delictivas dedicadas a la distribución de estupefacientes y de una preocupante mutación en los patrones de consumo. En el centro de las investigaciones policiales se encuentra la sustancia conocida como «rebujito», un compuesto mixto elaborado a partir de heroína y cocaína sometido a procesos intensos de corte con excipientes no fiscalizados.",
+        "<h4 class=\"article-subhead\">Mayor poder adictivo y adulteración química</h4>Los análisis químicos forenses revelan que la combinación sinérgica entre un depresor del sistema nervioso central (el opiáceo) y un estimulante potente (la cocaína) persigue mitigar los efectos secundarios inmediatos de cada sustancia por separado, provocando picos de tolerancia acelerados y una necesidad compulsiva de administración recurrente. Además, los adulterantes detectados incrementan de manera exponencial la toxicidad cardiovascular y respiratoria.",
+        "El ministerio público subraya la necesidad de reforzar los dispositivos de control patrimonial y judicial frente al asentamiento de pequeños grupos organizados que abastecen tanto a barrios urbanos como a núcleos semiurbanos de la provincia, evitando que la diversificación de las rutas de distribución consolide puntos de venta estables."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Farmacología del 'rebujito':</strong> Esta mezcla —análoga en la jerga anglosajona al <em>speedball</em>— genera una severa disonancia funcional en el organismo: la estimulación de la dopamina por la cocaína enmascara inicialmente la depresión respiratoria provocada por el opioide, disparando el riesgo de sobredosis retardada cuando el efecto estimulante declina con mayor rapidez que el narcótico.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Región — La nueva preocupación del fiscal antidroga de Ourense: el \"rebujito\"",
+          "url": "https://www.laregion.es/ourense/nueva-preocupacion-fiscal-antidroga-ourense_1_20261217-4534856.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/8c8cbfd6-b7e4-4b59-8754-dfea7d213bf6_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía La Región"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Los sindicatos educativos rechazan los expedientes disciplinarios abiertos por la Xunta y niegan «adoctrinamiento»",
+      "shortSummary": "Las organizaciones sindicales de la enseñanza en Galicia han respondido con dureza al anuncio de la Consellería de Educación de expedientar a docentes de centros públicos de Santiago y Neda, argumentando que se confunde la libertad de cátedra y expresión con un supuesto adoctrinamiento político.",
+      "longTitle": "Pulso en la enseñanza gallega: los sindicatos acusan a la Xunta de hostigamiento y rechazan expedientes disciplinarios",
+      "longLead": "El anuncio de expedientes sancionadores a docentes de institutos públicos de Santiago y Neda ha desencadenado una firme protesta de las centrales sindicales de la comunidad educativa gallega.",
+      "longParagraphs": [
+        "La tensión entre la Consellería de Educación de la Xunta de Galicia y la comunidad escolar ha escalado tras la apertura de procedimientos disciplinarios contra profesorado de secundaria. Las organizaciones sindicales del sector han calificado de «inadmisible» la postura del departamento autonómico, que anunció medidas contra un docente del instituto compostelano Antón Fraguas a raíz de la difusión de un vídeo escolar donde figuraba una bandera estreleira y cánticos reivindicativos.",
+        "<h4 class=\"article-subhead\">El debate sobre la neutralidad ideológica</h4>A esta controversia se suma la sanción temporal impuesta a la directora de un instituto de Neda tras hacer público en el portal del centro un decálogo en defensa de la enseñanza pública. Mientras el Gobierno autonómico defiende que las medidas buscan garantizar la estricta neutralidad de las instalaciones escolares y el cumplimiento escrupuloso de los protocolos de función pública, las entidades sindicales denuncian un intento de amedrentar la libertad de cátedra y fiscalizar la labor pedagógica cotidiana.",
+        "Los portavoces sindicales sostienen que las actividades curriculares y los debates sobre el patrimonio sociocultural de Galicia forman parte consustancial del aprendizaje crítico. Por ello, han exigido el archivo inmediato de las diligencias disciplinarias y han advertido de que acudirán a la jurisdicción contencioso-administrativa si se vulneran derechos fundamentales del colectivo docente."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Marco de neutralidad en las aulas:</strong> La Ley Orgánica de Educación (LOMLOE) y la normativa autonómica establecen la aconfesionalidad y la neutralidad política de los centros docentes sostenidos con fondos públicos, pero a la vez amparan la libertad de expresión docente dentro del respeto a los valores democráticos y plurales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Los sindicatos cargan contra la Xunta por acusar al profesorado de «adoctrinamiento»",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/17/sindicatos-cargan-contra-xunta-acusar-profesorado-adoctrinamiento/00031797533416514569381.htm"
+        },
+        {
+          "name": "elDiario.es — La Xunta de Galicia persigue al profesorado: nueve días sin sueldo tras defender la educación pública",
+          "url": "https://www.eldiario.es/galicia/xunta-galicia-persigue-profesorado-nueve-dias-sueldo-defender-educacion-publica-web-centro_1_13744657.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/y-watqTcEzrhm0mhQroL-NWeI_I=/768x/2026/12/01/00121796146922208736474/Foto/S19S8121.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "El Tribunal Supremo ratifica la condena a la TVG por represaliar a una periodista de los «Venres Negros»",
+      "shortSummary": "La Sala de lo Social del Tribunal Supremo ha confirmado de manera definitiva la sentencia que declaró nulo el traslado forzoso de una redactora de la Televisión de Galicia, dictaminando que la dirección vulneró sus derechos fundamentales por sus críticas públicas contra el control informativo.",
+      "longTitle": "El Tribunal Supremo confirma de forma firme la condena a la TVG por vulnerar derechos fundamentales de una redactora",
+      "longLead": "El Alto Tribunal desestima el recurso de la Corporación de Radio e Televisión de Galicia y valida que el traslado forzoso de una trabajadora crítica constituyó una represalia laboral.",
+      "longParagraphs": [
+        "La Sala Cuarta del Tribunal Supremo ha puesto fin al recorrido judicial del litigio entre la Corporación de Radio e Televisión de Galicia (CRTVG) y una periodista de su plantilla, ratificando la sentencia previa del Tribunal Superior de Xustiza de Galicia (TSXG). El fallo dictamina que el traslado de puesto impuesto por la dirección supuso una represalia ilegítima por la participación activa de la trabajadora en las protestas de los «Venres Negros».",
+        "<h4 class=\"article-subhead\">Protección de la indemnidad y libertad de expresión</h4>El Alto Tribunal avala que la dirección del ente público incurrió en una vulneración flagrante de la garantía de indemnidad y de la libertad de expresión, derechos protegidos por la Constitución. La resolución judicial considera acreditado que las modificaciones en las condiciones de trabajo de la redactora no respondieron a criterios técnicos ni organizativos, sino al desacuerdo manifestado públicamente ante la línea editorial de los servicios informativos autonómicos.",
+        "Esta resolución firme consolida los precedentes jurisprudenciales sobre los límites del poder de dirección empresarial en los medios de comunicación públicos, obligando a la corporación audiovisual gallega a restituir plenamente a la profesional en su función original y asentar el respeto a las discrepancias laborales internas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>La garantía de indemnidad:</strong> En el derecho laboral español, la garantía de indemnidad es el principio jurídico que impide que un trabajador sufra represalias o consecuencias perjudiciales (como despidos, sanciones o traslados forzosos) por ejercer sus derechos legales o formular reclamaciones contra la empresa empleadora.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es — El Supremo confirma la condena a la TVG por represaliar a una periodista crítica",
+          "url": "https://www.eldiario.es/galicia/supremo-confirma-condena-tvg-represaliar-periodista-critica-manipulacion-informativa_1_13744886.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/b3313989-a51f-41a9-a523-17219a74eb9f_16-9-discover-aspect-ratio_default_0_x536y285.jpg",
+      "imageCaption": "Imagen vía elDiario.es"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-maquina",
+      "shortTitle": "A Coruña duplica a la estación de Vigo-Urzaiz en tráfico ferroviario diario en el Eje Atlántico",
+      "shortSummary": "La estación de tren de A Coruña programa una media de 74 servicios interurbanos diarios entre semana, lo que supone duplicar los 37 convoyes que parten o tienen destino en la terminal viguesa de Urzaiz, reflejando las asimetrías de frecuencia y configuración de cabeceras en Galicia.",
+      "longTitle": "La estación coruñesa duplica las frecuencias diarias de Vigo-Urzaiz en el mapa ferroviario de Galicia",
+      "longLead": "Los registros de Renfe y Adif muestran una marcada disparidad entre los dos extremos del Eje Atlántico, con A Coruña registrando el doble de convoyes diarios respecto a la principal terminal de Vigo.",
+      "longParagraphs": [
+        "La operativa de transporte ferroviario en Galicia refleja una notable diferencia en la oferta de servicios entre las dos principales áreas urbanas de la comunidad. La terminal coruñesa gestiona una media regular de 74 circulaciones diarias de lunes a viernes, sumando convoyes de Alta Velocidad hacia la meseta, unidades de Media Distancia del Eje Atlántico y conexiones de Larga Distancia. Por contra, la estación subterránea de Vigo-Urzaiz computa 37 frecuencias en idéntico periodo.",
+        "<h4 class=\"article-subhead\">Causas operativas y reparto de terminales</h4>Técnicos del sector ferroviario explican que parte de este desnivel responde al esquema biestacional vigués, donde los tráficos regionales hacia Ourense y el sur continúan centralizados en la estación histórica de Guixar. Sin embargo, aun agregando ambas dársenas viguesas, la posición de A Coruña como cabecera prioritaria de los trenes Avril hacia Madrid y nodo de enlace directo con Santiago y Ferrol afianza su mayor volumen circulatorio.",
+        "Esta divergencia mantiene abierto el debate entre agentes económicos y administraciones locales sobre la necesidad de equilibrar la malla horaria, especialmente en lo que atañe a las frecuencias matinales y a la interoperabilidad de las líneas directas con la meseta central."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — A Coruña moviliza el doble de trenes al día que Urzaiz",
+          "url": "https://www.atlantico.net/vigo/coruna-moviliza-doble-trenes-dia_1_20261217-4534464.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/62d0fbe6-d9fc-4a02-b8ee-97f8de77fa93_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario",
+      "chartId": "chartEjeAtlantico"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "La UDEF registra la sede de Vox durante diez horas y la Fiscalía Europea pide el suplicatorio contra Buxadé",
+      "shortSummary": "Agentes de la UDEF registraron durante más de diez horas la sede de Vox en busca de correos que acrediten un presunto desvío de fondos europeos. La Fiscalía Europea ha pedido un suplicatorio para investigar al eurodiputado Jorge Buxadé, quien defiende la legalidad de los contratos y denuncia una operación política.",
+      "longTitle": "Más de diez horas de registro de la UDEF en la sede de Vox por el 'caso Buxadé' tras la primera petición española de suplicatorio de la Fiscalía Europea",
+      "longLead": "La Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional volcó correos electrónicos e incautó contratos en la sede nacional de Vox dentro de unas diligencias abiertas hace un año. La investigación, que aún no cuenta con imputados formales, provoca un cruce de lecturas sobre la inmunidad parlamentaria y el calendario político.",
+      "longParagraphs": [
+        "La sede central de Vox fue escenario de un registro de más de diez horas por parte de agentes de la UDEF bajo la dirección de la Fiscalía Europea. El objetivo de la diligencia era recabar correos electrónicos y contratos laborales vinculados a los asistentes contratados por la delegación del partido en el Parlamento Europeo. Según coinciden varios medios, las pesquisas se iniciaron hace aproximadamente un año —en 2025— y todavía no existen personas formalmente imputadas en la causa.",
+        "<h4 class=\"article-subhead\">Los presuntos delitos y un trámite inédito en España</h4>La Fiscalía Europea investiga si se produjeron delitos de fraude contra el presupuesto general de la Unión Europea, malversación de fondos públicos (el uso de dinero público para fines distintos a los autorizados) y falsedad documental en la contratación de asesores. De forma paralela, el organismo comunitario ha solicitado por primera vez en España un suplicatorio contra un representante español, el eurodiputado Jorge Buxadé, para poder levantar su inmunidad parlamentaria y continuar la instrucción. Diversos análisis jurídicos señalan paralelismos en el mecanismo procesal con el caso del expresidente catalán Carles Puigdemont y en el fondo de las acusaciones con la condena impuesta en 2025 a la dirigente francesa Marine Le Pen por desviar fondos de la Eurocámara hacia actividades internas de su partido.",
+        "<h4 class=\"article-subhead\">La defensa de Buxadé y el cruce de posturas</h4>Ante la actuación policial y fiscal, Jorge Buxadé defendió la legalidad de todos los contratos bajo examen y sostuvo que «todos los trabajadores contratados como asistentes locales trabajan para Vox en Europa». Tanto el dirigente como su formación enmarcan el caso en una supuesta «persecución» de «poderes europeos» y sugieren que el momento elegido busca interferir en las conversaciones que el partido mantiene con el Partido Popular para la formación de un nuevo Ejecutivo. Mientras medios progresistas subrayan la gravedad de los indicios recabados en el volcado informático, otras cabeceras destacan el carácter inédito del procedimiento y la ausencia actual de imputaciones formales."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Fiscalía Europea y qué significa un suplicatorio?",
+        "text": "La Fiscalía Europea es un organismo independiente de la Unión Europea encargado de investigar y perseguir delitos que perjudican al dinero comunitario, como fraudes con subvenciones o fondos del Parlamento Europeo. Un suplicatorio es la petición formal que un tribunal o fiscalía envía a una cámara legislativa para que retire temporalmente la inmunidad parlamentaria —la protección legal que impide juzgar sin permiso a un diputado o eurodiputado— y permita investigarlo."
+      },
+      "whoIsWho": [
+        {
+          "name": "Jorge Buxadé",
+          "role": "Jefe de la delegación de Vox en el Parlamento Europeo",
+          "desc": "Eurodiputado y dirigente de Vox sobre quien la Fiscalía Europea ha solicitado el levantamiento de la inmunidad parlamentaria por la contratación de asistentes locales.",
+          "wiki": "https://es.wikipedia.org/wiki/Jorge_Buxad%C3%A9",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/MEP_Jorge_Buxad%C3%A9_Villalba.jpg/330px-MEP_Jorge_Buxad%C3%A9_Villalba.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>Los delitos bajo lupa:</strong> El <em>fraude contra el presupuesto de la UE</em> evalúa si dinero asignado por Bruselas exclusivamente para tareas parlamentarias se destinó en realidad a gastos de partido en España. La <em>falsedad documental</em> analiza si los contratos o partes de trabajo reflejaban una actividad real o ficticia.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Más de 10 horas de registro en la sede de Vox",
+          "url": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html"
+        },
+        {
+          "name": "El Mundo — El 'caso Buxadé', sin precedentes en España",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b244c6b21efa0fd518b45df.html"
+        },
+        {
+          "name": "El Mundo — Respuesta de Buxadé sobre los asistentes locales",
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b24432de85ece18258b45bb.html"
+        },
+        {
+          "name": "La Vanguardia — Buxadé vincula la actuación con la negociación",
+          "url": "https://www.lavanguardia.com/politica/20261218/11711634/buxade-cree-actuacion-fiscalia-intenta-afectar-negociaciones-pp.html"
+        },
+        {
+          "name": "El Periódico — Investigación por fraude, malversación y falsedad",
+          "url": "https://www.elperiodico.com/es/politica/20261218/vox-lawfare-investigacion-buxade-negociacion-137611321?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "elDiario.es — Volcado de correos e incautación de contratos",
+          "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html"
+        },
+        {
+          "name": "elDiario.es — Levantamiento de inmunidad y caso Le Pen",
+          "url": "https://www.eldiario.es/politica/consiste-levantamiento-inmunidad-buxade-parece-caso-condeno-le-pen_1_13744831.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/XEBTUSJ7SZHTJI6Z4O7BPVADSM.JPG?auth=866252c62b2a68f49897dbdae1aa01a23cc9a98fa8a73ad48b9aad4f636cbe6a",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "PP y Vox dividen el traspaso de poderes en La Moncloa mientras la inmigración y Bruselas tensan el diálogo",
+      "shortSummary": "El PP y Vox mantuvieron una reunión en La Moncloa con el Gobierno en funciones para dividir el traspaso de poderes en mesas técnicas sobre economía y política exterior. Mientras la «remigración» centra sus conversaciones, las exigencias populares sobre el gasto plurianual han frenado acuerdos presupuestarios en Bruselas y en Sevilla.",
+      "longTitle": "El traspaso de poderes en La Moncloa arranca sin pacto entre PP y Vox y con fricciones sobre inmigración y el presupuesto europeo",
+      "longLead": "Representantes populares y de Vox acudieron conjuntamente a La Moncloa pese a no haber cerrado todavía un acuerdo de investidura ni de Gobierno. Las dos formaciones encapsulan el 'caso Buxadé' fuera de la mesa mientras los choques programáticos y los plazos europeos añaden presión.",
+      "longParagraphs": [
+        "La secretaria general adjunta de Vox, Montserrat Lluis, participó junto al Partido Popular en la cita celebrada en el Palacio de La Moncloa con el Gobierno en funciones para organizar el traspaso de poderes. Según informó la prensa presente, las delegaciones salieron sin acuerdos cerrados, aunque pactaron dividir el proceso en reuniones técnicas específicas centradas en economía y política exterior. Desde el Ejecutivo en funciones explicaron que preparan dosieres con los principales expedientes abiertos y un documento para responder a las 93 peticiones planteadas.",
+        "<h4 class=\"article-subhead\">La «remigración», el bloqueo local y el efecto en la UE</h4>De forma paralela al encuentro institucional, las conversaciones bilaterales entre el PP y Vox atraviesan una fase más exigente, según reconocen los propios negociadores. El foco de la discusión se ha desplazado hacia la denominada «remigración», un término político utilizado para plantear políticas de retorno de inmigrantes a sus países de origen. Esta falta de acuerdo en Madrid ya repercute en el ámbito municipal: en Sevilla, el presupuesto del Ayuntamiento permanece congelado a la espera de que ambos socios desbloqueen la negociación nacional.",
+        "<h4 class=\"article-subhead\">Distanciamiento ante el frente judicial y debate comunitario</h4>En el plano político, la dirección del Partido Popular ha optado por aislar su negociación con Vox del registro judicial por el 'caso Buxadé'. Fuentes populares señalan que «no es cosa nuestra» y apuntan que, como mucho, el eurodiputado quedaría fuera de un eventual Consejo de Ministros. Al mismo tiempo, la petición popular de que el Gobierno en funciones no adopte compromisos de gasto «plurianuales» —es decir, partidas comprometidas para varios ejercicios seguidos— ha retrasado la negociación del presupuesto europeo, una postura que, según fuentes comunitarias citadas por medios progresistas, ha generado malestar en varias capitales de la Unión."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un Gobierno en funciones y el traspaso de poderes?",
+        "text": "Un Gobierno en funciones es el Ejecutivo que sigue administrando los asuntos diarios del país tras unas elecciones mientras se forma el nuevo Gobierno, pero con sus poderes limitados por ley para no hipotecar al siguiente ejecutivo. El traspaso de poderes consiste en reuniones técnicas para entregar informes sobre expedientes urgentes, cuentas públicas y compromisos internacionales."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El alcance del «gasto plurianual»:</strong> En las instituciones europeas, muchos programas de inversión y cohesión requieren aprobar techos de gasto a varios años vista. Limitar la capacidad de decisión de un Ejecutivo en funciones en estas mesas busca evitar compromisos a largo plazo antes del relevo, pero puede ralentizar acuerdos que requieren unanimidad o plazos cerrados en Bruselas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Traspaso de poderes en La Moncloa",
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html"
+        },
+        {
+          "name": "El País — El PP aísla su negociación del 'caso Buxadé'",
+          "url": "https://elpais.com/espana/2026-12-18/el-pp-aisla-su-negociacion-con-vox-de-la-investigacion-del-caso-buxade.html"
+        },
+        {
+          "name": "La Vanguardia — La «remigración» acapara las conversaciones",
+          "url": "https://www.lavanguardia.com/politica/20261218/11711398/remigracion-acapara-foco-conversaciones-pp-vox.html"
+        },
+        {
+          "name": "elDiario.es — Las exigencias del PP frenan decisiones en la UE",
+          "url": "https://www.eldiario.es/politica/exigencias-pp-gobierno-funciones-frenan-toma-decisiones-fundamentales-ue_1_13741758.html"
+        },
+        {
+          "name": "El Confidencial — El diálogo en Madrid congela el presupuesto de Sevilla",
+          "url": "https://www.elconfidencial.com/espana/andalucia/2026-12-18/la-negociacion-de-pp-y-vox-en-madrid-congela-el-presupuesto-en-sevilla-a-la-espera-de-la-pugna-electoral_4486886/"
+        },
+        {
+          "name": "El Periódico — Presencia de Vox en La Moncloa sin pacto cerrado",
+          "url": "https://www.elperiodico.com/es/opinion/20261218/prueba-institucional-vox-buxade-moncloa-articulo-gemma-martinez-137613377?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975273832925.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Puigdemont vuelve de forma presencial al pleno del Parlament tras nueve años y se reúne con Salvador Illa",
+      "shortSummary": "El líder de Junts, Carles Puigdemont, participa este viernes de forma presencial en un pleno del Parlament de Cataluña por primera vez desde 2017. En la sesión aclarará si conserva su escaño de diputado y, posteriormente, mantendrá una reunión institucional a las 14:00 horas con el presidente Salvador Illa.",
+      "longTitle": "Carles Puigdemont regresa presencialmente al pleno del Parlament después de nueve años para despejar su futuro como diputado",
+      "longLead": "La cámara catalana vive una jornada de gran simbolismo político con la primera asistencia física del líder de Junts a una sesión plenaria desde 2017. El programa incluye un encuentro oficial por la tarde con el jefe del Govern en el Palau de la Generalitat.",
+      "longParagraphs": [
+        "El Parlament de Cataluña acoge este viernes la reaparición presencial de Carles Puigdemont en un pleno de la cámara autonómica, un hecho que no se producía desde el año 2017. Durante la jornada parlamentaria, el dirigente de Junts per Catalunya resolverá la incógnita política que ha mantenido abierta en las últimas semanas sobre si continúa ejerciendo como diputado autonómico o si renuncia a su acta.",
+        "<h4 class=\"article-subhead\">Reunión institucional en el Palau de la Generalitat</h4>Más allá de su intervención en el hemiciclo, la agenda del día contempla un paso institucional relevante a las 14:00 horas. A esa hora está prevista una reunión entre Carles Puigdemont y el presidente de la Generalitat, Salvador Illa, en la sede del Ejecutivo catalán, el Palau de la Generalitat.",
+        "El encuentro entre el jefe del Govern socialista y el líder de la principal fuerza de la oposición independentista se produce en un momento de reacomodo en la política catalana y estatal, marcado por la definición de las relaciones institucionales dentro de Cataluña y los equilibrios parlamentarios."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué diferencia hay entre el Parlament y el Palau de la Generalitat?",
+        "text": "El Parlament de Cataluña es el poder legislativo autonómico: la asamblea donde los diputados elegidos en las urnas debaten y aprueban las leyes catalanas. El Palau de la Generalitat, en cambio, es la sede del Gobierno autonómico (el poder ejecutivo), dirigido por el presidente de la Generalitat y sus consejeros."
+      },
+      "whoIsWho": [
+        {
+          "name": "Carles Puigdemont",
+          "role": "Líder de Junts per Catalunya",
+          "desc": "Expresidente de la Generalitat que regresa presencialmente a un pleno del Parlament por primera vez desde 2017.",
+          "wiki": "https://es.wikipedia.org/wiki/Carles_Puigdemont"
+        },
+        {
+          "name": "Salvador Illa",
+          "role": "Presidente de la Generalitat de Cataluña",
+          "desc": "Dirigente socialista y jefe del Ejecutivo catalán que recibe a Puigdemont en el Palau de la Generalitat.",
+          "wiki": "https://es.wikipedia.org/wiki/Salvador_Illa"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Puigdemont regresa al Parlament y se reúne con Illa",
+          "url": "https://www.lavanguardia.com/politica/20261218/11711384/puigdemont-resuelve-hoy-enigma-parlament-desvela-sigue-diputado.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b2460262990a.r_d.2118-1205-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "Andalucía desbloquea 120 millones para vivienda asequible tras el litigio competencial con el Ministerio",
+      "shortSummary": "La Junta de Andalucía dispondrá de 120 millones de euros adicionales para construir vivienda asequible y adaptar el Plan Estatal a su propia estrategia. El desbloqueo pone fin a meses de disputa competencial con el Ministerio de Vivienda en funciones, un choque que llegó a incluir amenazas de recursos ante el Constitucional.",
+      "longTitle": "Andalucía y el Ministerio encauzan el Plan Estatal de Vivienda con 120 millones más tras meses de choque competencial",
+      "longLead": "El acuerdo permite a la administración autonómica ajustar el plan diseñado por el Gobierno central saliente para impulsar vivienda asequible en la comunidad. La solución cierra una controversia jurídica que estuvo a punto de dirimirse en el Tribunal Constitucional.",
+      "longParagraphs": [
+        "La Junta de Andalucía podrá movilizar 120 millones de euros adicionales para promover vivienda asequible en la comunidad autónoma, al quedar desbloqueada la modificación del diseño inicial del Plan Estatal de Vivienda impulsado por el anterior Gobierno central, actualmente en funciones. Con este paso, el Ejecutivo andaluz obtiene margen para aplicar su propia estrategia territorial sobre el uso de los fondos.",
+        "<h4 class=\"article-subhead\">El trasfondo de una disputa institucional</h4>El entendimiento llega tras uno de los enfrentamientos competenciales más prolongados entre el Ejecutivo autonómico y el Ministerio de Vivienda en funciones. Durante los últimos meses, ambas administraciones intercambiaron acusaciones mutuas sobre los límites de gestión de las ayudas públicas, hasta el punto de plantear la posibilidad de acudir al Tribunal Constitucional para resolver quién debía fijar los criterios de ejecución.",
+        "La ministra de Vivienda en funciones, Isabel Rodríguez, había lamentado recientemente la dificultad para sostener los consensos previos en medio de la tensión política: «Vivimos en un tiempo tan loco, que incluso cuando llegamos a un acuerdo nos queremos pelear», señaló tras abogar por reconducir las posiciones. Mientras medios de corte conservador presentan el desenlace como una victoria de la Junta frente al Ministerio, las declaraciones oficiales del departamento estatal ponen el acento en la necesidad de preservar la cooperación institucional para agilizar la construcción de pisos asequibles."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo se reparten las competencias de vivienda entre Estado y autonomías?",
+        "text": "En España, la Constitución atribuye a las comunidades autónomas la competencia principal en urbanismo y vivienda, pero el Estado central puede aprobar planes generales de financiación y coordinar la economía general. Cuando ambas administraciones discrepan sobre los requisitos de un plan financiado con dinero estatal, suelen producirse conflictos competenciales."
+      },
+      "whoIsWho": [
+        {
+          "name": "Isabel Rodríguez",
+          "role": "Ministra de Vivienda en funciones",
+          "desc": "Titular del departamento estatal encargado del Plan Estatal de Vivienda durante el conflicto competencial con la Junta de Andalucía.",
+          "wiki": "https://es.wikipedia.org/wiki/Isabel_Rodr%C3%ADguez_Garc%C3%ADa",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Isabel_Rodr%C3%ADguez_2023_%28cropped%29.jpg/330px-Isabel_Rodr%C3%ADguez_2023_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>El papel del Tribunal Constitucional:</strong> Cuando una comunidad autónoma o el Gobierno central consideran que una norma invade sus atribuciones legales, pueden presentar un <em>recurso de inconstitucionalidad</em> o un conflicto de competencias ante el Tribunal Constitucional, el órgano encargado de interpretar la Carta Magna.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Andalucía consigue 120 millones más para vivienda asequible",
+          "url": "https://www.abc.es/espana/andalucia/andalucia-gana-pulso-ministerio-consigue-120-millones-20261218160652-nts.html"
+        },
+        {
+          "name": "ABC — La batalla de competencias que llegó al Constitucional",
+          "url": "https://www.abc.es/espana/andalucia/batalla-competencias-llevo-plan-estatal-vivienda-constitucional-20261218184152-nts.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/vivienda-rocio-diaz-isabel-rodriguez-ROUtDYgcHhalJ82iQWbk7jI-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-amargo",
+      "shortTitle": "Vuelco en el 'caso Álvaro': un testigo y la geolocalización permiten detener al sospechoso tras dos años",
+      "shortSummary": "La investigación por la muerte de Álvaro da un giro decisivo tras dos años de pesquisas con la detención del sospechoso, hijo del guardés de la finca donde apareció el cuerpo. El rastreo por geolocalización y el testimonio de un testigo que habló con él esa noche sustentan el arresto.",
+      "longTitle": "Un testigo clave y dos años de rastreo por geolocalización precipitan la detención del sospechoso del 'caso Álvaro'",
+      "longLead": "El arrestado, hijo de un guardés de la finca en la que fue hallado el cadáver, permaneció bajo vigilancia desde las primeras fases de la investigación. La falta de pruebas concluyentes había retrasado la actuación policial hasta la aparición de nuevos datos técnicos y testificales.",
+      "longParagraphs": [
+        "El conocido como 'caso Álvaro' ha experimentado un vuelco significativo tras veinticuatro meses de investigación reservada. Las fuerzas de seguridad han procedido a la detención del principal sospechoso de los hechos, un hombre que es hijo de un guardés de la finca donde apareció el cadáver hace dos años.",
+        "<h4 class=\"article-subhead\">Dos piezas decisivas tras meses de vigilancia</h4>Según la información publicada, los investigadores mantuvieron bajo vigilancia al ahora detenido desde los compases iniciales del caso, pero carecían hasta ahora de indicios sólidos suficientes para sostener su arresto ante el juzgado. El avance determinante se ha producido al cruzar los datos de geolocalización telefónica recopilados durante este tiempo con la declaración de un testigo directo.",
+        "Ese testigo ha aportado a los agentes el contenido de una conversación mantenida con el sospechoso sobre lo ocurrido aquella noche, en la que este le habría reconocido: «Estuve con él esa noche y tuvimos problemas». La combinación de esa declaración con el posicionamiento técnico de los dispositivos abre una nueva etapa judicial para esclarecer las circunstancias de la muerte."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Cómo funciona la geolocalización en una causa penal:</strong> La <em>geolocalización judicial</em> permite a los investigadores, siempre con autorización previa de un juez, consultar a qué antenas de telefonía móvil se conectó un teléfono o qué ubicación registró un sistema GPS a una hora concreta, lo que ayuda a reconstruir desplazamientos y contrastar versiones.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Vuelco en el caso Álvaro por un testigo y geolocalización",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b244217e9cf4a92788b4598.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975383565224.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La Audiencia Nacional interroga a la 'número dos' de Interior por la entrada masiva en Ceuta",
+      "shortSummary": "La jueza de la Audiencia Nacional María Tardón interroga este viernes a Aína Calvo, secretaria de Estado de Seguridad y número dos de Fernando Grande-Marlaska. La citación busca determinar si el Ministerio del Interior en funciones adoptó medidas preventivas ante los avisos previos a la entrada masiva en Ceuta.",
+      "longTitle": "La jueza Tardón toma declaración a la secretaria de Estado de Seguridad para aclarar las medidas previas en Ceuta",
+      "longLead": "La Audiencia Nacional examina la respuesta operativa del Ministerio del Interior en funciones ante las alertas recibidas antes de la entrada masiva de los días 30 y 31 de julio. La comparecencia de Aína Calvo busca fijar responsabilidades sobre la prevención en la frontera.",
+      "longParagraphs": [
+        "La magistrada de la Audiencia Nacional María Tardón interroga este viernes a Aína Calvo, secretaria de Estado de Seguridad y segunda autoridad del Ministerio del Interior en funciones por debajo de Fernando Grande-Marlaska. La comparecencia judicial tiene por objeto escuchar directamente las explicaciones del departamento gubernamental sobre la gestión fronteriza en Ceuta.",
+        "<h4 class=\"article-subhead\">El foco en los avisos previos de julio</h4>En concreto, el juzgado instruye diligencias para determinar si el Ejecutivo central adoptó medidas de prevención suficientes tras recibir avisos previos sobre la posibilidad de una entrada masiva en la ciudad autónoma, un episodio que finalmente se materializó durante los días 30 y 31 de julio.",
+        "La declaración de la responsable de Seguridad resulta clave para reconstruir la cadena de decisiones operativas y la coordinación policial desplegada en aquellas jornadas, diferenciando las alertas de inteligencia disponibles de los recursos efectivamente movilizados sobre el terreno."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Audiencia Nacional y qué papel cumple la Secretaría de Estado de Seguridad?",
+        "text": "La Audiencia Nacional es un tribunal español con sede en Madrid que investiga delitos de especial relevancia o repercusión en todo el territorio nacional. La Secretaría de Estado de Seguridad es el órgano del Ministerio del Interior que coordina directamente a la Policía Nacional y la Guardia Civil."
+      },
+      "whoIsWho": [
+        {
+          "name": "María Tardón",
+          "role": "Magistrada de la Audiencia Nacional",
+          "desc": "Jueza encargada de tomar declaración a la cúpula de Seguridad para esclarecer la actuación preventiva ante la entrada masiva en Ceuta.",
+          "wiki": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Tard%C3%B3n"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Periódico — La jueza Tardón interroga a la número dos de Marlaska",
+          "url": "https://www.elperiodico.com/es/politica/20261218/jueza-numero-dos-marlaska-medidas-avisos-entrada-masiva-ceuta-137607764?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/ff36eba3-e137-4485-801d-1aaa00c0f7b9_media-libre-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía El Periódico"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "Madrid habilita una plataforma de refuerzo para la PAU ante la huelga educativa en la región",
+      "shortSummary": "La Comunidad de Madrid pondrá en marcha una plataforma digital de refuerzo para los contenidos de la Prueba de Acceso a la Universidad (PAU) ante la huelga educativa en la región. El Ejecutivo autonómico expresa su inquietud por la preparación con la que el alumnado afrontará los exámenes de mayo.",
+      "longTitle": "La Comunidad de Madrid lanza una herramienta digital de apoyo para la selectividad frente al impacto de los paros docentes",
+      "longLead": "El Gobierno madrileño responde a la prolongación de la huelga educativa con un repositorio de contenidos orientado a los estudiantes de último curso de Bachillerato. La medida busca compensar la pérdida de clases lectivas antes de las pruebas universitarias de mayo.",
+      "longParagraphs": [
+        "La Comunidad de Madrid ha anunciado la puesta en marcha de una nueva plataforma digital destinada a reforzar los contenidos académicos de la Prueba de Acceso a la Universidad (PAU), conocida tradicionalmente como selectividad. La iniciativa responde al impacto que está teniendo la huelga educativa en los centros de la región sobre el desarrollo ordinario del temario.",
+        "<h4 class=\"article-subhead\">Preocupación por la convocatoria de mayo</h4>Al presentar la medida, la presidenta autonómica planteó públicamente en qué condiciones van a tener que examinarse el próximo mes de mayo los estudiantes que se han visto afectados por las jornadas de paro en las aulas. El Ejecutivo regional defiende la herramienta como un recurso complementario para garantizar que el alumnado disponga de materiales de estudio homogéneos.",
+        "La medida abre un debate práctico entre la continuidad pedagógica que reclama la administración madrileña y las reivindicaciones que motivan la convocatoria de huelga en el sector educativo, con la vista puesta en el calendario oficial de evaluación de final de curso."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué es la PAU:</strong> La <em>Prueba de Acceso a la Universidad (PAU)</em> es el examen que realizan los estudiantes tras completar el Bachillerato; su calificación, combinada con la nota media del instituto, determina el acceso a los distintos grados universitarios públicos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Plataforma para reforzar la PAU ante la huelga",
+          "url": "https://www.lavanguardia.com/local/madrid/20261218/11711628/ayuso-anuncia-plataforma-reforzar-contenidos-pau-huelga.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b246b0be54ba.r_d.1597-1022-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Una ley franquista impide retirar las condecoraciones a los tres mandos policiales condenados por 'Kitchen'",
+      "shortSummary": "Una ley de época franquista impide retirar las condecoraciones policiales a los tres mandos condenados por el 'caso Kitchen': los comisarios Pino, Villarejo y Gómez Gordo. Los tres recibieron estas medallas con gratificación económica durante el gobierno de Mariano Rajoy, pero la normativa vigente bloquea su revocación tras las condenas.",
+      "longTitle": "La ley vigente de 1964 bloquea la retirada de medallas con pensión a los comisarios condenados por el 'caso Kitchen'",
+      "longLead": "Las distinciones otorgadas a los comisarios Pino, Villarejo y Gómez Gordo durante la etapa de Mariano Rajoy llevan aparejada una compensación económica. Una norma preconstitucional aún en vigor impide revocar esos reconocimientos pese a las sentencias condenatorias.",
+      "longParagraphs": [
+        "Los tres mandos policiales condenados en el marco del 'caso Kitchen' —los comisarios Pino, José Manuel Villarejo y Gómez Gordo— conservan las condecoraciones policiales que les fueron concedidas durante el gobierno de Mariano Rajoy. La imposibilidad de retirarles esos honores responde a que la legislación española que regula las órdenes del mérito policial data de la época franquista y no contempla un mecanismo directo para revocarlas.",
+        "<h4 class=\"article-subhead\">Distinciones con impacto económico</h4>El alcance de estas condecoraciones trasciende el plano meramente honorífico, ya que las medallas recibidas por los tres comisarios llevan asociada una gratificación económica. Al seguir en vigor la normativa preconstitucional, ni las condenas judiciales firmes ni las resoluciones administrativas permiten anular automáticamente tanto el título como el beneficio pecuniario vinculado a la distinción.",
+        "La permanencia de esta ley reabre el debate jurídico sobre la necesidad de actualizar el régimen disciplinario y honorífico de los cuerpos de seguridad para adaptarlo a los estándares constitucionales actuales y permitir la retirada de medallas en casos de condena penal."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué fue el 'caso Kitchen' y qué implica una ley preconstitucional?",
+        "text": "El 'caso Kitchen' investigó una operación parapolicial presuntamente sufragada con fondos reservados del Ministerio del Interior para sustraer documentos comprometedores al extesorero del PP Luis Bárcenas. Una ley preconstitucional es una norma aprobada antes de la Constitución de 1978 que sigue aplicándose mientras no sea derogada o modificada por el Parlamento."
+      },
+      "whoIsWho": [
+        {
+          "name": "José Manuel Villarejo",
+          "role": "Excomisario de la Policía Nacional",
+          "desc": "Uno de los tres mandos policiales condenados por el 'caso Kitchen' cuya medalla con gratificación económica no puede retirarse con la ley actual.",
+          "wiki": "https://es.wikipedia.org/wiki/Jos%C3%A9_Manuel_Villarejo"
+        }
+      ],
+      "moreContext": "<p><strong>Cómo funcionan las medallas pensionadas:</strong> En la Policía Nacional existen condecoraciones —como la medalla al mérito policial con distintivo rojo— que conllevan un <em>incremento económico vitalicio</em> en la retribución o pensión del agente, motivo por el cual su retirada requiere una habilitación legal expresa.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Una ley franquista impide retirar las medallas de Kitchen",
+          "url": "https://elpais.com/espana/2026-12-18/una-ley-franquista-impide-retirar-las-condecoraciones-a-los-tres-mandos-de-la-policia-condenados-por-kitchen.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/DHTYGLHYZ5GDNIVZW5IO4SQQXE.jpg?auth=c49bc1ea77e22dbbfd8bbc7074e6f04333699d3d48711d728f58f19204d6bfd6",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "El Congreso de EE. UU. tumba por abrumadora mayoría el veto de Trump a la ley sobre los archivos de Epstein",
+      "shortSummary": "En una votación bipartidista sin precedentes en su segundo mandato, la Cámara de Representantes y el Senado anularon el veto impuesto por Donald Trump a la publicación de los expedientes clasificados de Jeffrey Epstein. La medida fuerza la desclasificación de documentos custodiados por el Departamento de Justicia.",
+      "longTitle": "Rebelión legislativa en Washington: el Capitolio deroga el veto presidencial y fuerza la apertura de los expedientes de Epstein",
+      "longLead": "Por primera vez en su segundo mandato presidencial, ambas cámaras del Congreso de Estados Unidos han votado de forma conjunta y abrumadora para revocar un veto de Donald Trump.",
+      "longParagraphs": [
+        "La Cámara de Representantes de Estados Unidos aprobó por 415 votos a favor y apenas cinco en contra la anulación formal del veto presidencial interpuesto por Donald Trump a la ley de transparencia sobre Jeffrey Epstein. La norma, respaldada minutos después por el Senado con idéntica contundencia, obliga al Departamento de Justicia a desclasificar y hacer públicos miles de folios con testimonios, registros de vuelos e informes de investigación acumulados durante años en torno a la red de tráfico del financiero fallecido en 2019.",
+        "<h4 class=\"article-subhead\">La fractura entre la Casa Blanca y la bancada conservadora</h4>Trump había firmado el veto a escasos minutos de que expirara el plazo legal para su entrada en vigor, alegando que la divulgación indiscriminada vulneraría la privacidad de víctimas inocentes y expondría a funcionarios públicos a litigios maliciosos. Sin embargo, líderes republicanos de comités clave desestimaron ese argumento, subrayando que el texto legislativo ya contempla tachaduras automáticas para datos de menores e identidades de víctimas protegidas, priorizando en cambio el derecho de la ciudadanía a conocer la actuación de las agencias federales.",
+        "La reacción del presidente no tardó en llegar: a través de un comunicado emitido a última hora, afirmó que «no tiene nada que ocultar» y que su oposición se ceñía a defectos técnicos del texto. Analistas parlamentarios destacan que esta fractura marca un punto de inflexión en la disciplina interna del Partido Republicano, evidenciando que ciertos expedientes de probidad institucional escapan ya al control unívoco de la disciplina presidencial."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la anulación de un veto presidencial?",
+        "text": "En el sistema institucional de Estados Unidos, el presidente puede vetar (bloquear) una ley aprobada por el Congreso. Para derrotar ese bloqueo y hacer que la ley entre en vigor de todos modos, la Constitución exige que dos tercios de ambas cámaras voten a favor de anularlo (override)."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de los Estados Unidos",
+          "desc": "Mandatario en su segundo mandato, cuyo veto a la desclasificación documental fue revocado por el poder legislativo.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump"
+        }
+      ],
+      "moreContext": "<p><strong>El alcance procesal de los archivos:</strong> Los documentos que ahora deberán ver la luz pública corresponden a diligencias federales del FBI y fiscalías de Nueva York y Florida. Aunque muchas piezas procesales ya se filtraron en litigios civiles previos, esta ley prohíbe las clasificaciones arbitrarias de seguridad nacional sobre informes policiales no juzgados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Trump veta la ley de Epstein y la Cámara vota anulación",
+          "url": "https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html"
+        },
+        {
+          "name": "El Mundo — El veto de Trump al caso Epstein abre brecha republicana",
+          "url": "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html"
+        },
+        {
+          "name": "ABC — El Congreso desafía a Trump y anula su veto a la ley Epstein",
+          "url": "https://www.abc.es/internacional/congreso-desafia-trump-anula-veto-ley-transparencia-20261217200528-nt.html"
+        },
+        {
+          "name": "BBC World — Trump says he has 'nothing to hide' after Congress overrides veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/DTT3STAAJ5FNFNISP2KS6GR4VI.jpg?auth=a0b1a263e2adb633cfe9b8536470156b41668e2c93dae888085c49957c83d203",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "El Tribunal Penal Internacional emite sus primeras órdenes de detención contra la cúpula militar de Venezuela",
+      "shortSummary": "La Sala de Cuestiones Preliminares de la Corte Penal Internacional ordenó la captura internacional de dos altos mandos de la contrainteligencia venezolana, Alexander Granko Arteaga e Iván Hernández Dala. Se les imputan crímenes de lesa humanidad sistemáticos contra disidentes políticos en centros clandestinos de detención.",
+      "longTitle": "Paso histórico en La Haya: la Corte Penal Internacional ordena el arresto de mandos de inteligencia militar venezolana",
+      "longLead": "La fiscalía del tribunal internacional formaliza sus primeras reclamaciones penales concretas en el marco de la investigación sobre detenciones arbitrarias, torturas y persecución sistemática en Venezuela.",
+      "longParagraphs": [
+        "La Corte Penal Internacional (CPI), con sede en La Haya, dictó este jueves órdenes internacionales de busca y captura contra dos figuras centrales del aparato de seguridad venezolano: el coronel Alexander Granko Arteaga, exjefe de la Unidad de Asuntos Especiales de la DGCIM, y el general Iván Hernández Dala, antiguo jefe de contrainteligencia militar y de la Guardia de Honor Presidencial. Los jueces consideran fundamentados los indicios de su responsabilidad individual directa en delitos de lesa humanidad.",
+        "<h4 class=\"article-subhead\">Fundamentos del dictamen judicial internacional</h4>El auto judicial señala la existencia de patrones continuados de detención ilegal, tortura física y psicológica, violencia sexual y tratos degradantes cometidos en instalaciones como Boleíta y sedes encubiertas. Según los magistrados, estos actos no constituyeron excesos individuales aislados, sino un engranaje coordinado orientado a silenciar, desarticular y amedrentar a opositores civiles, mandos militares disidentes y líderes comunitarios.",
+        "Esta resolución representa el mayor avance formal de la causa abierta sobre Venezuela en 2018. Jurídicamente, los 124 Estados parte del Estatuto de Roma quedan ahora estrictamente obligados a arrestar y entregar a ambos oficiales si ingresan en sus respectivos territorios soberanos, cerrando drásticamente sus opciones de tránsito internacional mientras prosiguen los trámites del tribunal."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Corte Penal Internacional (CPI)?",
+        "text": "Es el único tribunal internacional permanente con capacidad para juzgar a individuos —no a países— acusados de los delitos más graves contra la humanidad: genocidio, crímenes de guerra, agresión y crímenes de lesa humanidad. Opera bajo el Estatuto de Roma."
+      },
+      "whoIsWho": [
+        {
+          "name": "Karim Khan",
+          "role": "Fiscal Jefe de la Corte Penal Internacional",
+          "desc": "Jurista británico encargado de liderar las investigaciones y solicitar formalmente las órdenes de detención internacional.",
+          "wiki": "https://es.wikipedia.org/wiki/Karim_Khan"
+        }
+      ],
+      "moreContext": "<p><strong>El principio de complementariedad:</strong> La CPI solo interviene cuando constata que la justicia ordinaria del país concernido no tiene la voluntad o la capacidad real de investigar de forma genuina e imparcial a los máximos responsables de crímenes internacionales graves.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — El TPI dicta dos órdenes de arresto contra militares venezolanos",
+          "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html"
+        },
+        {
+          "name": "France 24 — CPI publica órdenes de captura contra exmandos venezolanos",
+          "url": "https://www.france24.com/es/video/20261218-cpi-publica-%C3%B3rdenes-de-captura-contra-dos-ex-altos-mandos-militares-venezolanos"
+        },
+        {
+          "name": "ABC — La CPI ordena detener a mandos de contrainteligencia venezolana",
+          "url": "https://www.abc.es/internacional/cpi-emite-orden-detencion-mayor-torturador-chavismo-20261217194734-nt.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/7BURI5U5BNA6VC6BCP2I7KX4TA.jpg?auth=341c1b9bf3a4b95563a727f5c559326d34bbaf45f56ec66593632a7384362603",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "El primer ministro británico Andy Burnham propone abolir la Cámara de los Lores y sustituirla por un Senado electo",
+      "shortSummary": "El Ejecutivo laborista de Reino Unido presentó un plan institucional a diez años para desmantelar la Cámara de los Lores, integrada por 800 miembros no electos. El proyecto busca instaurar un Senado territorial de representación proporcional, desatando un intenso debate constitucional sobre el equilibrio en Westminster.",
+      "longTitle": "Giro institucional en Westminster: el Gobierno británico impulsa la abolición definitiva de la milenaria Cámara de los Lores",
+      "longLead": "Andy Burnham defiende sustituir la histórica asamblea no electa de nobles y prelados por una cámara alta democrática con representación directa de las regiones y naciones del Reino Unido.",
+      "longParagraphs": [
+        "El primer ministro británico, Andy Burnham, detalló ante el Parlamento un programa de reformas estatales que incluye la supresión de la Cámara de los Lores, institución legislativa que hunde sus raíces en el siglo XIV. El modelo vigente cuenta con unos 800 pares vitalicios designados por la Corona a propuesta gubernamental, además de nobles hereditarios y 26 obispos anglicanos con derecho a voto parlamentario.",
+        "<h4 class=\"article-subhead\">Un Senado regional con representación proporcional</h4>El borrador legislativo contempla reemplazar esa estructura aristocrática por un Senado elegido mediante sufragio directo y reglas de proporcionalidad estricta, diseñado para dotar de voz vinculante a Inglaterra, Escocia, Gales e Irlanda del Norte. Los defensores del plan afirman que corregirá el déficit democrático de Westminster y equilibrará la toma de decisiones, habitualmente concentrada en el eje financiero y político londinense.",
+        "Por el contrario, bancadas conservadoras y diversos constitucionalistas han alertado de los riesgos de duplicidad y bloqueo institucional. Argumentan que dotar de legitimidad electoral a la cámara alta restará supremacía a la Cámara de los Comunes y fragmentará el proceso legislativo al otorgar un peso desproporcionado a formaciones minoritarias en detrimento de la estabilidad del Gobierno de turno."
+      ],
+      "beginnerBox": {
+        "title": "¿Cómo funciona la Cámara de los Lores?",
+        "text": "Es la cámara alta del Parlamento británico. A diferencia del Congreso o el Senado ordinario de la mayoría de democracias, sus miembros no son elegidos en elecciones ciudadanas, sino nombrados de por vida, conservando el poder de revisar y retrasar proyectos de ley."
+      },
+      "whoIsWho": [
+        {
+          "name": "Andy Burnham",
+          "role": "Primer ministro del Reino Unido",
+          "desc": "Líder laborista que encabeza el proyecto de descentralización y modernización de las instituciones británicas.",
+          "wiki": "https://es.wikipedia.org/wiki/Andy_Burnham"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "The New York Times — UK Leader Burnham Vows to Abolish House of Lords",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+        },
+        {
+          "name": "El País — El Gobierno británico defiende la abolición de la Cámara de los Lores",
+          "url": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html"
+        },
+        {
+          "name": "El Mundo — La reforma de la Cámara de los Lores amenaza el equilibrio de poder",
+          "url": "https://www.elmundo.es/internacional/2026/12/18/6b243834e9cf4a013c8b4580.html"
+        }
+      ],
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
+      "imageCaption": "Imagen vía The New York Times"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "La revista 'Science' declara la demostración matemática por inteligencia artificial como el gran hito científico del año",
+      "shortSummary": "La publicación científica más prestigiosa del mundo ha coronado los avances de la inteligencia artificial formal en matemáticas puras como el logro de 2026. Sistemas capaces de razonamiento axiomático estricto han resuelto conjeturas complejas y verificado teoremas esquivos que desafiaron a expertos humanos durante décadas.",
+      "longTitle": "De la predicción probabilística al rigor axiomático: la IA aplicada a las matemáticas conquista el premio de 'Science'",
+      "longLead": "La integración de modelos de lenguaje con motores de comprobación lógica formal ha transformado la matemática contemporánea, ganando el reconocimiento indiscutible de la comunidad científica.",
+      "longParagraphs": [
+        "La revista académica *Science* seleccionó formalmente la irrupción de herramientas de inteligencia artificial en la demostración y verificación matemática como el mayor hito científico de 2026. El comité evaluador fundamentó su elección en el salto cualitativo experimentado por modelos de razonamiento guiado, capaces de interactuar fluidamente con asistentes de pruebas lógicas como Lean para validar teoremas sin margen de error humano.",
+        "<h4 class=\"article-subhead\">El salto desde la aproximación hacia la prueba irrebatible</h4>A diferencia de los modelos generativos convencionales que predicen texto basándose en frecuencias estadísticas, estos sistemas combinan el aprendizaje por refuerzo profundo con la verificación deductiva automática. Esta arquitectura garantiza que cada paso intermedio satisfaga estrictamente los axiomas matemáticos establecidos, eliminando de raíz las falsas deducciones o alucinaciones computacionales.",
+        "El impacto práctico se ha hecho patente este curso en ramas que van desde la geometría algebraica hasta la optimización combinatoria y el diseño de algoritmos criptográficos. Aunque los matemáticos destacan que la intuición conceptual profunda sigue siendo una prerrogativa humana insustituible, reconocen que estos copilotos algorítmicos han acortado a semanas demostraciones que antes requerían generaciones completas de comprobaciones manuales."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la verificación formal en matemáticas?",
+        "text": "Es un método informático que comprueba si una deducción matemática es absolutamente correcta paso a paso, utilizando reglas lógicas básicas (axiomas). No admite ambigüedades ni suposiciones: cada afirmación debe estar matemáticamente demostrada."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Asistentes de demostración interactiva:</strong> Entornos como <em>Lean</em> o <em>Coq</em> actúan como árbitros lógicos. El matemático o la IA propone la estructura del argumento y el software valida mecánicamente si la cadena deductiva carece de lagunas o inconsistencias.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — La IA que ha transformado las matemáticas, hito del año",
+          "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/R73KLWTIY5AXJFOD5KJOJYRTV4.jpg?auth=a610005b04f4b5c2f40230555fe6dd205b584d949390fff4d7f1b6f930f113bd",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "Tensión en el Senado de EE. UU. por la filtración de microchips avanzados de Nvidia hacia empresas chinas",
+      "shortSummary": "El secretario de Comercio, Howard Lutnick, compareció ante un comité senatorial para responder por las rutas clandestinas de suministro de procesadores de inteligencia artificial a Pekín. Legisladores de ambos partidos acusaron al Departamento de laxitud inspectora en plena guerra tecnológica de semiconductores.",
+      "longTitle": "Comparecencia de alto voltaje en Washington: el control de exportaciones de chips a China acorrala a Comercio",
+      "longLead": "Senadores demócratas y republicanos interrogan al Gobierno por la incapacidad de frenar la triangulación comercial que permite a China acceder a circuitos integrados de última generación.",
+      "longParagraphs": [
+        "El secretario de Comercio estadounidense, Howard Lutnick, protagonizó una tensa audiencia en el Capitolio en la que rechazó de plano las acusaciones sobre falta de celo fiscalizador respecto al desvío de procesadores de IA fabricados por Nvidia. Durante el interrogatorio, senadores de los dos partidos exhibieron informes aduaneros que demuestran la llegada recurrente de chips de arquitectura avanzada a centros de supercomputación en territorio chino mediante sociedades pantalla situadas en el Sudeste Asiático y Oriente Medio.",
+        "<h4 class=\"article-subhead\">Fricciones entre la regulación federal y la cadena de suministro</h4>Lutnick defendió la labor de la Oficina de Industria y Seguridad (BIS), calificando de infundadas las alegaciones de inacción y anunciando imputaciones federales inminentes contra individuos vinculados a redes de intermediación ilícita. No obstante, los legisladores reprocharon que las actuales licencias de exportación contienen vacíos regulatorios que los gigantes tecnológicos aprovechan para comercializar variantes adaptadas técnicamente en el límite de los umbrales de potencia permitidos.",
+        "El debate de fondo refleja la creciente dificultad técnica y diplomática de levantar muros comerciales a componentes microscópicos de altísimo valor añadido. Mientras Washington intenta asfixiar el avance militar y algorítmico chino, la industria de semiconductores advierte de las pérdidas de ingresos multimillonarias que comprometen su propia capacidad de reinversión en investigación e innovación nacional."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué son tan codiciados estos chips?",
+        "text": "Los microchips o procesadores gráficos avanzados (GPU) no solo sirven para videojuegos: son el motor de cálculo indispensable para entrenar modelos de inteligencia artificial y operar sistemas de radar, criptografía y ciberdefensa de vanguardia."
+      },
+      "whoIsWho": [
+        {
+          "name": "Howard Lutnick",
+          "role": "Secretario de Comercio de Estados Unidos",
+          "desc": "Responsable gubernamental de aplicar los controles de exportación y la política comercial estratégica frente a China.",
+          "wiki": "https://es.wikipedia.org/wiki/Howard_Lutnick",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/330px-Howard_Lutnick_2025.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — El secretario de Comercio de EE.UU. comparece por la fuga de chips",
+          "url": "https://www.abc.es/internacional/secretario-comercio-eeuu-afirma-alice-huang-imputada-20261217155454-nt.html"
+        },
+        {
+          "name": "BBC World — US commerce secretary rejects blame for Nvidia chips to China",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/17/1520732971-U40929048870CHH-1200x840@diario_abc.JPG",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "La OMS y las autoridades del Congo redoblan esfuerzos para evitar la llegada de un brote de ébola a Kinshasa",
+      "shortSummary": "Equipos epidemiológicos despliegan cordones sanitarios a lo largo del corredor fluvial del río Congo ante el avance de un brote vírico de ébola. La principal prioridad sanitaria consiste en frenar la propagación antes de que alcance la capital, una metrópoli de 17 millones de habitantes.",
+      "longTitle": "Alerta sanitaria internacional: carrera contrarreloj para frenar el avance del ébola hacia la capital congoleña",
+      "longLead": "Organismos internacionales refuerzan los protocolos de vacunación en anillo y el rastreo de contactos fluviales ante el riesgo de contagio masivo en grandes áreas urbanas.",
+      "longParagraphs": [
+        "Equipos médicos de emergencia y especialistas de la Organización Mundial de la Salud intensificaron este viernes sus intervenciones en las provincias ribereñas de la República Democrática del Congo. El objetivo prioritario es contener la cadena de transmisión del virus del Ébola que avanza por el curso del río Congo, principal arteria de transporte comercial hacia Kinshasa, cuya densa población de más de 17 millones de personas supondría un escenario de contención de extrema complejidad logística.",
+        "<h4 class=\"article-subhead\">Desafíos operativos en la vacunación en anillo</h4>La estrategia sobre el terreno descansa en la vacunación selectiva de todos los contactos directos e indirectos de los pacientes confirmados, empleando el fármaco rVSV-ZEBOV. No obstante, las brigadas sanitarias afrontan severas barreras de infraestructura: la necesidad de mantener la cadena de ultracongelación a menos de 70 grados bajo cero en zonas selváticas sin suministro eléctrico estable dificulta la celeridad de las inoculaciones.",
+        "A ello se suma la dispersión de pasajeros que utilizan barcazas informales para desplazarse por la cuenca fluvial, evadiendo los puestos de control de temperatura y síntomas establecidos en los puertos intermedios. Las autoridades han instado a reforzar la cooperación comunitaria para la notificación temprana de fiebres hemorrágicas antes de que las personas afectadas busquen atención en clínicas no preparadas de la periferia urbana."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la vacunación en anillo?",
+        "text": "Es una técnica de salud pública que consiste en vacunar no a toda la población, sino exclusivamente al círculo cercano de una persona infectada (familiares y contactos) y a los contactos de estos. Forma un 'anillo' inmunológico que corta el avance del virus."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El virus del Ébola:</strong> Es un filovirus transmitido por contacto estrecho con fluidos corporales de personas o animales infectados (como murciélagos frugívoros). Provoca fiebre severa, debilidad muscular intensa y fallos multiorgánicos con elevadas tasas de letalidad.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "The New York Times — Ebola Outbreak in Congo Threatens Major City",
+          "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html"
+        }
+      ],
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00int-ebola-threat-promo/00int-ebola-threat-2-gzcb-mediumSquareAt3X.jpg",
+      "imageCaption": "Imagen vía The New York Times"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "Triboluminiscencia: por qué despegar cinta adhesiva en el vacío genera rayos X capaces de radiografiar un dedo",
+      "shortSummary": "Un fenómeno físico desconcertante demuestra que separar cinta adhesiva corriente a oscuras genera pequeños destellos de luz visible. Al replicar el proceso en condiciones de vacío, la energía liberada se multiplica hasta emitir ráfagas de rayos X con potencia suficiente para obtener imágenes médicas.",
+      "longTitle": "Física en la mesa de trabajo: la sorprendente emisión de rayos X provocada al desenrollar cinta adhesiva",
+      "longLead": "La ruptura mecánica de enlaces químicos y la transferencia súbita de electrones convierten un simple rollo de celofán en un inesperado emisor de radiación electromagnética de alta energía.",
+      "longParagraphs": [
+        "Si alguna vez has despegado con rapidez un trozo de cinta de embalar o cinta adhesiva común en una habitación completamente a oscuras, es muy probable que hayas percibido una débil línea de luz azulada en el punto exacto donde el adhesivo se separa del plástico. Este efecto óptico recibe el nombre de triboluminiscencia, un fenómeno físico conocido desde hace siglos en minerales como el cuarzo o al triturar cristales de azúcar en la boca.",
+        "<h4 class=\"article-subhead\">De un leve resplandor azul a la radiación ionizante</h4>Lo que parecía una simple curiosidad visual dio un giro radical cuando físicos de la Universidad de California (UCLA) decidieron monitorizar el desprendimiento de la cinta dentro de una cámara de vacío. Al eliminar las moléculas de aire circundante, las cargas electrostáticas acumuladas durante la separación del pegamento ya no se disipan lentamente en el gas, sino que forman una diferencia de potencial descomunal de decenas de miles de voltios en una distancia milimétrica.",
+        "Los electrones acelerados cruzan ese vacío microscópico e impactan contra la superficie opuesta de la cinta a velocidades próximas a la luz. Al frenar súbitamente contra los átomos de la película plástica, liberan su energía en forma de radiación de frenado (*bremsstrahlung*), generando pulsos de rayos X lo bastante potentes y continuos como para registrar la estructura ósea de un dedo humano en una placa radiológica convencional."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la triboluminiscencia?",
+        "text": "Es la emisión de luz producida al romper, frotar, rayar o desgarrar un material sólido. Al fracturarse los enlaces químicos, se separan cargas positivas y negativas que, al recombinarse violentamente, liberan fotones (partículas de luz)."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Muy Interesante — Fenómenos físicos cotidianos y triboluminiscencia",
+          "url": "https://muyinteresante.okdiario.com/ciencia/que-ocurre-cerebro-mente-en-blanco.html"
+        }
+      ],
+      "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/que-ocurre-cerebro-mente-en-blanco-og.jpg",
+      "imageCaption": "Imagen vía Muy Interesante"
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "k-afe",
+      "shortTitle": "El thriller psicológico y judicial que no te puedes perder: la brillantez estratégica de 'Stranger' ('Secret Forest')",
+      "shortSummary": "Para amantes de los rompecabezas cerebrales y las tramas de ajedrez corporativo, 'Stranger' se mantiene como el estándar supremo del thriller surcoreano en Netflix. Una conspiración institucional diseccionada con frialdad lógica por un fiscal carente de empatía y una teniente de policía incorruptible.",
+      "longTitle": "Ajedrez forense contra las élites de Seúl: por qué 'Stranger' es una obra maestra del guion deductivo",
+      "longLead": "Lejos de los efectismos habituales, esta producción de la guionista Lee Soo-yeon construye una intriga política milimétrica donde cada pista altera el equilibrio de poder en el sistema fiscal.",
+      "longParagraphs": [
+        "En el catálogo de thrillers criminales surcoreanos, *Stranger* (*Secret Forest*, disponible en Netflix) destaca por su madurez formal y la ausencia deliberada de melodrama. La historia sigue a Hwang Si-mok, un fiscal de distrito con hipersensibilidad auditiva que, tras una cirugía cerebral en la infancia, perdió la capacidad de experimentar empatía o afecto convencional, obligándole a procesar el mundo mediante una lógica deductiva impecable e imperturbable.",
+        "<h4 class=\"article-subhead\">Un homicidio que destapa la metástasis del soborno judicial</h4>Lo que arranca como el asesinato en apariencia fortuito de un empresario arruinado revela rápidamente un entramado de cohecho, tráfico de influencias y extorsión que vincula a las altas esferas de la Fiscalía General con los grandes conglomerados industriales (*chaebols*). Acompañado por la inspectora Han Yeo-jin (encarnada con extraordinaria calidez por Bae Doona), Si-mok debe desentrañar quién dentro de su propia oficina está manipulando los expedientes para encubrir la verdad.",
+        "La serie prescinde de persecuciones grandilocuentes y basa toda su tensión dramática en interrogatorios incisivos, lectura forense de documentos procesales y maniobras tácticas entre facciones que compiten por el control del Estado. Es una experiencia inmersiva indispensable para quienes aprecian los duelos de inteligencia donde ningún personaje es enteramente fiable."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Cho Seung-woo",
+          "role": "Actor protagonista",
+          "desc": "Intérprete consagrado de teatro musical y cine que encarna con rigor contenido al gélido fiscal Hwang Si-mok.",
+          "wiki": "https://es.wikipedia.org/wiki/Cho_Seung-woo"
+        },
+        {
+          "name": "Bae Doona",
+          "role": "Actriz coprotagonista",
+          "desc": "Reconocida figura internacional del cine surcoreano que interpreta a la carismática teniente Han Yeo-jin.",
+          "wiki": "https://es.wikipedia.org/wiki/Bae_Doona"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "El caso real donde la policía acusó a las víctimas: la fascinante investigación criminal de 'Pesadilla de un secuestro en California'",
+      "shortSummary": "Esta miniserie documental de tres episodios en Netflix examina la desaparición de Denise Huskins en Vallejo en 2015. Tras ser liberada, las autoridades y los medios la acusaron públicamente de inventar su secuestro imitando la película 'Perdida', hasta que una detective externa halló la verdad oculta.",
+      "longTitle": "El sesgo de confirmación policial llevado al límite: el caso de Denise Huskins en 'American Nightmare'",
+      "longLead": "Un true crime modélico que desmonta cómo los prejuicios institucionales y la prisa mediática pueden convertir a las víctimas de un crimen atroz en sospechosas de fraude.",
+      "longParagraphs": [
+        "En marzo de 2015, Aaron Quinn llamó a los servicios de emergencia de Vallejo (California) denunciando que intrusos con trajes de neopreno habían asaltado su hogar, sedándolo a él y secuestrando a su pareja, Denise Huskins, a cambio de un rescate económico. En lugar de activar los protocolos de rescate estándar, la policía local interrogó a Quinn durante horas asumiendo que había asesinado a su novia e inventado un relato inverosímil.",
+        "<h4 class=\"article-subhead\">El estigma mediático y la perseverancia de una detective</h4>Cuando Huskins reapareció con vida dos días después a más de 600 kilómetros de distancia, el departamento de policía ofreció una rueda de prensa declarando que el rapto era un engaño prefabricado para ganar notoriedad, apodando públicamente a la joven como la «Gone Girl de la vida real». La pareja fue condenada al ostracismo social y al acoso de la prensa sensacionalista sin que se aportara una sola prueba incriminatoria concluyente en su contra.",
+        "El documental de Felicity Morris y Bernadette Higgins (*El timador de Tinder*) detalla cómo el caso dio un vuelco providencial meses más tarde gracias a Misty Carausu, una detective de otro condado vecino que, investigando un asalto doméstico con un modus operandi idéntico, descubrió el escondite de un militar desmovilizado y graduado en Harvard que grababa meticulosamente sus asaltos organizados, forzando la admisión de culpa del FBI y las disculpas formales de las autoridades."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Cillian Murphy consolida su productora independiente para blindar historias de autor frente a las franquicias de Hollywood",
+      "shortSummary": "Tras el rotundo éxito de su etapa de premios, el actor irlandés afianza su compañía Big Things Films con proyectos autofinanciados y de escala media. La iniciativa busca ofrecer refugio creativo a dramaturgos y directores que priorizan la profundidad narrativa sobre los efectos especiales estandarizados.",
+      "longTitle": "Cine artesanal frente al algoritmo: el manifiesto productivo de Cillian Murphy con Big Things Films",
+      "longLead": "El oscarizado actor reivindica el regreso del drama cinematográfico para adultos con presupuestos contenidos y control autoral estricto.",
+      "longParagraphs": [
+        "Consagrado en la cima del reconocimiento de la industria audiovisual tras protagonizar hitos globales, Cillian Murphy ha decidido concentrar su capital profesional en consolidar su productora independiente Big Things Films, cofundada junto a su colaborador habitual Alan Moloney. La estrategia huye expresamente del modelo imperante de franquicias y secuelas serializadas que domina los estudios de Los Ángeles.",
+        "<h4 class=\"article-subhead\">Un refugio para el cine de ideas y presupuestos medios</h4>El intérprete sostiene que el cine contemporáneo sufre la extinción gradual de las películas de presupuesto medio (entre 10 y 30 millones de euros), estrato donde históricamente surgieron las obras más influyentes de la cinematografía moderna. Con adaptaciones literarias sobrias rodadas en localizaciones reales de Europa, Murphy defiende que existe un público adulto numeroso deseoso de narrativas complejas que confíen en la inteligencia del espectador.",
+        "Su enfoque ha despertado el elogio unánime de directores consagrados y nuevos creadores, quienes ven en esta plataforma un contrapeso necesario a la uniformidad temática generada por los algoritmos de las plataformas globales. Murphy insiste en que la rentabilidad cultural a largo plazo reside en la autenticidad y en preservar los tiempos de desarrollo pausados que la gran industria suele arrollar."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Cillian Murphy",
+          "role": "Actor y productor de cine",
+          "desc": "Reconocido intérprete irlandés galardonado internacionalmente, fundador de la productora Big Things Films.",
+          "wiki": "https://es.wikipedia.org/wiki/Cillian_Murphy"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": []
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Dirigida por Javier Calvo y Javier Ambrossi, esta producción española premiada en Cannes y reciente récord histórico con 20 candidaturas a los Premios Goya 2027 entrelaza memoria íntima, identidad y secretos familiares en un drama coral de gran ambición visual.",
+      "why": "Elegida por cerca de un centenar de críticos internacionales entre las mejores películas del año; una cita imprescindible del cine español reciente para disfrutar con calma en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "Drama histórico dirigido por Paweł Pawlikowski («Cold War», «Ida») y premiado en el Festival de Cannes que cierra su trilogía sobre la Guerra Fría tomando como eje la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Cine de autor sobrio, elegante y emocionalmente contenido cuya fotografía y puesta en escena brillan especialmente en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · IMAX",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Gran superproducción de Marvel Studios que reúne en el multiverso a distintas generaciones de los Vengadores, los 4 Fantásticos y veteranos de los X-Men como Ian McKellen en el papel de Magneto frente a una amenaza global.",
+      "why": "El estreno evento de la semana en taquilla; merece verse en pantalla de gran formato para apreciar la escala visual del despliegue.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · IMAX",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune 3",
+      "synopsis": "Nueva entrega de la saga de ciencia ficción épica en Arrakis que profundiza en las consecuencias políticas, espirituales y humanas del poder mesiánico en un universo al borde de la fractura.",
+      "why": "Junto con el estreno de Marvel, domina la cartelera de diciembre como gran espectáculo adulto de ciencia ficción pensado para la sala más grande posible.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona al quedar en el punto de mira del Estado.",
+      "why": "Tensión dramática sostenida e interpretaciones milimétricas en una de las películas europeas más premiadas de 2026.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller psicológico dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga contemporánea sin sustos ni violencia gratuita, sostenida por el magnetismo de su protagonista y un guion muy afilado.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los dilemas morales de sus personajes.",
+      "why": "Propuesta autoral con humor negro y réplicas brillantes ideal para saborear en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que dieron vida a sus partituras antes del olvido final del compositor.",
+      "why": "Una joya visual con un diseño sonoro extraordinario para disfrutar sin prisas en butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto en una sesión de tarde o noche.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, ironía histórica y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en la recta final de su temporada madrileña antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un joven con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía y la soledad en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que sigue agotando localidades en plena Gran Vía antes del estreno de su próximo montaje.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver agenda teatral ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios y estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Naturaleza Encendida: Alicia en el Jardín Botánico de la Complutense",
+      "synopsis": "Paseo nocturno iluminado inspirado en «Alicia en el País de las Maravillas» que transforma hasta el 10 de enero el Real Jardín Botánico Alfonso XIII con instalaciones lumínicas y sonoras al aire libre.",
+      "why": "Una experiencia visual tranquila y diferente para caminar sin prisas bajo los árboles iluminados en la recta final del otoño madrileño.",
+      "place": "Real Jardín Botánico Alfonso XIII (Av. Complutense, s/n, Moncloa, Madrid)",
+      "price": "Desde ~14 € – 18 € según franja",
+      "cta": "🍂 Ver detalles en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/naturaleza-encendida-jardin-botanico-complutense-alicia-entradas/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil se reúnen a lo largo del Paseo de Recoletos en una cita cultural al aire libre centrada en el diseño hecho a mano.",
+      "why": "Plan sosegado de paseo otoñal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales lejos de los centros comerciales.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo y pausado de otoño, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "🍂 Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde tranquila y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos ni actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    }
+  ]
+}
