@@ -1,0 +1,1501 @@
+{
+  "meta": {
+    "dateFull": "Sábado, 19 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "otono",
+    "seasonIcon": "🍂",
+    "seasonLabel": "Novedades de otoño"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "La Asamblea aprueba definitivamente las cuentas de la Comunidad de Madrid para 2027 dotadas con 32.911 millones de euros en una jornada marcada por la reapertura de la fuente de Cibeles."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "PP y Vox encaran la fase final de las negociaciones para la investidura mientras la borrasca Diane azota el litoral cantábrico y gallego con olas de hasta diez metros."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "Luigi Mangione es condenado a 35 años de cárcel en Nueva York por el asesinato del CEO de UnitedHealthcare mientras los republicanos del Congreso desafían a Donald Trump por el caso Epstein."
+    }
+  ],
+  "charts": {
+    "temperaturasMadrid": {
+      "title": "📊 Rango térmico previsto en Madrid",
+      "type": "bar",
+      "horizontal": false,
+      "unit": "°C",
+      "labels": [
+        "Máxima",
+        "Mínima"
+      ],
+      "values": [
+        13,
+        5
+      ],
+      "colors": [
+        "#d97706",
+        "#2563eb"
+      ]
+    },
+    "coberturaSalarialErte": {
+      "title": "📊 Cobertura salarial del ERTE en Stellantis Vigo",
+      "type": "bar",
+      "horizontal": true,
+      "unit": "%",
+      "labels": [
+        "Complemento salarial",
+        "Tramo no cubierto"
+      ],
+      "values": [
+        80,
+        20
+      ],
+      "colors": [
+        "#16a34a",
+        "#94a3b8"
+      ]
+    },
+    "soledadHogaresOurense": {
+      "title": "📊 Proporción de hogares con mayores solos en Ourense",
+      "type": "bar",
+      "horizontal": true,
+      "unit": "%",
+      "labels": [
+        "Mayores viviendo solos",
+        "Resto de hogares"
+      ],
+      "values": [
+        20,
+        80
+      ],
+      "colors": [
+        "#e11d48",
+        "#cbd5e1"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "te-economico",
+      "shortTitle": "La Asamblea aprueba los presupuestos regionales de 2027 dotados con 32.911 millones de euros",
+      "shortSummary": "El Parlamento autonómico dio luz verde definitiva a las cuentas públicas de la Comunidad de Madrid para 2027, con un incremento del 7,3%. El proyecto salió adelante con el respaldo de la mayoría absoluta parlamentaria y el rechazo en bloque de las formaciones de la oposición.",
+      "longTitle": "Luz verde definitiva a los Presupuestos de la Comunidad de Madrid para 2027 con 32.911 millones de euros",
+      "longLead": "La Asamblea de Madrid ha ratificado el proyecto presupuestario del Gobierno autonómico para el próximo ejercicio, marcado por el incremento del gasto en sanidad y educación frente a las críticas de la oposición por la falta de consenso.",
+      "longParagraphs": [
+        "El Pleno de la Asamblea de Madrid aprobó este viernes el proyecto de Ley de Presupuestos Generales de la Comunidad de Madrid para el ejercicio 2027. Las cuentas consolidadas alcanzan una cifra histórica de 32.911 millones de euros, lo que supone un incremento del 7,3% respecto al ejercicio anterior. La votación culminó con el respaldo del grupo mayoritario y el voto en contra de los grupos de Más Madrid, PSOE y Vox tras dos jornadas de debate parlamentario.",
+        "<h4 class=\"article-subhead\">Distribución del gasto y partidas prioritarias</h4>El documento económico asigna aproximadamente nueve de cada diez euros al área de servicios sociales fundamentales. En concreto, los departamentos de Sanidad y Educación concentran de forma combinada más de 20.000 millones de euros, mientras que el capítulo de infraestructuras y transportes contará con 1.942 millones orientados a actuaciones como las ampliaciones de la red de Metro de Madrid y el desarrollo de la Ciudad de la Justicia.",
+        "Durante el trámite legislativo, el grupo que sustenta al Ejecutivo autonómico incorporó únicamente 22 enmiendas parciales procedentes de los grupos parlamentarios de la oposición, que representan una reasignación presupuestaria cercana a los 380.000 euros sobre el total global. Los grupos de izquierda manifestaron su disconformidad durante la votación exhibiendo pulseras reivindicativas en defensa de la educación pública, censurando lo que definieron como un bloqueo sistemático a sus propuestas de redistribución.",
+        "Desde el Gobierno autonómico y el grupo popular se defendió la solvencia y estabilidad técnica del cuadro macroeconómico presentado, argumentando que las cuentas garantizan la calidad de los servicios esenciales sin elevar la presión impositiva regional y permitiendo afrontar los compromisos financieros de la próxima legislatura."
+      ],
+      "beginnerBox": {
+        "title": "Concepto A1: Enmiendas a la totalidad y parciales",
+        "text": "En el procedimiento parlamentario, una enmienda es una propuesta de modificación a un proyecto de ley. Las enmiendas a la totalidad buscan devolver el texto completo al Gobierno, mientras que las enmiendas parciales proponen cambiar artículos o partidas de dinero concretas sin invalidar el resto de la norma."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Trámite legislativo completado:</strong> Con la ratificación en el Pleno parlamentario, las cuentas autonómicas entrarán formalmente en vigor el 1 de enero de 2027, asegurando la continuidad administrativa de los programas de licitación y los calendarios de contratación de la Administración autonómica.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Ayuso impone su mayoría y aprueba los cuartos Presupuestos de la legislatura",
+          "url": "https://www.elmundo.es/madrid/2026/12/18/6b250eca21efa0422e8b457e.html"
+        },
+        {
+          "name": "ABC — La Comunidad de Madrid corona la legislatura con un presupuesto récord de 32.911 millones",
+          "url": "https://www.abc.es/espana/madrid/comunidad-madrid-corona-legislatura-presupuesto-record-32911-20261218135150-nt.html"
+        },
+        {
+          "name": "20minutos — El Presupuesto de Ayuso para 2027 añade 22 enmiendas de la oposición",
+          "url": "https://www.20minutos.es/madrid/presupuesto-ayuso-para-2027-anade-22-enmiendas-oposicion-movilizaran-380-000-euros-total-32-911-millones_7074730_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975921645313.png",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "La fuente de Cibeles reabre al público tras cinco meses de minuciosa restauración",
+      "shortSummary": "El monumento emblemático de Madrid ha quedado desprovisto de andamios tras una intervención integral de 400.000 euros financiada mediante mecenazgo. Los trabajos incluyeron limpieza química, sellado de fisuras e instalación de sensores de monitorización estructural.",
+      "longTitle": "La fuente de Cibeles reaparece restaurada e incorpora sensores telemáticos para vigilar su conservación",
+      "longLead": "Tras cinco meses de trabajos técnicos y una inversión de 400.000 euros sufragada por mecenazgo privado, la escultura de Ventura Rodríguez vuelve a quedar despejada en la plaza madrileña.",
+      "longParagraphs": [
+        "La fuente de Cibeles ha completado su proceso de rehabilitación estructural y estética, volviendo a lucir libre de lonas protectoras y andamiajes en la glorieta central de Madrid. La intervención sobre la efigie esculpida en 1782 se ha extendido a lo largo de cerca de cinco meses y ha contado con un presupuesto de casi 400.000 euros, cubierto de manera íntegra mediante un convenio de mecenazgo suscrito entre el Ayuntamiento de Madrid y la corporación cosmética L'Oréal.",
+        "<h4 class=\"article-subhead\">Limpieza, tratamiento hidrófugo y control telemático</h4>Los restauradores y técnicos de patrimonio aplicaron tratamientos específicos para eliminar las costras de polución y la degradación biológica acumulada en el mármol cárdeno de Montesclaros (Toledo). Las tareas incluyeron el sellado minucioso de microfisuras, la consolidación química de las áreas erosionadas por el agua tratada y la aplicación de una película protectora invisible de naturaleza hidrófuga que previene filtraciones y retarda la sedimentación de partículas contaminantes.",
+        "Como principal novedad técnica, los especialistas han alojado en la parte interna del carro de la diosa un sensor telemático dotado de inclinómetro y acelerómetro. Este dispositivo emitirá lecturas continuas hacia el servicio municipal de Conservación de Monumentos, permitiendo registrar variaciones milimétricas en la verticalidad de la talla o tensiones producidas por el flujo de tráfico rodado y eventos multitudinarios.",
+        "Una vez concluido este proyecto sobre el eje del Paseo del Prado, la Dirección General de Patrimonio Cultural del Ayuntamiento tiene previsto trasladar los equipos de diagnóstico a la contigua fuente de Apolo, conocida tradicionalmente como la fuente de las Cuatro Estaciones, para acometer una intervención preventiva semejante."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Ventura Rodríguez",
+          "role": "Arquitecto ilustrado español (1717-1785)",
+          "desc": "Figura capital del neoclasicismo en España, diseñó por encargo del rey Carlos III la reordenación monumental del Paseo del Prado, incluyendo las fuentes de Cibeles, Neptuno y Apolo.",
+          "wiki": "https://es.wikipedia.org/wiki/Ventura_Rodr%C3%ADguez"
+        }
+      ],
+      "moreContext": "<p><strong>Mecenazgo en patrimonio municipal:</strong> El uso de convenios de patrocinio regulados por la Ley de Mecenazgo permite canalizar recursos económicos de entidades privadas hacia la restauración de bienes del catálogo histórico municipal sin repercutir los costes sobre la caja pública.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La diosa Cibeles reaparece por Navidad tras cinco meses en quirófano",
+          "url": "https://www.elmundo.es/madrid/2026/12/19/6b257c1be85ecec3208b45a9.html"
+        },
+        {
+          "name": "ABC — Sensores y una capa impermeabilizante para proteger la recién restaurada Cibeles",
+          "url": "https://www.abc.es/espana/madrid/sensores-capa-impermeable-proteger-recien-restaurada-guapisima-20261218171728-nt.html"
+        },
+        {
+          "name": "20minutos — La Cibeles sale del taller con el mármol limpio, grietas selladas y un sensor",
+          "url": "https://www.20minutos.es/madrid/cibeles-sale-taller-con-marmol-limpio-grietas-selladas-un-sensor-tiempo-real-para-vigilar-posibles-inclinaciones_7075384_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976190230336.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "El Banco de España destinará 36 millones a restaurar el palacio de la Quinta de Torre Arias",
+      "shortSummary": "El palacio y las caballerizas de la histórica finca de San Blas-Canillejas se transformarán en un centro de divulgación financiera y de formación ciudadana. El acuerdo de cesión por 75 años preservará el uso público de sus 19 hectáreas de jardines protegidos.",
+      "longTitle": "La Quinta de Torre Arias acogerá el centro cultural y formativo del Banco de España tras una inversión de 36 millones",
+      "longLead": "El Ayuntamiento de Madrid cede los edificios históricos de la finca para albergar el Espacio Eureka a partir de 2030, manteniendo el acceso libre de los ciudadanos al conjunto botánico durante las obras.",
+      "longParagraphs": [
+        "El complejo palaciego y las antiguas caballerizas de la Quinta de Torre Arias, ubicado en el distrito de San Blas-Canillejas, experimentarán una transformación integral gracias a un acuerdo de cesión a largo plazo rubricado entre el Ayuntamiento de Madrid y el Banco de España. La institución bancaria pública destinará 36 millones de euros a la consolidación arquitectónica y adecuación museística de los inmuebles, que acumulaban décadas de deterioro y falta de uso continuado.",
+        "<h4 class=\"article-subhead\">Un polo cultural en el arco este metropolitano</h4>La concesión administrativa se extenderá durante un periodo inicial de 75 años. Los edificios históricos albergarán el denominado Espacio Eureka, un centro divulgativo orientado a la educación económica, la investigación histórica del sistema bancario y actividades formativas dirigidas a centros educativos y público general. El proyecto comenzará su ejecución en 2027 y proyecta su apertura formal al público hacia finales de 2030.",
+        "Desde el punto de vista patrimonial, el consistorio ha remarcado que las 19 hectáreas de jardines históricos y huertas protegidas que rodean las edificaciones permanecerán bajo titularidad y gestión municipal directa. A lo largo del trienio de obras de rehabilitación arquitectónica, los accesos del público a las zonas verdes continuarán habilitados en sus horarios ordinarios.",
+        "La culminación de esta iniciativa integrará Torre Arias en un eje patrimonial y paisajístico continuado en el este de la capital, conectando el enclave con la colindante Quinta de los Molinos y el histórico parque de El Capricho en Alameda de Osuna."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Conservación patrimonial y tipología de quinta:</strong> Las quintas de recreo periurbanas del siglo XIX en Madrid combinaban palacetes aristocráticos con explotaciones agrícolas y jardinería formal. Torre Arias es uno de los pocos ejemplos íntegros conservados en la corona urbana este tras su donación condicional a la ciudad.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es — El Banco de España transformará la Quinta de Torre Arias en un proyecto público que abrirá en 2030",
+          "url": "https://www.eldiario.es/madrid/somos/banco-espana-transformara-quinta-torre-arias-proyecto-publico-abrira-2030_1_13741878.html"
+        },
+        {
+          "name": "ABC — El 'museo financiero' de la Quinta de Torre Arias completará el eje artístico del este de Madrid",
+          "url": "https://www.abc.es/espana/madrid/museo-financiero-quinta-torre-arias-completara-eje-20261218010738-nt.html"
+        },
+        {
+          "name": "20minutos — El Banco de España rescata la Quinta de Torre Arias del deterioro",
+          "url": "https://www.20minutos.es/madrid/banco-espana-rescatara-quinta-torre-arias-deterioro-las-caballerizas-palacio-seran-un-museo-escuela-financiera_7074917_0.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/786c8c3e-2440-4871-8ec4-ecc7565c1a73_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Desmantelan una red que distribuía drogas sintéticas y fármacos mediante taquillas automáticas",
+      "shortSummary": "La Policía Nacional y la Guardia Civil neutralizaron un grupo criminal que elaboraba sustancias estupefacientes en domicilios de la región madrileña. El entramado utilizaba canales cifrados, VPN y puntos de consigna automática para eludir el contacto físico.",
+      "longTitle": "Operativo policial en Madrid contra un entramado que elaboraba estupefacientes y los vendía a través de 'lockers'",
+      "longLead": "Los investigadores han desmantelado laboratorios clandestinos y requisado sustancias químicas, precursores y material informático empleado para distribuir narcóticos de diseño de forma automatizada.",
+      "longParagraphs": [
+        "Las Fuerzas y Cuerpos de Seguridad del Estado culminaron en Madrid un operativo conjunto contra una organización especializada en la producción, adulteración y venta telemática de sustancias psicoactivas y mezclas farmacológicas ilícitas. Las intervenciones permitieron el desmantelamiento de varios laboratorios clandestinos instalados en inmuebles residenciales de la comunidad autónoma, donde se manipulaban compuestos precursores para sintetizar nuevas sustancias.",
+        "<h4 class=\"article-subhead\">Anonimato técnico y operativa automatizada</h4>La organización operaba bajo un esquema diseñado para suprimir el contacto visual o directo con los consumidores. Los pedidos se gestionaban a través de plataformas de mensajería cifrada y foros restringidos, respaldados por conexiones a través de redes virtuales privadas (VPN) y terminales telefónicos de prepago adquiridos bajo identidades falsificadas.",
+        "Para la entrega final de las mercancías, el grupo hacía uso sistemático de casilleros automáticos de paquetería ('lockers') situados en estaciones de servicio, centros comerciales y portales urbanos. El comprador recibía un código numérico tras formalizar el pago telemático, retirando el paquete sin intervención de intermediarios.",
+        "En los registros efectuados se incautaron básculas de precisión, prensas hidráulicas, reactivos químicos, diversas cantidades de sustancias estupefacientes listas para su consumo y material documental con simbología de ideología extremista que los detenidos guardaban en sus dependencias privadas."
+      ],
+      "beginnerBox": {
+        "title": "Concepto A1: Nuevas Sustancias Psicoactivas (NSP)",
+        "text": "Son compuestos químicos diseñados en laboratorios para replicar los efectos de drogas tradicionales como el cannabis, la cocaína o las anfetaminas, modificando ligeramente sus moléculas para intentar esquivar temporalmente los controles legales y las listas de sustancias fiscalizadas."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Cae una organización que fabricaba 'nuevas drogas' para vender por Internet",
+          "url": "https://www.elmundo.es/madrid/2026/12/18/6b252179e4d4d80a0c8b458c.html"
+        },
+        {
+          "name": "ABC — La red de camellos invisibles que mezclaban drogas y fármacos para venderlas a través de 'lockers'",
+          "url": "https://www.abc.es/espana/madrid/red-camellos-invisibles-mezclaban-drogas-farmacos-venderlas-20261219005647-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975986711055.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-maquina",
+      "shortTitle": "Movilidad madrileña: balance del túnel de Castellana y avances en el proyecto sur de la L11",
+      "shortSummary": "El nuevo paso subterráneo de la Castellana redujo hasta diez minutos ciertos itinerarios en su primera jornada operativa con tráfico intenso. Paralelamente, la Comunidad inicia el proyecto de la L11 de Metro hacia Leganés conectando con Metrosur.",
+      "longTitle": "El estreno del túnel subterráneo de Castellana y el replanteamiento técnico de la Línea 11 marcan el mapa de transportes",
+      "longLead": "Las primeras jornadas de circulación en el nuevo baipás de las Cuatro Torres conviven con la redacción del tramo sur de Metro hacia el barrio de Poza del Agua.",
+      "longParagraphs": [
+        "El área de Movilidad del Ayuntamiento de Madrid ha ofrecido los primeros datos de explotación del túnel subterráneo del norte del Paseo de la Castellana. Durante su jornada inaugural, la infraestructura canalizó un incremento de accesos del 194% en los ramales procedentes de la autovía del Norte (A-1), con ahorros medios de desplazamiento de entre 8 y 10 minutos para el tráfico pasante en dirección a Chamartín y el eje central.",
+        "<h4 class=\"article-subhead\">Ajustes viarios y nuevo trazado suburbano</h4>Pese a la fluidez registrada en los troncos principales del túnel, los servicios de tráfico registraron retenciones y confusión en las incorporaciones superficiales que dan servicio al entorno del Hospital Universitario La Paz y sus zonas de estacionamiento público, motivadas por la reorganización de carriles y la señalización provisional de las obras en superficie.",
+        "Simultáneamente, en el ámbito ferroviario, la Consejería de Transportes regional ha reactivado la tramitación administrativa del tramo sur de la Línea 11 de Metro. El departamento técnico ha iniciado la redacción del proyecto que enlazará la actual terminal de La Fortuna con el municipio de Leganés, dotando de una nueva parada al desarrollo de Poza del Agua y generando un transbordo con la Línea 12 (Metrosur).",
+        "Esta solución técnica sustituye de forma definitiva el corredor que contemplaba una conexión directa a través del aeródromo de Cuatro Vientos, alternativa que debió ser descartada tras los informes desfavorables y el veto de afección operativa emitido por el Ministerio de Defensa."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Reordenación de la L11 de Metro:</strong> El plan global persigue transformar la Línea 11 en una gran diagonal metropolitana que conecte el suroeste madrileño (Leganés) con el nordeste (Valdebebas) a través de nudos como Atocha y Conde de Casal.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Más coches, menos tiempo al volante y algún despistado en el estreno del túnel de Castellana",
+          "url": "https://www.elmundo.es/madrid/2026/12/18/6b2417bfe9cf4ade3b8b4574.html"
+        },
+        {
+          "name": "20minutos — La ampliación de la L11 de Metro hasta Leganés echa a andar: creará estación en Poza del Agua",
+          "url": "https://www.20minutos.es/madrid/ampliacion-l11-hasta-leganes-echa-andar-creara-una-nueva-estacion-poza-agua-otra-conexion-con-metrosur_7075005_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975276660280.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "Vecinos y ecologistas se movilizan contra el plan que revisa el perímetro de la Casa de Campo",
+      "shortSummary": "Plataformas vecinales y asociaciones conservacionistas protestan este domingo ante la propuesta administrativa de ajustar la zona de amortiguamiento del parque histórico. Alertan sobre el riesgo de urbanización en parcelas periféricas del pulmón verde.",
+      "longTitle": "Colectivos sociales y ambientales convocan protestas ante la modificación del régimen de protección de la Casa de Campo",
+      "longLead": "Diversas organizaciones ciudadanas reclaman el mantenimiento íntegro del perímetro histórico protegido del parque ante la posible recalificación o desarrollo de áreas colindantes.",
+      "longParagraphs": [
+        "Diversas asociaciones de vecinos de los distritos de Moncloa-Aravaca y Latina, en coordinación con plataformas ecologistas de la región madrileña, han convocado este fin de semana movilizaciones públicas contra la propuesta de modificación del régimen de delimitación de la Casa de Campo y sus áreas de amortiguamiento ambiental.",
+        "<h4 class=\"article-subhead\">Régimen de protección y controversia urbanística</h4>La Casa de Campo goza de la consideración legal de Bien de Interés Cultural (BIC) en la categoría de Sitio Histórico. El desacuerdo entre las entidades sociales y las administraciones competentes radica en el alcance geográfico de la franja periférica de salvaguarda, que establece restricciones directas sobre el tipo de actividades, densidades y edificaciones permitidas en los bordes lindantes con el tejido residencial urbano.",
+        "Los portavoces de las entidades convocantes sostienen que reducir o flexibilizar el perímetro de exclusión facilitará la concesión de licencias para proyectos inmobiliarios o terciarios de gran impacto visual y paisajístico en los límites del bosque, alterando la flora autóctona y los corredores biológicos que conectan el parque con el río Manzanares y el Monte de El Pardo.",
+        "Por su parte, los responsables técnicos del planeamiento urbanístico argumentan que el ajuste técnico busca adecuar la delimitación registral a la realidad física de las infraestructuras viarias ya existentes, garantizando la seguridad jurídica sin mermar la masa forestal pública ni desafectar parcelas del interior del recinto histórico."
+      ],
+      "beginnerBox": {
+        "title": "Concepto A1: Entorno de protección de un BIC",
+        "text": "Un Bien de Interés Cultural (BIC) cuenta no solo con protección sobre el monumento en sí, sino también sobre su 'entorno de protección', una franja de terreno a su alrededor donde cualquier obra requiere autorización especial para evitar que dañe la vista o integridad del espacio histórico."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Vecinos y ecologistas protestan este domingo contra el plan para reducir la protección de la Casa de Campo",
+          "url": "https://www.elmundo.es/madrid/2026/12/19/6b252237e9cf4a511f8b45ab.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976179754844.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "El tiempo en Madrid: ambiente frío y cielos cubiertos sin riesgo de precipitaciones",
+      "shortSummary": "Jornada de sábado caracterizada por abundante nubosidad pero sin lluvias en la capital. Los termómetros alcanzarán una máxima de 13°C y mínimas nocturnas de 5°C, con rachas moderadas de viento que acentuarán la sensación térmica de frescor.",
+      "longTitle": "El tiempo en Madrid: sábado de nubes compactas, valores máximos de 13°C y ausencia de alertas",
+      "longLead": "La capital mantendrá un régimen de estabilidad anticiclónica con nubosidad estratificada, vientos suaves del nordeste y ambiente invernal suave.",
+      "longParagraphs": [
+        "La ciudad de Madrid afronta un sábado 19 de diciembre marcado por cielos predominantemente nubosos en toda la cuenca metropolitana, aunque sin previsión de precipitaciones apreciables (0 mm acumulados). El termómetro se sitúa en los 12°C durante las horas centrales, con una temperatura máxima prevista de 13°C y una mínima que descenderá hasta los 5°C al final de la jornada. El viento sopla de componente suave a moderado a unos 22 km/h, reduciendo la sensación térmica efectiva hasta los 8°C.",
+        "La Agencia Estatal de Meteorología no mantiene activado ningún aviso de riesgo meteorológico para la jornada (nivel verde). De cara al domingo y a las primeras jornadas de la próxima semana, el patrón meteorológico mantendrá registros térmicos estables, con máximas que oscilarán entre los 11°C y 14°C, cielos cubiertos y una probabilidad de lluvia que se mantendrá muy reducida en el conjunto de la región."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "12°C",
+        "nowIcon": "☁️",
+        "nowCondition": "Nuboso",
+        "feelsLike": "8°C",
+        "maxTemp": "13°C",
+        "minTemp": "5°C",
+        "rain": "0 mm",
+        "wind": "22 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Dom 20",
+            "icon": "☁️",
+            "max": "12°",
+            "min": "5°",
+            "rain": "3%"
+          },
+          {
+            "day": "Lun 21",
+            "icon": "☁️",
+            "max": "11°",
+            "min": "5°",
+            "rain": "5%"
+          },
+          {
+            "day": "Mar 22",
+            "icon": "🌦️",
+            "max": "13°",
+            "min": "6°",
+            "rain": "20%"
+          },
+          {
+            "day": "Mié 23",
+            "icon": "☁️",
+            "max": "14°",
+            "min": "4°",
+            "rain": "0%"
+          },
+          {
+            "day": "Jue 24",
+            "icon": "🌦️",
+            "max": "16°",
+            "min": "8°",
+            "rain": "0%"
+          },
+          {
+            "day": "Vie 25",
+            "icon": "☁️",
+            "max": "11°",
+            "min": "4°",
+            "rain": "0%"
+          }
+        ]
+      },
+      "chartId": "temperaturasMadrid"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "El seguimiento policial a Sito Miñanco y Pérez Lago en Barbanza",
+      "shortSummary": "Los informes de vigilancia policial revelan que José Ramón Prado Bugallo y David Pérez Lago inspeccionaron cinco puertos de la comarca de Barbanza tras múltiples visitas a una nave de Armenteira, lo que alertó a los investigadores sobre una inminente descarga de estupefacientes a gran escala.",
+      "longTitle": "Las vigilancias policiales sitúan a Sito Miñanco y al hijastro de Oubiña en cinco dársenas de Barbanza",
+      "longLead": "Los atestados de la investigación describen una exhaustiva ruta de reconocimiento marítimo que precipitó la alerta sobre un transporte de cocaína de gran envergadura.",
+      "longParagraphs": [
+        "Las pesquisas sobre la presunta reorganización logística del narcotráfico en las rías gallegas han sumado nuevos detalles operativos a través de las diligencias de seguimiento. Los agentes de las fuerzas de seguridad documentaron cómo José Ramón Prado Bugallo, conocido como Sito Miñanco, y David Pérez Lago realizaron una inspección coordinada por cinco puertos estratégicos de la comarca de Barbanza para evaluar puntos de desembarco y fondeo discreto.",
+        "<h4 class=\"article-subhead\">La base logística en Armenteira</h4>Previamente a ese recorrido litoral, los investigadores registraron hasta ocho visitas de Prado Bugallo a una nave industrial vinculada a Pérez Lago situada en Armenteira (Meis). Para las unidades policiales antidroga, estas instalaciones funcionaban como centro neurálgico de planificación y almacenamiento de equipos náuticos destinados al apoyo de embarcaciones semirrígidas en alta mar.",
+        "Los movimientos detectados en los muelles barbanzanos activaron los protocolos de interceptación ante los indicios fundados de que la organización preparaba la entrada inminente de un alijo internacional. Los atestados subrayan que el despliegue de vigilancias estáticas y seguimientos técnicos permitió reconstruir la estructura de contactos entre los cabecillas históricos de las rías y sus enlaces territoriales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "José Ramón Prado Bugallo",
+          "role": "Investigado en causas de narcotráfico",
+          "desc": "Conocido históricamente como Sito Miñanco, figura central en múltiples procesos judiciales por tráfico ilícito de estupefacientes en Galicia.",
+          "wiki": "https://es.wikipedia.org/wiki/Sito_Mi%C3%B1anco"
+        }
+      ],
+      "moreContext": "<p><strong>Embarcaciones semirrígidas de alta velocidad:</strong> Consideradas género prohibido en España por el Real Decreto-ley 16/2018 cuando superan ciertas dimensiones y potencia, su mera tenencia sin registro administrativo específico constituye un ilícito penal orientado a evitar la logística del narcotráfico marítimo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Una ruta de Sito Miñanco y David Pérez Lago por cinco puertos de Barbanza",
+          "url": "https://www.lavozdegalicia.es/noticia/barbanza/2026/12/18/ruta-sito-minanco-david-perez-lago-cinco-puertos-barbanza-hizo-sospechar-operacion-narcotrafico-gran-escala/00031797606085168391539.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/GXfcH5-PA28EKRExqJgJ-gc-WA4=/768x/2026/12/18/00121797607533519966439/Foto/narcospadron.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "El laberinto jurídico de la AP-9 ante el expediente europeo",
+      "shortSummary": "Galicia afronta la resolución del expediente de la Comisión Europea sobre las prórrogas de la autopista AP-9 en un escenario en el que Audasa se consolida como una de las compañías con mayor margen de rentabilidad fuera del perímetro textil de Inditex.",
+      "longTitle": "La concesión de la AP-9 se asoma al precedente judicial europeo mientras Audasa marca máximos de rentabilidad",
+      "longLead": "La investigación comunitaria por vulneración de las directivas de contratación pública condiciona el futuro del principal eje viario gallego.",
+      "longParagraphs": [
+        "El dictamen que prepara la Comisión Europea sobre la ampliación de la concesión de la Autopista del Atlántico (AP-9) hasta el año 2048 sitúa la infraestructura en una compleja encrucijada jurídica. Bruselas cuestiona la legalidad de las prórrogas otorgadas por el Estado español sin licitación pública previa, un procedimiento análogo al que ya derivó en litigios ante el Tribunal de Justicia de la Unión Europea (TJUE) respecto a concesiones de autopistas en Italia.",
+        "<h4 class=\"article-subhead\">Un modelo de alta rentabilidad financiera</h4>Al mismo tiempo que se dilucida el marco legal en los despachos comunitarios, los datos de la Central de Balances del Banco de España reflejan la singular solidez económica de la concesionaria. Autopistas del Atlántico (Audasa) figura como la gran empresa gallega más rentable sobre ingresos netos fuera del entramado corporativo de Inditex, apoyada en el flujo constante de tráfico del corredor atlántico.",
+        "Si el TJUE declarase ilegal la prórroga concesional, la Administración central se vería obligada a articular compensaciones económicas millonarias o reestructurar el modelo de explotación mediante peajes en sombra o rescate directo, dos alternativas que implican un notable impacto presupuestario para las arcas públicas estatales."
+      ],
+      "beginnerBox": {
+        "title": "Procedimiento de infracción europeo",
+        "text": "Es el mecanismo legal mediante el cual la Comisión Europea investiga y sanciona a los Estados miembros que incumplen la normativa comunitaria. Si el país no rectifica tras recibir advertencias formales, el caso se traslada al Tribunal de Justicia de la Unión Europea (TJUE), cuyas sentencias son de obligado cumplimiento."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Las dudas que debe despejar el expediente de Bruselas sobre la AP-9",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/18/dudas-debe-despejar-expediente-bruselas-sobre-ap-9/00031797614192895361837.htm"
+        },
+        {
+          "name": "La Opinión A Coruña — Audasa ya es la gran compañía gallega más rentable fuera de Inditex",
+          "url": "https://www.laopinioncoruna.es/galicia/2026/12/19/negocio-oro-audasa-gran-compania-gallega-mas-rentable-universo-inditex-137662087.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/R8meCz_6Ss-i3qj42rMgDJHNQjA=/768x/2026/12/17/00121797507722009639179/Foto/V_20230103_132449000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-maquina",
+      "shortTitle": "Stellantis Vigo aprueba un ERTE para 4.800 trabajadores",
+      "shortSummary": "La dirección de la factoría automovilística de Balaídos y los sindicatos SIT y UGT han pactado un expediente de regulación temporal de empleo de hasta 85 días para todo 2027, con opción de prórroga en 2028 y un complemento salarial del 80%.",
+      "longTitle": "Stellantis Vigo y los sindicatos mayoritarios pactan un ERTE de hasta 85 días para 2027",
+      "longLead": "El acuerdo laboral busca amortiguar la inestabilidad de la cadena de suministros y los ajustes en la producción industrial durante los próximos dos ejercicios.",
+      "longParagraphs": [
+        "La planta de Stellantis en Vigo ha sellado un acuerdo laboral que regulará la flexibilidad productiva de la fábrica durante todo el año 2027, con posibilidad expresa de extenderse a 2028. El expediente de regulación temporal de empleo (ERTE) pactado contempla un máximo de 85 jornadas de suspensión para unos 4.800 empleados con contrato indefinido.",
+        "<h4 class=\"article-subhead\">Mayoría sindical y coberturas salariales</h4>El texto final ha contado con el respaldo de las organizaciones sindicales SIT y UGT, que representan la mayoría del comité de empresa. Las condiciones económicas fijadas garantizan a la plantilla afectada una cobertura de hasta el 80% del salario real y el abono íntegro de las pagas extraordinarias y las vacaciones durante los periodos de inactividad técnica.",
+        "La medida preventiva responde a las fluctuaciones en la demanda europea de vehículos comerciales y turismos electrificados, así como a las periódicas tensiones en el aprovisionamiento de microchips y componentes logísticos, factores que exigen paradas intermitentes en las dos líneas de montaje de Balaídos."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>ERTE por causas productivas:</strong> Mecanismo de suspensión contractual temporal en el que el trabajador no pierde su vinculación con la empresa, percibe la prestación por desempleo regulada y la compañía complementa un porcentaje acordado para amortiguar la pérdida de poder adquisitivo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — Stellantis Vigo aprueba un ERTE para todo 2027 prorrogable a 2028",
+          "url": "https://www.atlantico.net/economia/stellantis-vigo-aprueba-erte-2027_1_20261218-4536815.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/3af56423-95dc-471d-9a9b-3a1649e25e61_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario",
+      "chartId": "coberturaSalarialErte"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La Valedora do Pobo exige atender sin cita previa obligatoria",
+      "shortSummary": "La defensora del pueblo gallego reclama que la Administración pública no imponga barreras telemáticas obligatorias y garantice por ley la atención directa presencial a la ciudadanía, defendiendo que la digitalización no debe convertirse en un obstáculo de acceso a los servicios.",
+      "longTitle": "La Valedora do Pobo reclama blindar por ley el derecho a ser atendido en persona sin cita previa",
+      "longLead": "La institución advierte de la exclusión administrativa que padecen miles de ciudadanos ante la persistencia de filtros digitales para realizar trámites habituales.",
+      "longParagraphs": [
+        "La Valedora do Pobo ha formulado una recomendación formal a las administraciones autonómica y locales para que eliminen con carácter definitivo la obligatoriedad de la cita previa en las oficinas de registro y atención al público. La institución defiende que ser atendido de forma presencial debe considerarse un derecho subjetivo de los ciudadanos y no una concesión potestativa sujeta a disponibilidad de citas en la web.",
+        "<h4 class=\"article-subhead\">Adaptación del servicio público al usuario</h4>El organismo señala que la digitalización de los procesos no puede consolidar una barrera de acceso insalvable, especialmente para la población de mayor edad o en situación de vulnerabilidad tecnológica. «Hay que garantizar que la modernización administrativa no comporte nuevas dificultades para la vecindad», subraya la resolución.",
+        "El dictamen recuerda que, superadas las restricciones sanitarias excepcionales que motivaron su implantación masiva, el mantenimiento de agendas cerradas contraviene los principios de eficacia, celeridad y proximidad consagrados en el marco normativo del procedimiento administrativo común."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Dolores Celdrán",
+          "role": "Valedora do Pobo de Galicia",
+          "desc": "Comisionada parlamentaria encargada de velar por la defensa de los derechos y libertades de la ciudadanía frente a la Administración autonómica.",
+          "wiki": "https://es.wikipedia.org/wiki/Valedor_del_Pueblo"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — La Valedora eleva a derecho que la Administración atienda sin cita previa",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/18/valedora-eleva-derecho-administracion-atienda-cita-previa/00031797615810675714320.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/UGd3JhMOcb0IVB5CyNWONAplYrc=/768x/2026/12/18/00121797614762788295652/Foto/S_20250401_173406000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-amargo",
+      "shortTitle": "La soledad no deseada afecta a 28.000 mayores en Ourense",
+      "shortSummary": "Ourense se convierte en la primera provincia gallega en la que el 20% de los hogares está formado por una persona de edad avanzada que vive sola, lo que impulsa planes institucionales y programas de voluntariado para combatir el aislamiento social en las zonas rurales.",
+      "longTitle": "El 20% de los hogares de Ourense están habitados por un mayor sin compañía",
+      "longLead": "La demografía provincial marca un hito histórico de envejecimiento mientras se refuerzan las partidas de cuidados asistenciales a domicilio.",
+      "longParagraphs": [
+        "Los últimos registros censales sitúan a la provincia de Ourense en una posición de alerta social por el aislamiento de sus mayores. Casi 28.000 personas de edad avanzada residen en soledad, lo que eleva por primera vez hasta el 20% la proporción de domicilios unipersonales de la tercera edad respecto al total provincial, la cifra porcentual más elevada de Galicia.",
+        "<h4 class=\"article-subhead\">Aislamiento en aldeas y nuevos perfiles</h4>Entidades asistenciales como Cruz Roja alertan de que a la falta de redes familiares en núcleos despoblados se añaden nuevos perfiles de soledad involuntaria, incluidos mayores con familiares directos en la emigración que no pueden atender sus cuidados continuados. La dispersión geográfica complica la logística diaria de compras, revisiones médicas y acompañamiento afectivo.",
+        "Ante este panorama, la Diputación de Ourense tramita una partida de 750.000 euros en fondos comunitarios para implantar programas piloto de asistencia domiciliaria y teleasistencia avanzada, orientados a frenar el deterioro cognitivo y mejorar la autonomía de los mayores en los municipios de menor población."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Región — La vida en soledad afecta en la provincia de Ourense a casi 28.000 mayores",
+          "url": "https://www.laregion.es/provincia/vida-soledad-afecta-provincia-ourense-28-000-mayores_1_20261219-4537623.html"
+        },
+        {
+          "name": "La Región — La falta de amigos pesa en la soledad de los mayores ourensanos",
+          "url": "https://www.laregion.es/provincia/falta-amigos-pesa-soledad-mayores_1_20261219-4537630.html"
+        },
+        {
+          "name": "La Región — La Diputación proyecta reforzar la atención a mayores",
+          "url": "https://www.laregion.es/provincia/diputacion-ourense-proyecta-reforzar-atencion-mayores-rural_1_20261219-4537634.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/eafdd55d-8b8a-4fdf-9715-88aa1a2144ab_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía La Región",
+      "chartId": "soledadHogaresOurense"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "La borrasca Diane provoca avisos rojos y cortes en la costa",
+      "shortSummary": "El temporal atlántico deja olas de hasta diez metros en el litoral gallego, obligando a cerrar accesos costeros y paseos marítimos en Vigo y generando caídas de elementos urbanos y restricciones de tráfico en los accesos de A Coruña.",
+      "longTitle": "La borrasca Diane activa la alerta roja costera y fuerza el cierre de paseos en Vigo y A Coruña",
+      "longLead": "Fuertes rachas de viento y un intenso oleaje complican la circulación urbana y paralizan las actividades náuticas en las rías.",
+      "longParagraphs": [
+        "El avance de la borrasca Diane por el noroeste peninsular ha desencadenado una situación de alerta meteorológica máxima en toda la franja litoral de Galicia. Las previsiones de mar combinada con olas de hasta diez metros de altura llevaron a las autoridades de emergencias a decretar la alerta roja por temporal marítimo.",
+        "<h4 class=\"article-subhead\">Restricciones de seguridad ciudadana</h4>En Vigo, los servicios municipales cerraron de forma preventiva las playas, arenales, parques y paseos marítimos a partir de las primeras horas de la mañana, restringiendo el tránsito peatonal en zonas expuestas a golpes de mar y caída de ramas.",
+        "Por su parte, en A Coruña la madrugada registró medio centenar de incidencias vinculadas al vendaval, entre ellas desprendimientos de semáforos, caída de vallados de obra e inundaciones puntuales que forzaron desvíos provisionales en la avenida de Alfonso Molina, principal arteria de entrada a la ciudad herculina."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — Vigo cierra playas, paseos marítimos y parques por el aviso rojo por temporal",
+          "url": "https://www.atlantico.net/vigo/vigo-cierra-playas-paseos-maritimos-aviso-rojo-temporal_1_20261218-4537076.html"
+        },
+        {
+          "name": "La Opinión A Coruña — Accidentes, semáforos caídos o corte en Alfonso Molina por la borrasca Diane",
+          "url": "https://www.laopinioncoruna.es/coruna/2026/12/19/accidentes-semaforos-caidos-o-corte-137661887.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/35684dfa-3902-4651-ad3f-4c6236867b10_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "PP y Vox encaran la recta final de sus negociaciones programáticas",
+      "shortSummary": "Las comisiones negociadoras del Partido Popular y Vox perfilan los documentos programáticos para la investidura tras las elecciones generales del 29 de noviembre. La interpretación de conceptos migratorios y el endurecimiento reglamentario en el Congreso sobre acatamientos y grupos centran las conversaciones.",
+      "longTitle": "PP y Vox intensifican los contactos para definir las bases del futuro programa de investidura",
+      "longLead": "Los equipos negociadores de ambas formaciones avanzan en la redacción de acuerdos programáticos mientras buscan fórmulas comunes para encajar las exigencias de Vox sin comprometer la seguridad jurídica.",
+      "longParagraphs": [
+        "Las negociaciones entre el Partido Popular y Vox para articular una mayoría parlamentaria tras los comicios generales del 29-N avanzan en el terreno de los compromisos ideológicos y la estructura parlamentaria. Fuentes conocedoras de las conversaciones señalan que el núcleo fundamental de las medidas económicas y fiscales cuenta con un consenso avanzado, pero persisten discrepancias técnicas en torno a la redacción exacta de las cláusulas migratorias, singularmente respecto a los términos de repatriación y prioridad en el acceso a ayudas sociales.",
+        "<h4 class=\"article-subhead\">Exigencias reglamentarias en la Cámara Baja</h4>Paralelamente, ambos partidos coordinan una postura más rigurosa para la Mesa del Congreso respecto a los trámites de inicio de legislatura. La intención manifestada por los portavoces de ambas bancadas es endurecer la fiscalización de las fórmulas de acatamiento constitucional empleadas por los diputados electos y restringir la flexibilidad habitual para la constitución de grupos parlamentarios propios de formaciones nacionalistas que no alcancen los umbrales reglamentarios estrictos.",
+        "El encaje legal de estas pretensiones plantea límites jurisprudenciales claros, dado que el Tribunal Constitucional ha avalado en reiteradas sentencias las fórmulas de promesa o juramento formuladas «por imperativo legal» u otras coletillas complementarias. Los servicios jurídicos de las formaciones trabajan en textos que permitan escenificar firmeza reglamentaria sin incurrir en vulneraciones de derechos fundamentales de representación política amparados por el artículo 23 de la Carta Magna.",
+        "El calendario institucional presiona a ambas formaciones para despejar los términos programáticos antes de abordar formalmente el reparto de carteras ministeriales y las responsabilidades en el órgano de gobierno del Congreso de los Diputados, paso previo a la sesión de investidura."
+      ],
+      "beginnerBox": {
+        "title": "Acatamiento y grupos parlamentarios",
+        "text": "Al tomar posesión, los diputados deben acatar la Constitución para adquirir la condición plena. El Tribunal Constitucional permite fórmulas añadidas siempre que no contradigan el juramento. Por otro lado, un grupo parlamentario propio exige un número mínimo de escaños (15) o un porcentaje de votos (5% estatal o 15% en sus circunscripciones); si no se alcanza, pasan al Grupo Mixto."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Jurisprudencia constitucional:</strong> La doctrina del Tribunal Constitucional (STC 119/1990 y ratificaciones posteriores) establece que la exigencia de acatamiento no impone una adhesión ideológica incondicional, sino un deber de respeto a la legalidad vigente, permitiendo fórmulas de adhesión condicionadas siempre que no vacíen de contenido formal la promesa o juramento.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox",
+          "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html"
+        },
+        {
+          "name": "El Mundo — La negociación de PP y Vox avanza con 'remigración' y 'prioridad nacional'",
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b244556fdddff0d728b45aa.html"
+        },
+        {
+          "name": "El País — PP y Vox serán más inflexibles en el Congreso con la formación de grupos",
+          "url": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/BIHPRXG76VFQZITBN2EO7TNBR4.jpg?auth=e148499bb435716db5400bee11cbd032d444722df9a5e380e0db4764f0ef8ae4",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El PSOE debate la fecha de su congreso extraordinario entre presiones territoriales",
+      "shortSummary": "Diversos secretarios territoriales del PSOE han trasladado a Francina Armengol peticiones para encabezar el partido tras la dimisión del secretario general. La presidenta de la comisión gestora rechaza postularse, mientras aumentan las discrepancias internas sobre los plazos del congreso extraordinario.",
+      "longTitle": "El debate sucesorio en el PSOE divide a las federaciones sobre los plazos y el modelo de liderazgo",
+      "longLead": "La comisión gestora socialista busca ordenar el calendario interno ante las presiones de varias federaciones que reclaman acelerar el congreso y transitar hacia direcciones más descentralizadas.",
+      "longParagraphs": [
+        "La apertura formal del proceso de renovación en el Partido Socialista Obrero Español tras el desenlace de los comicios del 29 de noviembre ha desatado un intenso debate orgánico entre las federaciones territoriales. Dirigentes autonómicos han sondeado a la presidenta del Congreso y actual responsable de la gestora, Francina Armengol, para evaluar su disponibilidad a concurrir a la secretaría general, una opción que la líder balear ha declinado para centrarse en garantizar la neutralidad del proceso estatutario.",
+        "<h4 class=\"article-subhead\">Discrepancias sobre el calendario orgánico</h4>El punto de mayor fricción reside en la fecha de convocatoria del congreso extraordinario. Mientras algunos líderes territoriales reclaman una convocatoria rápida para articular la oposición parlamentaria cuanto antes, otros sectores de la organización defienden tomarse meses de reflexión programática que impidan un cierre en falso y permitan redefinir el discurso socialdemócrata ante el nuevo escenario político.",
+        "En este contexto, voces como la del secretario general madrileño, Juan Lobato, han defendido públicamente la conveniencia de abandonar el hiperliderazgo presidencialista de la última década en favor de una estructura de dirección más coral y compartida. Las distintas federaciones comienzan a tejer alianzas de cara al comité federal que deberá fijar el censo, las normas de votación por primarias y el calendario oficial de presentación de precandidaturas."
+      ],
+      "beginnerBox": {
+        "title": "Comisión gestora en un partido",
+        "text": "Es un órgano transitorio que asume la administración ordinaria de una formación política cuando dimite su líder o ejecutiva. Su función principal consiste en velar por el funcionamiento del partido y convocar en tiempo y forma un congreso para que la militancia elija a la nueva dirección."
+      },
+      "whoIsWho": [
+        {
+          "name": "Francina Armengol",
+          "role": "Presidenta del Congreso de los Diputados",
+          "desc": "Ex presidenta del Govern de las Islas Baleares y actual responsable al frente del proceso de transición orgánica socialista.",
+          "wiki": "Francina_Armengol"
+        },
+        {
+          "name": "Juan Lobato",
+          "role": "Secretario General del PSOE de la Comunidad de Madrid",
+          "desc": "Portavoz autonómico y defensor de un modelo de liderazgo descentralizado y colegiado en el PSOE.",
+          "wiki": "Juan_Lobato_Gandarias"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Líderes territoriales del PSOE piden a Armengol que se postule",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-19/lideres-territoriales-del-psoe-piden-a-armengol-que-se-postule-para-liderar-el-partido.html"
+        },
+        {
+          "name": "El Periódico — Juan Lobato reivindica un PSOE menos personalista",
+          "url": "https://www.elperiodico.com/es/politica/20261219/juan-lobato-reivindica-psoe-personalista-137660958?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/AXLJDVQFO5EJPMKRJOOWQBKS5I.jpg?auth=73c58da97fef28ba3749def8a734bba373bc068537f75df7eae31f4b13450fc2",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "La Policía detiene a tres empresarios vinculados a la financiación de Se Acabó La Fiesta",
+      "shortSummary": "Agentes de la Policía Nacional han arrestado en Madrid a tres empresarios en el marco de la investigación penal sobre presunta financiación irregular de la agrupación Se Acabó La Fiesta. La causa se instruye en el Tribunal Supremo debido al aforamiento de Alvise Pérez.",
+      "longTitle": "Tres empresarios detenidos por orden judicial en la causa sobre la presunta financiación de Alvise Pérez",
+      "longLead": "La Unidad de Delincuencia Económica y Fiscal (UDEF) practicó los arrestos en Madrid como parte de la investigación abierta en el Tribunal Supremo sobre transferencias financieras a la formación política.",
+      "longParagraphs": [
+        "Efectivos de la Comisaría General de Policía Judicial detuvieron en Madrid a tres empresarios dentro de las diligencias instruidas por la Sala de lo Penal del Tribunal Supremo. Los investigadores analizan supuestas irregularidades en la recepción de fondos y pagos opacos vinculados a la campaña de la agrupación de electores Se Acabó La Fiesta (SALF) durante las elecciones al Parlamento Europeo.",
+        "<h4 class=\"article-subhead\">Investigación de delitos societarios y financiación ilícita</h4>La causa judicial, tutelada por un magistrado instructor del Alto Tribunal debido a la condición de aforado europeo de Luis 'Alvise' Pérez, indaga presuntos delitos de financiación ilegal de formaciones políticas, blanqueo de capitales y falsedad documental. Los agentes han requerido además documentación bancaria y contratos mercantiles suscritos por sociedades intermediarias vinculadas a los detenidos.",
+        "La instrucción trata de esclarecer si las transferencias recibidas vulneraron los límites legales fijados por la Ley Orgánica sobre Financiación de los Partidos Políticos, que prohíbe donaciones anónimas o procedentes de empresas mercantiles no debidamente declaradas ante el Tribunal de Cuentas. Se prevé que los arrestados pasen a disposición judicial tras prestar declaración en sede policial."
+      ],
+      "beginnerBox": {
+        "title": "Aforamiento judicial",
+        "text": "Es una prerrogativa constitucional por la que determinados cargos públicos (como diputados o eurodiputados) no son juzgados por tribunales ordinarios, sino directamente por salas especializadas del Tribunal Supremo o tribunales superiores autonómicos, con el fin de evitar denuncias espurias."
+      },
+      "whoIsWho": [
+        {
+          "name": "Luis 'Alvise' Pérez",
+          "role": "Eurodiputado y líder de Se Acabó La Fiesta",
+          "desc": "Figura pública y dirigente de la agrupación de electores investigada en el Tribunal Supremo por financiación irregular.",
+          "wiki": "Alvise_Pérez"
+        }
+      ],
+      "moreContext": "<p><strong>Régimen sancionador de financiación:</strong> El artículo 304 bis del Código Penal castiga con penas de prisión y multa a quienes reciban o entreguen donaciones a partidos políticos que vulneren los límites cuantitativos establecidos por ley o se canalicen de forma anónima o a través de testaferros societarios.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La Policía detiene a tres empresarios vinculados a financiación de Alvise",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b251cc8fdddff94658b457b.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/03/19/17739274516850.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "La Audiencia Nacional abre causa penal por la tramitación de la ley de nietos en México",
+      "shortSummary": "El Juzgado Central de Instrucción incoa diligencias tras una denuncia de la Fiscalía por presuntas irregularidades en el consulado de España en México. Se investigan supuestos delitos de prevaricación, falsedad en documento público e infidelidad en custodia de documentos.",
+      "longTitle": "La Audiencia Nacional investiga presunto fraude en la concesión de nacionalidades en el consulado de México",
+      "longLead": "La Fiscalía especializada aprecia indicios delictivos en la tramitación acelerada de expedientes de nacionalidad al amparo de la disposición sobre descendientes de la Ley de Memoria Democrática.",
+      "longParagraphs": [
+        "La Audiencia Nacional ha acordado la apertura formal de una causa penal para esclarecer la existencia de presuntas prácticas irregulares en la tramitación de expedientes de nacionalidad española tramitados en el Consulado General de España en Ciudad de México. Las pesquisas arrancan tras un informe del Ministerio Público que identifica posibles conductas constitutivas de prevaricación administrativa, falsedad documental continuada e infidelidad en la custodia de documentos públicos.",
+        "<h4 class=\"article-subhead\">Alteración de expedientes registrales</h4>La investigación judicial se centra en la aplicación de la disposición adicional octava de la Ley de Memoria Democrática (conocida como 'ley de nietos'), que abrió un cauce extraordinario para que hijos y nietos de exiliados o emigrantes españoles pudieran optar a la nacionalidad por origen. Las alertas saltaron tras detectarse irregularidades sustanciales en certificaciones genealógicas y alteraciones en el orden de prelación de los expedientes consulares.",
+        "El juzgado instructor ha solicitado a la Dirección General de Seguridad Jurídica y Fe Pública una auditoría exhaustiva de los registros informáticos consulares correspondientes a los dos últimos ejercicios. El objetivo reside en determinar si existió una red organizada de intermediarios locales que falsificase partidas bautismales o actas registrales mediante pagos irregulares a empleados de la legación."
+      ],
+      "beginnerBox": {
+        "title": "Ley de nietos y nacionalidad",
+        "text": "Es el mecanismo legal previsto en la Ley de Memoria Democrática de 2022 que permite adquirir la nacionalidad española de origen a descendientes de españoles que sufrieron exilio o emigraron, aportando partidas de nacimiento y documentos que certifiquen el vínculo familiar directo."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Jurisdicción de la Audiencia Nacional:</strong> La Audiencia Nacional asume la competencia según el artículo 65 de la Ley Orgánica del Poder Judicial al tratarse de delitos cometidos por funcionarios o españoles en el extranjero contra la administración pública nacional y el tráfico fidedigno de documentos oficiales de legaciones consulares.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La Audiencia Nacional abre causa penal por la 'ley de nietos' en México",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/10/08/17914796459237.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La fragata Santa María intercepta un petrolero ruso sancionado en el Golfo de Adén",
+      "shortSummary": "El buque de la Armada española ha abordado un petrolero perteneciente a la 'flota fantasma' rusa en aguas del Golfo de Adén mientras navegaba hacia Omán. La embarcación figuraba en la lista oficial de sanciones de la Unión Europea por elusión del embargo energético.",
+      "longTitle": "La Armada española inspecciona un petrolero de la 'flota en la sombra' rusa en aguas del Índico",
+      "longLead": "La fragata 'Santa María', desplegada en misiones de seguridad marítima internacional, procedió a la interceptación técnica del buque cisterna tras verificar su inclusión en el régimen de sanciones comunitarias.",
+      "longParagraphs": [
+        "En una operación de interdicción marítima coordinada, la fragata 'Santa María' de la Armada española ha abordado y procedido al registro técnico de un buque cisterna de crudo integrado en la denominada 'flota en la sombra' rusa. La maniobra tuvo lugar en el corredor de tránsito del Golfo de Adén, cuando la embarcación navegaba con pabellón de conveniencia en dirección a puertos de Omán.",
+        "<h4 class=\"article-subhead\">Aplicación estricta de sanciones comunitarias</h4>El petrolero figuraba expresamente catalogado dentro del régimen sancionador aprobado por el Consejo de la Unión Europea para neutralizar las vías marítimas de elusión comercial utilizadas por Moscú para transportar hidrocarburos al margen del tope de precios acordado a escala internacional. El equipo de abordaje de Infantería de Marina constató discrepancias graves en la documentación técnica de navegación y en la titularidad societaria del carguero.",
+        "Las autoridades navales españolas remitieron el acta de inspección a los organismos correspondientes de la UE y a la Organización Marítima Internacional (OMI). Estas actuaciones refuerzan la vigilancia europea sobre convoyes que navegan sin coberturas aseguradoras acreditadas por los clubes internacionales P&I, lo que constituye asimismo un grave riesgo medioambiental en aguas de alto tránsito."
+      ],
+      "beginnerBox": {
+        "title": "Flota fantasma marítima",
+        "text": "Se refiere a cientos de buques mercantes antiguos de propiedad opaca y banderas de conveniencia (países con controles laxos) que operan fuera de los seguros occidentales para eludir las sanciones económicas y embargos comerciales impuestos por la Unión Europea y el G7."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Seguros P&I (Protection and Indemnity):</strong> Son pólizas marítimas mutualistas que cubren riesgos de responsabilidad civil frente a terceros, como vertidos de crudo o colisiones. Los buques de la flota rusa en la sombra suelen carecer de este respaldo formal, lo que vulnera los convenios internacionales MARPOL y SOLAS.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La fragata 'Santa María' aborda un petrolero ruso de la flota fantasma",
+          "url": "https://www.elmundo.es/espana/2026/12/18/6b251d29fc6c83fa2e8b457b.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975944626192.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "La borrasca Diane provoca alerta roja por olas de diez metros en el litoral cantábrico",
+      "shortSummary": "La Agencia Estatal de Meteorología ha activado el aviso rojo por temporal marítimo severo en cinco áreas costeras de Galicia y el Cantábrico. El Principado de Asturias emite alertas a teléfonos móviles mediante ES-Alert ante vientos de fuerza ocho y mar combinada.",
+      "longTitle": "Alerta máxima en el norte peninsular por el temporal marítimo provocado por la borrasca Diane",
+      "longLead": "Protección Civil insta a extremar la precaución y evitar paseos marítimos y espigones ante la llegada de olas de hasta diez metros de altura y rachas huracanadas.",
+      "longParagraphs": [
+        "Un intenso temporal atlántico impulsado por la borrasca Diane mantiene en situación de riesgo extraordinario a la fachada cantábrica y la costa atlántica gallega. La Agencia Estatal de Meteorología (AEMET) ha decretado el nivel rojo (riesgo extremo) por fenómenos costeros adversos en el litoral occidental de Asturias, la costa cantábrica y zonas de A Coruña y Lugo, donde se prevé mar combinada con olas que oscilarán entre los ocho y diez metros de altura.",
+        "<h4 class=\"article-subhead\">Activación de los sistemas ES-Alert</h4>Ante la virulencia del fenómeno, los servicios de emergencias del Principado de Asturias han emitido mensajes directos a los teléfonos móviles de la población mediante la plataforma ES-Alert. Las autoridades autonómicas han solicitado con insistencia no acercarse a diques, rompientes ni acantilados para evitar rescates en condiciones de extremo riesgo.",
+        "El paso de este frente frío traerá aparejada además una bajada notable de las temperaturas con precipitaciones persistentes en todo el tercio septentrional y la cota de nieve desplomándose hasta los 1.000 metros en la Cordillera Cantábrica y los Pirineos, lo que ha obligado a desplegar preventivamente los convoyes quitanieves en la red viaria de alta montaña."
+      ],
+      "beginnerBox": {
+        "title": "Sistema ES-Alert",
+        "text": "Es la herramienta de Protección Civil que envía notificaciones de emergencia inmediatas y acústicas a los teléfonos móviles ubicados dentro de un área geográfica concreta amenazada por catástrofes o fenómenos meteorológicos extremos."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Alerta por la borrasca Diane en España con aviso rojo en el litoral",
+          "url": "https://www.elconfidencial.com/espana/2026-12-19/alertas-meteorologicas-viento-oleaje-espana-1tna-1tps_4488237/"
+        },
+        {
+          "name": "El Confidencial — Emergencias de Asturias enviará ES-Alert por el aviso rojo costero",
+          "url": "https://www.elconfidencial.com/espana/2026-12-19/asturias-alerta-roja-fenomenos-costeros-1tna-1tps_4488261/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/UVoMInd5HubtxDbTcRA38Al4ihM=/0x0:637x498/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fd66%2F523%2F7d7%2Fd665237d78aa87b7e6edf8a44b217f70.jpg",
+      "imageCaption": "Imagen vía El Confidencial"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Detenido en Torrevieja un prófugo británico buscado por 15 agresiones sexuales en los ochenta",
+      "shortSummary": "La Policía Nacional ha arrestado en la localidad alicantina a un ciudadano de 73 años prófugo de la justicia del Reino Unido. Sobre él pesaba una orden internacional de detención tras haber sido condenado a diez años de cárcel por delitos cometidos contra menores.",
+      "longTitle": "La Policía Nacional arresta en Torrevieja a un fugitivo condenado a diez años en el Reino Unido",
+      "longLead": "El reclamado permanecía oculto en la comarca de la Vega Baja bajo una identidad discreta para evadir el cumplimiento de su condena penal.",
+      "longParagraphs": [
+        "Agentes de la Policía Nacional adscritos a la Comisaría Local de Torrevieja (Alicante), en coordinación con el Grupo de Fugitivos Internacionales, han llevado a cabo la localización y detención de un individuo de nacionalidad británica y 73 años de edad. El sujeto figuraba en las bases de datos de Interpol con una Notificación Roja de búsqueda y captura internacional dictada por las autoridades judiciales del Reino Unido.",
+        "<h4 class=\"article-subhead\">Cooperación policial y proceso de extradición</h4>El detenido había sido sentenciado en su país de origen a una pena privativa de libertad de diez años por la autoría probada de quince delitos graves de abusos y agresiones sexuales contra menores cometidos a lo largo de la década de 1980. Tras eludir a la justicia británica al dictarse el fallo condenatorio definitivo, el individuo se trasladó al litoral mediterráneo español para pasar desapercibido.",
+        "La operación se activó gracias a los cauces de información e intercambio de inteligencia policial entre la National Crime Agency (NCA) británica y la Policía española. Tras ser puesto bajo custodia, el arrestado fue remitido al Juzgado Central de Instrucción de guardia de la Audiencia Nacional en Madrid, autoridad encargada de tramitar el preceptivo expediente de extradición pasiva."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Extradición pasiva:</strong> Es el procedimiento regulado por la Ley 4/1985 mediante el cual los tribunales españoles (en exclusiva la Audiencia Nacional) examinan y deciden sobre la entrega de una persona reclamada por las autoridades judiciales de otro Estado soberano, velando por que se cumplan las garantías procesales y el principio de doble incriminación.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Capturan en Torrevieja a un pederasta buscado en el Reino Unido",
+          "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/capturan-torrevieja-pederesta-buscado-reino-unido-abusos-20261219094235-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/19/pederasta-fugitivo-torrevieja-RmvcknExdPprwkqhNinoT8J-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Luigi Mangione es sentenciado a 35 años de cárcel por el asesinato del CEO de UnitedHealthcare",
+      "shortSummary": "Un tribunal federal de Nueva York ha impuesto una condena de más de 35 años de prisión a Luigi Mangione por el homicidio selectivo de Brian Thompson, consejero delegado de la principal aseguradora de salud estadounidense, poniendo fin judicial a un caso que sacudió el debate sanitario nacional.",
+      "longTitle": "La justicia federal condena a Luigi Mangione a 35 años y cinco meses de prisión por el asesinato del ejecutivo Brian Thompson",
+      "longLead": "El fallo dictado en Nueva York cierra dos años de proceso penal tras un crimen que conmocionó al sector corporativo y reabrió las tensiones sobre la cobertura sanitaria en Estados Unidos.",
+      "longParagraphs": [
+        "La jueza de distrito encargada de la causa en el tribunal federal de Manhattan impuso este viernes una condena de 35 años y cinco meses de prisión, complementada con cinco años adicionales de libertad supervisada, al acusado de 28 años por el asesinato con premeditación de Brian Thompson. Thompson ejercía la dirección ejecutiva de UnitedHealthcare cuando fue tiroteado en diciembre de 2024 a las puertas de un céntrico hotel neoyorquino donde la compañía celebraba su conferencia anual de inversores.",
+        "<h4 class=\"article-subhead\">Testimonios y declaración en la sala</h4>Durante la vista de sentencia, los familiares del ejecutivo fallecido intervinieron para detallar el impacto irreparable del crimen en el entorno familiar, mientras que la fiscalía federal subrayó el carácter meticuloso y calculado del ataque. En su alocución previa al veredicto, Mangione admitió la gravedad de los hechos y rechazó explícitamente cualquier intento de justificación ideológica externa: «La idea de que yo pudiera ser un héroe y Brian Thompson un villano es totalmente errónea», afirmó ante el estrado al pedir disculpas a la familia.",
+        "El magistrado instructor remarcó en los fundamentos jurídicos que las discrepancias individuales frente a las prácticas corporativas del sistema de salud no atenúan la responsabilidad penal de un homicidio con agravante de acecho. La condena federal no agota la totalidad de las causas pendientes, ya que la fiscalía estatal de Pensilvania mantiene diligencias separadas por la posesión irregular de armamento durante su arresto inicial."
+      ],
+      "beginnerBox": {
+        "title": "Sistema federal frente a justicia estatal en EE. UU.",
+        "text": "En el derecho estadounidense, un mismo hecho puede vulnerar simultáneamente leyes del Estado donde ocurrió y leyes federales (que protegen el comercio interestatal o figuras específicas). Las condenas federales no contemplan la libertad condicional clásica y exigen cumplir al menos el 85 % de la pena estipulada."
+      },
+      "whoIsWho": [
+        {
+          "name": "Brian Thompson",
+          "role": "Exconsejero delegado de UnitedHealthcare",
+          "desc": "Ejecutivo que dirigió la mayor aseguradora privada de salud de Estados Unidos hasta su asesinato en diciembre de 2024 en Nueva York.",
+          "wiki": "https://en.wikipedia.org/wiki/Brian_Thompson_(executive)"
+        },
+        {
+          "name": "Luigi Mangione",
+          "role": "Condenado por homicidio federal",
+          "desc": "Graduado en informática y matemáticas por la Universidad de Pensilvania, arrestado a finales de 2024 y sentenciado por el tribunal de Manhattan.",
+          "wiki": "https://en.wikipedia.org/wiki/Luigi_Mangione",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png/330px-Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>El contexto del sector asegurador:</strong> UnitedHealthcare cuenta con decenas de millones de afiliados. El caso abrió en su momento un complejo escrutinio sobre los algoritmos automatizados que las mutuas médicas empleaban para denegar coberturas o tratamientos de alto coste a los asegurados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Luigi Mangione es condenado a 35 años de prisión",
+          "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html"
+        },
+        {
+          "name": "ABC — Sentenciado a 35 años por el asesinato del CEO de UnitedHealthcare",
+          "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html"
+        },
+        {
+          "name": "BBC Mundo — Condenan a Luigi Mangione por el asesinato del director de UnitedHealthcare",
+          "url": "https://www.bbc.com/mundo/articles/cwyvdv4m885po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24 — Luigi Mangione es sentenciado a 35 años de prisión",
+          "url": "https://www.france24.com/es/video/20261219-informe-desde-washington-luigi-mangione-es-sentenciado-a-35-a%C3%B1os-de-prisi%C3%B3n"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/6Q7HT5GXCBNI5EYLHKQNSFJ7MU.jpg?auth=e4b43f2b6402ed3d216777dd208813ab6686cda39665048ccba1a06fb1edb7ad",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "El Congreso estadounidense se insubordina contra Trump por el caso Epstein y la polémica de Nvidia",
+      "shortSummary": "La bancada conservadora en el Capitolio ha roto la disciplina de voto con la Casa Blanca tras las elecciones legislativas de medio mandato. Los congresistas republicanos han forzado resoluciones de transparencia que exigen desclasificar los archivos del caso Epstein y aclarar las operaciones con semiconductores.",
+      "longTitle": "Rebelión en las filas republicanas del Congreso: la mayoría frena la línea de Donald Trump sobre Epstein y Nvidia",
+      "longLead": "El desgaste derivado de los últimos comicios legislativos debilita el control disciplinario del presidente sobre el parlamento y activa pesquisas multipartidistas de supervisión federal.",
+      "longParagraphs": [
+        "El panorama de cohesión política en Washington ha cambiado radicalmente tras las elecciones de mitad de mandato. Varios sectores del Partido Republicano han decidido desmarcarse de las directrices directas procedentes del Despacho Oval, uniendo sus votos a la minoría demócrata en comités parlamentarios estratégicos para aprobar la exigencia de desclasificación íntegra de expedientes vinculados a las redes de Jeffrey Epstein y a las transacciones de tecnología punta.",
+        "<h4 class=\"article-subhead\">Fisuras tras el resultado de los comicios</h4>El detonante de este distanciamiento legislativo responde tanto a la pérdida de escaños en las recientes urnas como a la controversia suscitada por la gestión gubernamental en torno a las licencias de exportación de microchips del gigante Nvidia hacia mercados asiáticos, un asunto sometido a recelo por los halcones de seguridad nacional en la Cámara de Representantes.",
+        "Los líderes del comité judicial han dejado claro que su función constitucional de supervisión parlamentaria (*oversight*) prevalece sobre el alineamiento partidista, desafiando las declaraciones del propio mandatario tras la cumbre del G20 en Florida, donde había instado a la bancada a concentrarse exclusivamente en asuntos consensuados con su agenda de gobierno."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué implica la supervisión parlamentaria en EE. UU.?",
+        "text": "El Congreso de Estados Unidos posee potestad constitucional para emitir citaciones obligatorias (*subpoenas*), exigir documentos clasificados y celebrar audiencias bajo juramento al poder ejecutivo, una herramienta que adquiere enorme fuerza cuando el partido del presidente pierde la mayoría indiscutible."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de los Estados Unidos",
+          "desc": "Mandatario estadounidense cuyo segundo mandato afronta un reajuste de equilibrio de poder frente al Capitolio tras los comicios legislativos.",
+          "wiki": "https://en.wikipedia.org/wiki/Donald_Trump",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>La encrucijada de Nvidia:</strong> La pugna parlamentaria involucra las autorizaciones para vender procesadores de computación paralela a potencias competidoras, chips clave para el entrenamiento de grandes modelos de lenguaje e inteligencia artificial militar.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Los republicanos se rebelan contra Trump por el 'caso Epstein' y Nvidia",
+          "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html"
+        },
+        {
+          "name": "ABC — De Epstein a Nvidia, Trump empieza a perder el control de los republicanos",
+          "url": "https://www.abc.es/internacional/trump-pierde-control-partido-republicano-opacidad-sobre-20261218205013-nt.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/36AXYLPPNBOYRIDFJGEZ5VAEBM.jpg?auth=d8bb951b82492feb1d74d3147c2325cbb20c18a97393411bc134d7c9ca16a15c",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Un ataque ucraniano inutiliza el tráfico ferroviario en el puente estratégico de Crimea",
+      "shortSummary": "El Ministerio de Transporte de Rusia ha reconocido la suspensión temporal de los convoyes de trenes tras una incursión nocturna con armamento aéreo y naval en el viaducto de Kerch. La infraestructura es fundamental para el abastecimiento logístico de las fuerzas de Moscú en el frente sur.",
+      "longTitle": "Ucrania golpea la línea ferroviaria del puente de Kerch y compromete la arteria logística rusa en Crimea",
+      "longLead": "Una operación coordinada nocturna interrumpe el tránsito de suministros sobre el estrecho de Kerch mientras los equipos de reparación rusos intentan asegurar los tramos dañados.",
+      "longParagraphs": [
+        "El puente del estrecho de Kerch, que conecta la península de Crimea con la región rusa de Krasnodar, ha vuelto a ser escenario de un ataque de precisión ucraniano durante la madrugada de este sábado. Las autoridades ferroviarias de Moscú confirmaron la paralización de todos los trenes de carga y de pasajeros después de registrarse impactos en las estructuras de soporte de las vías.",
+        "<h4 class=\"article-subhead\">Importancia logística en el dispositivo militar</h4>La infraestructura, inaugurada formalmente por el Kremlin tras la anexión de 2014, ya había sufrido restricciones de circulación rodada para vehículos pesados debido a ofensivas previas. La interrupción de la vía férrea priva temporalmente al mando militar ruso de su ruta terrestre más rápida para trasladar combustible, munición de artillería y blindados hacia las provincias de Jersón y Zaporiyia.",
+        "Mientras las autoridades locales en Crimea aseguran que ingenieros y equipos de zapadores trabajan contrarreloj para restablecer un corredor de emergencia en las próximas horas, las Fuerzas Armadas ucranianas sostienen que la neutralización de los nudos de transporte militar en territorio ocupado constituye un objetivo de defensa legítimo conforme a los convenios internacionales."
+      ],
+      "beginnerBox": {
+        "title": "El estrecho de Kerch",
+        "text": "Es el brazo de agua de unos 45 kilómetros de longitud que une el mar Negro con el mar de Azov y separa la península de Crimea de la península de Tamán en Rusia. Su puente es la obra de ingeniería viaria y ferroviaria más larga construida por Moscú (19 km)."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Impacto operacional:</strong> Sin el tráfico ferroviario de Kerch, las tropas rusas en el sur dependen exclusivamente del enlace terrestre que atraviesa las regiones del Donbás, una línea férrea continental que se encuentra dentro del alcance de los sistemas de cohetes de precisión ucranianos HIMARS y Storm Shadow.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Sin coches y ahora sin trenes: ataque en el puente de Crimea",
+          "url": "https://www.elmundo.es/internacional/2026/12/18/6b253b3ae9cf4a30158b4596.html"
+        },
+        {
+          "name": "BBC World — Ukraine strikes Russian bridge to Crimea",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/18/17976021036053.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "El Tribunal Penal Internacional busca un banco europeo para esquivar el bloqueo de sanciones de EE. UU.",
+      "shortSummary": "La Corte de La Haya negocia de urgencia con instituciones financieras de la Unión Europea para contratar servicios bancarios que le permitan pagar nóminas a jueces y sostener investigaciones antes de que entren en vigor las sanciones de Washington previstas para el mes de abril.",
+      "longTitle": "El TPI libra una batalla financiera contra el reloj en Europa para blindar sus cuentas ante las sanciones estadounidenses",
+      "longLead": "La amenaza de represalias bancarias desde Washington pone contra las cuerdas la operatividad del tribunal penal internacional más relevante del mundo.",
+      "longParagraphs": [
+        "El Tribunal Penal Internacional (TPI), con sede en La Haya, enfrenta una encrucijada administrativa sin precedentes. La perspectiva de que las órdenes ejecutivas de sanciones dictadas por la administración estadounidense se apliquen en su totalidad a partir del mes de abril ha generado que las grandes entidades bancarias comerciales rechacen tramitar sus operaciones cotidianas por miedo a perder el acceso al sistema de compensación en dólares.",
+        "<h4 class=\"article-subhead\">Riesgo de parálisis operativa y salarial</h4>Los diplomáticos de los países firmantes del Estatuto de Roma mantienen conversaciones discretas con bancos centrales y entidades públicas en los Países Bajos y Alemania. El tribunal necesita una pasarela de pagos blindada para abonar el salario de magistrados, cubrir los gastos de protección de testigos en zonas de conflicto y liquidar contratos de peritaje forense en territorio europeo.",
+        "Si no se consolida un acuerdo antes de la primavera, el organismo internacional podría verse incapacitado para ejecutar transferencias básicas en euros. Los expertos jurídicos señalan que esta situación revela la vulnerabilidad extraterritorial de los organismos multilaterales cuando dependen de circuitos bancarios expuestos a la jurisdicción de un país no signatario de sus tratados."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el TPI y por qué no participa Estados Unidos?",
+        "text": "El Tribunal Penal Internacional juzga a individuos acusados de crímenes de guerra, genocidio y crímenes contra la humanidad. Se rige por el Estatuto de Roma de 1998. Estados Unidos no ratificó el tratado para evitar que sus mandos militares o gobernantes pudieran ser encausados por tribunales supranacionales."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>La extraterritorialidad bancaria:</strong> La mayoría de los bancos internacionales utilizan el sistema de mensajería SWIFT y mantienen filiales en territorio estadounidense. Cuando el Departamento del Tesoro de EE. UU. (OFAC) impone sanciones secundarias, cualquier entidad que colabore con la entidad señalada se expone a multas multimillonarias o a la desconexión del mercado global de divisas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Se busca banco europeo para salvar a tribunal internacional en riesgo",
+          "url": "https://elpais.com/internacional/2026-12-19/se-busca-banco-europeo-para-salvar-a-tribunal-internacional-en-riesgo.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/GR5P47FDZ5KGZPTTOBZBT6LLWM.jpg?auth=9ce873500ab8ffdec6d084f808dd40bd214ee81ff8677bbd9762d8455baabf51",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "El Senado alemán aprueba estudiar la ilegalización del partido de extrema derecha AfD",
+      "shortSummary": "El Bundesrat ha respaldado la creación de una comisión técnica junto al Ejecutivo federal para evaluar si concurren los requisitos constitucionales exigidos para instar la disolución de Alternativa para Alemania, formación que ostenta amplias cuotas de voto en el este del país.",
+      "longTitle": "Alemania activa el examen jurídico para una eventual ilegalización de Alternativa para Alemania (AfD)",
+      "longLead": "La cámara de representación de los estados federados promueve una comisión de expertos, reabriendo el debate sobre los límites de la democracia militante frente a una fuerza con millones de votantes.",
+      "longParagraphs": [
+        "El Bundesrat alemán aprobó este viernes una resolución no vinculante impulsada por diez de los dieciséis estados federados para constituir un grupo de trabajo interinstitucional. Dicho equipo analizará la solidez del material probatorio recopilado por los servicios de inteligencia interior (BfV) con el fin de determinar si es viable presentar una solicitud de prohibición ante el Tribunal Constitucional Federal de Karlsruhe.",
+        "<h4 class=\"article-subhead\">Tensiones entre partidos y dilema democrático</h4>La votación ha reflejado discrepancias internas dentro del bloque conservador de la CDU y el debate social sobre la conveniencia estratégica de la medida. Quienes defienden el proceso argumentan que la Ley Fundamental alemana de 1949 consagra el concepto de «democracia militante» (*streitbare Demokratie*), que faculta al Estado para neutralizar agrupaciones que pretendan menoscabar el orden democrático y liberal desde dentro de las instituciones.",
+        "Por el contrario, los sectores escépticos advierten de que un proceso de ilegalización fallido ante el Constitucional reforzaría la retórica victimista del partido, que en los sondeos de opinión retiene el respaldo de cerca de 14 millones de electores y cuenta con amplia representación en los parlamentos de Sajonia, Turingia y Sajonia-Anhalt."
+      ],
+      "beginnerBox": {
+        "title": "La 'democracia militante' de la Ley Fundamental",
+        "text": "Tras la caída del régimen nacionalsocialista, Alemania redactó una Constitución dotada de mecanismos de autodefensa. El artículo 21 permite al Tribunal Constitucional ilegalizar partidos políticos si demuestran una intención agresiva y planificada de socavar o abolir los derechos fundamentales y la separación de poderes."
+      },
+      "whoIsWho": [
+        {
+          "name": "Friedrich Merz",
+          "role": "Canciller federal de Alemania",
+          "desc": "Líder de la Unión Demócrata Cristiana (CDU), al frente de la coalición de gobierno en Berlín.",
+          "wiki": "https://en.wikipedia.org/wiki/Friedrich_Merz",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg/330px-2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": "<p><strong>El precedente judicial:</strong> En la historia de la República Federal de Alemania, el Tribunal de Karlsruhe solo ha ilegalizado dos partidos: el Partido Socialista del Reich (neonazi, en 1952) y el Partido Comunista de Alemania (KPD, en 1956). En 2017, rechazó prohibir al ultraderechista NPD por considerar que carecía del peso electoral real para materializar su amenaza contra el orden constitucional.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Alemania estudiará ilegalizar a AfD pese a su caudal de votos",
+          "url": "https://www.abc.es/internacional/camara-alta-alemania-crea-comision-examinar-ilegalizacion-20261218124948-nt.html"
+        },
+        {
+          "name": "France 24 — Bundesrat aprueba investigar la prohibición al partido AfD",
+          "url": "https://www.france24.com/es/video/20261219-informe-desde-berl%C3%ADn-bundesrat-aprueba-investigar-prohibici%C3%B3n-al-partido-afd"
+        },
+        {
+          "name": "France 24 — ¿Prohibir a AfD victimizaría al partido de extrema derecha alemán?",
+          "url": "https://www.france24.com/es/video/20261219-prohibir-a-afd-victimizar%C3%ADa-al-partido-de-extrema-derecha-alem%C3%A1n"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/18/1521820604-kvT-U40945126205ZhB-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "Trump vincula la permanencia militar en Corea del Sur a la factura defensiva y al déficit comercial",
+      "shortSummary": "El presidente estadounidense ha advertido de que retirará parte o la totalidad de los 28.500 soldados desplegados en la península coreana a menos que Seúl incremente sustancialmente su aportación económica al mantenimiento de las bases y firme concesiones comerciales bilaterales.",
+      "longTitle": "Donald Trump condiciona el despliegue militar en Corea del Sur a un aumento drástico en el reparto de costes",
+      "longLead": "La Casa Blanca eleva la presión sobre Seúl en vísperas de nuevos contactos diplomáticos en Asia y anuncia su intención de buscar otra reunión bilateral con Corea del Norte.",
+      "longParagraphs": [
+        "En declaraciones previas a su cumbre con las autoridades surcoreanas, Donald Trump ha reiterado su conocida tesis de que las alianzas de defensa mutua deben regirse por un criterio de estricta rentabilidad económica. El inquilino de la Casa Blanca calificó de injusta la correlación de gastos entre ambos países y reclamó renegociar el Acuerdo de Medidas Especiales (SMA) que regula el sostenimiento de las Fuerzas de EE. UU. en Corea (USFK).",
+        "<h4 class=\"article-subhead\">Incertidumbre geoestratégica en el Pacífico</h4>La advertencia coincide con la manifestación por parte de Washington de su intención de agendar una nueva cumbre directa con el líder norcoreano Kim Jong-un de cara a 2027, lo que ha generado preocupación en los círculos de defensa en Seúl y Tokio sobre la estabilidad del paraguas de disuasión nuclear en el noreste de Asia.",
+        "El Gobierno surcoreano, encabezado por el presidente Lee Jae-myung, recuerda que el país ya asume cerca del 90 % del coste de construcción de Camp Humphreys —la mayor base militar estadounidense fuera de sus fronteras— y que su presupuesto militar se sitúa entre los más elevados de los miembros asociados a la arquitectura de seguridad occidental."
+      ],
+      "beginnerBox": {
+        "title": "Las Fuerzas de EE. UU. en Corea (USFK)",
+        "text": "Tras el armisticio de la Guerra de Corea en 1953, Washington mantuvo un contingente permanente de unos 28.500 efectivos terrestres, aéreos y navales para disuadir cualquier agresión de Pionyang. Su presencia es considerada la columna vertebral de la estabilidad en el estrecho de Corea."
+      },
+      "whoIsWho": [
+        {
+          "name": "Lee Jae-myung",
+          "role": "Presidente de Corea del Sur",
+          "desc": "Mandatario surcoreano a cargo de negociar la permanencia de los contingentes aliados frente a la presión presupuestaria de Washington.",
+          "wiki": "https://en.wikipedia.org/wiki/Lee_Jae-myung",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/President_Lee_Jae_Myung_20260306.jpg/330px-President_Lee_Jae_Myung_20260306.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Kim Jong-un",
+          "role": "Líder supremo de Corea del Norte",
+          "desc": "Presidente de la Comisión de Asuntos Estatales de la República Popular Democrática de Corea.",
+          "wiki": "https://en.wikipedia.org/wiki/Kim_Jong_un"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — Trump amenaza con retirar tropas de Corea del Sur",
+          "url": "https://www.abc.es/internacional/trump-amenaza-retirar-tropas-corea-sur-afirma-20261218231609-nt.html"
+        },
+        {
+          "name": "Al Jazeera — Trump threatens to pull US troops from South Korea",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/18/1521840670-k8EC-U40957402391EeE-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "La revista 'Science' declara la demostración matemática por IA como el mayor avance de 2026",
+      "shortSummary": "La prestigiosa publicación científica ha coronado el salto de los modelos de inteligencia artificial en la resolución y verificación formal de teoremas complejos como el hito científico del año, por delante de los primeros relojes nucleares y los fármacos específicos para el cáncer de páncreas.",
+      "longTitle": "El razonamiento asistido por inteligencia artificial en matemáticas puras gana el título de avance del año para 'Science'",
+      "longLead": "La capacidad de las máquinas para formalizar demostraciones lógicas que resistían el análisis humano transforma el método de investigación en las ciencias exactas.",
+      "longParagraphs": [
+        "La revista *Science* ha emitido su tradicional balance científico anual reconociendo a los sistemas avanzados de inteligencia artificial aplicados a las matemáticas puras como el logro de mayor trascendencia de 2026. A diferencia de los modelos generativos conversacionales, estas arquitecturas combinan redes neuronales con asistentes de prueba formales basados en lenguajes como Lean, garantizando rigor analítico absoluto libre de alucinaciones sintácticas.",
+        "<h4 class=\"article-subhead\">Más allá del cálculo bruto</h4>A lo largo de los últimos doce meses, investigadores de centros internacionales y laboratorios de computación han utilizado estas herramientas computacionales para cerrar conjeturas abiertas en geometría algebraica, combinatoria extrema y teoría de números. El avance no radica en realizar cálculos numéricos gigantescos a gran velocidad, sino en deducir cadenas inductivas y deductivas abstractas que a menudo escapan a la intuición de los matemáticos profesionales.",
+        "El cuadro de honor de la revista incluye asimismo otros hitos de gran calibre: los primeros ensayos clínicos de éxito con fármacos diana diseñados contra el adenocarcinoma de páncreas, las interfaces cerebro-ordenador de alta densidad que permiten sintetizar el habla natural a pacientes con parálisis motora y el encendido de los primeros relojes atómicos nucleares basados en torio-229."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la verificación formal de teoremas?",
+        "text": "Es el método mediante el cual un enunciado matemático se traduce a código lógico comprensible por un ordenador (usando programas como Lean o Coq). El software revisa paso por paso que no exista ninguna contradicción lógica en la demostración, certificando su validez absoluta."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>La diferencia frente a ChatGPT:</strong> Los modelos de lenguaje general generan texto probabilístico y cometen errores lógicos elementales. En cambio, las arquitecturas premiadas por <em>Science</em> operan conectadas a un motor de lógica matemática estricta que no da por buena ninguna deducción sin una comprobación matemática previa a nivel de axiomas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — La IA que ha revolucionado las matemáticas, hito científico del año",
+          "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html"
+        },
+        {
+          "name": "BBC Mundo — Qué es la singularidad de la IA y el horizonte computacional",
+          "url": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/R73KLWTIY5AXJFOD5KJOJYRTV4.jpg?auth=a610005b04f4b5c2f40230555fe6dd205b584d949390fff4d7f1b6f930f113bd",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-8",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "El enigma de las corrientes abisales: las 'cataratas submarinas' de la circulación termohalina",
+      "shortSummary": "A miles de metros bajo la superficie marina se ocultan colosales cascadas y ríos de agua gélida y salada que mueven volúmenes mayores que el río Amazonas, gobernados por las leyes de la termodinámica oceánica y el todavía misterioso equilibrio de densidades del abismo.",
+      "longTitle": "Las cataratas invisibles del abismo: el colosal sistema termohalino que la oceanografía física intenta descifrar",
+      "longLead": "Bajo la superficie en calma del Atlántico Norte se esconde una cascada de más de tres kilómetros de caída libre que regula el clima de todo el planeta.",
+      "longParagraphs": [
+        "En el estrecho de Dinamarca, la franja oceánica que separa Groenlandia de Islandia, tiene lugar el mayor salto de agua de la Tierra, aunque permanece completamente invisible a la vista humana. Allí, el agua fría y extremadamente densa de los mares árticos se encuentra con las aguas más cálidas del Atlántico y se precipita por un talud submarino cayendo más de 3.500 metros en vertical hacia las llanuras abisales, arrastrando un caudal de cinco millones de metros cúbicos por segundo.",
+        "<h4 class=\"article-subhead\">La cinta transportadora del planeta</h4>Este fenómeno forma parte del engranaje fundamental de la circulación de vuelco meridional del Atlántico (AMOC). A medida que el agua se congela en los polos, expulsa la salmuera; el agua circundante se vuelve más salina y pesada, hundiéndose hacia el lecho marino y empujando las corrientes profundas hacia el ecuador, en un ciclo termodinámico que tarda más de un milenio en completar un único circuito global.",
+        "Los oceanógrafos físicos utilizan sondas de batimetría multihaz y boyas de deriva autónomas para modelar la microturbulencia de este descenso. Comprender las ecuaciones de Navier-Stokes aplicadas al gradiente de densidad abisal sigue siendo uno de los mayores desafíos matemáticos y geofísicos contemporáneos para predecir la estabilidad térmica del hemisferio norte."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la circulación termohalina?",
+        "text": "Es el movimiento a escala planetaria de las aguas oceánicas impulsado por diferencias de temperatura ('termo') y salinidad ('halina'). El agua fría y salada es más densa y se hunde en los polos, mientras que el agua cálida asciende en las zonas tropicales, actuando como un gigantesco regulador de temperatura."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "Investigación True Crime: 'Pesadilla de un secuestro en California' y el sesgo del caso 'Perdida'",
+      "shortSummary": "La miniserie documental de tres episodios desmenuza minuciosamente la intrusión doméstica sufrida por Denise Huskins en Vallejo, un crimen real en el que el Departamento de Policía tachó a los denunciantes de fabuladores antes de que la persistencia de una agente federal desvelara la verdad.",
+      "longTitle": "El caso real de Denise Huskins: la autopsia audiovisual a la negligencia policial en 'Pesadilla de un secuestro en California'",
+      "longLead": "Un cautivador documental de investigación criminal expone cómo los prejuicios de los investigadores pueden convertir a las víctimas de un secuestro en presuntos delincuentes.",
+      "longParagraphs": [
+        "En marzo de 2015, un individuo vestido de neopreno y armado con pistolas eléctricas irrumpió de noche en el domicilio de Aaron Quinn y Denise Huskins en la localidad californiana de Vallejo. Tras someter a la pareja y suministrarles sedantes, el asaltante secuestró a Huskins solicitando rescate. Cuarenta y ocho horas más tarde, la joven fue liberada a cientos de kilómetros de distancia, pero la respuesta oficial de las autoridades policiales fue convocar una rueda de prensa acusando a ambos de haber orquestado una farsa mediática inspirada en la película *Gone Girl*.",
+        "<h4 class=\"article-subhead\">El giro pericial de una detective solitaria</h4>Los directores de *El timador de Tinder* firman esta reconstrucción basada en grabaciones de interrogatorios reales y llamadas al servicio de emergencias 911. La narrativa expone la sistemática destrucción reputacional de los denunciantes hasta que, meses después, una detective de otro municipio conectó un intento de allanamiento similar con el rastro digital de un exabogado militar egresado de Harvard con antecedentes de acoso.",
+        "Más allá de la tensión detectivesca, la producción destaca por su riguroso análisis forense y deontológico sobre cómo la teoría del túnel y la presión mediática llevan a las fuerzas policiales a descartar pruebas científicas cuando estas contradicen una hipótesis simplista preconcebida."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "China cancela de improviso el estreno de 'Dune 3' y desmonta la alfombra roja de Denis Villeneuve",
+      "shortSummary": "Las autoridades de exhibición cinematográfica de Pekín han retirado los pases previos y desconvocado la presentación de la tercera entrega de la saga de ciencia ficción protagonizada por Timothée Chalamet, descolocando los planes promocionales de Warner Bros en el gigante asiático.",
+      "longTitle": "Pekín frena en seco el desembarco de 'Dune: Parte Tres': salas vacías y premiere suspendida sin explicación oficial",
+      "longLead": "La industria cinematográfica internacional se topa de nuevo con la opacidad de los comités reguladores chinos a escasos días de la gira asiática del equipo de actores.",
+      "longParagraphs": [
+        "Las salas de exhibición de las principales metrópolis chinas, entre ellas Pekín, Shanghái y Shenzhen, han cancelado súbitamente todas las reservas y pases especiales previstos para el estreno de *Dune: Parte Tres*. La gran alfombra roja que iba a congregar al director Denis Villeneuve y a los protagonistas Timothée Chalamet y Zendaya ha quedado suspendida sin que la Administración Nacional de Radio y Televisión de China haya emitido un comunicado formal con las causas.",
+        "<h4 class=\"article-subhead\">Un mercado impredecible para los estudios de Hollywood</h4>El mercado cinematográfico chino, segundo más taquillero del planeta por recaudación de butacas, opera bajo un estricto sistema de cuotas anuales para producciones foráneas y revisiones de contenido que escudriñan cualquier analogía sociopolítica o de representación cultural. La suspensión trunca un calendario publicitario milimétricamente calculado y expone la fragilidad de las grandes inversiones cinematográficas ante las decisiones discrecionales de censura.",
+        "Los analistas del sector en Los Ángeles especulan con que la temática de insurgencia en las llanuras desérticas de Arrakis y la simbología religiosa de la novela original de Frank Herbert hayan levantado recelos imprevistos entre los censores encargados del visto bueno final de la cinta."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Denis Villeneuve",
+          "role": "Director y guionista cinematográfico",
+          "desc": "Cineasta canadiense responsable de la adaptación cinematográfica de la saga 'Dune' y obras como 'Blade Runner 2049' y 'La llegada'.",
+          "wiki": "https://en.wikipedia.org/wiki/Denis_Villeneuve",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Denis_Villeneuve_at_the_Dune_Part_Three_fan_event%2C_Paris-03_%28cropped%29.jpg/330px-Denis_Villeneuve_at_the_Dune_Part_Three_fan_event%2C_Paris-03_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Timothée Chalamet",
+          "role": "Actor protagonista",
+          "desc": "Intérprete francoestadounidense que da vida al personaje de Paul Atreides en la trilogía de ciencia ficción.",
+          "wiki": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/330px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": [
+        {
+          "name": "BBC World — Chinese premiere of Dune: Part Three cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "cib-yt-pNTrXh-9B1E",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "pNTrXh-9B1E",
+        "title": "⚠️LA ESTAFA y ABERRACIÓN de los TURRONES⚠️",
+        "channelName": "Joelus2.0",
+        "handle": "@Joelus2.0",
+        "url": "https://www.youtube.com/watch?v=pNTrXh-9B1E",
+        "publishedMadrid": "18/12 a las 16:56"
+      },
+      "shortTitle": "Joelus2.0 (@Joelus2.0): «⚠️LA ESTAFA y ABERRACIÓN de los TURRONES⚠️»",
+      "shortSummary": "Nuevo vídeo subido el 18/12 a las 16:56 por Joelus2.0 (@Joelus2.0). 👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…",
+      "longTitle": "Nuevo vídeo en YouTube de Joelus2.0 (@Joelus2.0): «⚠️LA ESTAFA y ABERRACIÓN de los TURRONES⚠️»",
+      "longLead": "Joelus2.0 (@Joelus2.0) ha publicado nuevo vídeo el 18/12 a las 16:56.",
+      "longParagraphs": [
+        "👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Joelus2.0 (@Joelus2.0)",
+          "url": "https://www.youtube.com/watch?v=pNTrXh-9B1E"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-H9Za3mvuZ_I",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "H9Za3mvuZ_I",
+        "title": "¿HÉROE o VILLANO? LA TRÁGICA HISTORIA de 8cho 🚫DESAPARECIDO",
+        "channelName": "Joelus",
+        "handle": "@Joelus",
+        "url": "https://www.youtube.com/watch?v=H9Za3mvuZ_I",
+        "publishedMadrid": "18/12 a las 16:36"
+      },
+      "shortTitle": "Joelus (@Joelus): «¿HÉROE o VILLANO? LA TRÁGICA HISTORIA de 8cho 🚫DESAPARECIDO»",
+      "shortSummary": "Nuevo vídeo subido el 18/12 a las 16:36 por Joelus (@Joelus). 👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…",
+      "longTitle": "Nuevo vídeo en YouTube de Joelus (@Joelus): «¿HÉROE o VILLANO? LA TRÁGICA HISTORIA de 8cho 🚫DESAPARECIDO»",
+      "longLead": "Joelus (@Joelus) ha publicado nuevo vídeo el 18/12 a las 16:36.",
+      "longParagraphs": [
+        "👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Joelus (@Joelus)",
+          "url": "https://www.youtube.com/watch?v=H9Za3mvuZ_I"
+        }
+      ]
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Dirigida por Javier Calvo y Javier Ambrossi, esta producción española premiada en Cannes y reciente récord histórico con 20 candidaturas a los Premios Goya 2027 entrelaza memoria íntima, identidad y secretos familiares en un drama coral de gran ambición visual.",
+      "why": "Elegida por cerca de un centenar de críticos internacionales entre las mejores películas del año; una cita imprescindible del cine español reciente para disfrutar con calma en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "Drama histórico dirigido por Paweł Pawlikowski («Cold War», «Ida») y premiado en el Festival de Cannes que cierra su trilogía sobre la Guerra Fría tomando como eje la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Cine de autor sobrio, elegante y emocionalmente contenido cuya fotografía y puesta en escena brillan especialmente en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · IMAX",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Gran superproducción de Marvel Studios que reúne en el multiverso a distintas generaciones de los Vengadores, los 4 Fantásticos y veteranos de los X-Men como Ian McKellen en el papel de Magneto frente a una amenaza global.",
+      "why": "El estreno evento de la semana en taquilla; merece verse en pantalla de gran formato para apreciar la escala visual del despliegue.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · IMAX",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune 3",
+      "synopsis": "Nueva entrega de la saga de ciencia ficción épica en Arrakis que profundiza en las consecuencias políticas, espirituales y humanas del poder mesiánico en un universo al borde de la fractura.",
+      "why": "Junto con el estreno de Marvel, domina la cartelera de diciembre como gran espectáculo adulto de ciencia ficción pensado para la sala más grande posible.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona al quedar en el punto de mira del Estado.",
+      "why": "Tensión dramática sostenida e interpretaciones milimétricas en una de las películas europeas más premiadas de 2026.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller psicológico dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga contemporánea sin sustos ni violencia gratuita, sostenida por el magnetismo de su protagonista y un guion muy afilado.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los dilemas morales de sus personajes.",
+      "why": "Propuesta autoral con humor negro y réplicas brillantes ideal para saborear en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que dieron vida a sus partituras antes del olvido final del compositor.",
+      "why": "Una joya visual con un diseño sonoro extraordinario para disfrutar sin prisas en butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto en una sesión de tarde o noche.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, ironía histórica y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en la recta final de su temporada madrileña antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un joven con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía y la soledad en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que sigue agotando localidades en plena Gran Vía antes del estreno de su próximo montaje.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver agenda teatral ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios y estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Naturaleza Encendida: Alicia en el Jardín Botánico de la Complutense",
+      "synopsis": "Paseo nocturno iluminado inspirado en «Alicia en el País de las Maravillas» que transforma hasta el 10 de enero el Real Jardín Botánico Alfonso XIII con instalaciones lumínicas y sonoras al aire libre.",
+      "why": "Una experiencia visual tranquila y diferente para caminar sin prisas bajo los árboles iluminados en la recta final del otoño madrileño.",
+      "place": "Real Jardín Botánico Alfonso XIII (Av. Complutense, s/n, Moncloa, Madrid)",
+      "price": "Desde ~14 € – 18 € según franja",
+      "cta": "🍂 Ver detalles en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/naturaleza-encendida-jardin-botanico-complutense-alicia-entradas/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Especial Otoño",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "Más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil se reúnen a lo largo del Paseo de Recoletos en una cita cultural al aire libre centrada en el diseño hecho a mano.",
+      "why": "Plan sosegado de paseo otoñal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales lejos de los centros comerciales.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "🍂 Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "otono",
+      "pill2": "🍂 Novedades de otoño",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo y pausado de otoño, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "🍂 Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde tranquila y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos ni actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    }
+  ]
+}
