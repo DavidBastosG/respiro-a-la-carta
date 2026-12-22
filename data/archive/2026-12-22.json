@@ -1,0 +1,1565 @@
+{
+  "meta": {
+    "dateFull": "Martes, 22 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "invierno",
+    "seasonIcon": "❄️",
+    "seasonLabel": "Novedades de invierno"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "El intercambiador de Conde de Casal alcanza el 70 % de ejecución para completar su estructura en enero mientras el Hospital Niño Jesús evita 30.000 noches de ingreso pediátrico y 24 fuentes amanecen teñidas de verde en el conflicto educativo."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "El Consejo de Ministros aprueba los indultos parciales para el maquinista del Alvia y el exfiscal general García Ortiz en la víspera de constituirse las Cortes pactadas por PP y Vox y tras darse por superada la crisis migratoria en Ceuta."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "La ONU designa a Catherine Pollard como jefa interina ante el bloqueo del Consejo de Seguridad mientras Polonia frustra un sabotaje ruso, SpaceX recupera intacto el propulsor de Starship y Estados Unidos restringe la exportación de chips de IA."
+    }
+  ],
+  "charts": {
+    "chartCeuta": {
+      "title": "📊 Balance de la crisis migratoria en Ceuta",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " personas",
+      "labels": [
+        "Migrantes retornados a Marruecos",
+        "Menores tutelados"
+      ],
+      "values": [
+        20000,
+        4000
+      ],
+      "colors": [
+        "#664891",
+        "#8f5c38"
+      ]
+    },
+    "chartTiempoMadrid": {
+      "title": "📊 Registro térmico previsto hoy en Madrid",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " °C",
+      "labels": [
+        "Máxima diurna",
+        "Temperatura actual",
+        "Sensación térmica"
+      ],
+      "values": [
+        12,
+        8,
+        5
+      ],
+      "colors": [
+        "#8f5c38",
+        "#664891",
+        "#4a6fa5"
+      ]
+    },
+    "chartZamora": {
+      "title": "📊 Operación contra la explotación laboral en Zamora",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " personas",
+      "labels": [
+        "Víctimas rescatadas",
+        "Investigados",
+        "Detenidos"
+      ],
+      "values": [
+        12,
+        3,
+        1
+      ],
+      "colors": [
+        "#2e7d32",
+        "#8f5c38",
+        "#c62828"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "El intercambiador de Conde de Casal completará su estructura en enero",
+      "shortSummary": "Las obras del futuro intercambiador de transportes de Conde de Casal han alcanzado el 70% de ejecución. La estructura quedará lista en enero de 2027, el túnel de paso inferior reabrirá en primavera y cuatro líneas de autobuses interurbanos recuperarán su cabecera en superficie a finales de marzo.",
+      "longTitle": "Las obras de Conde de Casal encaran su fase decisiva: estructura en enero y retorno de los primeros autobuses en marzo",
+      "longLead": "La Consejería de Transportes sitúa en el 70% el grado de avance del futuro nodo de comunicaciones del sureste madrileño, cuya finalización integral está prevista a lo largo de 2027.",
+      "longParagraphs": [
+        "Los trabajos de ingeniería civil para levantar el intercambiador de transportes de Conde de Casal encaran su tramo central tras meses de afecciones a la circulación en el eje de la A-3. Según los datos técnicos facilitados por la Comunidad de Madrid, la estructura subterránea y en superficie del complejo quedará terminada a comienzos de enero de 2027, lo que permitirá avanzar de inmediato hacia la fase de acondicionamiento de instalaciones interiores y restitución de viales.",
+        "<h4 class=\"article-subhead\">Reordenación progresiva del tráfico y los servicios</h4>El calendario técnico establece que a finales de marzo de 2027 cuatro de las quince líneas de autobuses interurbanos desplazadas —que conectan la capital con localidades como Rivas Vaciamadrid, Arganda del Rey o Chinchón— regresarán a sus cabeceras habituales en superficie. Asimismo, la previsión oficial contempla reabrir el paso inferior del nudo viario al tráfico rodado durante la próxima primavera, aliviando la saturación de los desvíos provisionales.",
+        "El proyecto, presupuestado para culminar su edificación completa y puesta en marcha integral después del verano de 2027, integrará la prolongación de la línea 11 de Metro, paradas de autobuses urbanos de la EMT e interurbanos, además de áreas de aparcamiento y servicios al viajero para canalizar el flujo de entrada a la capital por la autovía del Este."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Jorge Rodrigo",
+          "role": "Consejero de Vivienda, Transportes e Infraestructuras de la Comunidad de Madrid",
+          "desc": "Responsable de la supervisión de las obras de ampliación de la red de Metro y de la construcción de los intercambiadores de transporte comarcales y urbanos.",
+          "wiki": "https://es.wikipedia.org/wiki/Jorge_Rodrigo_Dom%C3%ADnguez"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — La estructura del intercambiador de Conde de Casal estará en enero",
+          "url": "https://www.abc.es/espana/madrid/estructura-intercambiador-conde-casal-enero-marzo-llegaran-20261221163234-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — El túnel de Conde de Casal reabre al tráfico en primavera",
+          "url": "https://www.20minutos.es/madrid/paso-inferior-conde-casal-reabrira-trafico-primavera-2027-cuatro-buses-interurbanos-recuperaran-su-cabecera_7076235_0.html"
+        },
+        {
+          "name": "elDiario.es Madrid — Cuatro líneas de autobuses interurbanos volverán a salir de Conde de Casal a finales de marzo",
+          "url": "https://www.eldiario.es/madrid/somos/cuatro-lineas-autobuses-interurbanos-volveran-salir-conde-casal-finales-marzo_1_13751316.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/1797854772957-R2hDEE6JvtQbwQc4XSUFdfM-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-maquina",
+      "shortTitle": "La futura Ciudad de la Justicia incorporará patrullaje con drones y robots autónomos",
+      "shortSummary": "El Gobierno regional ha presentado el plan de seguridad tecnológica para el complejo unificado de Valdebebas. La infraestructura contará con patrullas de drones automáticos, robots cuadrúpedos terrestres, tótems digitales de atención y una aplicación corporativa para la gestión de accesos y expedientes.",
+      "longTitle": "Drones autónomos y robots cuadrúpedos: el plan tecnológico de seguridad para la Ciudad de la Justicia",
+      "longLead": "La Consejería de Presidencia y Justicia diseña un protocolo de vigilancia avanzada y digitalización para blindar los más de 370.000 metros cuadrados del futuro campus judicial en Valdebebas.",
+      "longParagraphs": [
+        "El proyecto de concentración de los órganos jurisdiccionales del partido judicial de Madrid en el barrio de Valdebebas incorporará un esquema de protección que combina analítica de vídeo, robótica terrestre y aeronaves no tripuladas. La planificación técnica prevé el despliegue de drones programados para rutas perimetrales automáticas y unidades robóticas cuadrúpedas encargadas de inspecciones nocturnas en galerías y zonas restringidas.",
+        "<h4 class=\"article-subhead\">Gestión digital de flujos y trazabilidad de expedientes</h4>Además de la seguridad física, el diseño incluye una plataforma integral de servicios que operará mediante una aplicación móvil propia para operadores jurídicos, funcionarios y ciudadanos citados. La red se complementará con terminales y tótems biométricos de registro diseñados para certificar asistencias a vistas, reducir tiempos de espera y evitar cruces entre víctimas y acusados.",
+        "El Ejecutivo autonómico defiende que esta dotación tecnológica situará el recinto como referencia europea en eficiencia operativa y protección de infraestructuras críticas, si bien colectivos profesionales mantienen la atención puesta en los calendarios reales de licitación y en la interoperabilidad de los sistemas judiciales preexistentes."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Miguel Ángel García Martín",
+          "role": "Consejero de Presidencia, Justicia y Administración Local",
+          "desc": "Consejero del Ejecutivo madrileño a cargo de la coordinación del proyecto de unificación de sedes judiciales y relaciones institucionales.",
+          "wiki": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Garc%C3%ADa_Mart%C3%ADn"
+        }
+      ],
+      "moreContext": "<p><strong>Infraestructura crítica y perímetro judicial:</strong> La Ciudad de la Justicia agrupará sedes judiciales actualmente dispersas en decenas de inmuebles de la capital. La integración de sistemas de aeronaves pilotadas a distancia (UAS o drones) y robots terrestres responde a los estándares de vigilancia física automatizada contemplados en los planes de protección de edificios de alta sensibilidad institucional.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — La Ciudad de la Justicia será un 'búnker' tecnológico",
+          "url": "https://www.elmundo.es/madrid/2026/12/22/6b295768e4d4d8ac068b4597.html"
+        },
+        {
+          "name": "ABC Madrid — La Ciudad de la Justicia contará con drones y perros robots",
+          "url": "https://www.abc.es/espana/madrid/ciudad-justicia-contara-drones-perros-robots-complejo-20261221095118-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978775994733.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "Tiñen de verde 24 fuentes de Madrid en el marco del conflicto educativo",
+      "shortSummary": "Una acción coordinada tiñó el agua de 24 fuentes ornamentales en varios distritos madrileños con mensajes en defensa de la escuela pública. El Ayuntamiento evalúa los costes de limpieza, mientras los convocantes defienden que el producto es inocuo y la consejería convoca la mesa sectorial.",
+      "longTitle": "El teñido de 24 fuentes eleva la tensión sindical mientras la Consejería convoca la Mesa Sectorial de Educación",
+      "longLead": "El consistorio madrileño prepara labores de vaciado y peritaje de daños por vandalismo, al tiempo que la administración regional cita a los sindicatos docentes para abordar la carrera profesional.",
+      "longParagraphs": [
+        "Fuentes monumentales y glorietas de distritos como Moncloa-Aravaca, Tetuán o Chamartín amanecieron este lunes con sus aguas coloreadas de verde fosforito y pancartas reivindicativas por la enseñanza pública. Los colectivos docentes vinculados a la protesta explicaron que se empleó un trazador químico inocuo —comúnmente usado en espeleología y estudios hidráulicos— con el fin de visibilizar sus demandas laborales sin deteriorar la red.",
+        "<h4 class=\"article-subhead\">Evaluación de costes y reapertura de la vía negociadora</h4>El Ayuntamiento de Madrid, por su parte, catalogó lo ocurrido como acto vandálico sobre el patrimonio urbano e inició análisis químicos del agua para cuantificar los gastos derivados del drenaje, desinfección y llenado de los vasos de las 24 instalaciones afectadas, advirtiendo de que trasladará la factura si se identifican a los autores materiales.",
+        "Paralelamente, la Consejería de Educación ha convocado formalmente para este miércoles la constitución de la nueva Mesa Sectorial de Educación —en la que se sientan CC OO, ANPE, CSIF, UGT, STEM y CGT tras las recientes elecciones sindicales—. La reunión servirá para retomar la negociación sobre la carrera profesional y la reducción de horas lectivas, principal punto de fricción de los últimos paros."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Uranina o fluoresceína sódica:</strong> Es el colorante orgánico biodegradable habitualmente empleado en simulacros y estudios de caudales por su alta visibilidad a bajas concentraciones y nula toxicidad para flora y fauna acuática. El desacuerdo entre las partes radica en si su disolución obliga a la renovación completa del circuito hidráulico municipal o si se degrada de forma natural por exposición a la luz solar.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Vandalizan 24 fuentes de Madrid: el agua teñida de verde",
+          "url": "https://www.elmundo.es/madrid/2026/12/21/6b295202fc6c837b2d8b45a2.html"
+        },
+        {
+          "name": "ABC Madrid — Tiñen de verde el agua de 24 fuentes de Madrid con reivindicaciones por la educación pública",
+          "url": "https://www.abc.es/espana/madrid/tinen-verde-agua-fuentes-madrid-reivindicaciones-educacion-20261221131451-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — Zarzalejo convoca este miércoles a la nueva Mesa Sectorial de Educación",
+          "url": "https://www.20minutos.es/madrid/zarzalejo-reune-este-miercoles-nueva-mesa-sectorial-educacion-presentara-nuevo-su-propuesta-carrera-profesional_7076386_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978701778225.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid"
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "El Hospital Niño Jesús evita 30.000 noches de hospitalización con atención pediátrica domiciliaria",
+      "shortSummary": "El programa de hospitalización a domicilio del Hospital Infantil Universitario Niño Jesús ha permitido a cientos de pacientes pediátricos recibir tratamientos complejos en sus hogares durante 2025. El modelo, pionero en cuidados paliativos y oncología, cumple dos décadas de funcionamiento continuo.",
+      "longTitle": "Veinte años de hospital a domicilio: el Niño Jesús logra evitar 30.000 estancias nocturnas de menores en 2025",
+      "longLead": "Cuatro unidades asistenciales especializadas coordinan tratamientos intravenosos, soporte respiratorio y rehabilitación infantil en el entorno familiar del paciente.",
+      "longParagraphs": [
+        "El balance del ejercicio 2025 del Hospital Infantil Universitario Niño Jesús refleja una cifra histórica para la sanidad madrileña: 30.000 pernoctaciones hospitalarias evitadas gracias al despliegue de sus equipos médicos y de enfermería en los propios domicilios de los pacientes. Este sistema de cuidados extrahospitalarios, que echó a andar hace dos décadas con la unidad de paliativos, abarca hoy cuatro ramas clínicas plenamente diferenciadas.",
+        "<h4 class=\"article-subhead\">Ventajas clínicas y bienestar emocional para el menor</h4>Los facultativos del centro destacan que la administración de quimioterapias de baja toxicidad, tratamientos antibióticos prolongados o nutrición parenteral en casa disminuye drásticamente el riesgo de infecciones nosocomiales (aquellas adquiridas durante la estancia en un centro sanitario) y amortigua el impacto psicológico del desarraigo hospitalario en niños y adolescentes.",
+        "El esquema asistencial cuenta con monitorización remota permanente y guardias médicas específicas para desplazamientos de urgencia, un formato que el Servicio Madrileño de Salud planea extender de forma progresiva a otras especialidades pediátricas de la región."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — El Hospital Niño Jesús evita 30.000 noches de ingreso con la atención en domicilio",
+          "url": "https://www.abc.es/espana/madrid/hospital-nino-jesus-evito-30000-noches-ingreso-20261222010825-nt.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/hospital-RdpZt1wbeBy4MGenVN3p4vJ-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Cibeles ofrece a operadores públicos y privados la rehabilitación del Palacio de la Infanta Carlota",
+      "shortSummary": "El Ayuntamiento de Madrid busca una entidad externa que asuma las obras y la gestión del palacete barroco de 4.800 metros cuadrados en Malasaña. Los grupos de oposición exigen dedicar el inmueble de propiedad municipal a vivienda pública de alquiler para jóvenes y dotaciones vecinales.",
+      "longTitle": "El futuro del Palacio de la Infanta Carlota abre el debate sobre la gestión del patrimonio público en Malasaña",
+      "longLead": "El consistorio sondea a nueve entidades para rehabilitar y explotar el edificio de la calle Luna ante el elevado coste que supondría acometer las obras con fondos municipales directos.",
+      "longParagraphs": [
+        "El Palacio de la Infanta Carlota, un inmueble protegido de finales del siglo XVIII con 4.800 metros cuadrados útiles en el centro de Madrid, se encuentra en el centro de un debate patrimonial y urbanístico. El área de Urbanismo municipal ha confirmado contactos con hasta nueve entidades —tanto de carácter público como fundacional y privado— para explorar fórmulas de cesión de uso que condicionen la adjudicación a la rehabilitación integral del edificio.",
+        "<h4 class=\"article-subhead\">Discrepancias sobre el destino de los equipamientos céntricos</h4>Desde el consistorio se argumenta que la envergadura presupuestaria de la consolidación estructural y restauración histórica aconseja una colaboración público-privada o interinstitucional que garantice un uso cultural o institucional sin gravar en exclusiva las arcas de la ciudad.",
+        "Por el contrario, asociaciones de vecinos del distrito Centro y formaciones de la oposición municipal han registrado iniciativas para frenar cualquier concesión privada, reclamando que el palacio se reconvierta en parque de vivienda pública en régimen de alquiler para frenar la gentrificación y solvente la carencia de equipamientos sociocomunitarios en el barrio."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Madrid — El Gobierno de Almeida ofrece el polémico Palacio de la Infanta Carlota a nueve entidades públicas y privadas",
+          "url": "https://www.eldiario.es/madrid/somos/malasana/gobierno-almeida-ofrece-polemico-palacio-infanta-carlota-nueve-entidades-publicas-privadas_1_13745594.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/2ad60fe0-e152-4445-8a73-4d7826d14453_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Madrid"
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Bicimad suma tres nuevas estaciones en Pozuelo de Alarcón y supera los 400 vehículos",
+      "shortSummary": "La EMT Madrid ha puesto en servicio este martes tres nuevos puntos de estacionamiento de bicicletas públicas eléctricas en Pozuelo de Alarcón: Zoco de Pozuelo, La Cabaña y Somosaguas Sur. La localidad alcanza las 33 estaciones tras registrar más de 150.000 viajes desde su implantación en julio.",
+      "longTitle": "Bicimad afianza su despliegue metropolitano con tres nuevas bases en áreas residenciales y de Metro Ligero en Pozuelo",
+      "longLead": "La ampliación refuerza la intermodalidad con el transporte público en Somosaguas y eleva la flota del municipio a 405 bicicletas eléctricas de última generación.",
+      "longParagraphs": [
+        "El sistema municipal de bicicleta compartida gestionado por la Empresa Municipal de Transportes (EMT Madrid) ha formalizado su segunda ampliación en Pozuelo de Alarcón. Con la apertura de las estaciones situadas en el centro comercial Zoco, la urbanización La Cabaña y el intercambiador con Metro Ligero en Somosaguas Sur, el municipio consolida una red de 33 terminales operativas.",
+        "<h4 class=\"article-subhead\">Consolidación del uso metropolitano</h4>La puesta en marcha de estas bancadas añade 35 nuevas bicicletas a la dotación asignada a la localidad, alcanzando un parque de 405 unidades. Los datos del consorcio reflejan que, desde la integración de Pozuelo en el sistema el pasado mes de julio, se han contabilizado cerca de 152.000 trayectos entre la capital y el término municipal colindante.",
+        "La compañía municipal de transportes valora de forma positiva la intermodalidad observada en los trayectos diarios de trabajadores y estudiantes que enlazan con los campus universitarios de Somosaguas, dentro del plan de extensión escalonada de la movilidad activa por la corona metropolitana."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Bicimad crece en Pozuelo: tres nuevas estaciones para conectar zonas residenciales",
+          "url": "https://www.abc.es/espana/madrid/pozuelo-estrena-tres-nuevas-estaciones-bicimad-20261222010836-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — Bicimad amplía su red en Pozuelo con tres estaciones",
+          "url": "https://www.20minutos.es/madrid/bicimad-amplia-su-red-pozuelo-con-tres-estaciones-zoco-urbanizacion-cabana-metro-ligero-somosaguas-sur_7076246_0.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1518107441-RnZhth7ZVIFI5Jh3TsJvhiL-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "El tiempo en Madrid: martes nuboso con 8 °C, viento moderado y tregua de lluvias",
+      "shortSummary": "Madrid amanece con cielo nuboso, una temperatura actual de 8 °C y sensación térmica de 5 °C por el viento de 14 km/h. La máxima diurna alcanzará los 12 °C sin probabilidad de precipitaciones y con nivel verde de AEMET.",
+      "longTitle": "El tiempo en Madrid: ambiente frío y cubierto para este martes, con estabilidad de cara a Nochebuena",
+      "longLead": "La capital registra valores térmicos contenidos propios del inicio del invierno astronómico, sin alertas meteorológicas activas en toda la Comunidad.",
+      "longParagraphs": [
+        "La jornada de este martes 22 de diciembre se presenta en la capital con cielos mayoritariamente cubiertos y un termómetro que marca 8 °C a primera hora, si bien la brisa moderada de 14 km/h rebaja la sensación térmica real hasta los 5 °C. La temperatura oscilará durante las horas centrales entre una máxima de 12 °C y una mínima de 6 °C al anochecer, con 0 mm de precipitación prevista y ausencia de avisos por parte de la Agencia Estatal de Meteorología.",
+        "La tendencia para los próximos días festivos mantendrá esta pauta de estabilidad anticiclónica. Las jornadas de Miércoles y Nochebuena transcurrirán con cielos nubosos pero secos, temperaturas diurnas en ligero ascenso hasta los 13 °C o 14 °C y madrugadas notablemente más frías, con mínimas que rozarán los 2 °C y 3 °C en las zonas abiertas de la periferia y el área de la sierra."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "8°C",
+        "nowIcon": "☁️",
+        "nowCondition": "Nuboso",
+        "feelsLike": "5°C",
+        "maxTemp": "12°C",
+        "minTemp": "6°C",
+        "rain": "0 mm",
+        "wind": "14 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Mié 23",
+            "icon": "☁️",
+            "max": "12°",
+            "min": "4°",
+            "rain": "0%"
+          },
+          {
+            "day": "Jue 24",
+            "icon": "☁️",
+            "max": "13°",
+            "min": "3°",
+            "rain": "0%"
+          },
+          {
+            "day": "Vie 25",
+            "icon": "🌤️",
+            "max": "14°",
+            "min": "2°",
+            "rain": "0%"
+          },
+          {
+            "day": "Sáb 26",
+            "icon": "🌤️",
+            "max": "14°",
+            "min": "2°",
+            "rain": "0%"
+          },
+          {
+            "day": "Dom 27",
+            "icon": "☁️",
+            "max": "10°",
+            "min": "2°",
+            "rain": "5%"
+          },
+          {
+            "day": "Lun 28",
+            "icon": "🌤️",
+            "max": "11°",
+            "min": "2°",
+            "rain": "5%"
+          }
+        ]
+      },
+      "chartId": "chartTiempoMadrid"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Gobierno indulta parcialmente al maquinista del Alvia para evitar su ingreso en prisión",
+      "shortSummary": "El Consejo de Ministros ha concedido un indulto parcial a Francisco José Garzón Amo, maquinista del Alvia siniestrado en Angrois en 2013, conmutando su pena a dos años para evitar la cárcel. Las víctimas no objetan el perdón pero reclaman investigar la seguridad ferroviaria, mientras el presidente gallego avala la medida humanitaria.",
+      "longTitle": "El indulto parcial al maquinista del Alvia evita la cárcel trece años después de Angrois y reabre el debate sobre la seguridad ferroviaria",
+      "longLead": "El Consejo de Ministros conmuta la pena privativa de libertad a Francisco José Garzón Amo de dos años y medio a dos años, en una decisión sin oposición de las víctimas que reaviva la exigencia de una investigación técnica independiente.",
+      "longParagraphs": [
+        "El Consejo de Ministros aprobó este lunes un indulto parcial en favor de Francisco José Garzón Amo, el maquinista del tren Alvia que descarriló en la curva de Angrois (Santiago de Compostela) en julio de 2013, provocando la muerte de 80 personas. La medida de gracia reduce su condena de dos años y medio de prisión a dos años, un umbral que, en la práctica jurídica española para personas sin antecedentes penales, permite suspender el ingreso efectivo en un centro penitenciario.",
+        "<h4 class=\"article-subhead\">El testimonio del conductor y la posición de las víctimas</h4>Tras conocerse la decisión del Ejecutivo, Garzón declaró que el perdón parcial puede servir al menos para eludir «la espada de Damocles de la cárcel», aunque subrayó que «no podré pasar página; algo así queda para siempre». Por su parte, la Plataforma Víctimas Alvia 04155 expresó que no pone objeciones a la medida de gracia aplicada al maquinista, cuya ejecución de pena ya había sido suspendida de forma cautelar por el juzgado santiagués mientras se tramitaba el expediente. No obstante, el colectivo insistió en que «el problema no es si entra en prisión, sino la seguridad ferroviaria», lamentando que más de trece años después de la tragedia siga pendiente una investigación técnica «verdaderamente independiente» y recordando su malestar tras la absolución previa de un exalto cargo de Adif.",
+        "<h4 class=\"article-subhead\">Reacciones políticas en Galicia</h4>En el plano institucional, el presidente de la Xunta de Galicia, Alfonso Rueda, valoró de forma positiva el indulto concedido al maquinista al considerar que concurren razones de carácter humanitario que lo justifican. Al mismo tiempo, el dirigente autonómico contrapuso esa decisión a la aprobada en el mismo Consejo de Ministros respecto al ex fiscal general del Estado Álvaro García Ortiz, medida que criticó al afirmar que «no tiene un pase»."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un indulto parcial?",
+        "text": "Es una medida excepcional prevista en la Constitución que permite al Gobierno reducir una condena firme dictada por un tribunal. A diferencia de la amnistía, el indulto parcial no borra el delito ni la responsabilidad civil, sino que rebaja la duración o la gravedad de la pena impuesta."
+      },
+      "whoIsWho": [
+        {
+          "name": "Francisco José Garzón Amo",
+          "role": "Maquinista del tren Alvia 04155",
+          "desc": "Conducía el convoy siniestrado en Angrois en julio de 2013 y fue condenado a dos años y medio de prisión.",
+          "wiki": ""
+        },
+        {
+          "name": "Alfonso Rueda",
+          "role": "Presidente de la Xunta de Galicia",
+          "desc": "Dirigente del Gobierno gallego; respaldó la justificación humanitaria del indulto al maquinista.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>Por qué dos años evitan la cárcel:</strong> En el Código Penal español, los jueces pueden suspender la entrada en prisión de penas privativas de libertad iguales o inferiores a dos años cuando el condenado carece de antecedentes penales previos y ha satisfecho o comprometido las responsabilidades civiles derivadas del proceso.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Declaraciones de Francisco Garzón tras el indulto",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/22/francisco-garzon-maquinista-alvia-tras-indulto-podre-pasar-pagina-queda-siempre/0003_202612G22P5992.htm"
+        },
+        {
+          "name": "elDiario.es Galicia — Concesión del indulto parcial al maquinista",
+          "url": "https://www.eldiario.es/galicia/gobierno-concede-indulto-parcial-maquinista-alvia-evita-ingreso-prision_1_13749880.html"
+        },
+        {
+          "name": "elDiario.es Galicia — Postura de la plataforma de víctimas de Angrois",
+          "url": "https://www.eldiario.es/galicia/victimas-angrois-indulto-maquinista-problema-no-si-entra-prision-seguridad-ferroviaria_1_13750611.html"
+        },
+        {
+          "name": "elDiario.es Galicia — Valoración de Alfonso Rueda",
+          "url": "https://www.eldiario.es/galicia/rueda-ve-buenos-ojos-indulto-maquinista-angrois-critica-ex-fiscal-general_1_13751521.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/8g-QvxSiH258h1T8HrypOBZOzTM=/768x/2026/12/21/00121797874717336907713/Foto/angrois.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Identifican al fallecido en una narcolancha frente a Burela y vinculan las naves a una red marítima estable",
+      "shortSummary": "La Guardia Civil ha identificado como un vecino de Santander de 27 años al fallecido tras el vuelco de una narcolancha frente a Burela, mientras otro tripulante sigue desaparecido. La investigación vincula las tres embarcaciones detectadas en el norte con una red que mantiene lanchas permanentemente en el mar como en el Estrecho.",
+      "longTitle": "El vuelco mortal de una planeadora en Burela destapa el uso de narcolanchas fondeadas en el norte gallego",
+      "longLead": "La Guardia Civil confirma la identidad del joven fallecido durante una huida en la costa de A Mariña y los investigadores advierten de la implantación en aguas gallegas de un modelo logístico importado del Estrecho de Gibraltar.",
+      "longParagraphs": [
+        "La Guardia Civil de Lugo ha confirmado que el cuerpo recuperado tras el vuelco de una embarcación planeadora frente a la costa de Burela corresponde a un varón de 27 años vecino de Santander. El suceso se produjo este domingo cuando la lancha emprendía la huida en aguas de A Mariña, un accidente que dejó además a un segundo ocupante desaparecido en el mar.",
+        "<h4 class=\"article-subhead\">Un método operativo importado del sur</h4>Según las pesquisas policiales recogidas por la prensa gallega, las tres narcolanchas avistadas recientemente en el norte de Galicia pertenecen a una organización que las mantiene de forma permanente en alta mar, sin necesidad de regresar continuamente a puerto. Esta estrategia logística, habitual hasta ahora en el entorno del Estrecho de Gibraltar para el alijo de estupefacientes y el reabastecimiento en mar abierto, estaría extendiéndose hacia la fachada cantábrica y las Rías Altas.",
+        "<h4 class=\"article-subhead\">Inquietud en los puertos de A Mariña</h4>La irrupción de este tipo de embarcaciones de alta velocidad ha generado sorpresa y preocupación entre los vecinos de las localidades costeras lucenses, poco acostumbradas a episodios ligados al narcotráfico marítimo a plena luz del día. Testigos de la zona relataron el impacto inicial que causó el despliegue de las planeadoras en un litoral tradicionalmente ajeno a esta dinámica, llegando algunos residentes a pensar en un primer momento que se trataba de un rodaje audiovisual."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué son las «gasolineras flotantes» o redes en alta mar:</strong> En lugar de esconder las planeadoras rápidas en tierra tras cada operación, las organizaciones mantienen las embarcaciones navegando o a la deriva lejos de la costa durante semanas, suministrándoles combustible, víveres y relevos de tripulación mediante barcos auxiliares más pequeños y difíciles de detectar.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Red de narcolanchas permanentes en el norte",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/21/tres-narcolanchas-norte-red-mantiene-permanentemente-mar/00031797887230682258555.htm"
+        },
+        {
+          "name": "La Opinión A Coruña — Identificación del fallecido en Burela",
+          "url": "https://www.laopinioncoruna.es/sucesos/2026/12/21/identificado-vecino-santander-27-anos-planeadora-burela-137730674.html"
+        },
+        {
+          "name": "El Correo Gallego — Preocupación vecinal en las Rías Altas",
+          "url": "https://www.elcorreogallego.es/galicia/2026/12/21/presencia-narcolanchas-rias-altas-galicia-preocupacion-social-137731301.html"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/AzBTUcSnk-CjeR9xtM7hDJs1Rsk=/768x/2026/12/21/00121797886442261801991/Foto/i_20261221_180708000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-maquina",
+      "shortTitle": "El Centro de Protonterapia de Galicia se integrará en el área sanitaria de Santiago con dirección propia",
+      "shortSummary": "El Consello de la Xunta ha aprobado el decreto que crea formalmente el Centro de Protonterapia de Galicia como unidad asistencial de alta especialización contra el cáncer. La instalación quedará integrada en el área sanitaria de Santiago y Barbanza, dispondrá de dirección propia y prevé iniciar su actividad asistencial en los primeros meses de 2027.",
+      "longTitle": "La Xunta formaliza la creación del Centro de Protonterapia de Galicia bajo el área sanitaria compostelana",
+      "longLead": "El decreto aprobado por el Ejecutivo autonómico dota de estructura jurídica y dirección propia a la nueva unidad oncológica de alta precisión, cuya puesta en marcha está prevista para comienzos de 2027.",
+      "longParagraphs": [
+        "El Consello de la Xunta dio luz verde este lunes al decreto que formaliza la creación del Centro de Protonterapia de Galicia, configurándolo jurídicamente como una unidad asistencial de alta especialización dentro del Servizo Galego de Saúde. La norma establece que la nueva infraestructura quedará integrada orgánicamente en la estructura del área sanitaria de Santiago y Barbanza, aunque contará con una dirección propia dedicada a coordinar su funcionamiento clínico y técnico.",
+        "<h4 class=\"article-subhead\">Un paso administrativo previo al arranque de 2027</h4>Con esta aprobación normativa, la administración sanitaria gallega completa un trámite clave en la recta final hacia la entrada en servicio de la instalación, cuyo inicio asistencial está programado para los primeros meses de 2027. La dotación de un marco organizativo específico permite ordenar la futura incorporación de equipos multidisciplinares de oncología radioterápica, radiofísica hospitalaria y personal técnico especializado.",
+        "La protonterapia representa una modalidad avanzada de radioterapia externa empleada frente a determinados tumores complejos. Al concentrar la energía de los haces de protones directamente sobre la lesión maligna, esta técnica reduce de manera significativa la radiación dispersa hacia los órganos y tejidos sanos adyacentes, lo que resulta especialmente relevante en tratamientos oncológicos pediátricos o en zonas anatómicas de difícil acceso quirúrgico."
+      ],
+      "beginnerBox": {
+        "title": "¿En qué se diferencia la protonterapia de la radioterapia tradicional?",
+        "text": "La radioterapia convencional utiliza rayos X (fotones) que atraviesan el cuerpo y liberan parte de su energía antes y después del tumor. La protonterapia emplea partículas pesadas (protones) que se detienen justo en el punto calculado del tumor, protegiendo mucho mejor los órganos sanos que lo rodean."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué implica integrarse como unidad de alta especialización:</strong> Aunque depende administrativamente del área sanitaria de Santiago y Barbanza, su carácter autonómico significa que dará servicio a pacientes derivados desde cualquier hospital de Galicia que cumplan los criterios clínicos indicados para esta terapia.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Correo Gallego — Decreto del Centro de Protonterapia de Galicia",
+          "url": "https://www.elcorreogallego.es/santiago/2026/12/21/centro-protonterapia-area-sanitaria-santiago-cancer-137729703.html"
+        }
+      ],
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/324ca9aa-990b-4995-b1a5-3ecf625226e9_16-9-aspect-ratio_default_0_x512y192.jpg",
+      "imageCaption": "Imagen vía El Correo Gallego"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "te-economico",
+      "shortTitle": "Bruselas abre expediente a Portugal por sus autopistas y refuerza la tesis contra las prórrogas de la AP-9",
+      "shortSummary": "La Comisión Europea ha abierto un expediente a Portugal por las prórrogas concedidas en sus autopistas, al apreciar posibles incumplimientos de la normativa comunitaria de contratación. Bruselas aplica argumentos jurídicos similares a los empleados contra España por las ampliaciones de la AP-9 y la AP-66, reforzando las denuncias vigentes sobre la vía gallega.",
+      "longTitle": "El expediente europeo a las autopistas portuguesas apuntala el frente legal contra las ampliaciones de la AP-9",
+      "longLead": "La Comisión Europea aplica a las concesiones de la operadora lusa Brisa los mismos criterios de contratación pública que ya cuestionan la legalidad de las prórrogas de la principal autopista gallega.",
+      "longParagraphs": [
+        "La Comisión Europea ha abierto un expediente contra Portugal por las prórrogas aplicadas a las concesiones de sus autopistas, en concreto las gestionadas por la sociedad Brisa. El Ejecutivo comunitario aprecia posibles incumplimientos de la normativa europea de contratación pública al haberse ampliado los plazos de explotación sin convocar un nuevo concurso abierto a la competencia.",
+        "<h4 class=\"article-subhead\">Simetría jurídica con la arteria atlántica gallega</h4>Según detalla Atlántico Diario, los servicios jurídicos de Bruselas utilizan en el caso portugués argumentos equivalentes a los que ya sustentan el procedimiento abierto contra España por las ampliaciones sucesivas de la Autopista del Atlántico (AP-9) y de la AP-66. En el trazado gallego, que vertebra el corredor entre Ferrol, A Coruña, Santiago, Pontevedra y Vigo, la validez de las prórrogas concesionales lleva años bajo escrutinio tanto en instancias europeas como en el debate político estatal y autonómico.",
+        "La apertura de este procedimiento paralelo en el país vecino refuerza la solidez de las denuncias presentadas ante las instituciones comunitarias sobre la AP-9, al consolidar un criterio homogéneo de Bruselas frente a las extensiones directas de contratos de peaje. Para los usuarios y sectores económicos gallegos, el desenlace de estos expedientes resulta determinante para definir el futuro del régimen de peajes y el calendario real de reversión de la autopista al dominio público."
+      ],
+      "beginnerBox": {
+        "title": "¿Por qué vigila Europa las prórrogas de las autopistas?",
+        "text": "Las leyes de la Unión Europea exigen que los grandes contratos públicos, como gestionar una autopista de peaje, salgan a concurso abierto para que distintas empresas puedan competir. Si un Estado alarga durante décadas el contrato original sin volver a licitarlo, Bruselas puede considerarlo una adjudicación directa encubierta contraria al mercado común."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Atlántico Diario — Expediente de Bruselas a Portugal y paralelismo con la AP-9",
+          "url": "https://www.atlantico.net/galicia/bruselas-abre-expediente-portugal-prorrogas-autopistas-refuerza-denuncia-ap9_1_20261221-4539456.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/a8b6df53-f624-435a-83d3-fee73eab2539_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía Atlántico Diario"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-amargo",
+      "shortTitle": "Ourense cumple cinco años de AVE entre récords de viajeros, retrasos graves y el parón de Cerdedo",
+      "shortSummary": "Ourense cumple cinco años desde la llegada de la alta velocidad superando los dos millones de viajeros anuales, pero entre críticas por averías, retrasos de hasta siete horas y billetes caros. Además, las obras de la estación continuarán hasta 2030 y el estudio hidrogeológico del AVE directo por Cerdedo acumula seis meses paralizado.",
+      "longTitle": "Cinco años de alta velocidad en Ourense: auge de pasajeros frente al desgaste del servicio y los retrasos en infraestructuras",
+      "longLead": "El quinto aniversario del estreno ferroviario hacia la Meseta arroja un volumen superior a los dos millones de usuarios al año, lastrado por el deterioro del confort, demoras severas y la parálisis administrativa de la variante por Cerdedo.",
+      "longParagraphs": [
+        "Este mes de diciembre se cumplen cinco años de la llegada de la alta velocidad ferroviaria a Ourense, un hito inaugurado en 2021 tras dos décadas de obras que transformó las comunicaciones entre Galicia y Madrid. En términos de demanda, la línea ha consolidado una base superior a los dos millones de viajeros anuales, confirmando el atractivo del ferrocarril frente a otros medios de transporte.",
+        "<h4 class=\"article-subhead\">Incidencias, tarifas y papel secundario en horarios</h4>Sin embargo, el balance analizado por La Región señala un deterioro perceptible en la calidad percibida del servicio. Usuarios y representantes locales denuncian la sustitución por trenes con menor nivel de confort, tarifas elevadas y episodios de averías graves que han llegado a provocar retrasos de hasta siete horas. A estas disfunciones se suma la percepción de que la planificación horaria prioriza las llegadas y salidas de A Coruña y Vigo, relegando a Ourense a un papel de mero punto de paso, mientras las obras de la estación intermodal y la variante exterior mantienen un horizonte abierto hasta 2030.",
+        "<h4 class=\"article-subhead\">El estudio hidrogeológico de Cerdedo, atascado</h4>El escenario de obras pendientes se extiende también a la conexión directa de alta velocidad hacia Vigo mediante la variante de Cerdedo. Según ha trascendido, el contrato para el seguimiento y control del estudio hidrogeológico necesario para definir ese trazado lleva seis meses paralizado, pendiente todavía de adjudicación, lo que prolonga la incertidumbre sobre los plazos reales de una infraestructura considerada clave para el sur de Galicia."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Qué es un estudio hidrogeológico y por qué frena una línea férrea:</strong> Antes de excavar grandes túneles ferroviarios en zonas montañosas, los ingenieros deben analizar cómo circula el agua subterránea y dónde están los acuíferos. Sin ese control técnico previo, las obras podrían provocar filtraciones peligrosas o secar manantiales y pozos locales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Región — Balance de los cinco años de alta velocidad en Ourense",
+          "url": "https://www.laregion.es/provincia/cinco-anos-alta-velocidad-ourense_1_20261221-4538944.html"
+        },
+        {
+          "name": "La Región — Bloqueo del estudio hidrogeológico del AVE por Cerdedo",
+          "url": "https://www.laregion.es/provincia/ave-cerdedo-atasca-estudio-hidrogeologico_1_20261221-4538950.html"
+        },
+        {
+          "name": "La Región — Previsión de obras hasta 2030 y planificación horaria",
+          "url": "https://www.laregion.es/provincia/luna-miel-obras-2030-ourense_1_20261221-4539031.html"
+        },
+        {
+          "name": "La Región — Crónica del quinto aniversario del AVE ourensano",
+          "url": "https://www.laregion.es/ourense/cinco-anos-ave-ourense-llegada_1_20261221-4538601.html"
+        }
+      ],
+      "image": "https://static.laregion.es/clip/83df00a7-6ba3-430e-9e83-c23d2a05c158_source-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía La Región"
+    },
+    {
+      "id": "ori-6",
+      "origin": "origen",
+      "tag": "te-verde",
+      "shortTitle": "Vecinos y entidades piden a la UE que retire la calificación de estratégica a la mina de Touro",
+      "shortSummary": "Un centenar de vecinos y tres entidades han solicitado a la Unión Europea que revise su decisión de declarar proyecto estratégico la mina de cobre de Touro y O Pino. Los reclamantes alegan que no están suficientemente acreditados los criterios ambientales y advierten sobre riesgos en especies amenazadas, recursos hídricos y salud pública.",
+      "longTitle": "Un centenar de vecinos y tres colectivos reclaman a Bruselas que revoque el respaldo estratégico a la mina de Touro",
+      "longLead": "Los firmantes sostienen que el proyecto de extracción de cobre en Touro y O Pino no acredita de forma suficiente el cumplimiento de los requisitos ambientales exigidos por la normativa comunitaria.",
+      "longParagraphs": [
+        "Un centenar de residentes y tres entidades han formalizado ante las instituciones de la Unión Europea una petición para que se revise la decisión de catalogar como «proyecto estratégico» la iniciativa minera de extracción de cobre proyectada entre los municipios coruñeses de Touro y O Pino. El respaldo comunitario había otorgado a esta propuesta industrial una consideración prioritaria dentro de la estrategia europea de materias primas.",
+        "<h4 class=\"article-subhead\">Dudas sobre el impacto hídrico y la salud local</h4>En su escrito de revisión, los solicitantes argumentan que «no está suficientemente acreditado» que el plan minero cumpla los estándares de sostenibilidad y protección ambiental que exige el reglamento europeo para acceder a esa distinción. Las organizaciones y vecinos advierten en concreto de posibles afecciones sobre especies amenazadas, sobre la calidad de los recursos hídricos de la cuenca y sobre la salud de las comunidades rurales asentadas en el entorno.",
+        "La iniciativa extractiva acumula desde hace años una intensa controversia social y territorial en la comarca compostelana, dividiendo a quienes defienden su potencial económico y la demanda europea de cobre frente a los sectores vecinales, ganaderos y ecologistas que alertan de riesgos para el medio ambiente y las actividades primarias de la zona. Con esta reclamación formal, los opositores buscan abrir una vía de revisión administrativa directa ante Bruselas."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué implica que la UE declare estratégico un proyecto minero?",
+        "text": "Dentro de su plan para reducir la dependencia de terceros países en minerales clave como el cobre (esencial para cables eléctricos y energías renovables), la Unión Europea selecciona determinados proyectos como «estratégicos». Esta etiqueta facilita acceso prioritario a financiación y plazos administrativos más ágiles, siempre bajo la condición legal de respetar la normativa ambiental europea."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Galicia — Petición vecinal a la UE sobre la mina de Touro y O Pino",
+          "url": "https://www.eldiario.es/galicia/centenar-vecinos-tres-entidades-piden-ue-revise-decision-considerar-estrategica-mina-touro_1_13740180.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/5adaec97-7034-4779-842d-a76d0bb2c6ac_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Galicia"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Gobierno en funciones indulta parcialmente al exfiscal general García Ortiz y reduce su inhabilitación a un mes",
+      "shortSummary": "El Consejo de Ministros en funciones ha aprobado un indulto parcial para Álvaro García Ortiz que deja en un mes su pena de inhabilitación, es decir, la prohibición de ejercer un cargo público. Mientras el Ejecutivo alega razones de justicia y equidad, la acusación particular anuncia recurso y sectores del Supremo expresan su malestar.",
+      "longTitle": "El indulto parcial a García Ortiz abre un choque institucional entre el Gobierno saliente, la oposición y el Supremo",
+      "longLead": "La medida de gracia aprobada por el Ejecutivo en funciones rebaja a un mes la inhabilitación pendiente del exfiscal general del Estado y provoca una inmediata reacción jurídica y política.",
+      "longParagraphs": [
+        "El Consejo de Ministros en funciones aprobó este lunes un indulto parcial —el perdón de una parte de la pena impuesta por un tribunal— a favor del exfiscal general del Estado Álvaro García Ortiz, condenado por el Tribunal Supremo. Según el acuerdo del Ejecutivo, la decisión se adopta por razones de «justicia y equidad» y deja en un mes el tiempo de inhabilitación que le quedaba por cumplir, por lo que tiene un alcance más simbólico que práctico al término de la condena.",
+        "<h4 class=\"article-subhead\">Argumentos del Ejecutivo y antecedentes</h4>En la motivación oficial, el Gobierno saliente sostiene que la conducta por la que fue sancionado buscaba «preservar el prestigio» de la Fiscalía y considera que «la respuesta penal, aun siendo técnicamente correcta, podría resultar materialmente desproporcionada». Desde una perspectiva histórica, medios como El País recuerdan que casi todos los gobiernos en funciones desde la Transición han concedido medidas de gracia, con la excepción del último mandato de Mariano Rajoy y los anteriores de Pedro Sánchez.",
+        "<h4 class=\"article-subhead\">Reacciones judiciales y políticas</h4>La decisión ha generado críticas en varios frentes. La defensa de Alberto González Amador, que ejerció la acusación particular en el procedimiento, anunció que recurrirá el decreto antes de que venza el plazo legal de dos meses al entender que no concurren razones de equidad. Desde el Partido Popular calificaron el perdón de «desprecio» a la Justicia, mientras que, según recoge ABC, en la Sala Segunda del Tribunal Supremo —que juzgó y se opuso al indulto— existe malestar ante la posibilidad de que la fórmula empleada siente un precedente para otras causas futuras."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es un indulto parcial y qué puede hacer un Gobierno en funciones?",
+        "text": "Un indulto es una facultad del Gobierno para perdonar total o parcialmente la pena de una persona ya condenada mediante sentencia firme, aunque no borra el delito. Un Gobierno en funciones (el que gestiona el país entre unas elecciones y la toma de posesión del siguiente Ejecutivo) tiene sus poderes limitados a asuntos ordinarios o urgentes, aunque la ley no prohíbe expresamente tramitar indultos, por lo que su concesión suele generar debate jurídico y puede ser recurrida ante el Tribunal Supremo."
+      },
+      "whoIsWho": [
+        {
+          "name": "Álvaro García Ortiz",
+          "role": "Exfiscal general del Estado",
+          "desc": "Máximo responsable del Ministerio Fiscal hasta su condena por el Tribunal Supremo; beneficiario del indulto parcial aprobado este lunes.",
+          "wiki": "https://es.wikipedia.org/wiki/%C3%81lvaro_Garc%C3%ADa_Ortiz",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fiscal_Garc%C3%ADa_Ortiz_en_2024_%28cropped%29.jpg/330px-Fiscal_Garc%C3%ADa_Ortiz_en_2024_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+        },
+        {
+          "name": "Alberto González Amador",
+          "role": "Empresario y acusación particular",
+          "desc": "Parte acusadora en el proceso contra el exfiscal general; su abogado ha anunciado que impugnará el decreto de indulto.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>Control judicial del indulto:</strong> Aunque el derecho de gracia es una decisión discrecional del Ejecutivo, los tribunales —en concreto la Sala de lo Contencioso-Administrativo del Tribunal Supremo— pueden revisar si el decreto cumple los requisitos formales de la Ley del Indulto de 1870, como la exposición motivada de razones de justicia, equidad o utilidad pública.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Indulto parcial al ex fiscal general",
+          "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html"
+        },
+        {
+          "name": "El País — González Amador recurrirá el indulto",
+          "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html"
+        },
+        {
+          "name": "ABC — Malestar en el Supremo por el indulto",
+          "url": "https://www.abc.es/espana/supremo-avisa-indulto-garcia-ortiz-abre-puerta-20261222012445-nt.html"
+        },
+        {
+          "name": "elDiario.es — El Gobierno indulta al ex fiscal general",
+          "url": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/XUT3GVQXT5DSNDZB6QMRAOWKJM.jpg?auth=cfaa49abf9ed05a6470dd9ec23197dcdc208b9baa92a8d1b79297586cb302881",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "PP y Vox acuerdan las presidencias de las Cortes mientras el bloque de izquierdas reparte puestos antes del 23-D",
+      "shortSummary": "A un día de constituirse las nuevas Cortes Generales, el PP y Vox han pactado que los populares presidan el Congreso y el Senado con representación de Vox en ambas Mesas, aunque aplazan tras Navidad su acuerdo programático. En paralelo, el PSOE cede un puesto en cada Mesa a ERC y al Frente Amplio.",
+      "longTitle": "Los bloques parlamentarios cierran el reparto de las Mesas de Congreso y Senado con la investidura aún sin fecha",
+      "longLead": "El acuerdo institucional entre PP y Vox garantiza a la derecha la mayoría en los órganos de gobierno de ambas Cámaras, pero deja pendientes las negociaciones sobre el programa y la composición del próximo Ejecutivo.",
+      "longParagraphs": [
+        "Las Cortes Generales celebran este miércoles 23 de diciembre su sesión constitutiva tras las elecciones del pasado 29 de noviembre, y los dos grandes bloques parlamentarios cerraron el lunes sus respectivas alianzas para la votación de las Mesas. Por un lado, el Partido Popular y Vox alcanzaron su primer acuerdo de la legislatura para que candidatos populares ocupen la presidencia tanto del Congreso de los Diputados como del Senado, a cambio de garantizar presencia de Vox en los órganos de gobierno de ambas Cámaras.",
+        "<h4 class=\"article-subhead\">Fricciones en el pacto de Gobierno</h4>Pese a este primer entendimiento parlamentario, el cierre del acuerdo programático entre PP y Vox se ha complicado y ambas formaciones prevén posponerlo hasta después de Navidad, cerca de la ronda de consultas con el Rey. Según informan ABC y El Confidencial, aunque ambos partidos sostienen que las conversaciones sobre las Cortes y sobre el futuro Ejecutivo van por carriles separados, dirigentes consultados admiten que el reparto institucional influye en la negociación sobre posibles ministerios y en los puntos de mayor fricción programática.",
+        "<h4 class=\"article-subhead\">Movimiento en la izquierda y continuidad en el PSOE</h4>En el bloque opuesto, el PSOE pactó con sus socios parlamentarios ceder a Esquerra Republicana de Catalunya (ERC) uno de los cuatro puestos que corresponderán a la izquierda en la Mesa del Congreso —algo inédito para la formación republicana— y reservar al Frente Amplio un asiento en la Mesa del Senado. Los socialistas defendieron la medida como una fórmula para garantizar mesas plurales y articular una oposición coordinada. Al mismo tiempo, la presidenta de la gestora socialista, Francina Armengol, consensuó mantener a Patxi López y a Juan Espadas como portavoces en Congreso y Senado, posponiendo el debate sobre el congreso para elegir nuevo secretario general."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Mesa del Congreso y del Senado?",
+        "text": "Es el órgano de dirección y administración interna de cada Cámara, formado por la presidencia, cuatro vicepresidencias y cuatro secretarías en el Congreso (y una composición similar en el Senado). Entre sus funciones está fijar el calendario de los plenos, admitir o rechazar iniciativas y leyes para su debate y gestionar el presupuesto de la institución."
+      },
+      "whoIsWho": [
+        {
+          "name": "Francina Armengol",
+          "role": "Presidenta de la gestora del PSOE",
+          "desc": "Dirige el órgano provisional socialista tras las elecciones y será la encargada de intervenir por su partido en el debate de investidura.",
+          "wiki": "https://es.wikipedia.org/wiki/Francina_Armengol"
+        },
+        {
+          "name": "Patxi López",
+          "role": "Portavoz del PSOE en el Congreso",
+          "desc": "Exlehendakari y expresidente de la Cámara Baja; continuará al frente del grupo parlamentario socialista en el arranque de la legislatura.",
+          "wiki": "https://es.wikipedia.org/wiki/Patxi_L%C3%B3pez"
+        },
+        {
+          "name": "Juan Espadas",
+          "role": "Portavoz del PSOE en el Senado",
+          "desc": "Senador y exalcalde de Sevilla; revalidará la portavocía socialista en la Cámara Alta.",
+          "wiki": "https://es.wikipedia.org/wiki/Juan_Espadas"
+        }
+      ],
+      "moreContext": "<p><strong>Los cargos en juego:</strong> En la sesión constitutiva de mañana se eligen 16 puestos directivos entre ambas Cámaras (nueve en la Mesa del Congreso y siete en la del Senado), cuyas retribuciones y complementos suman alrededor de 2,3 millones de euros anuales, además de otorgar capacidad decisiva sobre la tramitación de las futuras leyes.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC — La elección de las Mesas de Congreso y Senado",
+          "url": "https://www.abc.es/espana/eleccion-mesas-congreso-senado-acuerdos-cargos-aire-20261222012714-nt.html"
+        },
+        {
+          "name": "El Confidencial — El pacto programático se complica",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22/pacto-programatico-complica-pp-vox-despues-navidad_4489561/"
+        },
+        {
+          "name": "La Vanguardia — El PSOE cede puestos a ERC y Frente Amplio",
+          "url": "https://www.lavanguardia.com/politica/20261221/11714357/psoe-cedera-puesto-mesa-congreso-erc-frente-amplio-senado.html"
+        },
+        {
+          "name": "elDiario.es — Acuerdo entre PP y Vox para las Cortes",
+          "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html"
+        },
+        {
+          "name": "El Mundo — Continuidad en las portavocías del PSOE",
+          "url": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/votaciones-influencia-1200x840.jpg",
+      "imageCaption": "Imagen vía ABC"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Gobierno da por superada la crisis migratoria en Ceuta tras el retorno de 20.000 personas a Marruecos",
+      "shortSummary": "El Ejecutivo ha anunciado que no prorrogará el mando único en Ceuta al dar por controlada la frontera tras la devolución de 20.000 migrantes, aunque unos 4.000 menores permanecen tutelados. En paralelo, Interior y el exdelegado del Gobierno discreparon ante la Audiencia Nacional sobre la previsión del episodio.",
+      "longTitle": "Fin del mando único en Ceuta mientras la Audiencia Nacional indaga qué falló en la previsión fronteriza",
+      "longLead": "El retorno de unos 20.000 ciudadanos a Marruecos permite al Ejecutivo cerrar la fase de emergencia operativa, al tiempo que la investigación judicial recoge versiones opuestas entre altos cargos sobre las alertas previas.",
+      "longParagraphs": [
+        "El Gobierno central ha dado por superada la crisis migratoria vivida en Ceuta y ha confirmado que no prorrogará el mando único operativo —un dispositivo extraordinario que centraliza la coordinación de las fuerzas de seguridad y servicios de emergencia— al considerar que las fronteras terrestres y marítimas se encuentran de nuevo bajo control. Según los datos oficiales difundidos este lunes, alrededor de 20.000 personas han sido retornadas a Marruecos desde el inicio del episodio.",
+        "<h4 class=\"article-subhead\">La situación de los menores tutelados</h4>Pese a la estabilización de la línea fronteriza, la ciudad autónoma mantiene bajo su tutela a cerca de 4.000 menores extranjeros no acompañados —niños y adolescentes que han cruzado sin un adulto responsable y cuya protección legal recae en las administraciones públicas—. Esta cifra supone una presión sostenida sobre los recursos sociales y de acogida de Ceuta mientras se define su posible derivación a otras comunidades autónomas.",
+        "<h4 class=\"article-subhead\">Discrepancias ante la jueza María Tardón</h4>De manera paralela a la gestión sobre el terreno, la instrucción abierta en la Audiencia Nacional continúa recabando testimonios para esclarecer lo ocurrido al inicio de la crisis. En su declaración como investigada o testigo ante la magistrada María Tardón, la secretaria de Estado de Seguridad, Aina Calvo, se desmarcó de la versión ofrecida previamente por el exdelegado del Gobierno en Ceuta, Miguel Ángel Pérez Triano, asegurando que nunca transmitió lo que iba a suceder el día 30 y que «nadie sabía lo que iba a pasar»."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la tutela de menores no acompañados y qué implica el mando único?",
+        "text": "Cuando un menor de 18 años llega a España sin familiares adultos, la ley obliga a la administración local o autonómica a asumir su tutela legal (alojamiento, alimentación, educación y representación) hasta su mayoría de edad o reagrupación familiar. Por su parte, el «mando único» es una figura organizativa excepcional mediante la cual una sola autoridad asume la dirección unificada de Policía Nacional, Guardia Civil y otros cuerpos para agilizar respuestas ante una emergencia."
+      },
+      "whoIsWho": [
+        {
+          "name": "Aina Calvo",
+          "role": "Secretaria de Estado de Seguridad",
+          "desc": "Número dos del Ministerio del Interior; declaró ante la Audiencia Nacional negando haber recibido alertas precisas sobre la entrada masiva.",
+          "wiki": "https://es.wikipedia.org/wiki/Aina_Calvo"
+        },
+        {
+          "name": "Miguel Ángel Pérez Triano",
+          "role": "Exdelegado del Gobierno en Ceuta",
+          "desc": "Representante estatal en la ciudad autónoma durante el estallido de la crisis cuya versión sobre las advertencias previas discrepa de la de Interior.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>El papel de la Audiencia Nacional:</strong> Este tribunal central con sede en Madrid investiga los hechos en un procedimiento dirigido por la jueza María Tardón para determinar si existieron negligencias o responsabilidades penales en la gestión previa y en la respuesta de seguridad desplegada en la frontera ceutí.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — El Gobierno da por superada la crisis de Ceuta",
+          "url": "https://www.lavanguardia.com/politica/20261221/11714270/gobierno-da-superada-crisis-ceuta-retorno-20-000-migrantes-marruecos.html"
+        },
+        {
+          "name": "El Periódico — Discrepancia entre Interior y el exdelegado en Ceuta",
+          "url": "https://www.elperiodico.com/es/politica/20261221/numero-interior-discrepa-exdelegado-gobierno-ceuta-137727237?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29625ea628f.r_d.3837-174-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia",
+      "chartId": "chartCeuta"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-amargo",
+      "shortTitle": "Se entrega en comisaría el joven de 22 años acusado de agredir al expresidente valenciano Carlos Mazón en Alicante",
+      "shortSummary": "Un joven español de 22 años se entregó el lunes en la Comisaría Centro de Alicante horas después de difundirse su imagen como presunto autor de una agresión por sorpresa a Carlos Mazón en el centro de la ciudad. Los partidos políticos condenaron el ataque, cuyas penas podrían ir de multa a prisión.",
+      "longTitle": "Detenido tras entregarse el presunto agresor de Carlos Mazón en pleno centro de Alicante",
+      "longLead": "La Policía Nacional identificó al sospechoso gracias a las imágenes aportadas por testigos presenciales; el ámbito político mostró una condena unánime ante el ataque físico sufrido por el exjefe del Consell.",
+      "longParagraphs": [
+        "El expresidente de la Generalitat Valenciana Carlos Mazón fue víctima este lunes de una agresión física en el centro de Alicante cuando un joven lo abordó por sorpresa, le propinó varios golpes y huyó a la carrera. Gracias a las grabaciones e imágenes facilitadas por varios testigos presenciales, los agentes lograron acotar la búsqueda y difundieron la apariencia del sospechoso.",
+        "<h4 class=\"article-subhead\">Entrega voluntaria y condena institucional</h4>Apenas unas horas después de hacerse pública su imagen, un ciudadano español de 22 años se presentó voluntariamente en la Comisaría Centro de Alicante reconociendo ser el autor de la agresión. Desde el conjunto del arco parlamentario valenciano y nacional se sucedieron declaraciones de condena hacia cualquier forma de violencia contra cargos públicos o ciudadanos.",
+        "<h4 class=\"article-subhead\">Posibles consecuencias penales</h4>Según el análisis jurídico publicado por El Periódico, la respuesta penal a la que se enfrenta el detenido dependerá de la motivación del ataque y de la gravedad de las lesiones acreditadas. Al conservar Mazón su escaño como diputado en las Cortes Valencianas, mantiene legalmente la condición de autoridad, lo que podría situar la acusación en un abanico que va desde una multa hasta penas de prisión si se aplica el tipo agravado de atentado contra la autoridad."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Carlos Mazón",
+          "role": "Expresidente de la Generalitat Valenciana",
+          "desc": "Antiguo jefe del Gobierno autonómico valenciano y actual diputado en las Cortes Valencianas.",
+          "wiki": "https://es.wikipedia.org/wiki/Carlos_Maz%C3%B3n"
+        }
+      ],
+      "moreContext": "<p><strong>Delito de lesiones frente a atentado:</strong> En el Código Penal español, agredir a un ciudadano se castiga como delito leve o menos grave de lesiones según requiera o no tratamiento médico. Sin embargo, si la víctima es diputado o autoridad pública y el ataque guarda relación con el ejercicio de su cargo, puede calificarse como atentado contra la autoridad, que conlleva penas de cárcel superiores (de hasta seis años en los supuestos más graves).</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Se entrega el presunto agresor de Mazón",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b29612021efa06b248b4576.html"
+        },
+        {
+          "name": "El Periódico — Entrega en comisaría tras difundirse su imagen",
+          "url": "https://www.elperiodico.com/es/politica/20261221/policia-busca-joven-agresion-mazon-137728976?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "El Periódico — Penas posibles para el agresor",
+          "url": "https://www.elperiodico.com/es/politica/20261221/penas-imponer-agresor-carlos-mazon-alicante-137729726?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        },
+        {
+          "name": "La Vanguardia — Agreden a Carlos Mazón en Alicante",
+          "url": "https://www.lavanguardia.com/local/valencia/20261221/11714093/agreden-expresidente-valenciano-carlos-mazon-centro-alicante.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978735685156.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "Una operación en Zamora contra la explotación laboral de ciudadanos nepalíes destapa una red con ramificaciones europeas",
+      "shortSummary": "Las fuerzas de seguridad han detenido a una persona e investigan a otras tres en Zamora tras rescatar a 12 víctimas de trata con fines de explotación laboral procedentes de Nepal. Los afectados entraron en la Unión Europea por Hungría y Grecia antes de sufrir hacinamiento e impagos en España.",
+      "longTitle": "Desmantelada en Zamora una trama de trata laboral que captaba a trabajadores nepalíes en varios países de Europa",
+      "longLead": "La investigación policial ha permitido liberar a doce víctimas sometidas a condiciones de hacinamiento, meses sin salario y pagos ínfimos tras una ruta migratoria previa por territorio comunitario.",
+      "longParagraphs": [
+        "Una operación desarrollada en la provincia de Zamora contra la trata de seres humanos con fines de explotación laboral se ha saldado con una persona detenida, tres investigadas y el rescate de doce víctimas de nacionalidad nepalí. Las pesquisas han puesto al descubierto que no se trataba de un caso aislado, sino de una red organizada con conexiones en distintos países europeos.",
+        "<h4 class=\"article-subhead\">La ruta previa por la Unión Europea</h4>Según los datos recabados por El Confidencial, los doce trabajadores entraron en la Unión Europea a través de Hungría, se desplazaron posteriormente a Grecia y terminaron siendo trasladados a España. Este itinerario sugiere el uso de corredores transnacionales para mover mano de obra vulnerable aprovechando la ausencia de controles fronterizos interiores dentro del espacio Schengen.",
+        "<h4 class=\"article-subhead\">Hacinamiento y privación salarial</h4>Una vez instalados en territorio español, los afectados eran alojados en espacios hacinados y sometidos a jornadas laborales abusivas. De acuerdo con la investigación, las víctimas podían pasar meses enteros sin percibir remuneración alguna y, cuando recibían dinero, las cantidades eran muy inferiores al salario mínimo legal, situándolas en una situación de dependencia económica extrema."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Trata frente a tráfico ilícito:</strong> En el ámbito policial y judicial, el «tráfico» consiste en facilitar el cruce ilegal de una frontera a cambio de dinero, mientras que la «trata de seres humanos» implica captar, trasladar o acoger a personas mediante engaño o coacción para explotarlas posteriormente —en este caso, laboralmente—, sin que la víctima sea libre de abandonar su situación.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Operación en Zamora contra la trata de nepalíes",
+          "url": "https://www.elconfidencial.com/espana/castilla-y-leon/2026-12-22/una-operacion-en-zamora-de-trata-de-explotacion-laboral-de-nepalies-desvela-una-red-de-conexiones-en-europa_4489599/"
+        }
+      ],
+      "image": "https://images.ecestaticos.com/jtaTZF8gp93kraWPyqUbVeu_A_c=/0x0:1462x968/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F82a%2F72a%2F771%2F82a72a77149e4cb03bea319f6908186b.jpg",
+      "imageCaption": "Imagen vía El Confidencial",
+      "chartId": "chartZamora"
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La jueza abre juicio oral por el caso Azud sobre supuestas comisiones ilegales en el Ayuntamiento de Valencia",
+      "shortSummary": "El juzgado encargado del caso Azud ha dictado la apertura de juicio oral por la presunta trama de sobornos y adjudicaciones irregulares en el Ayuntamiento de Valencia. Entre los acusados que se sentarán en el banquillo figuran el exvicealcalde Alfonso Grau y el cuñado de la exalcaldesa Rita Barberá.",
+      "longTitle": "El caso Azud da el paso definitivo hacia el banquillo por las presuntas mordidas municipales en Valencia",
+      "longLead": "Tras concluir la fase de investigación, la magistrada envía a juicio a los principales señalados de una presunta red de comisiones ilícitas vinculadas a contratos públicos.",
+      "longParagraphs": [
+        "La jueza instructora del denominado caso Azud ha dictado el auto de apertura de juicio oral —la resolución que cierra la investigación previa y da paso al juicio público ante un tribunal— por la presunta trama de «mordidas» o comisiones ilegales en torno a contratos y operaciones urbanísticas del Ayuntamiento de Valencia.",
+        "<h4 class=\"article-subhead\">Principales acusados en la causa</h4>Entre las personas que deberán responder en el juicio se encuentran el exvicealcalde de Valencia por el Partido Popular Alfonso Grau y el cuñado de la fallecida exalcaldesa Rita Barberá, José María Corbín. La causa examina el supuesto cobro de dádivas a cambio de adjudicaciones municipales y la presunta canalización irregular de fondos durante aquella etapa de gobierno local.",
+        "<h4 class=\"article-subhead\">Siguiente etapa procesal</h4>Con la apertura del juicio oral, el procedimiento queda listo para ser remitido al tribunal sentenciador encargado de fijar el calendario de vistas, escuchar a testigos y peritos y dictar sentencia. Hasta entonces, todas las personas procesadas conservan plenamente su derecho constitucional a la presunción de inocencia."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Alfonso Grau",
+          "role": "Exvicealcalde de Valencia",
+          "desc": "Antiguo número dos del gobierno municipal valenciano durante los mandatos de Rita Barberá, incluido entre los acusados del caso Azud.",
+          "wiki": "https://es.wikipedia.org/wiki/Alfonso_Grau"
+        }
+      ],
+      "moreContext": "<p><strong>¿Qué implica abrir juicio oral?:</strong> En el proceso penal español existen dos grandes etapas: la instrucción (donde un juez investiga si hay indicios suficientes de delito) y el juicio oral (donde otro tribunal distinto escucha las pruebas y decide si condena o absuelve). El auto de apertura de juicio oral marca la transición entre ambas fases.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Juicio oral por el caso Azud en València",
+          "url": "https://www.lavanguardia.com/local/valencia/20261221/11714275/jueza-abre-juicio-oral-caso-azud-trama-mordidas-ayuntamiento-valencia.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2019/04/05/5fa521e3d12da.r_d.287-287-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-7",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La Audiencia Provincial de Madrid ordena subsanar deficiencias en la causa contra Begoña Gómez antes del juicio",
+      "shortSummary": "La Sección Segunda de la Audiencia Provincial de Madrid ha ordenado al juzgado instructor que corrija deficiencias formales y acote la documentación que debe elevarse de cara al futuro juicio contra Begoña Gómez, estimando el criterio planteado por su defensa respecto al alcance de las actuaciones.",
+      "longTitle": "La Audiencia de Madrid acota la documentación que el juzgado debe remitir en el procedimiento de Begoña Gómez",
+      "longLead": "El tribunal provincial da la razón a los recursos de la defensa sobre el contenido exacto de las diligencias que deben enviarse para preparar la eventual vista oral.",
+      "longParagraphs": [
+        "La Sección Segunda de la Audiencia Provincial de Madrid dictó este lunes una resolución en la que ordena al juzgado encargado de investigar a Begoña Gómez, esposa del presidente del Gobierno en funciones, que subsane varias deficiencias detectadas en la tramitación antes de avanzar hacia el eventual juicio.",
+        "<h4 class=\"article-subhead\">Criterio alineado con la defensa</h4>Según recoge La Vanguardia, el tribunal superior provincial delimita con mayor precisión qué documentación y actuaciones concretas debe remitir el juzgado instructor en la pieza principal. Esta corrección sigue la línea de los argumentos presentados por el equipo legal de la investigada, que venía reclamando depurar el expediente de elementos ajenos o mal delimitados.",
+        "<h4 class=\"article-subhead\">Alcance de la resolución</h4>La orden de subsanación no supone el archivo definitivo de la causa, sino un ajuste procesal obligatorio para garantizar que la acusación y las defensas acudan a una eventual vista con un objeto de enjuiciamiento claramente definido y conforme a las garantías legales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>¿Qué es una Audiencia Provincial?:</strong> Es el tribunal superior de cada provincia que revisa las decisiones de los juzgados de instrucción cuando alguna de las partes presenta un recurso. Si detecta errores procesales o falta de precisión, puede devolver el asunto al juzgado inferior para que los corrija antes de continuar.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Vanguardia — Subsanación de deficiencias en la causa de Begoña Gómez",
+          "url": "https://www.lavanguardia.com/politica/20261221/11714183/audiencia-madrid-ordena-subsanar-deficiencias-causa-begona-gomez.html"
+        }
+      ],
+      "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b09cb4090b82.r_d.2656-1860-0.jpeg",
+      "imageCaption": "Imagen vía La Vanguardia"
+    },
+    {
+      "id": "nac-8",
+      "origin": "nacional",
+      "tag": "cafe-maquina",
+      "shortTitle": "La Universidad Politécnica de Valencia prueba arcos detectores de metales en exámenes contra el fraude con inteligencia artificial",
+      "shortSummary": "La Universidad Politécnica de Valencia ha puesto en marcha un proyecto piloto con arcos detectores de metales en los accesos a sus exámenes para impedir la entrada de dispositivos ocultos y programas de inteligencia artificial. El rectorado defiende el valor de los títulos ante el malestar estudiantil.",
+      "longTitle": "Detectores de metales en el campus: la Politécnica de Valencia abre debate al blindar sus exámenes frente a la IA",
+      "longLead": "El proyecto piloto busca frenar el uso de microauriculares y herramientas digitales no autorizadas, pero ha despertado preocupación y quejas entre parte del alumnado universitario.",
+      "longParagraphs": [
+        "La Universidad Politécnica de Valencia (UPV) ha activado un proyecto piloto que incorpora arcos detectores de metales en el acceso a las aulas donde se realizan pruebas de evaluación. Con esta medida, la institución pretende evitar que los estudiantes introduzcan dispositivos electrónicos ocultos conectados a programas de inteligencia artificial (IA) —herramientas informáticas capaces de generar respuestas complejas en tiempo real— para copiar durante los exámenes.",
+        "<h4 class=\"article-subhead\">Defensa institucional y malestar en las aulas</h4>Desde la dirección del campus valenciano defienden el control de acceso bajo el argumento de «proteger el valor de los títulos» universitarios y garantizar la igualdad de condiciones entre quienes se examinan sin ayudas externas. Sin embargo, según publica El Mundo, la instalación de los arcos ha provocado malestar y preocupación entre parte del colectivo estudiantil, que cuestiona la proporcionalidad de un control propio de edificios de seguridad en un entorno académico.",
+        "<h4 class=\"article-subhead\">Un desafío extendido a toda la educación superior</h4>La iniciativa de la UPV ilustra el dilema al que se enfrentan las universidades desde la popularización de los teléfonos inteligentes miniaturizados, los relojes conectados y los asistentes conversacionales de IA. Mientras algunos centros optan por exámenes orales o trabajos presenciales supervisados, el ensayo valenciano apuesta por la barrera física previa antes de entrar al aula."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Cómo se usa la IA para copiar en pruebas presenciales:</strong> El fraude tecnológico actual suele combinar microcámaras camufladas en gafas o botones —que envían la imagen del examen al exterior— con microauriculares inalámbricos prácticamente invisibles en el oído, a través de los cuales una persona o un sistema automatizado dicta la respuesta elaborada por un modelo de inteligencia artificial.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Arcos detectores de metales en la Politécnica de Valencia",
+          "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b298466fdddff1e188b45be.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978817126161.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "La ONU designa a Catherine Pollard como jefa interina ante la falta de consenso",
+      "shortSummary": "El Consejo de Seguridad de las Naciones Unidas acordó proponer a la diplomática guyanesa Catherine Pollard para liderar la secretaría general de forma provisional durante dos meses, buscando evitar un vacío de poder tras expirar el mandato de António Guterres.",
+      "longTitle": "Bloqueo diplomático en la ONU: Catherine Pollard asume la secretaría general de forma provisional",
+      "longLead": "El Consejo de Seguridad pacta una solución de emergencia a diez días de concluir el mandato de António Guterres, nombrando a la diplomática guyanesa para un mandato interino de sesenta días.",
+      "longParagraphs": [
+        "A diez días de que concluya el mandato de António Guterres al frente de las Naciones Unidas, el Consejo de Seguridad alcanzó un acuerdo de urgencia para encomendar a la guyanesa Catherine Pollard la jefatura interina de la organización durante dos meses. La resolución, adoptada a puerta cerrada, deberá ser ratificada por la Asamblea General antes de hacerse efectiva.",
+        "<h4 class=\"article-subhead\">Fricciones entre las grandes potencias</h4>El veto cruzado y la falta de consenso entre los cinco miembros permanentes del Consejo de Seguridad (Estados Unidos, China, Rusia, Francia y Reino Unido) impidieron en las últimas semanas consensuar un sucesor definitivo. Las divergencias geopolíticas en torno a los conflictos de Oriente Próximo y Ucrania han polarizado la votación, obligando a recurrir a una figura de transición.",
+        "Catherine Pollard, veterana alta funcionaria que ocupaba hasta ahora la vicesecretaría general de Gestión, Estrategia y Cumplimiento, asumirá la administración ordinaria de la sede en Nueva York. Su designación temporal marcará además un precedente histórico al situar por primera vez a una mujer al frente de la secretaría general, aunque sea de manera transitoria mientras prosiguen las negociaciones multilaterales."
+      ],
+      "beginnerBox": {
+        "title": "El Consejo de Seguridad y el derecho de veto",
+        "text": "El Consejo de Seguridad es el órgano de la ONU encargado de la paz mundial. Está formado por 15 miembros, pero 5 de ellos (Estados Unidos, Rusia, China, Reino Unido y Francia) son permanentes y poseen «derecho de veto», lo que significa que el voto en contra de cualquiera de ellos cancela cualquier decisión o nombramiento clave."
+      },
+      "whoIsWho": [
+        {
+          "name": "Catherine Pollard",
+          "role": "Secretaria general interina designada de la ONU",
+          "desc": "Diplomática guyanesa con más de tres décadas de trayectoria en la administración internacional de Naciones Unidas.",
+          "wiki": "https://en.wikipedia.org/wiki/Catherine_Pollard_(diplomat)"
+        }
+      ],
+      "moreContext": "<p><strong>Mecanismo de elección:</strong> El artículo 97 de la Carta de las Naciones Unidas estipula que el secretario general es nombrado formalmente por la Asamblea General a recomendación directa del Consejo de Seguridad, lo que exige el respaldo de al menos nueve miembros sin el veto de ninguna potencia permanente.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — La ONU elige a Catherine Pollard como líder interina",
+          "url": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html"
+        },
+        {
+          "name": "Al Jazeera — UN Security Council recommends Catherine Pollard as interim chief",
+          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss"
+        },
+        {
+          "name": "France 24 — ¿Qué ha impedido alcanzar un consenso en la ONU?",
+          "url": "https://www.france24.com/es/video/20261222-qu%C3%A9-ha-impedido-alcanzar-un-consenso-en-la-onu-para-elegir-al-sucesor-de-ant%C3%B3nio-guterres"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/3O6BQRBLERELDBVBIGZTXJO62A.jpg?auth=21de74b952b0462937af3cdbd4c93b61226d295b8211e20e0da9613b488446e7",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Polonia frustra un plan de sabotaje de la inteligencia rusa en Gdansk",
+      "shortSummary": "Los servicios de seguridad polacos detuvieron a cuatro personas acusadas de preparar el incendio de un centro logístico en Gdansk con material para Ucrania, siguiendo presuntamente órdenes del servicio de inteligencia militar ruso.",
+      "longTitle": "Alerta de seguridad en Gdansk: Polonia desarticula una célula acusada de sabotaje coordinado por el GRU",
+      "longLead": "La Agencia de Seguridad Interna polaca interceptó a cuatro ciudadanos cuando preparaban un ataque incendiario contra almacenes estratégicos de ayuda a Ucrania.",
+      "longParagraphs": [
+        "La Agencia de Seguridad Interna de Polonia (ABW) informó este lunes de la desarticulación de un plan de sabotaje en la ciudad portuaria de Gdansk. Cuatro ciudadanos polacos fueron arrestados bajo sospecha de colaborar con el Departamento Central de Inteligencia de las Fuerzas Armadas rusas (GRU) para provocar un gran incendio en naves industriales dedicadas al almacenaje y tránsito de ayuda logística con destino a Ucrania.",
+        "<h4 class=\"article-subhead\">Guerra híbrida en territorio OTAN</h4>Según la fiscalía de Varsovia, los sospechosos contaban con acelerantes químicos, material de ignición a distancia y grabaciones de reconocimiento de las instalaciones logísticas. Las investigaciones apuntan a que habrían recibido pagos en criptomonedas para ejecutar la operación sin levantar sospechas directas con transferencias bancarias transfronterizas.",
+        "Este suceso se suma a una serie de incidentes similares investigados en los últimos meses en países del flanco oriental de la OTAN, incluyendo incendios provocados en centros comerciales de Varsovia y naves de paquetería en el Báltico. Las autoridades polacas han reforzado la vigilancia preventiva sobre infraestructuras críticas ferroviarias y portuarias en el norte del país."
+      ],
+      "beginnerBox": {
+        "title": "Guerra híbrida y sabotaje encubierto",
+        "text": "La guerra híbrida describe el uso de tácticas no tradicionales (ciberataques, desinformación, reclutamiento encubierto de delincuentes comunes y sabotajes a infraestructuras) por parte de un Estado para dañar a un adversario sin declarar formalmente una confrontación militar abierta."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El rol del GRU:</strong> El GRU es el servicio de inteligencia militar de Rusia. A diferencia de las agencias de espionaje exterior civil, opera unidades tácticas dedicadas a operaciones especiales, recopilación de información bélica y acciones clandestinas directas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Polonia revela un intento frustrado de sabotaje de los servicios secretos rusos en Gdansk",
+          "url": "https://elpais.com/internacional/2026-12-21/polonia-revela-un-intento-frustrado-de-sabotaje-de-los-servicios-secretos-rusos-en-gdansk.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/BKEYNKV455KXDE2GWOT2WYRWYQ.jpg?auth=7deb1bff6e2934c27b9640622eb5d78a1449c7665e6c3eb84e55a58487e4c9d2",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "SpaceX atrapa el propulsor de Starship y completa su inserción orbital",
+      "shortSummary": "La compañía aeroespacial SpaceX logró una maniobra crítica al recuperar intacto el propulsor Super Heavy mediante los brazos mecánicos de la torre de lanzamiento y colocar en órbita la nave Starship.",
+      "longTitle": "Hito en la ingeniería aeroespacial: SpaceX afianza la captura del propulsor gigante de Starship",
+      "longLead": "La nave más grande construida por la humanidad superó una prueba decisiva para validar el sistema de reutilización rápida de sus dos etapas.",
+      "longParagraphs": [
+        "En una compleja maniobra de precisión técnica en la base de Boca Chica (Texas), SpaceX volvió a validar con éxito el sistema de captura de su propulsor de primera etapa, el Super Heavy. Tras separarse de la nave principal a decenas de kilómetros de altura, el vector descendió verticalmente hasta ser desacelerado por sus motores Raptor y atrapado en el aire por los brazos mecánicos de la torre de lanzamiento, conocidos como «Mechazilla».",
+        "<h4 class=\"article-subhead\">Rumbo a la reutilización total</h4>De forma simultánea, la etapa superior de Starship encendió sus propulsores para alcanzar la velocidad y trayectoria orbital planificadas. La misión contempla una prueba prolongada de más de veinte horas para comprobar el comportamiento térmico del escudo cerámico durante la futura reentrada a la atmósfera terrestre y la transferencia de propelente en microgravedad.",
+        "La validación completa de este protocolo resulta indispensable para el programa Artemis de la NASA, que prevé utilizar una variante adaptada de Starship como módulo de alunizaje tripulado en el polo sur de la Luna, además de abaratar drásticamente el coste por kilogramo puesto en órbita baja."
+      ],
+      "beginnerBox": {
+        "title": "La clave de la reutilización aeroespacial",
+        "text": "Tradicionalmente, los cohetes espaciales se desechaban tras un único uso, cayendo al océano. La reutilización consiste en hacer que las etapas impulsoras regresen a la Tierra y aterricen de forma controlada para ser revisadas y lanzadas de nuevo en cuestión de días, reduciendo hasta un 90% el coste del viaje espacial."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Propelentes criogénicos:</strong> Starship utiliza metano líquido y oxígeno líquido (metalox) como combustible, una combinación más limpia que el queroseno tradicional y que presenta la ventaja teórica de poder ser sintetizada en la superficie de Marte mediante la reacción química de Sabatier.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — SpaceX atrapa el propulsor de Starship y pone en órbita la nave",
+          "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/UN63ED3QPRAONMTXNFASVIL36Q.png?auth=b8f236efa1fe21e9a84e57facef386164f8850057a0f24f8a80ffc08587ac765",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Disputa minera en Venezuela por el yacimiento Siembra salpica a Washington",
+      "shortSummary": "Un litigio legal y corporativo entre la minera emiratí IRH y la estadounidense Gold Reserve por los derechos de explotación de uno de los mayores depósitos auríferos venezolanos abre un debate de sanciones en Estados Unidos.",
+      "longTitle": "Conflicto por el oro venezolano: la pugna entre Gold Reserve e IRH trasciende al ámbito diplomático",
+      "longLead": "La compañía estadounidense reclama ante los tribunales la exclusividad de un megayacimiento sin explotar frente a la ofensiva de un grupo financiero emiratí.",
+      "longParagraphs": [
+        "El yacimiento aurífero de Siembra, ubicado en el cinturón minero del estado Bolívar y considerado uno de los mayores depósitos de oro sin explotar de Sudamérica, se encuentra en el epicentro de una intensa batalla corporativa internacional. La compañía estadounidense Gold Reserve presentó una demanda acusando a la firma emiratí International Resources Holding (IRH) de maniobrar para despojarla de sus derechos de explotación mediante influencias políticas en Washington.",
+        "<h4 class=\"article-subhead\">Sanciones y licencias comerciales</h4>El fondo del conflicto radica en las complejas exenciones de la Oficina de Control de Activos Extranjeros (OFAC) de Estados Unidos. Gold Reserve sostiene que IRH intentó sortear las restricciones comerciales para pactar directamente con las autoridades mineras de Caracas, comprometiendo acuerdos previos de compensación arbitral reconocidos por tribunales internacionales.",
+        "Por su parte, los representantes del consorcio emiratí defienden la legalidad de sus gestiones y niegan cualquier irregularidad administrativa. El caso expone la creciente fricción entre empresas occidentales y fondos de Oriente Medio por el acceso a metales estratégicos y reservas de oro en economías sujetas a regímenes sancionadores."
+      ],
+      "beginnerBox": {
+        "title": "La OFAC y las licencias comerciales",
+        "text": "La OFAC es una agencia del Departamento del Tesoro de EE. UU. que supervisa y aplica sanciones económicas. Ninguna empresa con presencia o capital estadounidense puede hacer negocios en sectores sancionados (como la minería en Venezuela) a menos que la OFAC le conceda una «licencia específica» que certifique la excepción legal."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Laudos arbitrales del CIADI:</strong> El conflicto de Gold Reserve con el Estado venezolano se remonta a la nacionalización de concesiones mineras en 2009, tras la cual el Centro Internacional de Arreglo de Diferencias Relativas a Inversiones (CIADI) fijó una indemnización compensatoria millonaria que sigue litigándose en tribunales mercantiles.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "France 24 — Batalla por el oro en Venezuela: dos compañías mineras chocan por un yacimiento",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio"
+        }
+      ],
+      "image": "https://s.france24.com/media/display/cc1882b6-5cea-11ee-a0f1-005056a90321/w:1024/p:16x9/0a7a091f8c4ed034826494ee36473fc687bae095.jpg",
+      "imageCaption": "Imagen vía France 24"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "Emergencia ambiental en Santiago de Chile por vertido de manganeso en el Mapocho",
+      "shortSummary": "Las autoridades sanitarias chilenas declararon la alerta tras detectarse altas concentraciones de manganeso procedentes de una explotación minera británica en el cauce principal de la capital andina.",
+      "longTitle": "Alerta sanitaria en Chile: un vertido de manganeso tiñe de verde el río Mapocho y moviliza al Gobierno",
+      "longLead": "La Superintendencia del Medio Ambiente abre una investigación urgente a una firma británica tras contaminarse la principal cuenca fluvial de la capital.",
+      "longParagraphs": [
+        "El cauce del río Mapocho, que cruza de este a oeste la región metropolitana de Santiago de Chile, registró durante las últimas horas una inusual coloración verdosa provocada por el vertido incontrolado de relaves mineros con elevadas concentraciones de manganeso y metales pesados. La emergencia obligó a las autoridades a cortar temporalmente el riego agrícola en varias comunas de la periferia.",
+        "<h4 class=\"article-subhead\">Responsabilidades e impacto en el ecosistema</h4>La Superintendencia del Medio Ambiente (SMA) identificó el foco de la contaminación en las balsas de decantación de una instalación minera operada por una corporación británica en la precordillera andina. Técnicos ministeriales analizan si se produjo una rotura en los diques de contención o un desbordamiento por fallos en los sistemas de filtrado tras las lluvias recientes.",
+        "Aunque las empresas de suministro de agua potable garantizaron que las plantas de tratamiento impidieron la entrada del tóxico en la red urbana de consumo domiciliario, el Ministerio de Agricultura declaró la emergencia agrícola en las zonas de regadío del valle central, mientras organizaciones vecinales y ecologistas exigen sanciones penales por daño ambiental continuado."
+      ],
+      "beginnerBox": {
+        "title": "Manganeso y toxicidad hídrica",
+        "text": "El manganeso es un metal natural necesario en dosis mínimas para el cuerpo humano, pero en concentraciones elevadas dentro de fuentes fluviales resulta muy tóxico para la fauna acuática y puede causar trastornos neurológicos en humanos si se acumula crónicamente en el organismo a través del consumo de agua o cultivos."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Relaves mineros:</strong> Son los residuos acuosos y arenosos que quedan tras triturar y procesar químicamente la roca para extraer el mineral valioso. Se almacenan en grandes embalses artificiales que requieren una impermeabilización rigurosa para no filtrarse a las aguas freáticas subterráneas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC Mundo — Mapocho verde: una empresa británica contamina con manganeso el río de Santiago",
+          "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fca2/live/4ffc8130-fda7-11f1-b462-6bbda1ac84cb.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "El Congreso de EE. UU. endurece los controles a la exportación de chips avanzados",
+      "shortSummary": "Los legisladores estadounidenses aprobaron un paquete regulatorio que restringe la venta de microprocesadores para inteligencia artificial a terceros países, desatando críticas formales de la Unión Europea.",
+      "longTitle": "Guerra tecnológica: Estados Unidos eleva las restricciones comerciales para semiconductores de IA",
+      "longLead": "La nueva norma busca cerrar los desvíos comerciales hacia mercados vetados, pero la Comisión Europea advierte del impacto negativo en las cadenas globales de suministro.",
+      "longParagraphs": [
+        "El Congreso de Estados Unidos dio luz verde a una severa ley de control de exportaciones de chips de última generación concebidos para entrenar modelos de inteligencia artificial. La medida endurece las inspecciones de aduanas y exige certificaciones directas de usuario final para cualquier procesador avanzado diseñado por multinacionales estadounidenses, independientemente del país en el que haya sido fabricado físicamente.",
+        "<h4 class=\"article-subhead\">Fricciones transatlánticas</h4>La iniciativa legislativa cobró fuerza tras recientes investigaciones que destaparon la triangulación de componentes de alta gama hacia mercados vetados mediante empresas pantalla radicadas en el sudeste asiático y Oriente Próximo. No obstante, la Comisión Europea ha reaccionado criticando la extraterritorialidad del texto legal, al considerar que perturba los objetivos conjuntos de seguridad económica e interfiere con los programas comunitarios de soberanía digital.",
+        "Los analistas del sector estiman que los mayores fabricantes de circuitos integrados verán recortadas sus proyecciones de facturación internacional en un momento de fuerte demanda, al tiempo que se acelera la búsqueda global de arquitecturas tecnológicas alternativas libres de patentes estadounidenses."
+      ],
+      "beginnerBox": {
+        "title": "Control extraterritorial de chips",
+        "text": "Las normas de exportación de EE. UU. suelen incluir cláusulas de «jurisdicción extraterritorial»: si un microchip fabricado en cualquier lugar del mundo utiliza software, patentes o maquinaria estadounidense en su proceso de diseño, la empresa vendedora está obligada a cumplir la legislación de Washington para poder comercializarlo."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Litografía ultravioleta extrema (EUV):</strong> Es la técnica óptica de vanguardia que utiliza luz con longitudes de onda minúsculas (13,5 nanómetros) para grabar miles de millones de transistores microscópicos sobre una oblea de silicio, elemento imprescindible en los chips más potentes del mercado.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "El misterio de TOI-2535 b: el planeta gigante cuya sombra se borró del espacio",
+      "shortSummary": "Durante siete años de mediciones astronómicas, el exoplaneta gaseoso TOI-2535 b dejó progresivamente de pasar por delante de su estrella anfitriona debido a perturbaciones orbitales provocadas por un vecino invisible.",
+      "longTitle": "Astronomía de precisión: cómo el tirón gravitatorio de otro mundo desvaneció los eclipses de TOI-2535 b",
+      "longLead": "Un equipo astronómico internacional documenta la primera desaparición paulatina del tránsito de un júpiter caliente observada con satélites espaciales.",
+      "longParagraphs": [
+        "En la inmensidad del cosmos, detectar planetas fuera de nuestro sistema solar depende fundamentalmente del método del tránsito: medir la diminuta caída de brillo que sufre una estrella cuando un planeta cruza por delante de ella desde la perspectiva de nuestros telescopios. Sin embargo, los astrónomos que monitorizaban la estrella TOI-2535 mediante el satélite cazaplanetas TESS de la NASA se encontraron con una anomalía desconcertante: el planeta TOI-2535 b, un gigante de gas caliente, redujo paulatinamente la duración de sus tránsitos hasta dejar de bloquear la luz estelar.",
+        "<h4 class=\"article-subhead\">La danza de la precesión nodal</h4>El análisis matemático de siete años de datos descartó que el planeta se hubiera desintegrado o expulsado violentamente de su sistema. La explicación radica en una danza gravitatoria: la inclinación del plano orbital del planeta respecto a nuestra línea de visión ha variado levemente a lo largo de los años debido a un fenómeno conocido como precesión nodal.",
+        "Este cabeceo en la órbita de TOI-2535 b requiere de forma ineludible la existencia de un segundo cuerpo masivo en el mismo sistema —un planeta acompañante todavía no detectado directamente o una estrella enana marrón— cuya atracción gravitatoria continuada va inclinando lentamente el anillo orbital. Los modelos sugieren que dentro de varias décadas el bamboleo volverá a alinearlo con la Tierra, reanudando sus tránsitos periódicos."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es el método del tránsito astronómico?",
+        "text": "Es el sistema más utilizado para descubrir exoplanetas. Se parece a un eclipse en miniatura: cuando un planeta pasa entre su estrella y la Tierra, tapa una pequeña porción de luz. Midióndola, los científicos calculan el tamaño del planeta, su velocidad y cuánto tarda en dar una vuelta completa a su sol."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Muy Interesante — TOI-2535 b: el exoplaneta que desapareció por sorpresa",
+          "url": "https://muyinteresante.okdiario.com/ciencia/toi-2535-b-exoplaneta-transitos-tess.html"
+        }
+      ],
+      "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/a26121804-toi-2535-b-exoplaneta-transitos-tess-portada-og.jpg",
+      "imageCaption": "Imagen vía Muy Interesante"
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "Expediente abierto: los enigmas judiciales de 'La chica del Vaticano'",
+      "shortSummary": "Una investigación documental disecciona la misteriosa desaparición de Emanuela Orlandi en 1983, desgranando cuatro décadas de pistas falsas, interferencias financieras y archivos eclesiásticos no revelados.",
+      "longTitle": "Crónica criminal rigurosa: 'La chica del Vaticano' examina las pistas inconclusas del caso Emanuela Orlandi",
+      "longLead": "La miniserie documental de cuatro episodios analiza con rigor forense y periodístico la desaparición no resuelta de una joven ciudadana vaticana.",
+      "longParagraphs": [
+        "El 22 de junio de 1983, Emanuela Orlandi, una adolescente de quince años e hija de un funcionario de la Prefectura de la Casa Pontificia, desapareció en el centro de Roma tras salir de su clase habitual de flauta. Cuarenta años después, la producción documental *La chica del Vaticano: La desaparición de Emanuela Orlandi* (disponible en plataformas de streaming) se consolida como un referente del género de investigación criminal por su sobriedad narrativa y renuncia absoluta al sensacionalismo morboso.",
+        "<h4 class=\"article-subhead\">Cuatro hipótesis sobre una misma mesa</h4>A lo largo de sus entregas, la investigación dirigida por Mark Lewis reconstruye con precisión documental los testimonios de los fiscales italianos originales, periodistas de investigación y los propios familiares de la joven. El relato desentraña minuciosamente las cuatro grandes líneas que enturbiaron las pesquisas: la pista terrorista vinculada al atentado contra Juan Pablo II, la conexión con la red mafiosa de la Banda della Magliana, el entramado financiero del Banco Ambrosiano y los secretos internos de la Santa Sede.",
+        "Lejos de ofrecer conclusiones fáciles o teorías conspirativas cerradas, el documental destaca por poner el foco en la metodología de la investigación policial: los errores de custodia de las grabaciones telefónicas, las llamadas anónimas con terminología codificada y la reciente reapertura oficial del sumario por parte del promotor de justicia vaticano, erigiéndose en un análisis indispensable sobre los límites del sistema judicial frente al poder de los Estados opacos."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "El pulso legal de los herederos de Prince por el control de su catálogo",
+      "shortSummary": "El litigio judicial entre los herederos de Prince y los fondos de inversión por los derechos de miles de grabaciones inéditas guardadas en la bóveda de Paisley Park llega a una fase decisiva.",
+      "longTitle": "La herencia musical de Paisley Park: los tribunales deciden sobre el archivo secreto de Prince",
+      "longLead": "La disputa por la administración del colosal legado musical del cantante de Minneapolis expone las complejas alianzas entre familiares y fondos de inversión discográficos.",
+      "longParagraphs": [
+        "Casi una década después de su repentino fallecimiento sin dejar testamento formal, el patrimonio del legendario músico estadounidense Prince continúa librando una encarnizada batalla en los juzgados del condado de Carver (Minnesota). El conflicto enfrenta a una parte de los herederos directos con la empresa Primary Wave, fondo inversor que adquirió participaciones mayoritarias de los derechos sucesorios y que busca acelerar la comercialización de la célebre 'bóveda' de grabaciones nunca publicadas.",
+        "<h4 class=\"article-subhead\">Custodia artística frente a explotación comercial</h4>La controversia gira en torno al delicado equilibrio entre preservar la férrea voluntad de Prince —quien durante su vida fue un implacable defensor de la independencia creativa y el control absoluto de sus masters originales— y la necesidad de amortizar un patrimonio valorado en más de 150 millones de dólares mediante reediciones de lujo, colaboraciones en películas y conciertos inmersivos con hologramas.",
+        "Los tribunales examinan ahora una demanda interpuesta para limitar la capacidad de los administradores fiduciarios de autorizar licencias sin la aprobación unánime de los cotitulares, sentando un precedente decisivo para la gestión de archivos culturales e históricos de las grandes figuras de la música popular del siglo XX."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": []
+    },
+    {
+      "id": "cib-yt-2pdcqmonjxU",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "2pdcqmonjxU",
+        "title": "JOHN O'KEEFE ¿Un crimen, un accidente o un encubrimiento policial?",
+        "channelName": "Martha Caballero",
+        "handle": "@MarthaCaballero",
+        "url": "https://www.youtube.com/watch?v=2pdcqmonjxU",
+        "publishedMadrid": "21/12 a las 18:00"
+      },
+      "shortTitle": "Martha Caballero (@MarthaCaballero): «JOHN O'KEEFE ¿Un crimen, un accidente o un encubrimiento policial?»",
+      "shortSummary": "Nuevo vídeo subido el 21/12 a las 18:00 por Martha Caballero (@MarthaCaballero). 🌺CANAL DE VLOGS🌺 https://youtube.com/@marthacaballero2?si=YEcJLino-Bn2Y7X5 ❤️‍🔥RRSS❤️‍🔥 https://youtube.com/c/MarthaCab https://www.tiktok.com/@marthaa.caballero https://instagram.com/marthaa.caballero 🔵 AMAZON MUSIC 🔵…",
+      "longTitle": "Nuevo vídeo en YouTube de Martha Caballero (@MarthaCaballero): «JOHN O'KEEFE ¿Un crimen, un accidente o un encubrimiento policial?»",
+      "longLead": "Martha Caballero (@MarthaCaballero) ha publicado nuevo vídeo el 21/12 a las 18:00.",
+      "longParagraphs": [
+        "🌺CANAL DE VLOGS🌺 https://youtube.com/@marthacaballero2?si=YEcJLino-Bn2Y7X5 ❤️‍🔥RRSS❤️‍🔥 https://youtube.com/c/MarthaCab https://www.tiktok.com/@marthaa.caballero https://instagram.com/marthaa.caballero 🔵 AMAZON MUSIC 🔵…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Martha Caballero (@MarthaCaballero)",
+          "url": "https://www.youtube.com/watch?v=2pdcqmonjxU"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-474A62Bn73o",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "474A62Bn73o",
+        "title": "La VERDAD DETRÁS de las MODELOS de ONLYFANS😳",
+        "channelName": "Joelus",
+        "handle": "@Joelus",
+        "url": "https://www.youtube.com/watch?v=474A62Bn73o",
+        "publishedMadrid": "21/12 a las 17:00"
+      },
+      "shortTitle": "Joelus (@Joelus): «La VERDAD DETRÁS de las MODELOS de ONLYFANS😳»",
+      "shortSummary": "Nuevo vídeo subido el 21/12 a las 17:00 por Joelus (@Joelus). 👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…",
+      "longTitle": "Nuevo vídeo en YouTube de Joelus (@Joelus): «La VERDAD DETRÁS de las MODELOS de ONLYFANS😳»",
+      "longLead": "Joelus (@Joelus) ha publicado nuevo vídeo el 21/12 a las 17:00.",
+      "longParagraphs": [
+        "👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Joelus (@Joelus)",
+          "url": "https://www.youtube.com/watch?v=474A62Bn73o"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-kcfzud5XRVs",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "kcfzud5XRVs",
+        "title": "DESNUTRICIÓN EXTREMA para PERDER PESO. NO LO HAGAS ASÍ🚨😱",
+        "channelName": "Joelus2.0",
+        "handle": "@Joelus2.0",
+        "url": "https://www.youtube.com/watch?v=kcfzud5XRVs",
+        "publishedMadrid": "21/12 a las 17:00"
+      },
+      "shortTitle": "Joelus2.0 (@Joelus2.0): «DESNUTRICIÓN EXTREMA para PERDER PESO. NO LO HAGAS ASÍ🚨😱»",
+      "shortSummary": "Nuevo vídeo subido el 21/12 a las 17:00 por Joelus2.0 (@Joelus2.0). 👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…",
+      "longTitle": "Nuevo vídeo en YouTube de Joelus2.0 (@Joelus2.0): «DESNUTRICIÓN EXTREMA para PERDER PESO. NO LO HAGAS ASÍ🚨😱»",
+      "longLead": "Joelus2.0 (@Joelus2.0) ha publicado nuevo vídeo el 21/12 a las 17:00.",
+      "longParagraphs": [
+        "👾Canal de Gameplays: https://www.youtube.com/@JoelusFrikelus 🔴Canal de vlogs Fitness: https://www.youtube.com/@JoelusFitness 🟣Casi cada día en directo: https://www.twitch.tv/joelusfitness 🔵Canal Reacciones Fitness:…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Joelus2.0 (@Joelus2.0)",
+          "url": "https://www.youtube.com/watch?v=kcfzud5XRVs"
+        }
+      ]
+    },
+    {
+      "id": "cib-yt-vjXAZ3UKhbQ",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "vjXAZ3UKhbQ",
+        "title": "El MÁS BARATO ¿MERECE LA PENA? DESTRIPANDO CALENDARIO de ADVIENTO PRIMOR 2026 | BELLEZA Y MAQUILLAJE",
+        "channelName": "Dianina XL",
+        "handle": "@DianinaXLChannel",
+        "url": "https://www.youtube.com/watch?v=vjXAZ3UKhbQ",
+        "publishedMadrid": "20/12 a las 19:00"
+      },
+      "shortTitle": "Dianina XL (@DianinaXLChannel): «El MÁS BARATO ¿MERECE LA PENA? DESTRIPANDO CALENDARIO de ADVIENTO PRIMOR 2026 | BELLEZA Y MAQUILLAJE»",
+      "shortSummary": "Nuevo vídeo subido el 20/12 a las 19:00 por Dianina XL (@DianinaXLChannel). 🐻 ¡30% DE DESCUENTO EXTRA EN TODA LA WEB DE BEARS WITH BENEFITS! 👉 https://serv.linkster.co/r/dYAG7Ip1q4 ¡Entrando directamente desde mi enlace se os aplica el descuento! 💜 ¡Mari! Hoy destripamos el calendario de adviento de Primor 2026…",
+      "longTitle": "Nuevo vídeo en YouTube de Dianina XL (@DianinaXLChannel): «El MÁS BARATO ¿MERECE LA PENA? DESTRIPANDO CALENDARIO de ADVIENTO PRIMOR 2026 | BELLEZA Y MAQUILLAJE»",
+      "longLead": "Dianina XL (@DianinaXLChannel) ha publicado nuevo vídeo el 20/12 a las 19:00.",
+      "longParagraphs": [
+        "🐻 ¡30% DE DESCUENTO EXTRA EN TODA LA WEB DE BEARS WITH BENEFITS! 👉 https://serv.linkster.co/r/dYAG7Ip1q4 ¡Entrando directamente desde mi enlace se os aplica el descuento! 💜 ¡Mari! Hoy destripamos el calendario de adviento de Primor 2026…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — Dianina XL (@DianinaXLChannel)",
+          "url": "https://www.youtube.com/watch?v=vjXAZ3UKhbQ"
+        }
+      ]
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Dirigida por Javier Calvo y Javier Ambrossi, esta producción española premiada en Cannes y reciente récord histórico con 20 candidaturas a los Premios Goya 2027 entrelaza memoria íntima, identidad y secretos familiares en un drama coral de gran ambición visual.",
+      "why": "Elegida por cerca de un centenar de críticos internacionales entre las mejores películas del año; una cita imprescindible del cine español reciente para disfrutar con calma en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "Drama histórico dirigido por Paweł Pawlikowski («Cold War», «Ida») y premiado en el Festival de Cannes que cierra su trilogía sobre la Guerra Fría tomando como eje la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Cine de autor sobrio, elegante y emocionalmente contenido cuya fotografía y puesta en escena brillan especialmente en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · IMAX",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Gran superproducción de Marvel Studios que reúne en el multiverso a distintas generaciones de los Vengadores, los 4 Fantásticos y veteranos de los X-Men como Ian McKellen en el papel de Magneto frente a una amenaza global.",
+      "why": "El estreno evento de la semana en taquilla; merece verse en pantalla de gran formato para apreciar la escala visual del despliegue.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · IMAX",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune 3",
+      "synopsis": "Nueva entrega de la saga de ciencia ficción épica en Arrakis que profundiza en las consecuencias políticas, espirituales y humanas del poder mesiánico en un universo al borde de la fractura.",
+      "why": "Junto con el estreno de Marvel, domina la cartelera de diciembre como gran espectáculo adulto de ciencia ficción pensado para la sala más grande posible.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona al quedar en el punto de mira del Estado.",
+      "why": "Tensión dramática sostenida e interpretaciones milimétricas en una de las películas europeas más premiadas de 2026.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller psicológico dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga contemporánea sin sustos ni violencia gratuita, sostenida por el magnetismo de su protagonista y un guion muy afilado.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los dilemas morales de sus personajes.",
+      "why": "Propuesta autoral con humor negro y réplicas brillantes ideal para saborear en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que dieron vida a sus partituras antes del olvido final del compositor.",
+      "why": "Una joya visual con un diseño sonoro extraordinario para disfrutar sin prisas en butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto en una sesión de tarde o noche.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, ironía histórica y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en la recta final de su temporada madrileña antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un joven con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía y la soledad en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que sigue agotando localidades en plena Gran Vía antes del estreno de su próximo montaje.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver agenda teatral ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios y estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "title": "Naturaleza Encendida: Alicia en el Jardín Botánico de la Complutense",
+      "synopsis": "Paseo nocturno iluminado inspirado en «Alicia en el País de las Maravillas» que transforma hasta el 10 de enero el Real Jardín Botánico Alfonso XIII con instalaciones lumínicas y sonoras al aire libre.",
+      "why": "Una experiencia visual tranquila y diferente para caminar sin prisas bajo los árboles iluminados en pleno arranque del invierno madrileño (abierta hasta el 10 de enero, cerrada el 24 y el 31 de diciembre).",
+      "place": "Real Jardín Botánico Alfonso XIII (Av. Complutense, s/n, Moncloa, Madrid)",
+      "price": "Desde ~14 € – 18 € según franja",
+      "cta": "❄️ Ver detalles en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/naturaleza-encendida-jardin-botanico-complutense-alicia-entradas/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "La 39ª edición reúne a más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil a lo largo del Paseo de Recoletos, abierta hasta el 30 de diciembre (cerrada el 25).",
+      "why": "Plan sosegado de paseo invernal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales lejos de los centros comerciales.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "❄️ Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo, cubierto y pausado para las tardes de invierno, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "❄️ Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde tranquila y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos ni actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "title": "Navidad en la Plaza Mayor de Chinchón",
+      "synopsis": "La Plaza Mayor medieval de Chinchón y sus 234 balcones de madera se transforman hasta el 5 de enero en un mercado navideño abierto, sin vallas, con casetas de artesanía, talleres de velas y jabones, ruta de belenes y un videomapping sobre la fachada de la iglesia el 2 de enero.",
+      "why": "Una escapada tranquila a unos 45–50 minutos de Madrid para disfrutar del ambiente invernal y del patrimonio histórico sin aglomeraciones ni planes de fiesta.",
+      "place": "Plaza Mayor de Chinchón (Madrid)",
+      "price": "Acceso gratuito (talleres y consumiciones aparte)",
+      "cta": "❄️ Ver programación en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/plaza-mayor-chinchon-navidad-madrid/"
+    }
+  ]
+}
