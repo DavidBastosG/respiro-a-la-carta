@@ -1,0 +1,1357 @@
+{
+  "meta": {
+    "dateFull": "Miércoles, 23 de diciembre de 2026",
+    "publishTime": "8:00 AM",
+    "seasonKey": "invierno",
+    "seasonIcon": "❄️",
+    "seasonLabel": "Novedades de invierno"
+  },
+  "threeKeys": [
+    {
+      "originLabel": "1. Madrid (Km 0)",
+      "text": "Madrid estrena el túnel de la A-5 tras 26 meses de obras y aprueba un presupuesto municipal de 6.901 millones de euros para 2027, mientras refuerza un 200% el transporte navideño bajo cielos despejados."
+    },
+    {
+      "originLabel": "2. España (Tueste nacional)",
+      "text": "PP y Vox pactan el control de las Mesas del Congreso y el Senado mientras el PSOE fija su hoja de ruta opositora para mayo, en una jornada marcada por la convalidación de pensiones y el impuesto a la banca."
+    },
+    {
+      "originLabel": "3. Mundo (De importación)",
+      "text": "Fallece Clint Eastwood a los 96 años en un día marcado por la doble captura histórica de SpaceX, las restricciones estadounidenses a los chips de IA y el recrudecimiento de los ataques en Ucrania antes de la tregua navideña."
+    }
+  ],
+  "charts": {
+    "chartTarifaDgtVigo": {
+      "title": "📊 Horquilla de cobros por aprobado amañado en la DGT (Vigo)",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " €",
+      "labels": [
+        "Cobro mínimo por examen",
+        "Cobro máximo por examen"
+      ],
+      "values": [
+        800,
+        5000
+      ],
+      "colors": [
+        "#8f5c38",
+        "#664891"
+      ]
+    },
+    "chartTiempoMadrid": {
+      "title": "📊 Temperaturas registradas y previstas hoy en Madrid",
+      "type": "bar",
+      "horizontal": false,
+      "unit": " °C",
+      "labels": [
+        "Temperatura actual",
+        "Máxima prevista"
+      ],
+      "values": [
+        4,
+        12
+      ],
+      "colors": [
+        "#4a7c9b",
+        "#d9822b"
+      ]
+    },
+    "chartBalanceRivas": {
+      "title": "📊 Víctimas del tiroteo registrado en Rivas-Vaciamadrid",
+      "type": "bar",
+      "horizontal": true,
+      "unit": " personas",
+      "labels": [
+        "Heridos de gravedad",
+        "Fallecidos"
+      ],
+      "values": [
+        2,
+        1
+      ],
+      "colors": [
+        "#c97a3e",
+        "#9e2a2b"
+      ]
+    }
+  },
+  "news": [
+    {
+      "id": "km0-1",
+      "origin": "km0",
+      "tag": "cafe-urbano",
+      "shortTitle": "Apertura del túnel de la A-5 y su impacto en la movilidad y el comercio local",
+      "shortSummary": "El túnel del Paseo del Suroeste abre este miércoles tras 26 meses de obras, permitiendo recuperar la normalidad en el tráfico y en las líneas de autobuses interurbanos, aunque los comercios de proximidad y algunos vecinos denuncian afecciones pendientes por tramos sin cubrir.",
+      "longTitle": "Entra en servicio el nuevo túnel de la A-5 tras 26 meses de obras mientras persisten las demandas vecinales por los tramos sin soterrar",
+      "longLead": "La infraestructura soterrada de 3,2 kilómetros abre al tráfico este miércoles con la restitución de cabeceras de autobuses en Príncipe Pío, un hito que convive con las quejas de comerciantes y residentes de zonas adyacentes.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Un hito para la movilidad del suroeste</h4>",
+        "El nuevo subterráneo que conecta la avenida de Portugal con Padre Piquer entra en funcionamiento este miércoles a mediodía tras 26 meses de ejecuciones técnicas complejas. Esta intervención urbanística busca unir las dos orillas históricamente divididas de la vía rápida mediante un gran parque público superficial de 80.000 metros cuadrados, además de restituir las cabeceras de los autobuses interurbanos en el intercambiador de Príncipe Pío para facilitar los desplazamientos metropolitanos.",
+        "<h4 class=\"article-subhead\">Desequilibrios en el tejido comercial y residencial</h4>",
+        "A pesar de la reordenación del tráfico rodado, los establecimientos comerciales situados en las inmediaciones, especialmente en zonas como Batán, reflejan un balance dispar durante el periodo de obras. Algunos negocios reportan caídas severas de clientela habitual debido a las restricciones peatonales, mientras que los colectivos vecinales de barrios colindantes como Campamento y Aluche reclaman una ampliación del soterramiento al quedar excluidos del diseño actual en un tramo de setecientos metros, situación que el consistorio estudia atender en fases posteriores.",
+        "Las autoridades locales defienden la complejidad técnica del proyecto y su integración con los futuros desarrollos de la Operación Campamento, equilibrando la reducción de la contaminación acústica superficial con la exigencia de mantener la funcionalidad de las redes de transporte público subterráneo y viario."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Soterramiento urbano:</strong> Obra civil de gran envergadura que consiste en enterrar vías de alta capacidad para destinar la superficie a zonas peatonales, reduciendo drásticamente las emisiones contaminantes locales y uniendo barrios antes fragmentados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — Historia de un soterramiento: la A-5 abre su túnel al tráfico tras 26 meses de obra",
+          "url": "https://www.20minutos.es/madrid/historia-un-soterramiento-5-abre-su-tunel-trafico-tras-26-meses-obra-para-unir-sus-orillas-paseo-verde-suroeste_7076653_0.html"
+        },
+        {
+          "name": "El Mundo Madrid — Dos años al límite para los negocios de Batán, a dos metros de las obras de la A-5",
+          "url": "https://www.elmundo.es/madrid/2026/12/23/6b2aab2821efa0371b8b45a5.html"
+        },
+        {
+          "name": "elDiario.es Madrid — Los vecinos que seguirán viendo coches pese al soterramiento de la A-5 en Madrid",
+          "url": "https://www.eldiario.es/madrid/somos/vecinos-seguiran-viendo-coches-pese-soterramiento-5-madrid-peor_1_13750563.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/09/26/68d694a5e8b78.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-2",
+      "origin": "km0",
+      "tag": "cafe-espresso",
+      "shortTitle": "El Ayuntamiento de Madrid aprueba los presupuestos municipales de 2027 por valor de 6.901 millones",
+      "shortSummary": "El pleno de Cibeles ha dado luz verde definitiva a las cuentas del próximo año con el respaldo del Partido Popular, las abstenciones de los ediles no adscritos y el voto en contra de los grupos de la oposición.",
+      "longTitle": "Cibeles aprueba de forma definitiva las cuentas municipales de 2027 que ascienden a 6.901 millones de euros",
+      "longLead": "El consistorio madrileño saca adelante su presupuesto con la incorporación de cuarenta enmiendas, manteniendo el Impuesto sobre Bienes Inmuebles en su mínimo legal y elevando partidas para gasto social e inversiones urbanas.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Estabilidad presupuestaria y debate político</h4>",
+        "El Pleno del Ayuntamiento de Madrid ha aprobado este martes el proyecto presupuestario para el ejercicio 2027, dotado con 6.901 millones de euros, lo que supone un incremento del 4,9% respecto al ejercicio anterior. Las cuentas han salido adelante gracias a la mayoría del grupo gobernante, tras un proceso de negociación que ha incorporado cuarenta enmiendas parciales y ha contado con la abstención de los concejales no adscritos, frente al rechazo expresado por los grupos de la oposición.",
+        "<h4 class=\"article-subhead\">Principales partidas económicas</h4>",
+        "El documento económico contempla mantener la presión fiscal general en los tipos mínimos permitidos por la normativa estatal, al tiempo que se incrementa la recaudación a través de tasas específicas de servicios y la enajenación prevista de parcelas de suelo público municipal. Desde el equipo de gobierno se subraya el carácter inversor de los presupuestos para garantizar la cohesión territorial, mientras que los portavoces de la oposición critican el modelo de gestión financiera y la priorización de ingresos patrimoniales.",
+        "La aprobación de estos presupuestos cierra el ciclo de planificación económica del actual mandato municipal, estableciendo el marco financiero definitivo con el que operarán los servicios públicos esenciales de la capital durante el próximo año."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Presupuesto municipal:</strong> Estimación financiera oficial que aprueba anualmente una corporación local para detallar los ingresos que prevé recaudar y los gastos públicos que ejecutará en beneficio de la ciudadanía.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Aprobadas las últimas cuentas de Almeida con 40 enmiendas y guiños a Vox",
+          "url": "https://www.abc.es/espana/madrid/aprobadas-ultimas-cuentas-almeida-enmiendas-guinos-vox-20261222131922-nt.html"
+        },
+        {
+          "name": "elDiario.es Madrid — El Pleno aprueba el presupuesto de 2027 para Madrid con el IBI al mínimo",
+          "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html"
+        }
+      ],
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/21/almeida-RKlGcWJtkcr1bH0zyyz43NL-1200x840@diario_abc.jpg",
+      "imageCaption": "Imagen vía ABC Madrid"
+    },
+    {
+      "id": "km0-3",
+      "origin": "km0",
+      "tag": "te-verde",
+      "shortTitle": "Lanzamiento de una plataforma educativa de inteligencia artificial para alumnos afectados por la huelga",
+      "shortSummary": "La Comunidad de Madrid pone en marcha un asistente virtual socrático destinado a estudiantes de segundo de Bachillerato para facilitar el repaso de temario y simulacros de examen durante los paros docentes.",
+      "longTitle": "La Comunidad de Madrid activa un asistente de inteligencia artificial para apoyar el estudio de los alumnos en huelga",
+      "shortNeed": "La herramienta digital genera pódcasts, vídeos explicativos y pruebas personalizadas orientadas a preparar las pruebas de acceso a la universidad.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Apoyo digital ante la interrupción lectiva</h4>",
+        "Ante la continuidad de las movilizaciones en el ámbito de la enseñanza pública, la administración regional ha implementado un portal educativo virtual dotado con tecnología de inteligencia artificial. Esta herramienta, concebida bajo un modelo de tutorización socrática, permite a los estudiantes de segundo de Bachillerato repasar contenidos académicos mediante la generación automatizada de materiales didácticos, esquemas conceptuales y simulacros de exámenes.",
+        "<h4 class=\"article-subhead\">Complemento pedagógico sin sustitución docente</h4>",
+        "Los responsables institucionales han matizado que el sistema digital opera estrictamente como un recurso de refuerzo para mitigar el retraso curricular, reiterando que ningún algoritmo puede reemplazar la labor presencial del profesorado en el aula. Paralelamente, los sindicatos educativos y los representantes de la mesa sectorial continúan los contactos para encauzar el diálogo laboral en un contexto marcado por la disparidad en el seguimiento de los paros.",
+        "La iniciativa tecnológica pretende garantizar que los futuros aspirantes a la educación superior dispongan de metodologías de autoaprendizaje estandarizadas y accesibles desde sus domicilios durante las jornadas lectivas afectadas."
+      ],
+      "beginnerBox": {
+        "title": "Tutoría socrática digital",
+        "text": "Método de enseñanza basado en realizar preguntas guiadas en lugar de dar respuestas directas, implementado aquí mediante algoritmos informáticos para estimular el razonamiento crítico del estudiante."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Asistente socrático:</strong> Sistema informático diseñado para interactuar con el usuario guiándole paso a paso mediante cuestiones lógicas, fomentando que sea el propio alumno quien deduzca los resultados teóricos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Alma, una IA socrática de refuerzo para los alumnos que pierden clase por la huelga",
+          "url": "https://www.elmundo.es/madrid/2026/12/23/6b2ab573e4d4d836448b45bb.html"
+        },
+        {
+          "name": "ABC Madrid — Madrid recurre a la IA para apoyar a los alumnos de la PAU frente a la huelga educativa",
+          "url": "https://www.abc.es/espana/madrid/madrid-recurre-ia-apoyar-alumnos-pau-frente-20261223011546-nt.html"
+        },
+        {
+          "name": "20minutos Madrid — Los alumnos de Madrid estrenan un aula virtual para repasar la PAU durante la huelga",
+          "url": "https://www.20minutos.es/madrid/los-alumnos-madrid-estrenan-un-aula-virtual-para-repasar-pau-durante-huelga-con-asistente-ia-ejercicios-simulacros_7076685_0.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979613915879.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid",
+      "longLead": "La Comunidad de Madrid pone en marcha un asistente virtual socrático destinado a estudiantes de segundo de Bachillerato para facilitar el repaso de temario y simulacros de examen durante los paros docentes."
+    },
+    {
+      "id": "km0-4",
+      "origin": "km0",
+      "tag": "cafe-amargo",
+      "shortTitle": "Investigación abierta por un tiroteo entre clanes familiares en Rivas-Vaciamadrid con un fallecido",
+      "shortSummary": "La Guardia Civil busca a los autores de un enfrentamiento armado registrado en un establecimiento de hostelería que se saldó con una persona muerta y dos heridos de gravedad.",
+      "longTitle": "Un tiroteo entre clanes familiares en Rivas-Vaciamadrid deja un balance trágico de un muerto y dos heridos graves",
+      "longLead": "Las primeras pesquisas policiales apuntan a un ajuste de cuentas vinculado a disputas históricas entre familias procedentes de la Cañada Real Galiana.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Despliegue policial e investigación en curso</h4>",
+        "Efectivos de la Guardia Civil han intensificado las diligencias de investigación para esclarecer las circunstancias de un tiroteo ocurrido en la madrugada del martes en un local de copas de Rivas-Vaciamadrid. Los hechos se produjeron como consecuencia de una confrontación directa entre miembros de clanes familiares rivales, vinculados a asentamientos de la Cañada Real Galiana, provocando la muerte violenta de un varón joven y lesiones de pronóstico muy grave a otras dos personas.",
+        "<h4 class=\"article-subhead\">Seguridad y antecedentes</h4>",
+        "Los servicios de emergencia desplazados al lugar atendieron a los afectados y trasladaron a los heridos a centros hospitalarios bajo custodia policial. Las unidades especializadas de la policía judicial analizan los indicios balísticos y recogen testimonios para identificar plenamente a los autores materiales de los disparos, en un suceso que ha reabierto la preocupación institucional por el control de armas y los conflictos recurrentes entre facciones organizadas en el área metropolitana.",
+        "La autoridad judicial ha decretado el secreto de las actuaciones mientras continúan las batidas e inspecciones oculares en el entorno donde se originó la reyerta."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Policía Judicial:</strong> Unidad especializada de las fuerzas de seguridad encargada de la averiguación de los delitos, recopilación de pruebas y detención de los presuntos responsables bajo la dirección de los juzgados.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo Madrid — Un muerto y dos heridos muy graves en un tiroteo entre clanes en Rivas",
+          "url": "https://www.elmundo.es/madrid/2026/12/22/6b2a2ad6fc6c831c0d8b4576.html"
+        },
+        {
+          "name": "ABC Madrid — Un tiroteo entre clanes de la Cañada Real deja un muerto y dos heridos muy graves",
+          "url": "https://www.abc.es/espana/madrid/muerto-dos-heridos-graves-tiroteo-local-copas-20261222090907-nt.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979257415232.jpg",
+      "imageCaption": "Imagen vía El Mundo Madrid",
+      "chartId": "chartBalanceRivas"
+    },
+    {
+      "id": "km0-5",
+      "origin": "km0",
+      "tag": "cafe-cortado",
+      "shortTitle": "El servicio de Metro y autobuses se reforzará un 200% durante las festividades navideñas",
+      "shortSummary": "El Consorcio Regional de Transportes ha diseñado un plan operativo especial para garantizar la movilidad metropolitana en fechas clave, incrementando frecuencias en líneas estratégicas.",
+      "longTitle": "El transporte público madrileño incrementa su capacidad hasta un 200% para absorber la demanda de desplazamientos navideños",
+      "longLead": "El dispositivo coordinado por el CRTM contempla horarios ampliados y refuerzos específicos en veinte líneas clave de la Empresa Municipal de Transportes y en la red de suburbano.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Dispositivo especial de movilidad</h4>",
+        "Con motivo de las celebraciones navideñas, la Comunidad de Madrid ha activado un plan extraordinario de refuerzo en el transporte público que contempla un incremento de hasta el 200% en el servicio de Metro durante los días festivos más señalados. La medida, coordinada a través del Consorcio Regional de Transportes de Madrid (CRTM), busca facilitar la afluencia ciudadana hacia las zonas comerciales y de ocio del centro urbano, optimizando los tiempos de espera.",
+        "<h4 class=\"article-subhead\">Ampliación de líneas de superficie</h4>",
+        "Asimismo, una veintena de líneas de autobuses de la EMT experimentarán refuerzos operativos en sus frecuencias habituales para conectar los intercambiadores principales con los distintos distritos de la capital. Las autoridades recomiendan planificar los trayectos con antelación y consultar los horarios actualizados en los canales oficiales de información al viajero para evitar aglomeraciones en los momentos de mayor tránsito."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Consorcio Regional de Transportes (CRTM):</strong> Organismo público autonómico encargado de planificar, coordinar y financiar de forma integrada todos los servicios de transporte de viajeros en la Comunidad de Madrid.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "ABC Madrid — Madrid reforzará un 200% el servicio de Metro y 20 líneas de autobús durante la Navidad",
+          "url": "https://www.abc.es/espana/madrid/madrid-reforzara-200-servicio-metro-lineas-autobus-20261222011537-nt.html"
+        }
+      ]
+    },
+    {
+      "id": "km0-6",
+      "origin": "km0",
+      "tag": "te-economico",
+      "shortTitle": "Crecimiento de los ingresos hospitalarios por gripe en la región, afectando especialmente a mayores de ochenta años",
+      "shortSummary": "Los datos sanitarios reflejan una propagación sostenida de los contagios gripales, duplicando las hospitalizaciones en pacientes de avanzada edad en el transcurso de una semana.",
+      "longTitle": "La incidencia de la gripe en Madrid duplica los ingresos hospitalarios de pacientes octogenarios en una semana",
+      "longLead": "La tasa global de contagios se sitúa en 76,14 casos por cada 100.000 habitantes, impulsando la vigilancia epidemiológica en los centros asistenciales de la red pública.",
+      "longParagraphs": [
+        "<h4 class=\"article-subhead\">Evolución de los indicadores epidemiológicos</h4>",
+        "Los informes emitidos por los servicios de salud pública de la Comunidad de Madrid registran un aumento continuado en la circulación de virus respiratorios, destacando el incremento de la incidencia de la gripe. La tasa de contagio provincial ha alcanzado los 76,14 casos por cada 100.000 habitantes, con un impacto notablemente superior en los sectores demográficos más vulnerables.",
+        "<h4 class=\"article-subhead\">Afección en colectivos de riesgo</h4>",
+        "El indicador más significativo se observa en el grupo de mayores de ochenta años, donde las hospitalizaciones semanales han pasado de treinta a sesenta ingresos en apenas siete días. Ante esta situación, las autoridades sanitarias recuerdan la importancia de mantener las medidas básicas de prevención higiénica y recomiendan completar las pautas de vacunación estacional para proteger a la población de riesgo frente a posibles complicaciones graves."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Vigilancia epidemiológica:</strong> Sistema continuado de recogida y análisis de datos de salud para detectar precozmente brotes infecciosos y dimensionar la capacidad de respuesta asistencial de los hospitales.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "20minutos Madrid — Los contagios de gripe siguen propagándose por Madrid con el doble de ingresos entre mayores de 80",
+          "url": "https://www.20minutos.es/madrid/los-contagios-gripe-siguen-propagandose-por-madrid-con-doble-ingresos-entre-los-mayores-80-anos-que-hace-una-semana_7076750_0.html"
+        }
+      ],
+      "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2a92666532b3-18903398.jpeg",
+      "imageCaption": "Imagen vía 20minutos Madrid"
+    },
+    {
+      "id": "km0-tiempo",
+      "origin": "km0",
+      "tag": "cafe-tiempo",
+      "shortTitle": "Predicción meteorológica para Madrid: ambiente estable y temperaturas suaves para las jornadas previas a Nochebuena",
+      "shortSummary": "El tiempo en Madrid se mantiene estable este miércoles con cielos mayormente despejados, una temperatura actual de 4°C y máximas que alcanzarán los 12°C durante las horas centrales de la jornada, sin previsión de precipitaciones.",
+      "longTitle": "Estabilidad atmosférica y ausencia de precipitaciones en Madrid en la antesala de la festividad navideña",
+      "longLead": "La jornada se presenta soleada y con vientos flojos, registrando una mínima de 4°C y una sensación térmica ligeramente inferior debido a la componente matinal.",
+      "longParagraphs": [
+        "La situación meteorológica en la Comunidad de Madrid se caracteriza este miércoles por la estabilidad atmosférica y predominio de cielos poco nubosos o despejados. Los termómetros marcan una temperatura actual de 4°C, con una mínima matinal de 4°C y una previsión de máxima que se situará en torno a los 12°C por la tarde.",
+        "El viento sopla de forma muy débil desde el norte a unos 4 km/h, y no se esperan precipitaciones en todo el territorio regional. El estado de alerta meteorológica permanece en nivel verde, sin incidencias destacables previstas para las próximas jornadas festivas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "eltiempo.es — Madrid por horas",
+          "url": "https://www.eltiempo.es/madrid.html?v=por_hora"
+        }
+      ],
+      "madridWeather": {
+        "nowTemp": "4°C",
+        "nowIcon": "🌤️",
+        "nowCondition": "Mayormente despejado",
+        "feelsLike": "1°C",
+        "maxTemp": "12°C",
+        "minTemp": "4°C",
+        "rain": "0 mm",
+        "wind": "4 km/h",
+        "alertStatus": "Sin alertas activas (AEMET: Nivel verde)",
+        "alertLevel": "none",
+        "dayUrl": "https://www.eltiempo.es/madrid.html?v=por_hora",
+        "forecast": [
+          {
+            "day": "Jue 24",
+            "icon": "⛅",
+            "max": "13°",
+            "min": "4°",
+            "rain": "0%"
+          },
+          {
+            "day": "Vie 25",
+            "icon": "🌤️",
+            "max": "14°",
+            "min": "3°",
+            "rain": "0%"
+          },
+          {
+            "day": "Sáb 26",
+            "icon": "🌫️",
+            "max": "13°",
+            "min": "2°",
+            "rain": "0%"
+          },
+          {
+            "day": "Dom 27",
+            "icon": "☁️",
+            "max": "12°",
+            "min": "3°",
+            "rain": "2%"
+          },
+          {
+            "day": "Lun 28",
+            "icon": "⛅",
+            "max": "12°",
+            "min": "1°",
+            "rain": "10%"
+          },
+          {
+            "day": "Mar 29",
+            "icon": "☁️",
+            "max": "11°",
+            "min": "0°",
+            "rain": "3%"
+          }
+        ]
+      },
+      "chartId": "chartTiempoMadrid"
+    },
+    {
+      "id": "ori-1",
+      "origin": "origen",
+      "tag": "cafe-cortado",
+      "shortTitle": "Prisión para el exmister España vigués Borja Alonso por amañar doscientos exámenes del carné de conducir en la DGT",
+      "shortSummary": "El exfuncionario de la Dirección General de Tráfico cobraba entre ochocientos y cinco mil euros por cada aprobado fraudulento que tramitaba aprovechando su puesto en la administración.",
+      "longTitle": "El exmister España y funcionario de la DGT Borja Alonso, encarcelado por una trama de corrupción y amaño de exámenes de conducir",
+      "longLead": "La investigación destapa una red de fraude sistemático en la obtención de permisos de circulación que operaba desde Vigo, con tarifas que alcanzaban los cinco mil euros por expediente.",
+      "longParagraphs": [
+        "El juzgado ha decretado el ingreso en prisión provisional y sin fianza para Borja Alonso, conocido públicamente por su etapa como míster España, tras constatarse su participación principal en una red dedicada a manipular las pruebas teóricas y prácticas del carné de conducir. Las pesquisas policiales señalan que el arrestado aprovechaba su condición de funcionario en la Jefatura Provincial de Tráfico para alterar las calificaciones oficiales de al menos doscientos aspirantes.",
+        "<h4 class=\"article-subhead\">Un negocio lucrativo al margen de la legalidad</h4>",
+        "El entramado operaba mediante el cobro de tarifas que oscilaban entre los ochocientos y los cinco mil euros según la urgencia y el tipo de permiso solicitado. La intervención de los investigadores permitió documentar cómo el funcionario introducía de forma fraudulenta las calificaciones de apto en las bases de datos del organismo estatal, vulnerando los protocolos de ciberseguridad y control administrativo.",
+        "Las autoridades continúan analizando la documentación incautada para determinar el alcance total de la red corrupta, sin descartar nuevas detenciones de intermediarios y personas que obtuvieron el permiso de circulación de manera irregular mediante el pago de estas cantidades económicas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Borja Alonso",
+          "role": "Funcionario de la DGT y exmister España",
+          "desc": "Principal investigado en la causa judicial por el supuesto amaño masivo de exámenes de conducir en Vigo.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": "<p><strong>Funciones de la DGT:</strong> La Dirección General de Tráfico es el organismo autónomo encargado de la ejecución de la política vial en España, incluyendo la expedición de licencias de conducción mediante exámenes estandarizados y protegidos por sistemas de control informático.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Borja Alonso, el míster España vigués, en prisión por amañar 200 aprobados del carné de conducir",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/23/borja-alonso-mister-espana-vigues-prision-amanar-200-aprobados-carne-conducir/0003_202612G23P15992.htm"
+        }
+      ],
+      "image": "https://www.lavozdegalicia.es/assets/themes/lvdg/img/og_image_default.png",
+      "imageCaption": "Imagen vía La Voz de Galicia",
+      "chartId": "chartTarifaDgtVigo"
+    },
+    {
+      "id": "ori-2",
+      "origin": "origen",
+      "tag": "cafe-mezcla",
+      "shortTitle": "La Xunta otorga el visto bueno ambiental al proyecto de la mina de Touro aunque impone numerosas condiciones",
+      "shortSummary": "La declaración de impacto ambiental contempla exigencias estrictas de depuración ante los riesgos de filtraciones y afecciones a nueve núcleos de población cercanos.",
+      "longTitle": "La administración autonómica valida el plan de extracción de cobre en Touro bajo un condicionado ambiental riguroso",
+      "longLead": "El proyecto minero impulsado en las comarcas coruñesas supera un trámite clave, aunque acumula el rechazo de colectivos vecinales y ecologistas por el impacto en los recursos hídricos.",
+      "longParagraphs": [
+        "La Xunta de Galicia ha emitido la declaración de impacto ambiental favorable para el proyecto de reapertura de la mina de cobre en los municipios de Touro y O Pino. La resolución incluye decenas de condicionantes técnicos orientados a minimizar los riesgos sobre los cauces fluviales y la biodiversidad de la zona, tras un largo proceso administrativo marcado por la contestación social.",
+        "<h4 class=\"article-subhead\">Protección de los recursos hídricos y vecindad</h4>",
+        "El documento oficial reconoce que la actividad industrial implicará la modificación del curso de algunos arroyos y establece protocolos estrictos para prevenir posibles vertidos o filtraciones contaminantes en las cuencas cercanas. Asimismo, la normativa correctora contempla medidas específicas de aislamiento acústico y ambiental debido a la proximidad de nueve núcleos habitados situados a menos de quinientos metros del perímetro de explotación.",
+        "Organizaciones ecologistas y plataformas vecinales han reiterado sus críticas al entender que el respaldo institucional ignora los daños ecológicos irreversibles sobre especies protegidas y acuíferos, mientras que los promotores defienden la viabilidad económica y el cumplimiento de los estándares normativos europeos."
+      ],
+      "beginnerBox": {
+        "title": "Declaración de Impacto Ambiental (DIA)",
+        "text": "Es el procedimiento administrativo obligatorio que analiza si un proyecto industrial o de obra civil es compatible con la conservación del medio ambiente, estableciendo las medidas protectoras necesarias antes de su ejecución."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Marco estratégico europeo:</strong> La Unión Europea había catalogado previamente el yacimiento dentro de sus iniciativas de materias primas críticas, un estatus que los colectivos opositores solicitan revisar por la sensibilidad ecológica del entorno gallego.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "elDiario.es Galicia — La Xunta da el visto bueno ambiental a la mina de Touro pese a establecer decenas de condiciones",
+          "url": "https://www.eldiario.es/galicia/xunta-da-visto-bueno-ambiental-mina-touro-pese-establecer-decenas-condiciones_1_13753801.html"
+        },
+        {
+          "name": "elDiario.es Galicia — Un centenar de vecinos y tres entidades piden a la UE que revise su decisión de considerar estratégica la mina de Touro",
+          "url": "https://www.eldiario.es/galicia/centenar-vecinos-tres-entidades-piden-ue-revise-decision-considerar-estrategica-mina-touro_1_13740180.html"
+        }
+      ],
+      "image": "https://static.eldiario.es/clip/6e64d36a-774d-496b-b27f-b3d61f81ef32_16-9-discover-aspect-ratio_default_0.jpg",
+      "imageCaption": "Imagen vía elDiario.es Galicia"
+    },
+    {
+      "id": "ori-3",
+      "origin": "origen",
+      "tag": "cafe-espresso",
+      "shortTitle": "A Mariña reclama un incremento de la vigilancia policial tras el hallazgo de varias planeadoras y material de narcotráfico",
+      "shortSummary": "Los ayuntamientos costeros lucenses alertan sobre el riesgo de consolidarse como una vía alternativa para el transporte ilegal de sustancias estupefacientes.",
+      "longTitle": "Preocupación en el litoral de A Mariña ante la aparición de narcolanchas y la demanda de mayores recursos de seguridad",
+      "longLead": "El descubrimiento de embarcaciones semirrígidas y equipos de submarinismo en las playas litorales enciende las alarmas institucionales en el norte de la comunidad gallega.",
+      "longParagraphs": [
+        "Los ayuntamientos de la comarca lucense de A Mariña han manifestado su inquietud ante la constatación de que las organizaciones dedicadas al tráfico ilícito de drogas están utilizando sus costas como punto logístico alternativo a las tradicionales rías de las Rías Baixas. La aparición reciente de tres embarcaciones de alta velocidad y un traje de neopreno en el municipio de Foz evidencia una mayor actividad en la zona norte.",
+        "<h4 class=\"article-subhead\">Refuerzo de la presencia policial</h4>",
+        "Los representantes municipales han reclamado a las subdelegaciones del Gobierno un incremento tangible de los efectivos de las fuerzas de seguridad del Estado para vigilar las calas y arenales apartados, donde las redes criminales aprovechan la orografía para realizar operaciones de descarga y repostaje clandestino.",
+        "Las autoridades judiciales y policiales mantienen abiertas varias líneas de investigación para identificar a los colaboradores locales que facilitan la infraestructura en tierra a estas organizaciones transnacionales dedicadas al transporte marítimo de sustancias prohibidas."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Embarcaciones semirrígidas (narcolanchas):</strong> Barcos de gran potencia equipados con múltiples motores fueraborda diseñados específicamente para alcanzar grandes velocidades en el mar, utilizados habitualmente para el contrabando y el narcotráfico.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — A Mariña teme convertirse en una ruta alternativa para el narcotráfico",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/22/marina-teme-convertirse-ruta-alternativa-narcotrafico/00031797972436384819185.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/xhPWp2JPAVTUORCniC1GSoKggVk=/768x/2026/12/22/00121797972782635669361/Foto/i_20261221_130336000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-4",
+      "origin": "origen",
+      "tag": "cafe-amargo",
+      "shortTitle": "Una protesta vecinal sostenida logra forzar el cese de la actividad de un prostíbulo clandestino en un edificio residencial de Vigo",
+      "shortSummary": "Los residentes organizaron patrullas informativas en el portal para disuadir a los clientes y asfixiar económicamente el negocio ilegal.",
+      "longTitle": "La presión vecinal en un inmueble de Vigo consigue clausurar un prostíbulo que operaba en régimen de piso patera",
+      "longLead": "La resistencia cívica articulada por los propietarios del edificio neutralizó la actividad ilícita mediante la vigilancia constante y la denuncia pública.",
+      "longParagraphs": [
+        "Los vecinos de un bloque residencial en Vigo lograron el cierre definitivo de un establecimiento dedicado al ejercicio de la prostitución que operaba de forma irregular en el interior de un piso. Ante la inacción inicial de los mecanismos administrativos, los residentes optaron por organizarse para realizar turnos de vigilancia en el portal del inmueble.",
+        "<h4 class=\"article-subhead\">Estrategia de disuasión ciudadana</h4>",
+        "La medida principal consistió en interceptar de forma educada pero firme a los clientes que acudían al edificio, informándoles de la naturaleza ilegal del negocio y de la convivencia insostenible que sufrían las familias. Esta presión constante redujo drásticamente la afluencia de usuarios hasta hacer inviable la continuidad del local.",
+        "El suceso pone de relieve la eficacia de la movilización comunitaria frente a actividades sumergidas que alteran la seguridad y la convivencia en zonas residenciales urbanas, un fenómeno que preocupa a los ayuntamientos gallegos."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — La rebelión vecinal que forzó el cierre de un prostíbulo en un edificio de Vigo",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/23/rebelion-vecinal-forzo-cierre-prostibulo-edificio-vigo/0003_202612G23P18991.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/rZmfF4KIzpwFvQcH7x6tiDpJMbs=/768x/2026/12/22/00121797973082876163383/Foto/i_20261217_133804000.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "ori-5",
+      "origin": "origen",
+      "tag": "cafe-maquina",
+      "shortTitle": "Pilar García Porto asume la presidencia de la gestora del PSOE en la provincia de Lugo",
+      "shortSummary": "Compaginará el liderazgo orgánico del partido con sus responsabilidades institucionales como alcaldesa de Antas de Ulla y diputada provincial.",
+      "longTitle": "Designación de Pilar García Porto al frente de la dirección provisional del Partido Socialista en la provincia lucense",
+      "longLead": "El relevo en la secretaría provincial busca estabilizar la estructura orgánica socialista en Lugo de cara a los próximos ciclos electorales.",
+      "longParagraphs": [
+        "La dirigente socialista Pilar García Porto ha sido nombrada presidenta de la gestora encargada de dirigir el PSOE en la provincia de Lugo, tomando el relevo de Luis Ángel Lago Lage. El nombramiento se produce en un momento de reorganización interna para garantizar la cohesión territorial del partido en las comarcas lucenses.",
+        "<h4 class=\"article-subhead\">Perfil institucional consolidado</h4>",
+        "García Porto compaginará esta nueva responsabilidad de carácter orgánico con su labor al frente del Ayuntamiento de Antas de Ulla, donde ejerce como alcaldesa, y con su desempeño político como diputada en la institución provincial de Lugo, avalando una trayectoria de gestión continuada.",
+        "Desde la dirección gallega del partido se confía en que esta gestora aporte estabilidad y capacidad de interlocución con los diferentes colectivos sociales y municipales de la provincia hasta la celebración del próximo congreso ordinario."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Pilar García Porto",
+          "role": "Presidenta de la gestora del PSOE de Lugo y alcaldesa de Antas de Ulla",
+          "desc": "Figura relevante del socialismo lucense que asume la dirección provisional del partido en la provincia.",
+          "wiki": ""
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "La Voz de Galicia — Pilar García Porto presidirá la gestora del PSOE en la provincia de Lugo",
+          "url": "https://www.lavozdegalicia.es/noticia/lugo/2026/12/22/pilar-garcia-porto-presidira-gestora-psoe-provincia-lugo/00031797970723031916670.htm"
+        }
+      ],
+      "image": "https://cflvdg.avoz.es/sc/lmfQxwLBEG9tauacycsWvGHfmlc=/768x/2026/12/22/00121797972002458491540/Foto/L10M3120.jpg",
+      "imageCaption": "Imagen vía La Voz de Galicia"
+    },
+    {
+      "id": "nac-1",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Partido Popular y Vox cierran un pacto inicial para controlar las Mesas del Congreso y del Senado",
+      "shortSummary": "El Partido Popular y Vox han alcanzado un acuerdo en el inicio de la legislatura que otorga la presidencia del Congreso a Cayetana Álvarez de Toledo y confirma la continuidad de Pedro Rollán al frente del Senado. Mientras los populares buscan acelerar los plazos institucionales, Vox condiciona el apoyo definitivo a un futuro pacto programático.",
+      "longTitle": "El Partido Popular y Vox pactan el control de las Cortes Generales con la elección de Cayetana Álvarez de Toledo para el Congreso",
+      "longLead": "Las negociaciones entre el Partido Popular y Vox han fructificado en un acuerdo preliminar para la constitución de las Cámaras legislativas, situando a Cayetana Álvarez de Toledo como tercera autoridad del Estado y a Pedro Rollán al frente del Senado, aunque el calendario para la investidura sigue abierto.",
+      "longParagraphs": [
+        "El inicio de la nueva legislatura ha quedado marcado por el entendimiento parlamentario entre el Partido Popular y Vox. Tras intensas conversaciones técnicas, ambas formaciones han concretado un acuerdo de carácter institucional que asegura el control de las mesas de ambas cámaras legislativas. Como parte central de este pacto, el líder del Partido Popular, Alberto Núñez Feijóo, ha designado a Cayetana Álvarez de Toledo como candidata a la presidencia del Congreso de los Diputados, convirtiéndola en la tercera autoridad del Estado.",
+        "<h4 class=\"article-subhead\">La estrategia temporal y las divergencias sobre el programa de gobierno</h4>",
+        "Por su parte, el presidente de Vox, Santiago Abascal, ha confirmado que su formación respaldará la investidura de Feijóo para facilitar un cambio en la presidencia del Gobierno. Sin embargo, los plazos definitivos continúan sujeta a debate. Mientras el Partido Popular aspira a agilizar los trámites para llegar con los deberes hechos ante el Consejo Europeo previsto para finales de enero, Vox insiste en la necesidad de cerrar primero un acuerdo programático exhaustivo antes de concretar su posible entrada en un ejecutivo de coalición.",
+        "En la Cámara Alta, la estabilidad institucional se mantendrá con la continuidad de Pedro Rollán como presidente del Senado. El senador más respaldado en las urnas repetirá al frente de la institución tras haber desempeñado un papel destacado de oposición jurídica y política durante el anterior mandato socialista. Las formaciones de la oposición, encabezadas por el Partido Socialista y el Frente Amplio, han criticado con dureza estos nombramientos, interpretándolos como un giro hacia postulados más radicales que marcarán una legislatura de alta confrontación política."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Mesa del Congreso y por qué es clave?",
+        "text": "La Mesa del Congreso es el órgano rector y de gobierno de la Cámara baja. Se encarga de ordenar el trabajo parlamentario, decidir qué iniciativas se admiten a trámite y administrar el presupuesto de la institución. Controlar este órgano permite marcar los tiempos de las leyes y regular debates esenciales."
+      },
+      "whoIsWho": [
+        {
+          "name": "Cayetana Álvarez de Toledo",
+          "role": "Presidenta del Congreso de los Diputados",
+          "desc": "Diputada del Partido Popular y periodista de formación, designada tercera autoridad del Estado en el inicio de la nueva legislatura.",
+          "wiki": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo"
+        },
+        {
+          "name": "Pedro Rollán",
+          "role": "Presidente del Senado",
+          "desc": "Dirigente del Partido Popular que repite al frente de la Cámara Alta tras obtener un amplio respaldo electoral en los comicios.",
+          "wiki": "https://es.wikipedia.org/wiki/Pedro_Roll%C3%A1n"
+        }
+      ],
+      "moreContext": "<p><strong>Traspaso de poderes y marcos europeos:</strong> Las negociaciones entre los partidos se desarrollan bajo la presión de los compromisos internacionales de España, en particular la adaptación al Marco Financiero Plurianual de la Unión Europea, que exige una coordinación presupuestaria estricta entre el poder ejecutivo entrante y las instituciones comunitarias.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País — Vox revienta el calendario a Feijóo y aleja el acuerdo",
+          "url": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html"
+        },
+        {
+          "name": "El Mundo — El PSOE y Frente Amplio cargan contra Álvarez de Toledo",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a7445e4d4d8352d8b4596.html"
+        },
+        {
+          "name": "ABC — Feijóo resuelve la carpeta Cayetana con la presidencia del Congreso",
+          "url": "https://www.abc.es/espana/feijoo-resuelve-carpeta-cayetana-presidencia-congreso-paloma-20261223014728-nt.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/C4DMMGBHXVFBFH42TIHIQ3WQFU.jpg?auth=e502bd5fd5f694e9ed5adeae6816fe48ad7ad0d3c3df8ef464547435c0fc04a6",
+      "imageCaption": "Imagen vía El País"
+    },
+    {
+      "id": "nac-2",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Partido Socialista traza una estrategia de oposición frontal y sitúa las elecciones de mayo como primer test",
+      "shortSummary": "La gestora del Partido Socialista, liderada por Francina Armengol, ha instado a sus parlamentarios a erigirse como un muro de contención frente a la derecha. La formación ha aplazado su congreso extraordinario y prepara dos conferencias temáticas para encarar los comicios municipales y autonómicos del próximo 23 de mayo.",
+      "longTitle": "El Partido Socialista reorganiza su estrategia institucional y aplaza su relevo orgánico para centrarse en las elecciones de mayo",
+      "longLead": "La gestora socialista ha movilizado a su grupo parlamentario para marcar perfil propio frente al nuevo escenario político, al tiempo que diseña una hoja de ruta electoral que prioriza los comicios locales y autonómicos frente a la presión interna para acelerar congresos federales.",
+      "longParagraphs": [
+        "Enmarcado en un contexto de profunda reconfiguración institucional, el Partido Socialista ha comenzado a definir los contornos de su oposición parlamentaria y territorial. Durante las primeras reuniones de la nueva legislatura, la presidenta de la gestora socialista, Francina Armengol, ha reclamado a diputados y senadores cohesión absoluta y firmeza dialéctica para actuar como un dique de contención ante las políticas impulsadas por la alianza entre el Partido Popular y Vox.",
+        "<h4 class=\"article-subhead\">Calendario orgánico y prioridades electorales</h4>",
+        "En el plano orgánico, la dirección provisional del partido ha decidido contener las demandas de los sectores que exigían un congreso extraordinario inmediato para renovar el liderazgo federal. Al posponer este debate interno hasta después de la fase de investidura, la cúpula socialista pretende evitar turbulencias que desvíen la atención de su principal objetivo a corto plazo: la celebración de sendas conferencias políticas de ámbito municipal y autonómico.",
+        "Estos encuentros programáticos servirán para engrasar la maquinaria territorial de cara a las elecciones previstas para el 23 de mayo. Los socialistas buscan consolidar su presencia en ayuntamientos y comunidades autónomas, presentándose ante el electorado como una alternativa de estabilidad social frente al bloque gubernamental conservador surgido tras las últimas generales."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Francina Armengol",
+          "role": "Presidenta de la gestora del PSOE",
+          "desc": "Dirigente socialista encargada de dirigir la transición orgánica del partido y coordinar la acción de oposición en las Cortes.",
+          "wiki": "https://es.wikipedia.org/wiki/Francina_Armengol"
+        }
+      ],
+      "moreContext": "<p><strong>Gestora de un partido:</strong> Órgano colegiado temporal que asume las funciones ejecutivas de una formación política cuando dimite la dirección electa, con el mandato exclusivo de administrar el día a dia y convocar un proceso congresual para elegir nuevos órganos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — Armengol instruye al PSOE para construir un muro de contención",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a857bfdddff100b8b458f.html"
+        },
+        {
+          "name": "ABC — La gestora del PSOE deja sin margen a quienes quieren acelerar el relevo",
+          "url": "https://www.abc.es/espana/gestora-psoe-deja-margen-quieren-acelerar-relevo-20261223013149-nt.html"
+        },
+        {
+          "name": "El Periódico — El PSOE celebrará una conferencia municipal y otra autonómica",
+          "url": "https://www.elperiodico.com/es/politica/20261222/psoe-celebrara-conferencia-municipal-autonomica-137764035?utm_source=rss-noticias&utm_medium=feed&utm_campaign=politica"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979641418632.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-3",
+      "origin": "nacional",
+      "tag": "cafe-espresso",
+      "shortTitle": "La Diputación Permanente convalida la subida de las pensiones y la prórroga del impuesto a la banca con apoyos cruzados",
+      "shortSummary": "La Diputación Permanente del Congreso ha convalidado la revalorización de las pensiones y la prórroga del gravamen extraordinario a la entidad financiera con el respaldo de diversos grupos, mientras que el Partido Popular optó por no participar en la votación y Vox votó en contra.",
+      "longTitle": "El Parlamento convalida la subida de pensiones y el impuesto a la banca en una sesión marcada por la controversia presupuestaria",
+      "longLead": "La actividad de la Diputación Permanente ha permitido sacar adelante medidas socioeconómicas de calado, incluyendo nuevos permisos de conciliación y bonificaciones al transporte, en un debate donde se evidenció la tensión sobre la gestión económica y el destino de la recaudación.",
+      "longParagraphs": [
+        "En una sesión parlamentaria caracterizada por el cruce de reproches entre el bloque gubernamental en funciones y la oposición conservadora, la Diputación Permanente del Congreso ha dado luz verde a un paquete de decretos de contenido social y fiscal. Entre las iniciativas aprobadas figura la revalorización de las pensiones públicas conforme al IPC, así como la prórroga del impuesto extraordinario destinado a los grandes bancos, una medida que contó con el respaldo de formaciones como Junts.",
+        "<h4 class=\"article-subhead\">Nuevos permisos laborales y destino de la recaudación fiscal</h4>",
+        "El decreto aprobado también incorpora la ampliación de los permisos por nacimiento y duelo, la prórroga de las bonificaciones al transporte público y modificaciones en la regulación del crédito al consumo. Según las estimaciones de los grupos proponentes, los ingresos derivados del gravamen bancario, cuantificados en unos 1.400 millones de euros, se canalizarán prioritariamente hacia políticas públicas de vivienda.",
+        "Durante el debate, los representantes del Partido Popular recriminaron al ejecutivo saliente haber instrumentalizado la Cámara en funciones, mientras que los grupos de la izquierda defendieron la necesidad de consolidar el escudo social antes de la toma de posesión del nuevo equipo de gobierno."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la Diputación Permanente?",
+        "text": "Es el órgano del Congreso que vela por los poderes de la Cámara cuando los diputados no están reunidos en periodo de sesiones, como durante los periodos de vacaciones (Navidad, verano) o entre el final de una legislatura y la constitución de la siguiente. Está compuesta por un número proporcional de miembros de los diferentes grupos."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Convalidación de decretos-leyes:</strong> Mecanismo constitucional mediante el cual el Gobierno dicta normas extraordinarias por urgente necesidad que deben ser ratificadas por el Congreso en el plazo improrrogable de treinta días naturales para mantener su vigencia en el ordenamiento jurídico.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La Diputación Permanente convalida la subida de las pensiones",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a38c5fdddffab2f8b459d.html"
+        },
+        {
+          "name": "El Confidencial — El Congreso aprueba la prórroga del impuesto a la banca",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22/congreso-convalida-impuesto-banca-autonomos-1tps_4492315/"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979382854407.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-4",
+      "origin": "nacional",
+      "tag": "cafe-cortado",
+      "shortTitle": "La Audiencia Nacional cita como testigos a altos cargos en la investigación sobre la entrada masiva de migrantes en Ceuta",
+      "shortSummary": "La magistrada de la Audiencia Nacional María Tardón ha citado a declarar a la directora de la Guardia Civil y a diversos jefes de gabinete del ejecutivo central para esclarecer las comunicaciones previas a la crisis migratoria ocurrida en la ciudad autónoma de Ceuta.",
+      "longTitle": "La jueza que investiga la crisis migratoria de Ceuta llama a declarar a altos cargos de Interior y Presidencia",
+      "longLead": "La instrucción judicial sobre los acontecimientos migratorios en la frontera sur avanza con la llamada a testificar de figuras clave de la administración central, con el fin de reconstruir la cadena de decisiones y la coordinación institucional.",
+      "longParagraphs": [
+        "La causa judicial abierta en la Audiencia Nacional para esclarecer las circunstancias de la entrada masiva de migrantes en Ceuta da un paso relevante con la ronda de testificales acordada por la magistrada instructora María Tardón. Entre las personas llamadas a declarar figuran la directora general de la Guardia Civil, así como los responsables de los gabinetes de Presidencia del Gobierno y de los ministerios de Interior y Política Territorial.",
+        "<h4 class=\"article-subhead\">Esclarecer la coordinación entre administraciones</h4>",
+        "El objetivo de estas citaciones es determinar el flujo de información y las comunicaciones institucionales mantenidas entre los departamentos ministeriales y las autoridades locales en las horas previas y posteriores a la llegada masiva. La investigación busca depurar posibles responsabilidades y evaluar los protocolos de actuación aplicados en la frontera.",
+        "Paralelamente, en el ámbito político local, la necesidad de asegurar la estabilidad financiera de la ciudad autónoma ha propiciado movimientos en los equilibrios institucionales, evidenciando la complejidad de gestionar las consecuencias socioeconómicas derivadas de la presión migratoria en los territorios fronterizos."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "María Tardón",
+          "role": "Magistrada de la Audiencia Nacional",
+          "desc": "Jueza titular del juzgado encargado de instruir las diligencias judiciales relativas a la crisis migratoria en la frontera de Ceuta.",
+          "wiki": "https://es.wikipedia.org/wiki/Audiencia_Nacional"
+        }
+      ],
+      "moreContext": "<p><strong>Fase de instrucción penal:</strong> Etapa procesal preliminar en el sistema judicial español en la que un juez investigador recopila pruebas, toma declaración a testigos e investiga los hechos denunciados para decidir si existen indicios suficientes de delito que justifiquen la apertura de un juicio oral.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Mundo — La juez que investiga la entrada masiva en Ceuta cita como testigos",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a6f00fc6c83ad358b45a0.html"
+        },
+        {
+          "name": "El Mundo — Vivas rompe el histórico veto a Vox en Ceuta",
+          "url": "https://www.elmundo.es/espana/2026/12/22/6b2a491ee85eceaa558b4571.html"
+        }
+      ],
+      "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979429116863.jpg",
+      "imageCaption": "Imagen vía El Mundo"
+    },
+    {
+      "id": "nac-5",
+      "origin": "nacional",
+      "tag": "te-verde",
+      "shortTitle": "Un terremoto de magnitud 4,5 con epicentro en Arenas del Rey sacude la provincia de Granada sin causar daños personales",
+      "shortSummary": "Un movimiento sísmico de magnitud 4,5 en la escala de Richter se ha registrado en la provincia de Granada, con epicentro localizado en la localidad de Arenas del Rey y una profundidad superficial, dejándose sentir en diversos municipios y en la capital.",
+      "longTitle": "Un seísmo de magnitud 4,5 con epicentro en la comarca granadina de Alhama sobresalta a la población andaluza",
+      "longLead": "La red sísmica nacional ha registrado un temblor moderado que ha provocado llamadas de alerta ciudadana a los servicios de emergencia, aunque las primeras evaluaciones descartaron daños estructurales de consideración.",
+      "longParagraphs": [
+        "La provincia de Granada ha registrado un movimiento sísmico de magnitud 4,5 que ha sobresaltado a los habitantes de varias comarcas de la región. Según los datos del Instituto Geográfico Nacional, el temblor se produjo con un epicentro situado en el municipio de Arenas del Rey y a una profundidad estimada de cinco kilómetros, un factor que propició que la sacudida se percibiera con claridad tanto en los pueblos colindantes como en la propia capital granadina.",
+        "<h4 class=\"article-subhead\">Coordinación de emergencias y ausencia de daños graves</h4>",
+        "Los servicios de emergencia del 112 recibieron decenas de llamadas de ciudadanos alertados por la intensidad del movimiento, que provocó el parpadeo de luces, el desplazamiento de enseres domésticos y momentos de inquietud en la vía pública. A pesar de la superficialidad del foco, los equipos de protección civil y los cuerpos locales de seguridad confirmaron horas después que no se habían producido incidencias personales ni daños materiales de relevancia en las infraestructuras de la zona.",
+        "Los expertos geólogos recuerdan que la depresión intramontosa de Granada forma parte de una de las zonas con mayor actividad tectónica de la península ibérica, debido al acercamiento constante entre la placa africana y la euroasiática, lo que genera periódicamente episodios de liberación de energía de intensidad moderada."
+      ],
+      "beginnerBox": {
+        "title": "¿Qué es la magnitud de un terremoto?",
+        "text": "Es una medida cuantitativa que expresa la energía total liberada por un seísmo en su hipocentro, calculada a partir de los registros obtenidos por sismógrafos. A diferencia de la intensidad (que mide los efectos percibidos en un lugar concreto), la magnitud es un valor único para cada terremoto."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Profundidad superficial:</strong> Se considera un terremoto superficial aquel cuyo foco o hipocentro se localiza a menos de 70 kilómetros de profundidad. Estos seísmos suelen percibirse con mayor intensidad en la superficie cercana al epicentro porque la energía atenúa menos su potencia al recorrer menor distancia terrestre.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Un terremoto de magnitud 4,5 sacude Granada",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22-terremoto-4-5-granada-1tna_4492404/"
+        }
+      ]
+    },
+    {
+      "id": "nac-6",
+      "origin": "nacional",
+      "tag": "cafe-amargo",
+      "shortTitle": "Desarticulan en Cantabria un grupo criminal especializado en el robo sistemático de cable de cobre y material eléctrico",
+      "shortSummary": "La Guardia Civil ha detenido a siete personas en varios municipios cántabros como presuntos autores de robos nocturnos de cableado de cobre en vías públicas y aparcamientos, material que posteriormente quemaban para facilitar su venta ilegal.",
+      "longTitle": "La Guardia Civil detiene a siete personas en Cantabria por una serie de robos nocturnos de cable de cobre",
+      "longLead": "Una operación coordinada en diversas localidades de la comunidad ha permitido desmantelar una red dedicada a la sustracción de metales, un delito que provoca cuantiosos daños en los servicios esenciales e infraestructuras locales.",
+      "longParagraphs": [
+        "Efectivos de la Guardia Civil han llevado a desarticular un grupo organizado al que se le imputan numerosos delitos de hurto y robos con fuerza continuados en las localidades cántabras de Medio Cudeyo, Puente Viesgo, Argoños y Bezana. La investigación se inició tras detectar un incremento notable en las incidencias por cortes de suministro e inutilización de instalaciones de alumbrado público y recintos de estacionamiento.",
+        "<h4 class=\"article-subhead\">Modus operandi y valor del metal en el mercado negro</h4>",
+        "Los arrestados operaban preferentemente durante las horas nocturnas, seleccionando tramos de tendido eléctrico y cableado de telecomunicaciones de fácil acceso. Para ocultar el origen ilícito del material y facilitar su comercialización en desguaces o chatarrerías sin control, los sospechosos sometían el cobre a procesos de combustión clandestina con el fin de eliminar la cubierta de plástico aislante.",
+        "La operación policial se saldó con la recuperación de varias toneladas de metal preparado para su distribución y la intervención de herramientas utilizadas en los robos. Las autoridades judiciales han decretado la puesta a disposición de los detenidos mientras continúan las pesquisas para determinar si el material sustraído abastecía a redes de reciclaje ilegal de ámbito regional."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Delito de receptación:</strong> Figura del código penal que sanciona a quien, con ánimo de lucro y con conocimiento de la comisión de un delito contra el patrimonio, ayuda a los responsables a aprovecharse de los efectos del mismo o adquiere, oculta o comercializa dichos bienes sin haber participado directamente en el robo.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El Confidencial — Siete detenidos por robo de cable de cobre en Cantabria",
+          "url": "https://www.elconfidencial.com/espana/2026-12-22-detenidos-robo-cable-cobre-cantabria-1tna-1tps_4492263/"
+        }
+      ]
+    },
+    {
+      "id": "imp-1",
+      "origin": "importacion",
+      "tag": "cafe-amargo",
+      "shortTitle": "Rusia y Ucrania intensifican sus ataques contra puentes antes de la primera tregua navideña",
+      "shortSummary": "Las fuerzas rusas y ucranianas han multiplicado en las últimas horas los bombardeos sobre puentes estratégicos en la antesala del primer alto el fuego navideño anunciado en el conflicto. En paralelo, el presidente ucraniano Volodímir Zelenski aseguró que un nuevo misil balístico desarrollado en el país alcanzó por primera vez un objetivo ruso.",
+      "longTitle": "Escalada sobre la infraestructura logística y estreno de un misil balístico ucraniano en vísperas de la tregua de Navidad",
+      "longLead": "Moscú y Kiev concentran sus golpes en pasos fluviales clave para cortar suministros militares, mientras Ucrania afirma haber completado con éxito el primer disparo operativo de un proyectil balístico de fabricación nacional.",
+      "longParagraphs": [
+        "En las horas previas a la entrada en vigor de la primera tregua navideña pactada desde el inicio de la invasión a gran escala, tanto Rusia como Ucrania han redoblado los ataques contra puentes considerados vitales para el movimiento de tropas, munición y abastecimiento en el frente. Los bombardeos buscan dificultar la capacidad logística del adversario antes de que se detengan las hostilidades.",
+        "<h4 class=\"article-subhead\">El estreno del nuevo misil balístico ucraniano</h4>De forma paralela a la ofensiva sobre las vías de comunicación, el presidente de Ucrania, Volodímir Zelenski, afirmó que un nuevo misil balístico —un proyectil de largo alcance que asciende hasta las capas altas de la atmósfera antes de caer a gran velocidad sobre su blanco— desarrollado íntegramente en el país impactó con éxito contra un objetivo ruso por primera vez.",
+        "<h4 class=\"article-subhead\">Autonomía armamentística frente a las restricciones aliadas</h4>El desarrollo de armamento propio de largo alcance ha sido una de las prioridades estratégicas de Kiev para reducir su dependencia de los permisos de uso de los sistemas suministrados por sus socios occidentales. Aunque los detalles técnicos del proyectil permanecen bajo reserva militar y sus resultados no han podido verificarse de manera independiente sobre el terreno, el anuncio busca reforzar la posición negociadora y disuasoria ucraniana ante el receso navideño."
+      ],
+      "beginnerBox": {
+        "title": "Por qué se atacan los puentes y qué es un misil balístico",
+        "text": "En una guerra convencional, los puentes son cuellos de botella logísticos: inutilizarlos obliga a desviar convoyes pesados de combustible y munición por rutas más largas y vulnerables. Por su parte, un misil balístico funciona de forma distinta a un misil de crucero (que vuela bajo como un avión): se impulsa con un cohete hacia la alta atmósfera y desciende en arco por efecto de la gravedad a velocidades muy elevadas, lo que complica su interceptación por las defensas aéreas."
+      },
+      "whoIsWho": [
+        {
+          "name": "Volodímir Zelenski",
+          "role": "Presidente de Ucrania",
+          "desc": "Jefe de Estado ucraniano desde 2019 y comandante en jefe durante la guerra tras la invasión rusa, impulsor de la industria de defensa nacional.",
+          "wiki": "https://es.wikipedia.org/wiki/Volod%C3%ADmir_Zelenski"
+        }
+      ],
+      "moreContext": "<p><strong>El valor táctico de las treguas temporales:</strong> En conflictos prolongados, las horas inmediatamente anteriores a un alto el fuego suelen registrar un aumento de ataques para fijar posiciones y deteriorar la infraestructura rival antes de que cesen los disparos.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — Russia and Ukraine step up attacks on bridges",
+          "url": "https://www.bbc.com/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC World — What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.com/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "imp-2",
+      "origin": "importacion",
+      "tag": "te-economico",
+      "shortTitle": "EE. UU. restringe la exportación de chips de inteligencia artificial y provoca la reacción de China, la UE y Japón",
+      "shortSummary": "El Congreso estadounidense ha aprobado una nueva regulación para limitar las ventas al exterior de semiconductores avanzados destinados a inteligencia artificial, en un clima marcado por la polémica en torno a Nvidia. La medida ha suscitado fuertes críticas en Pekín, la Unión Europea y Japón por su impacto en el comercio tecnológico global.",
+      "longTitle": "El veto estadounidense a los semiconductores de inteligencia artificial abre un frente comercial con China y tensiona a sus propios aliados",
+      "longLead": "Washington endurece el control sobre la exportación de microprocesadores estratégicos tras el escándalo que salpica a Nvidia, mientras Pekín, Bruselas y Tokio rechazan el alcance extraterritorial de la norma.",
+      "longParagraphs": [
+        "El Congreso de Estados Unidos ha dado luz verde a una nueva regulación destinada a restringir las exportaciones de chips avanzados —los diminutos circuitos de silicio que actúan como el cerebro matemático de los sistemas de inteligencia artificial— hacia determinados mercados exteriores, con China en el centro de las limitaciones. La votación se produce en medio del escándalo suscitado alrededor del gigante tecnológico Nvidia.",
+        "<h4 class=\"article-subhead\">Choque con Pekín e incomodidad en Europa y Japón</h4>La decisión legislativa de Washington no solo ha provocado la respuesta inmediata de China, principal afectada por el cerco tecnológico, sino también el rechazo de socios comerciales clave como la Unión Europea y Japón. Ambas potencias temen que las nuevas barreras alteren las cadenas globales de suministro y perjudiquen a fabricantes y centros de investigación que dependen de estos componentes.",
+        "<h4 class=\"article-subhead\">Seguridad nacional frente a libre comercio</h4>Desde el Capitolio se defiende la restricción como una herramienta indispensable para proteger la ventaja estratégica estadounidense en computación avanzada y evitar que tecnologías críticas alimenten capacidades militares o de vigilancia rivales. Por el contrario, los gobiernos afectados y sectores de la industria advierten de que la fragmentación del mercado de semiconductores encarecerá la innovación y acelerará represalias comerciales."
+      ],
+      "beginnerBox": {
+        "title": "Qué son los chips de IA y qué es un control de exportaciones",
+        "text": "Un chip o semiconductor es una pieza microscópica de silicio llena de millones de interruptores electrónicos capaces de procesar datos a gran velocidad. Los de inteligencia artificial están diseñados para realizar miles de cálculos simultáneos. Un control de exportaciones es una ley nacional que prohíbe o exige permisos especiales para vender estos productos a empresas o gobiernos de otros países por razones de seguridad nacional."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>Una cadena de suministro interdependiente:</strong> Aunque muchas compañías estadounidenses diseñan los chips más avanzados, su fabricación y los equipos industriales necesarios dependen de empresas situadas en Asia y Europa, motivo por el cual cualquier veto unilateral de Washington genera fricciones con Tokio y Bruselas.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Internacional — Guerra por los chips de inteligencia artificial",
+          "url": "https://elpais.com/us/2026-12-23/el-congreso-de-ee-uu-abre-una-guerra-con-china-por-los-chips-para-inteligencia-artificial.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/FMXIJVQYZRKO7E6SEP7LQAVE2M.jpg?auth=f24f2994d35d3ee7b647bd1f89cea61d0ced8fb12d02c3519f9d6ee67b505e44",
+      "imageCaption": "Imagen vía El País Internacional"
+    },
+    {
+      "id": "imp-3",
+      "origin": "importacion",
+      "tag": "cafe-americano",
+      "shortTitle": "Crece la tensión entre Estados Unidos y Cuba mientras Washington despliega ejercicios militares cerca de la isla",
+      "shortSummary": "Las reiteradas advertencias del presidente Donald Trump hacia el Gobierno de Miguel Díaz-Canel coinciden con maniobras militares estadounidenses próximas a territorio cubano. Ante el repunte de la retórica beligerante, un destacado senador demócrata advirtió que una invasión sería una «invitación al desastre» que podría derivar en una ocupación prolongada.",
+      "longTitle": "Maniobras navales y cruces de advertencias elevan la tensión entre Washington y La Habana",
+      "longLead": "El endurecimiento del discurso de la Casa Blanca hacia el Ejecutivo cubano se acompaña de ejercicios castrenses en aguas cercanas, generando alarma y divisiones en el propio Senado de Estados Unidos.",
+      "longParagraphs": [
+        "La relación bilateral entre Estados Unidos y Cuba atraviesa uno de sus momentos de mayor fricción en los últimos años tras la sucesión de amenazas públicas lanzadas por el presidente estadounidense, Donald Trump, contra el Gobierno encabezado por Miguel Díaz-Canel. Este giro discursivo coincide con la realización de ejercicios militares por parte de fuerzas estadounidenses en áreas próximas a la isla caribeña.",
+        "<h4 class=\"article-subhead\">Freno preventivo desde el Capitolio</h4>El aumento de la presión militar y diplomática ha despertado reservas explícitas dentro del Congreso estadounidense. En declaraciones a la BBC, un destacado senador demócrata —próximo presidente de una influyente comisión de la Cámara Alta— advirtió que cualquier intento de la Administración Trump de emprender una acción militar directa en Cuba constituiría una «invitación al desastre».",
+        "<h4 class=\"article-subhead\">El fantasma de una ocupación prolongada</h4>El legislador subrayó que una intervención armada sobre el terreno no tendría una salida rápida y correría el riesgo de empantanar a Estados Unidos en una ocupación larga y costosa. Mientras Washington exhibe músculo militar en la región y La Habana denuncia la hostilidad estadounidense, analistas diplomáticos observan si la escalada busca forzar concesiones políticas o responde a un cambio de doctrina en la política hemisférica de la Casa Blanca."
+      ],
+      "beginnerBox": {
+        "title": "Cómo se reparten el poder militar el presidente y el Senado en EE. UU.",
+        "text": "En Estados Unidos, el presidente es el comandante en jefe de las Fuerzas Armadas y puede ordenar despliegues o maniobras militares. Sin embargo, la Constitución reserva al Congreso (Cámara de Representantes y Senado) la facultad de declarar la guerra y aprobar el presupuesto militar, por lo que las comisiones del Senado ejercen una presión política y fiscal decisiva sobre cualquier operación prolongada."
+      },
+      "whoIsWho": [
+        {
+          "name": "Donald Trump",
+          "role": "Presidente de Estados Unidos",
+          "desc": "Mandatario estadounidense que ha endurecido la presión diplomática y militar hacia el Gobierno de La Habana.",
+          "wiki": "https://es.wikipedia.org/wiki/Donald_Trump"
+        },
+        {
+          "name": "Miguel Díaz-Canel",
+          "role": "Presidente de Cuba",
+          "desc": "Jefe de Estado cubano desde 2019 y primer secretario del Partido Comunista de Cuba, al frente del Ejecutivo de la isla.",
+          "wiki": "https://es.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel"
+        }
+      ],
+      "moreContext": "<p><strong>El papel de las maniobras disuasorias:</strong> En geopolítica, los ejercicios militares cerca de fronteras ajenas suelen utilizarse como señal de fuerza y presión estratégica sin implicar necesariamente una orden inmediata de combate, aunque elevan el riesgo de incidentes involuntarios.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC Mundo — 4 claves de la tensión entre EE.UU. y Cuba",
+          "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC Mundo — Invasión de Cuba sería una 'invitación al desastre'",
+          "url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46ce/live/5dd45750-fe4d-11f1-a920-f130f17cd0c3.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "imp-4",
+      "origin": "importacion",
+      "tag": "te-verde",
+      "shortTitle": "SpaceX logra una doble captura histórica al recuperar las dos etapas del cohete Starship",
+      "shortSummary": "En su decimosexto vuelo de prueba, SpaceX ha conseguido capturar tanto el enorme propulsor inicial como la nave orbital superior de Starship tras más de 22 horas en el espacio. Es la primera vez en la historia espacial que se recuperan ambas partes de un cohete orbital mediante captura directa.",
+      "longTitle": "Hito de la ingeniería espacial: SpaceX captura por primera vez las dos fases de su megacohete orbital Starship",
+      "longLead": "Tras atrapar el propulsor en el lanzamiento y mantener la nave en órbita durante más de un día, la compañía de Elon Musk completó con éxito el regreso controlado de la etapa superior.",
+      "longParagraphs": [
+        "La industria aeroespacial ha registrado un avance sin precedentes con el decimosexto vuelo de prueba de Starship, el mayor cohete construido hasta la fecha. Tras despegar y atrapar en el aire el gigantesco propulsor de la primera etapa, la compañía SpaceX logró completar este martes la captura de la nave superior después de más de 22 horas y media de trayectoria orbital.",
+        "<h4 class=\"article-subhead\">Reutilización completa de un lanzador orbital</h4>Hasta ahora, los cohetes espaciales desechaban su etapa superior —la parte que alcanza realmente la velocidad orbital y viaja por el espacio— o la hacían amerizar en el océano sin posibilidad de reutilización inmediata. Recuperar en tierra tanto el impulsor inicial como el vehículo orbital supone demostrar por primera vez la viabilidad técnica de un sistema orbital íntegramente reutilizable.",
+        "<h4 class=\"article-subhead\">Impacto en el futuro acceso al espacio</h4>Para la compañía fundada por Elon Musk, dominar esta doble maniobra de precisión reduce drásticamente el tiempo y el coste entre lanzamientos al evitar tener que fabricar una nave nueva para cada misión. El hito resulta determinante para el calendario de futuros despliegues de satélites pesados y para los planes de misiones tripuladas más allá de la órbita terrestre baja."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una etapa de un cohete y qué significa estar en órbita",
+        "text": "Los cohetes grandes se dividen en dos partes o etapas apiladas: la primera (el propulsor) tiene motores muy potentes para vencer la gravedad al despegar y luego se separa; la segunda (la nave) enciende sus propios motores para alcanzar la órbita, es decir, girar alrededor de la Tierra a tanta velocidad que la nave cae continuamente siguiendo la curvatura del planeta sin chocar con él."
+      },
+      "whoIsWho": [
+        {
+          "name": "Elon Musk",
+          "role": "Fundador e ingeniero jefe de SpaceX",
+          "desc": "Empresario tecnológico al frente de la compañía aeroespacial que desarrolla el sistema Starship para vuelos orbitales reutilizables.",
+          "wiki": "https://es.wikipedia.org/wiki/Elon_Musk"
+        }
+      ],
+      "moreContext": "<p><strong>Por qué es tan difícil recuperar la segunda etapa:</strong> A diferencia del propulsor, que apenas sale de la atmósfera y regresa a menor velocidad, la nave superior reingresa desde el espacio a velocidades hipersónicas, enfrentándose a temperaturas extremas antes de frenar para ser capturada.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "BBC World — SpaceX makes historic double catch of Starship",
+          "url": "https://www.bbc.com/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "El País Ciencia — SpaceX atrapa el propulsor y pone en órbita la nave",
+          "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+      "imageCaption": "Imagen vía BBC World"
+    },
+    {
+      "id": "imp-5",
+      "origin": "importacion",
+      "tag": "cafe-maquina",
+      "shortTitle": "Anthropic ofrece 100 millones de dólares a científicos para poner a prueba las hipótesis generadas por su IA",
+      "shortSummary": "La firma de inteligencia artificial Anthropic ha lanzado una convocatoria dotada con 100 millones de dólares en fondos y capacidad de cálculo para que investigadores humanos validen sus «Conjeturas de Claude». La iniciativa ha abierto un intenso debate entre científicos sobre quién debe fijar las prioridades de la investigación.",
+      "longTitle": "La máquina formula las preguntas: el plan de 100 millones de Anthropic divide a la comunidad científica",
+      "longLead": "La empresa tecnológica pagará en efectivo y tiempo de computación a quienes comprueben en laboratorio las ideas propuestas por su modelo de inteligencia artificial, mientras expertos alertan del riesgo de subordinar la ciencia a intereses corporativos.",
+      "longParagraphs": [
+        "La compañía de inteligencia artificial Anthropic ha anunciado una iniciativa inédita en el ámbito de la investigación: destinar 100 millones de dólares, repartidos entre financiación directa y acceso a grandes servidores de cálculo, para que científicos humanos experimenten y comprueben si las denominadas «Conjeturas de Claude» —hipótesis formuladas automáticamente por su sistema de inteligencia artificial— son válidas en la realidad.",
+        "<h4 class=\"article-subhead\">Un cambio en el método científico tradicional</h4>La capacidad de los modelos avanzados para cruzar millones de artículos y proponer cientos de hipótesis en pocos días altera el reparto clásico de tareas en los laboratorios, donde formular buenas preguntas ha sido históricamente tan decisivo como encontrar las respuestas. Quienes ven con buenos ojos la propuesta señalan que puede acelerar hallazgos en áreas saturadas de datos.",
+        "<h4 class=\"article-subhead\">Recelos por la pérdida de autonomía</h4>Sin embargo, varios investigadores y analistas científicos han expresado su preocupación por el precedente que sienta esta fórmula. Los críticos advierten de que, si una empresa privada utiliza su potencia financiera para orientar qué líneas investigan los laboratorios públicos y privados, se corre el riesgo de desplazar el criterio y la creatividad humana y de desviar fondos y talento hacia agendas decididas por algoritmos corporativos."
+      ],
+      "beginnerBox": {
+        "title": "Qué es una conjetura y qué significa «tiempo de computación»",
+        "text": "Una conjetura o hipótesis científica es una suposición fundamentada que aún no se ha demostrado mediante experimentos u observaciones. El «tiempo de computación» equivale a alquilar horas de trabajo de superordenadores muy costosos necesarios para simular moléculas, analizar genomas o procesar grandes volúmenes de datos científicos."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El cuello de botella de la financiación científica:</strong> Como los presupuestos públicos de investigación son limitados, los programas privados con grandes dotaciones económicas ejercen un enorme poder de atracción sobre grupos universitarios, reabriendo el debate sobre la independencia académica.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "El País Ciencia — 100 millones para investigar ideas de la IA",
+          "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html"
+        },
+        {
+          "name": "El País Ciencia — ¿Deben las máquinas decidir qué investigamos?",
+          "url": "https://elpais.com/ciencia/2026-12-22/deben-las-maquinas-decidir-que-investigamos.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/GTYFPMJOWJORJCCJ4ZOL6HDD6I.jpg?auth=a2075fbec2cb815d5f8953d04135511ffc886ac1acec9236b13c890e0cd33821",
+      "imageCaption": "Imagen vía El País Ciencia"
+    },
+    {
+      "id": "imp-6",
+      "origin": "importacion",
+      "tag": "bubble-tea",
+      "shortTitle": "La ONU advierte de que un episodio «excepcional» de El Niño alcanzará su pico en enero y calentará aún más 2027",
+      "shortSummary": "La Organización Meteorológica Mundial, agencia climática de Naciones Unidas, sitúa a 2026 entre los años más cálidos de los registros históricos a medida que se intensifica El Niño. El organismo prevé que el fenómeno alcance su máxima fuerza en enero y mantenga su impacto térmico durante el próximo año.",
+      "longTitle": "Naciones Unidas alerta de un episodio intenso de El Niño con efecto prolongado hasta 2027",
+      "longLead": "El organismo meteorológico de la ONU confirma que 2026 figura ya entre los ejercicios más calurosos jamás medidos y avisa de que la inercia del calentamiento oceánico podría llevar a 2027 a batir nuevos registros.",
+      "longParagraphs": [
+        "La Organización Meteorológica Mundial (OMM), organismo especializado de las Naciones Unidas, ha emitido una advertencia sobre la evolución de un episodio calificado como «excepcional» del fenómeno climático de El Niño. Según sus últimas mediciones, este patrón natural de calentamiento oceánico sigue ganando intensidad y alcanzará su punto máximo en el mes de enero.",
+        "<h4 class=\"article-subhead\">Un calentamiento que se prolongará tras el pico</h4>De acuerdo con los datos difundidos por la agencia de la ONU, el año 2026 ya se ha posicionado entre los más cálidos desde que existen registros instrumentales. Los climatólogos advierten además de que, incluso después de superar su máximo invernal en el hemisferio norte, el fenómeno continuará siendo intenso durante los meses siguientes, elevando la probabilidad de que 2027 registre temperaturas medias globales todavía más altas.",
+        "<h4 class=\"article-subhead\">Efectos desiguales en todo el planeta</h4>El fortalecimiento de El Niño suele alterar los patrones habituales de viento y precipitaciones en distintas regiones del mundo, provocando sequías más severas en unas zonas y lluvias torrenciales o inundaciones en otras. La alerta de Naciones Unidas insta a los gobiernos a reforzar los sistemas de vigilancia meteorológica, la gestión hídrica y los planes de prevención agrícola ante los meses venideros."
+      ],
+      "beginnerBox": {
+        "title": "Qué es el fenómeno de El Niño y qué hace la OMM",
+        "text": "El Niño es un fenómeno climático natural que ocurre cada pocos años cuando las aguas superficiales del océano Pacífico ecuatorial se calientan más de lo normal. Ese calor extra pasa a la atmósfera y modifica las corrientes de viento y lluvia en todo el planeta. La OMM es la agencia de la ONU que coordina los datos de los servicios meteorológicos de los distintos países."
+      },
+      "whoIsWho": [],
+      "moreContext": "<p><strong>El desfase térmico del planeta:</strong> El impacto de El Niño sobre la temperatura media mundial suele notarse con mayor fuerza varios meses después de que el océano alcance su máximo calentamiento, motivo por el cual un pico en enero proyecta sus mayores efectos sobre el conjunto del año siguiente.</p>",
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Al Jazeera — UN says 'exceptional' El Nino will peak in January",
+          "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss"
+        }
+      ],
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2b293e0edc-1797990718.jpg?resize=1920%2C1440",
+      "imageCaption": "Imagen vía Al Jazeera"
+    },
+    {
+      "id": "imp-7",
+      "origin": "importacion",
+      "tag": "curiosite",
+      "shortTitle": "El maltrato durante la infancia deja una huella cerebral detectable décadas después en la edad adulta",
+      "shortSummary": "Un estudio realizado con casi 2.000 adultos analiza cómo los abusos y la negligencia vividos en la niñez se relacionan con marcas duraderas en el cerebro y con la salud mental décadas más tarde. La investigación ayuda a comprender la base biológica de los traumas infantiles y cómo orientar mejor su cuidado clínico.",
+      "longTitle": "La memoria silenciosa del cerebro: cómo las experiencias adversas de la infancia perduran en la vida adulta",
+      "longLead": "Una investigación neurocientífica con cerca de dos mil participantes explora el vínculo entre las vivencias tempranas de abuso o desatención, la estructura cerebral y el bienestar psicológico a largo plazo.",
+      "longParagraphs": [
+        "Durante las primeras etapas de la vida, el cerebro humano atraviesa un periodo de enorme transformación en el que cada experiencia cotidiana contribuye a cablear sus circuitos neuronales. Una reciente investigación con casi 2.000 personas adultas ha puesto el foco en lo que permanece en el cerebro décadas después de haber sufrido maltrato o negligencia durante la infancia, confirmando la existencia de una huella biológica detectable a largo plazo.",
+        "<h4 class=\"article-subhead\">Del estrés temprano a la salud mental adulta</h4>Los autores del trabajo abordan de forma conjunta la relación entre distintas formas de adversidad temprana —tanto los abusos activos como la falta de cuidados básicos y afectivos— y la salud mental en etapas posteriores de la vida. Cuando un niño crece sometido a amenazas constantes o carencias severas, su sistema nervioso adapta sus respuestas de alerta para sobrevivir en ese entorno, ajustes que pueden mantenerse activos cuando ya no existe peligro.",
+        "<h4 class=\"article-subhead\">Comprender la huella para mejorar el acompañamiento</h4>Lejos de suponer una condena inamovible, identificar cómo el entorno moldea físicamente las redes cerebrales permite a la neurociencia y a la psicología explicar por qué ciertas dificultades emocionales persisten tantos años después. Este conocimiento refuerza la importancia de la prevención temprana en la infancia y orienta las terapias hacia la regulación del estrés y la recuperación en la edad adulta."
+      ],
+      "beginnerBox": {
+        "title": "Qué es la neuroplasticidad y cómo afecta el estrés temprano",
+        "text": "La neuroplasticidad es la capacidad del cerebro para cambiar su estructura y formar nuevas conexiones entre neuronas según lo que vivimos y aprendemos. En la infancia esa plasticidad es máxima: un entorno seguro fortalece circuitos de calma y aprendizaje, mientras que el estrés crónico puede sensibilizar en exceso las áreas cerebrales encargadas de detectar el miedo y el peligro."
+      },
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Muy Interesante — El maltrato infantil y su huella cerebral",
+          "url": "https://muyinteresante.okdiario.com/ciencia/maltrato-infantil-huella-cerebro-decadas-despues.html"
+        }
+      ],
+      "image": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/maltrato-infantil-huella-cerebro-decadas-despues-og.jpg",
+      "imageCaption": "Imagen vía Muy Interesante"
+    },
+    {
+      "id": "imp-8",
+      "origin": "cibercafe",
+      "tag": "te-rojo",
+      "shortTitle": "‘Los guardianes’ (Netflix): el asesinato sin resolver de una monja en 1969 investigado por sus propias alumnas",
+      "shortSummary": "Esta serie documental de siete episodios reconstruye la misteriosa desaparición y muerte de la hermana Cathy Cesnik en Baltimore en 1969. Décadas después, dos de sus antiguas estudiantes reabren por su cuenta las pesquisas y sacan a la luz una compleja red de silencios institucionales y encubrimientos.",
+      "longTitle": "Los guardianes: cuando la tenacidad ciudadana releva a una investigación oficial estancada",
+      "longLead": "Disponible en Netflix, esta miniserie documental de true crime sigue paso a paso cómo dos jubiladas desentrañan un crimen olvidado durante casi medio siglo en el corazón de Baltimore.",
+      "longParagraphs": [
+        "Estrenada en Netflix y estructurada en siete entregas, «Los guardianes» («The Keepers») parte de un crimen real ocurrido en noviembre de 1969: la desaparición y posterior hallazgo del cuerpo de Cathy Cesnik, una joven monja y profesora de instituto muy querida por sus estudiantes en Baltimore. Durante décadas, el caso permaneció archivado sin culpables ni respuestas claras sobre el móvil del asesinato.",
+        "<h4 class=\"article-subhead\">Dos antiguas alumnas tras la pista olvidada</h4>El motor narrativo de la serie no reside solo en el archivo policial, sino en el trabajo minucioso de Gemma Hoskins y Abbie Schaub, dos antiguas alumnas de la víctima que, ya jubiladas, deciden reunir documentos, entrevistar a testigos y reconstruir los últimos días de su profesora. Su pesquisa amateur avanza con rigor periodístico allí donde las instituciones guardaron silencio.",
+        "<h4 class=\"article-subhead\">Una trama que supera el crimen individual</h4>A medida que los episodios conectan testimonios dispersos, el documental revela que el asesinato estaba presuntamente vinculado a abusos sistemáticos dentro del centro escolar que la docente planeaba denunciar. Sin caer en el morbo fácil, la serie combina entrevistas sobrias, análisis de hemeroteca y reconstrucción cronológica, ofreciendo un retrato profundo sobre la memoria, la impunidad y la perseverancia frente al olvido."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": []
+    },
+    {
+      "id": "imp-9",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "Muere a los 96 años Clint Eastwood, leyenda del cine frente y detrás de las cámaras durante siete décadas",
+      "shortSummary": "El actor y director estadounidense Clint Eastwood ha fallecido a los 96 años tras una carrera que abarcó siete décadas desde su primer papel acreditado en 1955. Ganador del premio Óscar como realizador, siguió dirigiendo y actuando superados los 90 años, consolidándose como una de las figuras centrales de Hollywood.",
+      "longTitle": "Adiós a Clint Eastwood: siete décadas de oficio cinematográfico desde el wéstern hasta la dirección clásica",
+      "longLead": "El intérprete y cineasta estadounidense fallece a los 96 años dejando tras de sí una filmografía inabarcable que marcó la evolución del cine contemporáneo desde mediados del siglo XX.",
+      "longParagraphs": [
+        "El mundo del cine despide a una de sus figuras más longevas y reconocibles: el actor y director estadounidense Clint Eastwood ha muerto a los 96 años, según confirmaron medios internacionales citando al diario The New York Times. Su trayectoria profesional se extendió de forma ininterrumpida a lo largo de siete décadas, desde su primer papel acreditado en la pantalla en 1955 hasta producciones rodadas ya superada la barrera de los noventa años.",
+        "<h4 class=\"article-subhead\">Del icono taciturno al cineasta laureado</h4>Eastwood alcanzó la fama internacional encarnando personajes duros, sobrios y de pocas palabras tanto en los wésterns rodados en Europa como en el cine policiaco estadounidense de los años setenta. Con el paso del tiempo, su faceta detrás de las cámaras terminó igualando o superando su popularidad como actor, conquistando el premio Óscar y firmando obras centradas en los dilemas morales, la redención y el paso del tiempo.",
+        "<h4 class=\"article-subhead\">Un creador activo hasta el final</h4>A diferencia de otros intérpretes de su generación, mantuvo un ritmo constante de rodajes hasta sus últimos años, defendiendo una forma de filmar directa, austera y fiel al clasicismo narrativo estadounidense. Su fallecimiento cierra uno de los capítulos más extensos en activo dentro de la historia de Hollywood."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Clint Eastwood",
+          "role": "Actor y director de cine estadounidense",
+          "desc": "Figura histórica de Hollywood con siete décadas de carrera entre la interpretación y la dirección, ganador de varios premios Óscar.",
+          "wiki": "https://es.wikipedia.org/wiki/Clint_Eastwood"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "sources": [
+        {
+          "name": "BBC Mundo — Muere a los 96 años Clint Eastwood",
+          "url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "France 24 Español — Casi un siglo de cine: muere Clint Eastwood",
+          "url": "https://www.france24.com/es/cultura/20261223-casi-un-siglo-de-cine-el-actor-y-director-clint-eastwood-muere-a-los-96-a%C3%B1os-informa-el-new-york-times"
+        },
+        {
+          "name": "Al Jazeera — Clint Eastwood dead at 96",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss"
+        }
+      ],
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6b9c/live/f5a248a0-fe78-11f1-a992-cf9db9941faa.jpg",
+      "imageCaption": "Imagen vía BBC Mundo"
+    },
+    {
+      "id": "cib-yt-EmW25ODS724",
+      "origin": "cibercafe",
+      "tag": "youtea",
+      "youtubeVideo": {
+        "videoId": "EmW25ODS724",
+        "title": "Así es nuestra cabaña de lujo en Laponia🏠🇫🇮",
+        "channelName": "danielagartija",
+        "handle": "@amordelbueno8_",
+        "url": "https://www.youtube.com/watch?v=EmW25ODS724",
+        "publishedMadrid": "22/12 a las 15:03"
+      },
+      "shortTitle": "danielagartija (@amordelbueno8_): «Así es nuestra cabaña de lujo en Laponia🏠🇫🇮»",
+      "shortSummary": "Nuevo vídeo subido el 22/12 a las 15:03 por danielagartija (@amordelbueno8_). En nuestro último vlog de Laponia os enseño por fin la espectacular cabaña en la que nos hemos alojado estos días. Hacemos un house tour completo, vivimos la experiencia de estar rodeados de renos, probamos la pesca en un lago congelado…",
+      "longTitle": "Nuevo vídeo en YouTube de danielagartija (@amordelbueno8_): «Así es nuestra cabaña de lujo en Laponia🏠🇫🇮»",
+      "longLead": "danielagartija (@amordelbueno8_) ha publicado nuevo vídeo el 22/12 a las 15:03.",
+      "longParagraphs": [
+        "En nuestro último vlog de Laponia os enseño por fin la espectacular cabaña en la que nos hemos alojado estos días. Hacemos un house tour completo, vivimos la experiencia de estar rodeados de renos, probamos la pesca en un lago congelado…"
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "YouTube — danielagartija (@amordelbueno8_)",
+          "url": "https://www.youtube.com/watch?v=EmW25ODS724"
+        }
+      ]
+    }
+  ],
+  "especialidad": [
+    {
+      "id": "esp-k1",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "La bola negra",
+      "synopsis": "Dirigida por Javier Calvo y Javier Ambrossi, esta producción española premiada en Cannes y reciente récord histórico con 20 candidaturas a los Premios Goya 2027 entrelaza memoria íntima, identidad y secretos familiares en un drama coral de gran ambición visual.",
+      "why": "Elegida por cerca de un centenar de críticos internacionales entre las mejores películas del año; una cita imprescindible del cine español reciente para disfrutar con calma en sala VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k2",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Fatherland",
+      "synopsis": "Drama histórico dirigido por Paweł Pawlikowski («Cold War», «Ida») y premiado en el Festival de Cannes que cierra su trilogía sobre la Guerra Fría tomando como eje la figura del escritor alemán Thomas Mann en la Europa de mediados del siglo XX.",
+      "why": "Cine de autor sobrio, elegante y emocionalmente contenido cuya fotografía y puesta en escena brillan especialmente en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k3",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "4DX · IMAX",
+      "formatStyle": "background-color:#3b274f;color:#e9d5ff;",
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Gran superproducción de Marvel Studios que reúne en el multiverso a distintas generaciones de los Vengadores, los 4 Fantásticos y veteranos de los X-Men como Ian McKellen en el papel de Magneto frente a una amenaza global.",
+      "why": "El estreno evento de la semana en taquilla; merece verse en pantalla de gran formato para apreciar la escala visual del despliegue.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k4",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · IMAX",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Dune 3",
+      "synopsis": "Nueva entrega de la saga de ciencia ficción épica en Arrakis que profundiza en las consecuencias políticas, espirituales y humanas del poder mesiánico en un universo al borde de la fractura.",
+      "why": "Junto con el estreno de Marvel, domina la cartelera de diciembre como gran espectáculo adulto de ciencia ficción pensado para la sala más grande posible.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k5",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Cartas de Estado (Yellow Letters)",
+      "synopsis": "Drama dirigido por İlker Çatak («Sala de profesores») y galardonado con el Oso de Oro en el Festival de Berlín. Sigue a una prestigiosa pareja de artistas en Ankara cuya vida profesional y personal se desmorona al quedar en el punto de mira del Estado.",
+      "why": "Tensión dramática sostenida e interpretaciones milimétricas en una de las películas europeas más premiadas de 2026.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k6",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Gurú",
+      "synopsis": "Thriller psicológico dirigido por Yann Gozlan y protagonizado por Pierre Niney que se adentra en el turbio mundo de los líderes de autoayuda cuando el carisma y la devoción de los seguidores cruzan la frontera hacia la obsesión.",
+      "why": "Intriga contemporánea sin sustos ni violencia gratuita, sostenida por el magnetismo de su protagonista y un guion muy afilado.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k7",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · Digital",
+      "formatStyle": "background-color:#4a232b;color:#ffb4bc;",
+      "title": "Wild Horse Nine",
+      "synopsis": "La nueva película de Martin McDonagh combina su característico pulso dialogado con la atmósfera abierta y áspera del western clásico, apoyándose en el paisaje tanto como en los dilemas morales de sus personajes.",
+      "why": "Propuesta autoral con humor negro y réplicas brillantes ideal para saborear en versión original subtitulada.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k8",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "VOSE · VIP",
+      "formatStyle": "background-color:#264234;color:#bbf7d0;",
+      "title": "Primavera",
+      "synopsis": "Drama histórico inspirado en la vida de Antonio Vivaldi y en las jóvenes músicas del Ospedale della Pietà de Venecia que dieron vida a sus partituras antes del olvido final del compositor.",
+      "why": "Una joya visual con un diseño sonoro extraordinario para disfrutar sin prisas en butaca VIP.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-k9",
+      "tag": "el-capricho",
+      "subcat": "cine",
+      "cardType": "cine",
+      "formatLabel": "Digital · Comedia",
+      "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+      "title": "Dos + dos",
+      "synopsis": "Comedia española dirigida por Gracia Querejeta y protagonizada por Natalia Verbeke, Marta Hazas y Diego Martín sobre un matrimonio aparentemente modélico cuya rutina salta por los aires cuando sus mejores amigos les confiesan que practican el intercambio de parejas.",
+      "why": "Diálogos ágiles y reparto de solvencia garantizada para desconectar con humor adulto en una sesión de tarde o noche.",
+      "cta": "🍿 Ver pases en Kinépolis ↗",
+      "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    },
+    {
+      "id": "esp-s1",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "SIX, el Musical",
+      "synopsis": "Musical contemporáneo en formato concierto pop que reúne sobre el escenario a las seis esposas de Enrique VIII para reescribir su historia con humor ácido, ironía histórica y coreografías de alto voltaje.",
+      "why": "Uno de los montajes más frescos e inteligentes de la Gran Vía, en la recta final de su temporada madrileña antes del cierre de enero.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~27 € – 75 €",
+      "cta": "🎭 Web oficial y entradas ↗",
+      "url": "https://sixelmusical.es/"
+    },
+    {
+      "id": "esp-s2",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Los Miserables",
+      "synopsis": "Superproducción del clásico musical histórico basado en la novela de Victor Hugo sobre la redención de Jean Valjean, la justicia implacable de Javert y los ideales de la Francia del siglo XIX, con orquesta en directo.",
+      "why": "Imprescindible absoluto para amantes de los grandes musicales adultos con partitura inolvidable y puesta en escena monumental.",
+      "place": "Teatro Nuevo Apolo (Plaza de Tirso de Molina, 1)",
+      "price": "Desde ~40 € – 125 €",
+      "cta": "🎭 Consultar funciones ↗",
+      "url": "https://miserableselmusical.es/"
+    },
+    {
+      "id": "esp-s3",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Musical",
+      "title": "Querido Evan Hansen",
+      "synopsis": "Drama musical contemporáneo de los autores de «La La Land» sobre un joven con ansiedad social que queda atrapado en una mentira bienintencionada tras una tragedia escolar, explorando la empatía y la soledad en la era digital.",
+      "why": "Una historia adulta, emotiva y muy cuidada musicalmente para salir del teatro con conversación para días.",
+      "place": "Teatro Rialto (C/ Gran Vía, 54)",
+      "price": "Desde ~23 € – 50 €",
+      "cta": "🎭 Ver agenda en Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s4",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Esto no es un show (Galder Varas)",
+      "synopsis": "Espectáculo de stand-up comedy e improvisación directa con el público en el que Galder Varas convierte anécdotas cotidianas, contradicciones adultas y observación social en un monólogo trepidante.",
+      "why": "Comedia inteligente, cercana y de ritmo ágil que sigue agotando localidades en plena Gran Vía antes del estreno de su próximo montaje.",
+      "place": "Teatro Gran Vía (C/ Gran Vía, 66)",
+      "price": "Desde ~20 € – 32 €",
+      "cta": "🎭 Leer más en Teatro Madrid ↗",
+      "url": "https://teatromadrid.com/revista/galder-varas-las-criticas-negativas-me-pesan-muchisimo-mas-que-las-positivas"
+    },
+    {
+      "id": "esp-s5",
+      "tag": "el-capricho",
+      "subcat": "teatro",
+      "cardType": "stage",
+      "pill2": "🎭 Teatro",
+      "title": "Cuento de Navidad (Charles Dickens)",
+      "synopsis": "Adaptación teatral y musical del clásico relato victoriano sobre la redención de Ebenezer Scrooge, con escenografía envolvente, música en directo y una puesta en escena cuidada al detalle.",
+      "why": "Un clásico impecable en el centro de Madrid que combina interpretación sólida, emoción y atmósfera de diciembre sin caer en lo infantil.",
+      "place": "Teatro Fígaro (C/ del Doctor Cortezo, 5)",
+      "price": "Desde ~20 € – 42 €",
+      "cta": "🎭 Ver agenda teatral ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-s6",
+      "tag": "el-capricho",
+      "subcat": "circo",
+      "cardType": "stage",
+      "pill2": "🎪 Circo",
+      "title": "Circo Price en Navidad — Circo Raluy Legacy",
+      "synopsis": "Espectáculo de circo clásico contemporáneo en el que el Teatro Circo Price une fuerzas con la centenaria compañía Raluy Legacy. Sobre la pista se suceden acrobacias de alta escuela, números aéreos, equilibrios y estética vintage.",
+      "why": "Una alianza de lujo entre la pista estable más emblemática de Madrid y seis generaciones de circo artesanal que fascina especialmente al público adulto.",
+      "place": "Teatro Circo Price (Ronda de Atocha, 35)",
+      "price": "Desde ~10 € – 32 €",
+      "cta": "🎪 Web oficial y entradas ↗",
+      "url": "https://www.teatrocircoprice.es/"
+    },
+    {
+      "id": "esp-t1",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "title": "Naturaleza Encendida: Alicia en el Jardín Botánico de la Complutense",
+      "synopsis": "Paseo nocturno iluminado inspirado en «Alicia en el País de las Maravillas» que transforma hasta el 10 de enero el Real Jardín Botánico Alfonso XIII con instalaciones lumínicas y sonoras al aire libre.",
+      "why": "Una experiencia visual tranquila y diferente para caminar sin prisas bajo los árboles iluminados en pleno arranque del invierno madrileño (abierta hasta el 10 de enero, cerrada el 24 y el 31 de diciembre).",
+      "place": "Real Jardín Botánico Alfonso XIII (Av. Complutense, s/n, Moncloa, Madrid)",
+      "price": "Desde ~14 € – 18 € según franja",
+      "cta": "❄️ Ver detalles en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/naturaleza-encendida-jardin-botanico-complutense-alicia-entradas/"
+    },
+    {
+      "id": "esp-t2",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "title": "Feria Mercado de Artesanía de la Comunidad de Madrid",
+      "synopsis": "La 39ª edición reúne a más de 150 talleres artesanos de cerámica, joyería, marroquinería, vidrio y textil a lo largo del Paseo de Recoletos, abierta hasta el 30 de diciembre (cerrada el 25).",
+      "why": "Plan sosegado de paseo invernal por el centro para descubrir piezas únicas de autor y apoyar a talleres locales lejos de los centros comerciales.",
+      "place": "Paseo de Recoletos (tramo Colón – Cibeles, Madrid)",
+      "price": "Acceso libre",
+      "cta": "❄️ Consultar agenda de Madrid ↗",
+      "url": "https://www.esmadrid.com/agenda-madrid"
+    },
+    {
+      "id": "esp-t3",
+      "tag": "de-temporada",
+      "subcat": "ocio",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Novedades de invierno",
+      "title": "Exposición «El universo freudiano de Dalí» en el Museo Thyssen",
+      "synopsis": "Gran muestra temporal en el Museo Nacional Thyssen-Bornemisza con alrededor de 130 obras —entre pinturas, esculturas y un telón escénico— que exploran la influencia de Sigmund Freud, el psicoanálisis y los sueños en la obra de Salvador Dalí.",
+      "why": "Un plan cultural profundo, cubierto y pausado para las tardes de invierno, con el aliciente de las Noches Thyssen gratuitas los sábados de 21:00 a 23:00 h.",
+      "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8, Madrid)",
+      "price": "Entrada general 14 € (sábados 21:00–23:00 h gratis)",
+      "cta": "❄️ Ver detalles en Museo Thyssen ↗",
+      "url": "https://www.museothyssen.org/"
+    },
+    {
+      "id": "esp-t4",
+      "tag": "de-temporada",
+      "subcat": "gastro",
+      "cardType": "temporada",
+      "pill2": "🍽️ Gastronómico",
+      "title": "Mercadillo Gastronómico de Navidad de Nuevos Ministerios",
+      "synopsis": "Mercado pop-up gastronómico al aire libre en la explanada de El Corte Inglés de Castellana con casetas y food trucks de obradores y cocinas de referencia como Alex Cordobés, The Cookie Lab, San Ginés, Lhardy, Arzábal y Armando.",
+      "why": "Perfecto para merendar tartas de queso, cookies artesanales o chocolate con churros al aire libre en una tarde tranquila y sin alcohol.",
+      "place": "C/ de Raimundo Fernández Villaverde, 65 (Nuevos Ministerios, Madrid)",
+      "price": "Acceso libre (consumición según puesto)",
+      "cta": "🍽️ Ver horarios del mercado ↗",
+      "url": "https://www.elcorteingles.es/"
+    },
+    {
+      "id": "esp-t5",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Tras el espejo» — The Rombo Code",
+      "synopsis": "Sala de escape de intriga, espionaje y tecnología en la que el equipo debe infiltrarse en las instalaciones secretas de la organización rival The White Cube y descifrar mecanismos lógicos contrarreloj, sin sustos ni actores en el interior.",
+      "why": "Combina tensión narrativa, deducción e ingenio tecnológico puro en Chamberí, encajando al 100 % con un plan inmersivo sin miedo y sin alcohol.",
+      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí, Madrid)",
+      "price": "Desde ~21,50 € – 28 € por persona (84 € sala 2–3 jugadores)",
+      "cta": "🔒 Consultar disponibilidad ↗",
+      "url": "https://www.therombocode.es/"
+    },
+    {
+      "id": "esp-t6",
+      "tag": "de-temporada",
+      "subcat": "eventos",
+      "cardType": "temporada",
+      "seasonKey": "invierno",
+      "pill2": "❄️ Especial Invierno",
+      "title": "Navidad en la Plaza Mayor de Chinchón",
+      "synopsis": "La Plaza Mayor medieval de Chinchón y sus 234 balcones de madera se transforman hasta el 5 de enero en un mercado navideño abierto, sin vallas, con casetas de artesanía, talleres de velas y jabones, ruta de belenes y un videomapping sobre la fachada de la iglesia el 2 de enero.",
+      "why": "Una escapada tranquila a unos 45–50 minutos de Madrid para disfrutar del ambiente invernal y del patrimonio histórico sin aglomeraciones ni planes de fiesta.",
+      "place": "Plaza Mayor de Chinchón (Madrid)",
+      "price": "Acceso gratuito (talleres y consumiciones aparte)",
+      "cta": "❄️ Ver programación en Madrid Secreto ↗",
+      "url": "https://madridsecreto.co/plaza-mayor-chinchon-navidad-madrid/"
+    }
+  ]
+}
