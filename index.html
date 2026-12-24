@@ -4580,7 +4580,8 @@
             if (!item) return;
 
             const safeKey = escapeAttr(artId);
-            const msgBox = articlesContainer.querySelector(`[data-ask-messages="${CSS.escape ? CSS.escape(artId) : safeKey}"]`);
+            const attrSel = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(artId) : safeKey;
+            const msgBox = articlesContainer.querySelector(`[data-ask-messages="${attrSel}"]`);
             if (!Array.isArray(articleQaHistory[artId])) articleQaHistory[artId] = [];
             const priorHistory = articleQaHistory[artId]
               .filter((m) => m.role === 'user' || m.role === 'assistant')
@@ -4611,7 +4612,7 @@
                   history: priorHistory,
                   article: {
                     title: item.longTitle || item.shortTitle || '',
-                    category: (TAG_META[item.tag] && TAG_META[item.tag].label) || item.tag || '',
+                    category: stripHtmlText((TAGS[item.tag] && TAGS[item.tag].label) || item.tag || ''),
                     summary: stripHtmlText(item.longLead || item.shortSummary || ''),
                     body: articleBody,
                     sources: Array.isArray(item.sources) ? item.sources : []
@@ -4635,12 +4636,12 @@
               });
             } finally {
               articleQaPending[artId] = false;
-              const liveMsgBox = articlesContainer.querySelector(`[data-ask-messages="${CSS.escape ? CSS.escape(artId) : safeKey}"]`);
+              const liveMsgBox = articlesContainer.querySelector(`[data-ask-messages="${attrSel}"]`);
               if (liveMsgBox) {
                 liveMsgBox.innerHTML = renderQaMessagesHtml(artId);
                 liveMsgBox.scrollTop = liveMsgBox.scrollHeight;
               }
-              const liveForm = articlesContainer.querySelector(`[data-ask-form="${CSS.escape ? CSS.escape(artId) : safeKey}"]`);
+              const liveForm = articlesContainer.querySelector(`[data-ask-form="${attrSel}"]`);
               if (liveForm) {
                 const liveInput = liveForm.querySelector('.ask-ai-input');
                 const liveBtn = liveForm.querySelector('.ask-ai-send-btn');
