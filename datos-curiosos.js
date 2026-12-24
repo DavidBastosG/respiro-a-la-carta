@@ -1,5 +1,5 @@
 /* =====================================================================
- * RESPIRO A LA CARTA — ¡Hala, qué dato! (Banco de datos curiosos reales)
+ * RESPIRO A LA CARTA — ¿Té sabías esta? (Banco de datos curiosos reales)
  * ---------------------------------------------------------------------
  * Muestra el `funFact` diario de la edición cuando existe y, como
  * respaldo o para el botón «Ver otro dato», rota por este banco curado
@@ -328,7 +328,7 @@
       return {
         category: editionFact.category || 'Dato del día',
         emoji: editionFact.emoji || '💡',
-        stat: editionFact.stat || '¡Hala!',
+        stat: editionFact.stat || '¿Té sabías esta?',
         headline: editionFact.headline,
         text: editionFact.text,
         analogy: editionFact.analogy || '',
@@ -367,7 +367,7 @@
             <span>✨</span>
           </div>
           <h2 class="font-display text-3xl sm:text-4xl font-black tracking-tight" style="color: var(--fact-ink);">
-            ¡Hala, qué dato!
+            ¿<em class="facts-te" style="color: var(--fact-accent);">Té</em> sabías esta?
           </h2>
           <p class="mt-2 text-xs sm:text-sm max-w-xl mx-auto" style="color: var(--fact-muted);">
             Una cifra o curiosidad real cada día para hacer «clic» con el primer café.
