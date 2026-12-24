@@ -105,7 +105,7 @@ Toda noticia del array `news` debe traer **siempre** versión corta y versión l
    * Si la noticia es sencilla o ya está cerrada (tiempo, *Curiosité*, *K-afé*, *Té rojo*, *Café bombón*, sucesos simples), poner **`moreContext: null`**. Nunca añadir frases de relleno.  
 5. **Gráficos (`charts`):**  
    * Incluir **2 a 3 gráficos reales por edición** asociados a noticias con cifras comparables (presupuestos, datos económicos, encuestas, ciencia, gasto de defensa, etc.) usando el motor genérico de la plantilla.
-6. **Píldora diaria «¡Hala, qué dato!» (`funFact`):**  
+6. **Píldora diaria «¿Té sabías esta?» (`funFact`):**  
    * Incluir **1 dato curioso real, verificado y sorprendente por edición** (cifras de impacto sobre el mundo en directo, cuerpo humano, animales, espacio, naturaleza o historia insólita) con su analogía cotidiana en `analogy`. Si algún día no viene en el JSON, la web usa automáticamente el banco curado de `public/datos-curiosos.js`.
 
 ---
