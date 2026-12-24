@@ -41,9 +41,10 @@ from sources import (
 MADRID_TZ = ZoneInfo("Europe/Madrid")
 DEFAULT_MODELS = ["gemini-helium"]
 DEFAULT_OPENROUTER_FREE_MODELS = [
+    "z-ai/glm-5.3:free",
+    "google/gemma-4-31b-it:free",
+    "prime-intellect/intellect-4:free",
     "openrouter/free",
-    "meta-llama/llama-3.3-70b-instruct:free",
-    "google/gemma-3-27b-it:free",
 ]
 
 
