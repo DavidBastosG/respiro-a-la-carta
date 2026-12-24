@@ -1,5 +1,20 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/trigger-edition.js": {
+      "experimentalTriggers": [
+        { "type": "schedule/v1beta" }
+      ]
+    }
+  },
+  "schedules": {
+    "daily-edition-trigger": {
+      "schedule": "30 5 * * *",
+      "timezone": "Europe/Madrid",
+      "jitter": 15,
+      "function": "api/trigger-edition"
+    }
+  },
   "headers": [
     {
       "source": "/sw.js",

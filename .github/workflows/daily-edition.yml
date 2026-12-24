@@ -2,10 +2,10 @@ name: Daily Edition Generator
 
 on:
   schedule:
-    # Disparo único de madrugada (03:17 UTC = 04:17 CET invierno / 05:17 CEST verano)
-    # Minuto :17 y hora valle para minimizar retrasos de cola de GitHub Actions
-    # y dar margen de 3–4 horas antes de las 08:00 en España.
-    - cron: '17 3 * * *'
+    # Respaldo por si Vercel Schedules no hubiera disparado aún la edición del día.
+    # El disparador principal vive en Vercel (public/vercel.json -> 05:30 Europe/Madrid, jitter 15 min).
+    # Si la edición de hoy ya existe en gh-pages, este job omite la ejecución en segundos.
+    - cron: '30 6 * * *'
   workflow_dispatch:
     inputs:
       force_especialidad:

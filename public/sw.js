@@ -1,4 +1,4 @@
-const CACHE_NAME = 'respiro-a-la-carta-v17';
+const CACHE_NAME = 'respiro-a-la-carta-v18';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -31,6 +31,7 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.startsWith('/api/')) return;
 
   // Network-first for HTML, JS, and daily JSON data so Rebeca always gets today's fresh edition
   if (url.pathname.endsWith('.json') || url.pathname.endsWith('.html') || url.pathname.endsWith('.js') || url.pathname.endsWith('/')) {

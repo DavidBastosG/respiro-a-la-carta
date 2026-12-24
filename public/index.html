@@ -211,6 +211,105 @@
       transform: rotate(180deg);
     }
 
+    /* Bocadillo violeta de dudas IA debajo de cada noticia */
+    .ask-ai-box {
+      border-color: rgba(124, 58, 237, 0.28);
+      background-color: var(--bg-card);
+    }
+    html.dark .ask-ai-box {
+      border-color: rgba(167, 139, 250, 0.34);
+    }
+    .ask-ai-summary {
+      background-color: #f5f0ff;
+      color: #5b21b6;
+      transition: background-color 0.2s ease;
+    }
+    .ask-ai-summary:hover {
+      background-color: #ede4ff;
+    }
+    html.dark .ask-ai-summary {
+      background-color: #261b3a;
+      color: #ddd6fe;
+    }
+    html.dark .ask-ai-summary:hover {
+      background-color: #302249;
+    }
+    .ask-ai-panel {
+      background-color: var(--bg-card);
+      border-top: 1px solid rgba(124, 58, 237, 0.16);
+    }
+    html.dark .ask-ai-panel {
+      border-top-color: rgba(167, 139, 250, 0.22);
+    }
+    .ask-ai-bubble-user {
+      background-color: #7c3aed;
+      color: #ffffff;
+    }
+    .ask-ai-bubble-ai {
+      background-color: #f8f5ff;
+      color: var(--text-main);
+      border-left: 3px solid #7c3aed;
+    }
+    html.dark .ask-ai-bubble-ai {
+      background-color: #231b33;
+      border-left-color: #a78bfa;
+    }
+    .ask-ai-bubble-err {
+      background-color: #fef2f2;
+      color: #991b1b;
+      border-left: 3px solid #dc2626;
+    }
+    html.dark .ask-ai-bubble-err {
+      background-color: #2f1a1c;
+      color: #fecaca;
+      border-left-color: #f87171;
+    }
+    .ask-ai-input {
+      background-color: var(--bg-card);
+      color: var(--text-main);
+      border-color: rgba(124, 58, 237, 0.3);
+    }
+    .ask-ai-input:focus {
+      outline: none;
+      border-color: #7c3aed;
+      box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.14);
+    }
+    html.dark .ask-ai-input {
+      background-color: #171222;
+      border-color: rgba(167, 139, 250, 0.36);
+    }
+    html.dark .ask-ai-input:focus {
+      border-color: #a78bfa;
+      box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.18);
+    }
+    .ask-ai-send-btn {
+      background-color: #7c3aed;
+      color: #ffffff;
+      transition: background-color 0.2s ease, opacity 0.2s ease;
+    }
+    .ask-ai-send-btn:hover:not(:disabled) {
+      background-color: #6d28d9;
+    }
+    .ask-ai-send-btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+    @keyframes askAiPulse {
+      0%, 80%, 100% { opacity: 0.3; transform: scale(0.85); }
+      40% { opacity: 1; transform: scale(1); }
+    }
+    .ask-ai-dot {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+      background-color: #7c3aed;
+      animation: askAiPulse 1.2s infinite ease-in-out;
+    }
+    html.dark .ask-ai-dot {
+      background-color: #a78bfa;
+    }
+
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
@@ -1359,6 +1458,30 @@
       font-style: italic;
       border-left: 3px solid var(--accent);
       padding-left: 14px;
+      text-align: justify;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      text-justify: inter-word;
+    }
+    .newspaper-body p,
+    .newspaper-body li,
+    .article-short-summary,
+    .article-short-summary p {
+      text-align: justify;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+      text-justify: inter-word;
+    }
+    .newspaper-body h1,
+    .newspaper-body h2,
+    .newspaper-body h3,
+    .newspaper-body h4,
+    .newspaper-body h5,
+    .newspaper-body h6,
+    .newspaper-body .article-subhead {
+      text-align: left;
+      hyphens: none;
+      -webkit-hyphens: none;
     }
     .article-subhead {
       font-family: "Playfair Display", Georgia, serif;
@@ -1689,51 +1812,71 @@
             <div class="text-sm font-bold flex items-center gap-1.5">
               <svg class="w-5 h-5 shrink-0" viewBox="0 0 64 64" aria-hidden="true">
                 <defs>
-                  <linearGradient id="cclBtn_se" x1="10" y1="20" x2="54" y2="58" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#b5a9c9"/>
-                    <stop offset="100%" stop-color="#8b7fa2"/>
+                  <linearGradient id="cclBtn_se" x1="8" y1="30" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#f2ebe2"/>
+                    <stop offset="100%" stop-color="#b8a893"/>
                   </linearGradient>
-                  <linearGradient id="cclBtn_st" x1="12" y1="14" x2="50" y2="54" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#d4cce4"/>
-                    <stop offset="55%" stop-color="#beb3d2"/>
-                    <stop offset="100%" stop-color="#a195b8"/>
+                  <linearGradient id="cclBtn_st" x1="12" y1="26" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#fffdf9"/>
+                    <stop offset="60%" stop-color="#eee6dc"/>
+                    <stop offset="100%" stop-color="#cfc1af"/>
                   </linearGradient>
-                  <radialGradient id="cclBtn_cb" cx="38%" cy="30%" r="72%">
-                    <stop offset="0%" stop-color="#ded7ed"/>
-                    <stop offset="52%" stop-color="#b6a8cf"/>
-                    <stop offset="100%" stop-color="#897ba3"/>
+                  <radialGradient id="cclBtn_cb" cx="34%" cy="32%" r="72%">
+                    <stop offset="0%" stop-color="#fffdf9"/>
+                    <stop offset="56%" stop-color="#ebe1d4"/>
+                    <stop offset="100%" stop-color="#b9a690"/>
                   </radialGradient>
-                  <linearGradient id="cclBtn_hd" x1="44" y1="12" x2="57" y2="31" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#dad2e9"/>
-                    <stop offset="55%" stop-color="#bfb3d4"/>
-                    <stop offset="100%" stop-color="#988bb2"/>
+                  <linearGradient id="cclBtn_hd" x1="42" y1="20" x2="57" y2="39" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#f6f0e8"/>
+                    <stop offset="55%" stop-color="#d5c6b3"/>
+                    <stop offset="100%" stop-color="#a8957f"/>
                   </linearGradient>
-                  <linearGradient id="cclBtn_rm" x1="13" y1="6" x2="47" y2="40" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stop-color="#f2eef9"/>
-                    <stop offset="50%" stop-color="#d2c9e3"/>
-                    <stop offset="100%" stop-color="#a699be"/>
-                  </linearGradient>
-                  <radialGradient id="cclBtn_lt" cx="48%" cy="56%" r="60%">
-                    <stop offset="0%" stop-color="#bc814d"/>
-                    <stop offset="65%" stop-color="#9d6338"/>
-                    <stop offset="100%" stop-color="#764422"/>
+                  <radialGradient id="cclBtn_cr" cx="50%" cy="54%" r="58%">
+                    <stop offset="0%" stop-color="#c4854b"/>
+                    <stop offset="58%" stop-color="#9d5d2d"/>
+                    <stop offset="88%" stop-color="#76401a"/>
+                    <stop offset="100%" stop-color="#582c0e"/>
                   </radialGradient>
+                  <radialGradient id="cclBtn_fg" cx="50%" cy="48%" r="52%">
+                    <stop offset="0%" stop-color="#fffaf0" stop-opacity="0.72"/>
+                    <stop offset="62%" stop-color="#e8c398" stop-opacity="0.32"/>
+                    <stop offset="100%" stop-color="#c2834b" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="cclBtn_m1" cx="50%" cy="44%" r="56%">
+                    <stop offset="0%" stop-color="#fff9ee"/>
+                    <stop offset="72%" stop-color="#f4dfc2"/>
+                    <stop offset="100%" stop-color="#dfb88c"/>
+                  </radialGradient>
+                  <linearGradient id="cclBtn_sm" x1="0" y1="15" x2="0" y2="2" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#9e8e7c" stop-opacity="0.82"/>
+                    <stop offset="100%" stop-color="#cec2b4" stop-opacity="0.14"/>
+                  </linearGradient>
                   <clipPath id="cclBtn_cl">
-                    <circle cx="29.5" cy="24" r="16.2"/>
+                    <ellipse cx="29" cy="27.8" rx="16.4" ry="13.2"/>
                   </clipPath>
                 </defs>
-                <ellipse cx="31.5" cy="40.2" rx="24.6" ry="19.8" fill="url(#cclBtn_se)"/>
-                <ellipse cx="30.7" cy="37.4" rx="24.4" ry="19.3" fill="url(#cclBtn_st)"/>
-                <ellipse cx="31.7" cy="41.2" rx="16.4" ry="13.2" fill="#776a8f" opacity="0.28"/>
-                <path d="M43.8 14.8 C51.6 13.6 56.6 17.8 55.6 24.4 C54.7 30.2 49.8 32.8 42.8 32.2" fill="none" stroke="url(#cclBtn_hd)" stroke-width="5.2" stroke-linecap="round"/>
-                <path d="M45.8 17.7 C50.1 17.2 53 19.6 52.4 23.8 C51.9 27.1 49 28.9 44.8 28.9" fill="none" stroke="#7c6f96" stroke-width="1.15" opacity="0.28" stroke-linecap="round"/>
-                <path d="M10 24.6 C10.3 41.2 17.9 51.2 29.5 51.2 C41.1 51.2 48.7 41.2 49 24.6 Z" fill="url(#cclBtn_cb)"/>
-                <ellipse cx="29.5" cy="24" rx="19.5" ry="18.2" fill="url(#cclBtn_rm)"/>
-                <circle cx="29.5" cy="24" r="16.2" fill="#897c9f"/>
+                <path d="M23.5 13.0 C21.2 9.6 25.6 7.4 23.4 3.8" fill="none" stroke="url(#cclBtn_sm)" stroke-width="2.3" stroke-linecap="round"/>
+                <path d="M31.6 11.8 C29.2 8.2 34.0 5.8 31.6 2.0" fill="none" stroke="url(#cclBtn_sm)" stroke-width="2.5" stroke-linecap="round"/>
+                <ellipse cx="30.8" cy="43.8" rx="24.2" ry="15.2" fill="url(#cclBtn_se)" stroke="#a89783" stroke-width="0.9"/>
+                <ellipse cx="30.0" cy="41.4" rx="23.6" ry="14.4" fill="url(#cclBtn_st)"/>
+                <ellipse cx="30.4" cy="44.2" rx="15.8" ry="9.6" fill="#8f7c66" opacity="0.24"/>
+                <path d="M45.0 25.4 C52.8 24.8 56.2 29.2 54.4 35.0 C53.0 39.6 47.6 41.2 41.4 39.8" fill="none" stroke="#9b8a75" stroke-width="6.4" stroke-linecap="round"/>
+                <path d="M45.0 25.4 C52.8 24.8 56.2 29.2 54.4 35.0 C53.0 39.6 47.6 41.2 41.4 39.8" fill="none" stroke="url(#cclBtn_hd)" stroke-width="4.5" stroke-linecap="round"/>
+                <path d="M10.2 28.4 C10.6 43.4 17.6 51.6 29.0 51.6 C40.4 51.6 47.4 43.4 47.8 28.4 Z" fill="url(#cclBtn_cb)" stroke="#aa9985" stroke-width="0.9"/>
+                <ellipse cx="29" cy="27.8" rx="18.8" ry="14.8" fill="#fbf7f1" stroke="#aa9985" stroke-width="0.9"/>
+                <ellipse cx="29" cy="27.8" rx="16.4" ry="13.2" fill="#6b3d1a"/>
                 <g clip-path="url(#cclBtn_cl)">
-                  <circle cx="29.5" cy="26.4" r="16.2" fill="url(#cclBtn_lt)"/>
-                  <ellipse cx="29.5" cy="14" rx="16" ry="7.8" fill="#5b3115" opacity="0.28"/>
-                  <path d="M29.5 35.8 C28.9 35.3 19.3 29.1 19.3 23.0 C19.3 19.1 22.4 16.8 25.7 16.8 C27.6 16.8 28.9 18.1 29.5 19.8 C30.1 18.1 31.4 16.8 33.3 16.8 C36.6 16.8 39.7 19.1 39.7 23.0 C39.7 29.1 30.1 35.3 29.5 35.8 Z" fill="#fffaf2"/>
+                  <ellipse cx="29" cy="28.8" rx="16.6" ry="13.4" fill="url(#cclBtn_cr)"/>
+                  <ellipse cx="29" cy="28.6" rx="14.2" ry="11.0" fill="url(#cclBtn_fg)"/>
+                  <path d="M29 39.4 C19.4 35.0 14.2 29.4 15.5 23.4 C16.6 18.4 22.2 17.2 26.2 19.3 C27.6 20.1 28.4 21.3 29 22.6 C29.6 21.3 30.4 20.1 31.8 19.3 C35.8 17.2 41.4 18.4 42.5 23.4 C43.8 29.4 38.6 35.0 29 39.4 Z" fill="#e5bd91" opacity="0.46"/>
+                  <path d="M29 38.8 C20.0 34.6 15.2 29.2 16.3 23.6 C17.3 19.0 22.5 17.9 26.2 19.9 C27.6 20.7 28.4 21.7 29 22.9 C29.6 21.7 30.4 20.7 31.8 19.9 C35.5 17.9 40.7 19.0 41.7 23.6 C42.8 29.2 38.0 34.6 29 38.8 Z" fill="url(#cclBtn_m1)" opacity="0.88"/>
+                  <path d="M29 37.5 C21.2 33.9 17.2 29.3 18.1 24.4 C19.0 19.9 23.2 18.9 26.5 20.9 C27.8 21.7 28.6 22.9 29 24.2 C29.4 22.9 30.2 21.7 31.5 20.9 C34.8 18.9 39.0 19.9 39.9 24.4 C40.8 29.3 36.8 33.9 29 37.5 Z" fill="#b4733e" opacity="0.72"/>
+                  <path d="M29 36.5 C22.2 33.3 18.8 29.1 19.6 24.8 C20.4 20.9 23.8 19.9 26.7 21.7 C27.9 22.5 28.6 23.5 29 24.7 C29.4 23.5 30.1 22.5 31.3 21.7 C34.2 19.9 37.6 20.9 38.4 24.8 C39.2 29.1 35.8 33.3 29 36.5 Z" fill="#fff6e7" opacity="0.93"/>
+                  <path d="M29 34.9 C23.6 32.1 21.0 28.5 21.6 25.0 C22.2 21.9 25.0 21.3 27.3 22.9 C28.2 23.6 28.7 24.4 29 25.5 C29.3 24.4 29.8 23.6 30.7 22.9 C33.0 21.3 35.8 21.9 36.4 25.0 C37.0 28.5 34.4 32.1 29 34.9 Z" fill="#aa6936" opacity="0.58"/>
+                  <path d="M29 33.8 C24.6 31.4 22.4 28.2 23.0 25.2 C23.6 22.6 26.0 22.0 27.8 23.6 C28.4 24.2 28.8 24.9 29 25.8 C29.2 24.9 29.6 24.2 30.2 23.6 C32.0 22.0 34.4 22.6 35.0 25.2 C35.6 28.2 33.4 31.4 29 33.8 Z" fill="#fffdf8"/>
+                  <path d="M29 26.0 C28.9 30.6 29.0 34.8 29.0 39.2" fill="none" stroke="#fffbf2" stroke-width="1.3" stroke-linecap="round" opacity="0.82"/>
+                  <path d="M27.3 18.8 C28.2 20.6 28.8 22.6 29.0 25.0 C29.2 22.6 29.8 20.6 30.7 18.8 Z" fill="#8f5124" opacity="0.62"/>
+                  <ellipse cx="29" cy="16.2" rx="16.6" ry="4.6" fill="#472108" opacity="0.32"/>
                 </g>
               </svg>
               <span>Café con leche</span>
@@ -2412,7 +2555,7 @@
         'de-temporada':   { matcha: null,    'cafe-con-leche': null,    'te-negro': null,    desayuno: 'long'  }
       };
 
-      const CAFE_CON_LECHE_STATUS_SVG = `<svg class="inline-block w-4 h-4 -mt-0.5 mr-1 align-middle shrink-0" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="cclSt_se" x1="10" y1="20" x2="54" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#b5a9c9"/><stop offset="100%" stop-color="#8b7fa2"/></linearGradient><linearGradient id="cclSt_st" x1="12" y1="14" x2="50" y2="54" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#d4cce4"/><stop offset="55%" stop-color="#beb3d2"/><stop offset="100%" stop-color="#a195b8"/></linearGradient><radialGradient id="cclSt_cb" cx="38%" cy="30%" r="72%"><stop offset="0%" stop-color="#ded7ed"/><stop offset="52%" stop-color="#b6a8cf"/><stop offset="100%" stop-color="#897ba3"/></radialGradient><linearGradient id="cclSt_hd" x1="44" y1="12" x2="57" y2="31" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#dad2e9"/><stop offset="55%" stop-color="#bfb3d4"/><stop offset="100%" stop-color="#988bb2"/></linearGradient><linearGradient id="cclSt_rm" x1="13" y1="6" x2="47" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#f2eef9"/><stop offset="50%" stop-color="#d2c9e3"/><stop offset="100%" stop-color="#a699be"/></linearGradient><radialGradient id="cclSt_lt" cx="48%" cy="56%" r="60%"><stop offset="0%" stop-color="#bc814d"/><stop offset="65%" stop-color="#9d6338"/><stop offset="100%" stop-color="#764422"/></radialGradient><clipPath id="cclSt_cl"><circle cx="29.5" cy="24" r="16.2"/></clipPath></defs><ellipse cx="31.5" cy="40.2" rx="24.6" ry="19.8" fill="url(#cclSt_se)"/><ellipse cx="30.7" cy="37.4" rx="24.4" ry="19.3" fill="url(#cclSt_st)"/><ellipse cx="31.7" cy="41.2" rx="16.4" ry="13.2" fill="#776a8f" opacity="0.28"/><path d="M43.8 14.8 C51.6 13.6 56.6 17.8 55.6 24.4 C54.7 30.2 49.8 32.8 42.8 32.2" fill="none" stroke="url(#cclSt_hd)" stroke-width="5.2" stroke-linecap="round"/><path d="M45.8 17.7 C50.1 17.2 53 19.6 52.4 23.8 C51.9 27.1 49 28.9 44.8 28.9" fill="none" stroke="#7c6f96" stroke-width="1.15" opacity="0.28" stroke-linecap="round"/><path d="M10 24.6 C10.3 41.2 17.9 51.2 29.5 51.2 C41.1 51.2 48.7 41.2 49 24.6 Z" fill="url(#cclSt_cb)"/><ellipse cx="29.5" cy="24" rx="19.5" ry="18.2" fill="url(#cclSt_rm)"/><circle cx="29.5" cy="24" r="16.2" fill="#897c9f"/><g clip-path="url(#cclSt_cl)"><circle cx="29.5" cy="26.4" r="16.2" fill="url(#cclSt_lt)"/><ellipse cx="29.5" cy="14" rx="16" ry="7.8" fill="#5b3115" opacity="0.28"/><path d="M29.5 35.8 C28.9 35.3 19.3 29.1 19.3 23.0 C19.3 19.1 22.4 16.8 25.7 16.8 C27.6 16.8 28.9 18.1 29.5 19.8 C30.1 18.1 31.4 16.8 33.3 16.8 C36.6 16.8 39.7 19.1 39.7 23.0 C39.7 29.1 30.1 35.3 29.5 35.8 Z" fill="#fffaf2"/></g></svg>`;
+      const CAFE_CON_LECHE_STATUS_SVG = `<svg class="inline-block w-4 h-4 -mt-0.5 mr-1 align-middle shrink-0" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="cclSt_se" x1="8" y1="30" x2="56" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#f2ebe2"/><stop offset="100%" stop-color="#b8a893"/></linearGradient><linearGradient id="cclSt_st" x1="12" y1="26" x2="52" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#fffdf9"/><stop offset="60%" stop-color="#eee6dc"/><stop offset="100%" stop-color="#cfc1af"/></linearGradient><radialGradient id="cclSt_cb" cx="34%" cy="32%" r="72%"><stop offset="0%" stop-color="#fffdf9"/><stop offset="56%" stop-color="#ebe1d4"/><stop offset="100%" stop-color="#b9a690"/></radialGradient><linearGradient id="cclSt_hd" x1="42" y1="20" x2="57" y2="39" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#f6f0e8"/><stop offset="55%" stop-color="#d5c6b3"/><stop offset="100%" stop-color="#a8957f"/></linearGradient><radialGradient id="cclSt_cr" cx="50%" cy="54%" r="58%"><stop offset="0%" stop-color="#c4854b"/><stop offset="58%" stop-color="#9d5d2d"/><stop offset="88%" stop-color="#76401a"/><stop offset="100%" stop-color="#582c0e"/></radialGradient><radialGradient id="cclSt_fg" cx="50%" cy="48%" r="52%"><stop offset="0%" stop-color="#fffaf0" stop-opacity="0.72"/><stop offset="62%" stop-color="#e8c398" stop-opacity="0.32"/><stop offset="100%" stop-color="#c2834b" stop-opacity="0"/></radialGradient><radialGradient id="cclSt_m1" cx="50%" cy="44%" r="56%"><stop offset="0%" stop-color="#fff9ee"/><stop offset="72%" stop-color="#f4dfc2"/><stop offset="100%" stop-color="#dfb88c"/></radialGradient><linearGradient id="cclSt_sm" x1="0" y1="15" x2="0" y2="2" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#9e8e7c" stop-opacity="0.82"/><stop offset="100%" stop-color="#cec2b4" stop-opacity="0.14"/></linearGradient><clipPath id="cclSt_cl"><ellipse cx="29" cy="27.8" rx="16.4" ry="13.2"/></clipPath></defs><path d="M23.5 13.0 C21.2 9.6 25.6 7.4 23.4 3.8" fill="none" stroke="url(#cclSt_sm)" stroke-width="2.3" stroke-linecap="round"/><path d="M31.6 11.8 C29.2 8.2 34.0 5.8 31.6 2.0" fill="none" stroke="url(#cclSt_sm)" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="30.8" cy="43.8" rx="24.2" ry="15.2" fill="url(#cclSt_se)" stroke="#a89783" stroke-width="0.9"/><ellipse cx="30.0" cy="41.4" rx="23.6" ry="14.4" fill="url(#cclSt_st)"/><ellipse cx="30.4" cy="44.2" rx="15.8" ry="9.6" fill="#8f7c66" opacity="0.24"/><path d="M45.0 25.4 C52.8 24.8 56.2 29.2 54.4 35.0 C53.0 39.6 47.6 41.2 41.4 39.8" fill="none" stroke="#9b8a75" stroke-width="6.4" stroke-linecap="round"/><path d="M45.0 25.4 C52.8 24.8 56.2 29.2 54.4 35.0 C53.0 39.6 47.6 41.2 41.4 39.8" fill="none" stroke="url(#cclSt_hd)" stroke-width="4.5" stroke-linecap="round"/><path d="M10.2 28.4 C10.6 43.4 17.6 51.6 29.0 51.6 C40.4 51.6 47.4 43.4 47.8 28.4 Z" fill="url(#cclSt_cb)" stroke="#aa9985" stroke-width="0.9"/><ellipse cx="29" cy="27.8" rx="18.8" ry="14.8" fill="#fbf7f1" stroke="#aa9985" stroke-width="0.9"/><ellipse cx="29" cy="27.8" rx="16.4" ry="13.2" fill="#6b3d1a"/><g clip-path="url(#cclSt_cl)"><ellipse cx="29" cy="28.8" rx="16.6" ry="13.4" fill="url(#cclSt_cr)"/><ellipse cx="29" cy="28.6" rx="14.2" ry="11.0" fill="url(#cclSt_fg)"/><path d="M29 39.4 C19.4 35.0 14.2 29.4 15.5 23.4 C16.6 18.4 22.2 17.2 26.2 19.3 C27.6 20.1 28.4 21.3 29 22.6 C29.6 21.3 30.4 20.1 31.8 19.3 C35.8 17.2 41.4 18.4 42.5 23.4 C43.8 29.4 38.6 35.0 29 39.4 Z" fill="#e5bd91" opacity="0.46"/><path d="M29 38.8 C20.0 34.6 15.2 29.2 16.3 23.6 C17.3 19.0 22.5 17.9 26.2 19.9 C27.6 20.7 28.4 21.7 29 22.9 C29.6 21.7 30.4 20.7 31.8 19.9 C35.5 17.9 40.7 19.0 41.7 23.6 C42.8 29.2 38.0 34.6 29 38.8 Z" fill="url(#cclSt_m1)" opacity="0.88"/><path d="M29 37.5 C21.2 33.9 17.2 29.3 18.1 24.4 C19.0 19.9 23.2 18.9 26.5 20.9 C27.8 21.7 28.6 22.9 29 24.2 C29.4 22.9 30.2 21.7 31.5 20.9 C34.8 18.9 39.0 19.9 39.9 24.4 C40.8 29.3 36.8 33.9 29 37.5 Z" fill="#b4733e" opacity="0.72"/><path d="M29 36.5 C22.2 33.3 18.8 29.1 19.6 24.8 C20.4 20.9 23.8 19.9 26.7 21.7 C27.9 22.5 28.6 23.5 29 24.7 C29.4 23.5 30.1 22.5 31.3 21.7 C34.2 19.9 37.6 20.9 38.4 24.8 C39.2 29.1 35.8 33.3 29 36.5 Z" fill="#fff6e7" opacity="0.93"/><path d="M29 34.9 C23.6 32.1 21.0 28.5 21.6 25.0 C22.2 21.9 25.0 21.3 27.3 22.9 C28.2 23.6 28.7 24.4 29 25.5 C29.3 24.4 29.8 23.6 30.7 22.9 C33.0 21.3 35.8 21.9 36.4 25.0 C37.0 28.5 34.4 32.1 29 34.9 Z" fill="#aa6936" opacity="0.58"/><path d="M29 33.8 C24.6 31.4 22.4 28.2 23.0 25.2 C23.6 22.6 26.0 22.0 27.8 23.6 C28.4 24.2 28.8 24.9 29 25.8 C29.2 24.9 29.6 24.2 30.2 23.6 C32.0 22.0 34.4 22.6 35.0 25.2 C35.6 28.2 33.4 31.4 29 33.8 Z" fill="#fffdf8"/><path d="M29 26.0 C28.9 30.6 29.0 34.8 29.0 39.2" fill="none" stroke="#fffbf2" stroke-width="1.3" stroke-linecap="round" opacity="0.82"/><path d="M27.3 18.8 C28.2 20.6 28.8 22.6 29.0 25.0 C29.2 22.6 29.8 20.6 30.7 18.8 Z" fill="#8f5124" opacity="0.62"/><ellipse cx="29" cy="16.2" rx="16.6" ry="4.6" fill="#472108" opacity="0.32"/></g></svg>`;
 
       const MENU_DESCRIPTIONS = {
         matcha: '🍵 Té matcha: días especiales y curiosos, con ciencia, curiosidades y El capricho.',
@@ -2482,7 +2625,57 @@
 
       const expandedOverrides = {};
       const revealedAmargo = {};
+      const articleQaHistory = {};
+      const articleQaOpen = {};
+      const articleQaPending = {};
       const chartInstances = {};
+
+      const VIOLET_SPEECH_BUBBLE_SVG = `<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.8 3 2.5 6.6 2.5 11.1c0 2.3 1.1 4.4 3 5.9-.2 1.4-.9 2.9-1.7 3.8 1.9-.1 3.9-.8 5.2-1.8.9.2 1.9.3 3 .3 5.2 0 9.5-3.6 9.5-8.2S17.2 3 12 3z" fill="#7c3aed"/><path d="M12 4.1c-4.5 0-8.2 3.0-8.2 6.8 0 1.4.5 2.7 1.4 3.8.5-4.2 4.4-7.4 9.2-7.4 1.6 0 3.1.4 4.4 1.0C17.3 5.8 14.9 4.1 12 4.1z" fill="#a78bfa" opacity="0.45"/><circle cx="8.5" cy="11.2" r="1.25" fill="#ffffff" opacity="0.95"/><circle cx="12" cy="11.2" r="1.25" fill="#ffffff" opacity="0.95"/><circle cx="15.5" cy="11.2" r="1.25" fill="#ffffff" opacity="0.95"/></svg>`;
+
+      function stripHtmlText(raw) {
+        if (!raw) return '';
+        const div = document.createElement('div');
+        div.innerHTML = String(raw);
+        return (div.textContent || div.innerText || '').replace(/\s+/g, ' ').trim();
+      }
+
+      function formatQaMarkdown(raw) {
+        const escaped = escapeHtml(String(raw || '').trim());
+        const applyInline = (s) => s
+          .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+          .replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+        const blocks = escaped.split(/\n{2,}/);
+        return blocks.map((block) => {
+          const lines = block.split('\n').map((l) => l.trim()).filter(Boolean);
+          if (!lines.length) return '';
+          if (lines.every((l) => /^[-•*]\s+/.test(l))) {
+            return `<ul class="list-disc pl-4 space-y-1">${lines.map((l) => `<li>${applyInline(l.replace(/^[-•*]\s+/, ''))}</li>`).join('')}</ul>`;
+          }
+          return `<p class="leading-relaxed">${lines.map(applyInline).join('<br />')}</p>`;
+        }).join('');
+      }
+
+      function renderQaMessagesHtml(artId) {
+        const msgs = Array.isArray(articleQaHistory[artId]) ? articleQaHistory[artId] : [];
+        const pending = Boolean(articleQaPending[artId]);
+        if (!msgs.length && !pending) {
+          return `<p class="text-xs theme-muted italic">¿Te falta algún detalle o contexto? Escríbeme tu duda sobre esta noticia y te la explico en claro.</p>`;
+        }
+        const itemsHtml = msgs.map((m) => {
+          if (m.role === 'user') {
+            return `<div class="flex justify-end"><div class="ask-ai-bubble-user max-w-[86%] rounded-2xl rounded-br-sm px-3.5 py-2 text-xs sm:text-sm leading-snug shadow-sm">${escapeHtml(m.content)}</div></div>`;
+          }
+          if (m.role === 'error') {
+            return `<div class="ask-ai-bubble-err rounded-xl px-3.5 py-2.5 text-xs sm:text-sm leading-snug">${escapeHtml(m.content)}</div>`;
+          }
+          const badge = m.meta ? `<div class="text-[10px] font-semibold uppercase tracking-wider opacity-60 mt-1.5">${escapeHtml(m.meta)}</div>` : '';
+          return `<div class="ask-ai-bubble-ai rounded-xl px-3.5 py-2.5 text-xs sm:text-sm space-y-2">${formatQaMarkdown(m.content)}${badge}</div>`;
+        }).join('');
+        const pendingHtml = pending
+          ? `<div class="ask-ai-bubble-ai rounded-xl px-3.5 py-2.5 text-xs flex items-center gap-2 theme-muted"><span class="inline-flex items-center gap-1"><span class="ask-ai-dot"></span><span class="ask-ai-dot" style="animation-delay:0.2s"></span><span class="ask-ai-dot" style="animation-delay:0.4s"></span></span><span>Consultando la noticia y preparando explicación…</span></div>`
+          : '';
+        return `${itemsHtml}${pendingHtml}`;
+      }
 
       // 3. AUXILIARES DE MATRIZ Y CONTEO
       function getFormatForTag(tag, menu) {
@@ -3180,7 +3373,7 @@
               <div class="text-xs font-bold uppercase tracking-wider" style="color: #cc0000;">📺 ${creator}</div>
               <h2 class="font-display text-xl sm:text-2xl font-bold leading-snug">${videoTitle}</h2>
               ${thumbHtml}
-              ${item.shortSummary ? `<p class="text-sm leading-relaxed opacity-90">${item.shortSummary}</p>` : ''}
+              ${item.shortSummary ? `<p class="article-short-summary text-sm leading-relaxed opacity-90">${item.shortSummary}</p>` : ''}
               <div class="pt-1 flex flex-wrap items-center justify-between gap-2">
                 <a href="${escapeAttr(videoUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold text-white shadow-sm hover:opacity-90 transition-all" style="background-color: #cc0000;">
                   ${YOUTUBE_ICON_SVG}
@@ -3227,7 +3420,7 @@
               <h2 class="font-display text-xl sm:text-2xl font-bold leading-snug">${item.shortTitle}</h2>
               ${shortImageHtml}
               ${compactWeatherHtml}
-              <p class="text-sm leading-relaxed opacity-90">${linkedShortSummary}</p>
+              <p class="article-short-summary text-sm leading-relaxed opacity-90">${linkedShortSummary}</p>
               <div class="pt-1 flex flex-wrap items-center justify-between gap-2">
                 <button type="button" data-toggle-format="${item.id}" class="toggle-format-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md text-xs font-bold theme-accent-soft hover:opacity-90 transition-all cursor-pointer">
                   📖 Leer artículo completo
@@ -3263,59 +3456,41 @@
           </div>
         ` : '';
 
-        const beginnerHtml = item.beginnerBox ? `
-          <details class="rounded-xl border overflow-hidden" style="border-color: var(--border-soft);">
-            <summary class="flex items-center justify-between px-4 py-3 cursor-pointer select-none text-xs sm:text-sm font-bold theme-subtle">
-              <span>👶 Nivel principiante: ${item.beginnerBox.title}</span>
-              <span class="details-chevron text-xs theme-muted transition-transform duration-200">▼</span>
-            </summary>
-            <div class="p-4 text-sm leading-relaxed opacity-90 theme-card">
-              ${item.beginnerBox.text}
-            </div>
-          </details>
-        ` : '';
-
-        const whoHtml = Array.isArray(item.whoIsWho) && item.whoIsWho.length ? `
-          <details class="rounded-xl border overflow-hidden" style="border-color: var(--border-soft);">
-            <summary class="flex items-center justify-between px-4 py-3 cursor-pointer select-none text-xs sm:text-sm font-bold theme-subtle">
-              <span>👥 ¿Quién es quién en esta noticia? (${item.whoIsWho.length})</span>
-              <span class="details-chevron text-xs theme-muted transition-transform duration-200">▼</span>
-            </summary>
-            <div class="p-3.5 space-y-2.5 theme-card">
-              ${item.whoIsWho.map((person) => `
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3 rounded-xl theme-subtle">
-                  <div class="flex items-start gap-3">
-                    ${person.image ? `<img src="${escapeAttr(person.image)}" alt="${escapeAttr(person.name)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="w-12 h-12 rounded-full object-cover shrink-0 border" style="border-color: var(--border-soft);" onerror="this.remove()" />` : ''}
-                    <div>
-                      <div class="font-bold text-sm">${person.name}</div>
-                      <div class="text-xs font-semibold" style="color: var(--accent);">${person.role}</div>
-                      <p class="text-xs theme-muted mt-1 leading-relaxed">${person.desc}</p>
-                    </div>
-                  </div>
-                  ${person.wiki ? `
-                    <a href="${person.wiki}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center px-3 py-1.5 rounded-lg text-xs font-bold theme-accent-bg transition-colors">
-                      📷 Ver perfil ↗
-                    </a>
-                  ` : ''}
-                </div>
-              `).join('')}
-            </div>
-          </details>
-        ` : '';
-
-        const moreContextHtml = item.moreContext ? `
-          <details class="rounded-xl border overflow-hidden" style="border-color: var(--border-soft);">
-            <summary class="flex items-center justify-between px-4 py-3 cursor-pointer select-none text-xs sm:text-sm font-bold theme-subtle">
-              <span>🔎 Ampliar información: datos ocultos y explicación sencilla</span>
-              <span class="details-chevron text-xs theme-muted transition-transform duration-200">▼</span>
-            </summary>
-            <div class="p-4 sm:p-5 space-y-3 text-sm leading-relaxed opacity-95 theme-card">
-              ${item.moreContext}
-            </div>
-          </details>
-        ` : '';
-
         const curBombonVote = bombonVotes[item.id] || null;
+        const isQaOpen = Boolean(articleQaOpen[item.id]);
+        const askAiHtml = `
+          <details class="ask-ai-box rounded-xl border overflow-hidden" data-ask-details="${safeId}" ${isQaOpen ? 'open' : ''}>
+            <summary class="ask-ai-summary flex items-center justify-between gap-2 px-4 py-3 cursor-pointer select-none text-xs sm:text-sm font-bold">
+              <span class="flex items-center gap-2">${VIOLET_SPEECH_BUBBLE_SVG}<span>¿Te queda alguna duda? Pregunta sobre esta noticia</span></span>
+              <span class="details-chevron text-xs opacity-75 transition-transform duration-200">▼</span>
+            </summary>
+            <div class="ask-ai-panel p-3.5 sm:p-4 space-y-3">
+              <div class="ask-ai-messages space-y-2.5 max-h-80 overflow-y-auto pr-0.5" data-ask-messages="${safeId}">
+                ${renderQaMessagesHtml(item.id)}
+              </div>
+              <form class="ask-ai-form flex items-stretch gap-2" data-ask-form="${safeId}">
+                <input
+                  type="text"
+                  maxlength="600"
+                  autocomplete="off"
+                  placeholder="Ej.: ¿Por qué importa esto? ¿Qué significa…?"
+                  class="ask-ai-input flex-1 min-w-0 px-3.5 py-2 rounded-xl border text-xs sm:text-sm"
+                  ${articleQaPending[item.id] ? 'disabled' : ''}
+                />
+                <button
+                  type="submit"
+                  class="ask-ai-send-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer"
+                  ${articleQaPending[item.id] ? 'disabled' : ''}
+                >
+                  Preguntar
+                </button>
+              </form>
+              <p class="text-[10.5px] theme-muted leading-snug">
+                Responde al momento usando Gemini (con respaldo OpenRouter) con el texto de esta noticia.
+              </p>
+            </div>
+          </details>
+        `;
         const bombonTopicLabel = item.bombonTopic ? ` · ${item.bombonTopic}` : '';
         const bombonStatusHtml = curBombonVote
           ? (isBombonCloudConfigured()
@@ -3391,10 +3566,10 @@
               <h2 class="font-display text-2xl sm:text-[28px] font-bold leading-snug">${item.shortTitle || item.longTitle}</h2>
               ${fullWeatherHtml}
               ${cleanWeatherNotes.length ? `
-                <div class="space-y-3 text-[15.5px] leading-[1.78] opacity-95">
+                <div class="article-short-summary space-y-3 text-[15.5px] leading-[1.78] opacity-95">
                   ${cleanWeatherNotes.map((p) => `<p>${p}</p>`).join('')}
                 </div>
-              ` : (item.shortSummary ? `<p class="text-[15.5px] leading-[1.78] opacity-95">${item.shortSummary}</p>` : '')}
+              ` : (item.shortSummary ? `<p class="article-short-summary text-[15.5px] leading-[1.78] opacity-95">${item.shortSummary}</p>` : '')}
               ${cardFooterHtml}
             </article>
           `;
@@ -3420,11 +3595,7 @@
               ${renderedParagraphsHtml}
             </div>
             ${chartHtml}
-            <div class="space-y-2.5 pt-1">
-              ${beginnerHtml}
-              ${whoHtml}
-              ${moreContextHtml}
-            </div>
+            ${askAiHtml}
             ${bombonPollHtml}
             ${cardFooterHtml}
           </article>
@@ -4383,6 +4554,103 @@
               await sendBombonVoteToCloud(val, item);
             }
             renderCurrentSection();
+          });
+        });
+
+        articlesContainer.querySelectorAll('.ask-ai-box').forEach((det) => {
+          det.addEventListener('toggle', () => {
+            const artId = det.dataset.askDetails;
+            if (artId) articleQaOpen[artId] = det.open;
+          });
+        });
+
+        articlesContainer.querySelectorAll('.ask-ai-form').forEach((form) => {
+          form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const artId = form.dataset.askForm;
+            if (!artId || articleQaPending[artId]) return;
+            const input = form.querySelector('.ask-ai-input');
+            const sendBtn = form.querySelector('.ask-ai-send-btn');
+            const question = input ? input.value.trim() : '';
+            if (!question) {
+              if (input) input.focus();
+              return;
+            }
+            const item = NEWS_DATA.find((n) => n && n.id === artId);
+            if (!item) return;
+
+            const safeKey = escapeAttr(artId);
+            const msgBox = articlesContainer.querySelector(`[data-ask-messages="${CSS.escape ? CSS.escape(artId) : safeKey}"]`);
+            if (!Array.isArray(articleQaHistory[artId])) articleQaHistory[artId] = [];
+            const priorHistory = articleQaHistory[artId]
+              .filter((m) => m.role === 'user' || m.role === 'assistant')
+              .slice(-6)
+              .map((m) => ({ role: m.role, content: m.content }));
+
+            articleQaHistory[artId].push({ role: 'user', content: question });
+            articleQaPending[artId] = true;
+            if (input) {
+              input.value = '';
+              input.disabled = true;
+            }
+            if (sendBtn) sendBtn.disabled = true;
+            if (msgBox) {
+              msgBox.innerHTML = renderQaMessagesHtml(artId);
+              msgBox.scrollTop = msgBox.scrollHeight;
+            }
+
+            try {
+              const articleBody = Array.isArray(item.longParagraphs)
+                ? item.longParagraphs.map(stripHtmlText).filter(Boolean).join('\n\n')
+                : '';
+              const resp = await fetch('/api/ask', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                  question,
+                  history: priorHistory,
+                  article: {
+                    title: item.longTitle || item.shortTitle || '',
+                    category: (TAG_META[item.tag] && TAG_META[item.tag].label) || item.tag || '',
+                    summary: stripHtmlText(item.longLead || item.shortSummary || ''),
+                    body: articleBody,
+                    sources: Array.isArray(item.sources) ? item.sources : []
+                  }
+                })
+              });
+              const data = await resp.json().catch(() => ({}));
+              if (!resp.ok || !data || !data.answer) {
+                throw new Error(data?.message || `Error HTTP ${resp.status}`);
+              }
+              const provLabel = data.provider === 'openrouter' ? 'OpenRouter' : 'Gemini';
+              articleQaHistory[artId].push({
+                role: 'assistant',
+                content: String(data.answer),
+                meta: `${provLabel}${data.model ? ` · ${data.model}` : ''}`
+              });
+            } catch (err) {
+              articleQaHistory[artId].push({
+                role: 'error',
+                content: err?.message || 'No se pudo obtener respuesta en este momento. Inténtalo de nuevo.'
+              });
+            } finally {
+              articleQaPending[artId] = false;
+              const liveMsgBox = articlesContainer.querySelector(`[data-ask-messages="${CSS.escape ? CSS.escape(artId) : safeKey}"]`);
+              if (liveMsgBox) {
+                liveMsgBox.innerHTML = renderQaMessagesHtml(artId);
+                liveMsgBox.scrollTop = liveMsgBox.scrollHeight;
+              }
+              const liveForm = articlesContainer.querySelector(`[data-ask-form="${CSS.escape ? CSS.escape(artId) : safeKey}"]`);
+              if (liveForm) {
+                const liveInput = liveForm.querySelector('.ask-ai-input');
+                const liveBtn = liveForm.querySelector('.ask-ai-send-btn');
+                if (liveInput) {
+                  liveInput.disabled = false;
+                  liveInput.focus();
+                }
+                if (liveBtn) liveBtn.disabled = false;
+              }
+            }
           });
         });
 
