@@ -1773,12 +1773,13 @@
         <div class="mt-3.5 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           <button id="horroscopo-nav-btn" type="button" aria-pressed="false" class="horroscopo-nav-btn w-full min-w-0 px-4 py-3 rounded-2xl transition-all cursor-pointer flex items-center justify-between gap-3 text-left shadow-sm">
             <span class="flex items-center gap-2.5 min-w-0">
-              <span class="shrink-0 inline-flex items-center justify-center" aria-hidden="true">
+              <span id="horroscopo-battery-icon" class="shrink-0 inline-flex items-center justify-center" aria-hidden="true">
                 <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="7" width="17" height="10" rx="2.5"></rect>
-                  <line x1="22" y1="10.5" x2="22" y2="13.5"></line>
-                  <rect x="4.2" y="9.1" width="3.2" height="5.8" rx="0.9" fill="#ef4444" stroke="none"></rect>
-                  <polygon points="13.2 8.7 10.1 12.6 12.2 12.6 11.2 15.3 14.5 11.4 12.4 11.4 13.2 8.7" fill="currentColor" stroke="none"></polygon>
+                  <rect id="battery-shell" x="2" y="7" width="17" height="10" rx="2.5"></rect>
+                  <line id="battery-tip" x1="22" y1="10.5" x2="22" y2="13.5"></line>
+                  <rect id="battery-low-bar" x="4.2" y="9.1" width="3.2" height="5.8" rx="0.9" fill="#ef4444" stroke="none"></rect>
+                  <rect id="battery-full-bar" x="4.1" y="9.0" width="12.8" height="6.0" rx="1.2" fill="#22c55e" stroke="none" class="hidden"></rect>
+                  <polygon id="battery-bolt" points="13.2 8.7 10.1 12.6 12.2 12.6 11.2 15.3 14.5 11.4 12.4 11.4 13.2 8.7" fill="currentColor" stroke="none"></polygon>
                 </svg>
               </span>
               <span class="min-w-0">
@@ -4901,8 +4902,59 @@
         });
       }
 
+      const BATTERY_CHARGED_STORAGE_KEY = 'respiro_battery_recharged_date';
+      function getLocalDateKey() {
+        const now = new Date();
+        return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+      }
+      function updateHorroscopoBatteryIcon() {
+        const shellEl = document.getElementById('battery-shell');
+        const tipEl = document.getElementById('battery-tip');
+        const lowBarEl = document.getElementById('battery-low-bar');
+        const fullBarEl = document.getElementById('battery-full-bar');
+        const boltEl = document.getElementById('battery-bolt');
+        if (!shellEl || !tipEl || !lowBarEl || !fullBarEl || !boltEl) return;
+
+        let isChargedToday = false;
+        try {
+          isChargedToday = localStorage.getItem(BATTERY_CHARGED_STORAGE_KEY) === getLocalDateKey();
+        } catch (e) {
+          isChargedToday = false;
+        }
+
+        if (isChargedToday) {
+          const greenStroke = isHorroscopoActive ? '#86efac' : '#16a34a';
+          shellEl.setAttribute('stroke', greenStroke);
+          tipEl.setAttribute('stroke', greenStroke);
+          lowBarEl.classList.add('hidden');
+          fullBarEl.classList.remove('hidden');
+          boltEl.setAttribute('points', '11.4 8.7 8.3 12.6 10.4 12.6 9.4 15.3 12.7 11.4 10.6 11.4 11.4 8.7');
+          boltEl.setAttribute('fill', '#ffffff');
+          if (horroscopoNavBtn) horroscopoNavBtn.setAttribute('title', 'Batería recargada hoy');
+        } else {
+          shellEl.setAttribute('stroke', 'currentColor');
+          tipEl.setAttribute('stroke', 'currentColor');
+          lowBarEl.classList.remove('hidden');
+          fullBarEl.classList.add('hidden');
+          boltEl.setAttribute('points', '13.2 8.7 10.1 12.6 12.2 12.6 11.2 15.3 14.5 11.4 12.4 11.4 13.2 8.7');
+          boltEl.setAttribute('fill', 'currentColor');
+          if (horroscopoNavBtn) horroscopoNavBtn.setAttribute('title', 'Batería baja: pulsa para recargar hoy');
+        }
+      }
+      function markHorroscopoBatteryChargedToday() {
+        try {
+          localStorage.setItem(BATTERY_CHARGED_STORAGE_KEY, getLocalDateKey());
+        } catch (e) {}
+        updateHorroscopoBatteryIcon();
+      }
+      updateHorroscopoBatteryIcon();
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') updateHorroscopoBatteryIcon();
+      });
+
       function openHorroscopoView() {
         if (!horroscopoView || !newspaperSheet) return;
+        markHorroscopoBatteryChargedToday();
         if (isFactsActive) {
           isFactsActive = false;
           if (factsView) factsView.classList.add('hidden');
@@ -4920,6 +4972,7 @@
         newspaperSheet.classList.add('hidden');
         horroscopoView.classList.remove('hidden');
         updateOriginTabsVisual();
+        updateHorroscopoBatteryIcon();
         if (window.RespiroHorroscopo) {
           if (!horroscopoMounted) {
             window.RespiroHorroscopo.mount(horroscopoView, () => {
@@ -4947,6 +5000,7 @@
           }
         }
         updateOriginTabsVisual();
+        updateHorroscopoBatteryIcon();
       }
 
       if (horroscopoNavBtn) {
