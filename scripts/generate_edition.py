@@ -71,7 +71,7 @@ def call_openrouter_json(
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
-        "HTTP-Referer": "https://davidbastosg.github.io/respiro-a-la-carta/",
+        "HTTP-Referer": "https://respiro-a-la-carta.vercel.app/",
         "X-Title": "RESPIRO A LA CARTA",
     }
     last_err: Exception | None = None

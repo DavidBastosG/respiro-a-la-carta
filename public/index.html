@@ -3,11 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RESPIRO A LA CARTA</title>
+  <title>Respiro a la carta</title>
+  <meta property="og:title" content="Respiro a la carta" />
+  <meta property="og:site_name" content="Respiro a la carta" />
+  <meta property="og:description" content="Actualidad recién hecha, exclusiva para Rebeca. Lo que hay que saber hoy, a sorbos y sin prisas." />
   <meta name="theme-color" content="#664891" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Respiro" />
+  <meta name="apple-mobile-web-app-title" content="Respiro a la carta" />
   <link rel="manifest" href="manifest.json?v=2" />
   <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=2" />
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=2" />
@@ -2337,7 +2340,7 @@
       });
 
       // Aplicar metadatos dinámicos de cabecera, título y pie
-      document.title = `RESPIRO A LA CARTA — ${META.dateFull}`;
+      document.title = `Respiro a la carta — ${META.dateFull}`;
       const headerMetaEl = document.getElementById('header-edition-meta');
       if (headerMetaEl) {
         headerMetaEl.textContent = `Mesa reservada para Rebeca · ${META.dateFull} · ${META.publishTime}`;
