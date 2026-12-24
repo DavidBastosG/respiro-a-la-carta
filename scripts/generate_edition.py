@@ -39,7 +39,7 @@ from sources import (
 )
 
 MADRID_TZ = ZoneInfo("Europe/Madrid")
-DEFAULT_MODELS = ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
+DEFAULT_MODELS = ["gemini-helium"]
 DEFAULT_OPENROUTER_FREE_MODELS = [
     "openrouter/free",
     "meta-llama/llama-3.3-70b-instruct:free",
