@@ -106,7 +106,10 @@ async function callGemini(apiKey, models, userPrompt) {
           ],
           generationConfig: {
             temperature: 0.35,
-            maxOutputTokens: 700,
+            maxOutputTokens: 2048,
+            thinkingConfig: {
+              thinkingLevel: (process.env.GEMINI_THINKING_LEVEL || 'MEDIUM').trim().toUpperCase(),
+            },
           },
         }),
         signal: AbortSignal.timeout(25000),
