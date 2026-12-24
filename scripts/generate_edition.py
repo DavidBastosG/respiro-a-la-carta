@@ -180,6 +180,75 @@ def load_previous_especialidad(out_dir: Path) -> list[dict[str, Any]] | None:
     return None
 
 
+def _normalize_plain(text: str) -> str:
+    norm = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii").lower()
+    return re.sub(r"[^a-z0-9]+", " ", norm).strip()
+
+
+def load_seen_escape_rooms(out_dir: Path) -> tuple[list[str], set[str], list[set[str]]]:
+    """Collect titles of all escape rooms already recommended in past editions."""
+    titles: list[str] = []
+    seen_norms: set[str] = set()
+    seen_token_sets: list[set[str]] = []
+    paths: list[Path] = []
+    archive_dir = out_dir / "archive"
+    if archive_dir.exists():
+        paths.extend(sorted(archive_dir.glob("*.json")))
+    latest_path = out_dir / "latest.json"
+    if latest_path.exists():
+        paths.append(latest_path)
+
+    for p in paths:
+        try:
+            data = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        esp = data.get("especialidad")
+        if not isinstance(esp, list):
+            continue
+        for item in esp:
+            if not isinstance(item, dict):
+                continue
+            if str(item.get("subcat", "")).strip().lower() != "escape":
+                continue
+            title = str(item.get("title", "")).strip()
+            if not title:
+                continue
+            norm = _normalize_plain(title)
+            if not norm or norm in seen_norms:
+                continue
+            seen_norms.add(norm)
+            titles.append(title)
+            tokens = _title_tokens(title)
+            if tokens:
+                seen_token_sets.append(tokens)
+    return titles, seen_norms, seen_token_sets
+
+
+def _is_repeated_escape(title: str, seen_norms: set[str], seen_token_sets: list[set[str]]) -> bool:
+    norm = _normalize_plain(title)
+    if not norm:
+        return True
+    if norm in seen_norms:
+        return True
+    tokens = _title_tokens(title)
+    if len(tokens) >= 2:
+        for prev_tokens in seen_token_sets:
+            overlap = tokens & prev_tokens
+            if len(overlap) >= 2 and (len(overlap) / max(1, min(len(tokens), len(prev_tokens)))) >= 0.5:
+                return True
+    return False
+
+
+def _rss_mentions_escape(leisure_items: list[dict[str, str]]) -> bool:
+    pat = re.compile(r"\b(escape\s*rooms?|sala\s+de\s+escape|escapismo)\b", re.IGNORECASE)
+    for it in leisure_items or []:
+        blob = f"{it.get('title', '')} {it.get('summary', '')}"
+        if pat.search(blob):
+            return True
+    return False
+
+
 _STOPWORDS_ES = {
     "para", "como", "sobre", "tras", "esta", "este", "estos", "estas", "pero", "solo",
     "entre", "hacia", "desde", "hasta", "todo", "toda", "todos", "todas", "contra",
@@ -601,9 +670,13 @@ def main() -> int:
                         person["image"] = thumb
 
     # 3. Especialidad de la casa
+    seen_escape_titles, seen_escape_norms, seen_escape_tokens = load_seen_escape_rooms(args.out_dir)
+    rss_has_escape = _rss_mentions_escape(leisure_items)
     prev_esp_clean = [
         item for item in (prev_esp or [])
-        if isinstance(item, dict) and not is_generic_especialidad_card(item)
+        if isinstance(item, dict)
+        and not is_generic_especialidad_card(item)
+        and str(item.get("subcat", "")).strip().lower() != "escape"
     ]
     if need_especialidad:
         esp_prompt = build_especialidad_prompt(
@@ -615,16 +688,26 @@ def main() -> int:
             prev_especialidad=prev_esp_clean,
             season_key=season_key,
             season_name=season_name,
+            seen_escape_titles=seen_escape_titles,
         )
         esp_res = call_llm_json(client, models, openrouter_key, openrouter_models, esp_prompt, label="especialidad")
         raw_esp = esp_res.get("especialidad", [])
-        especialidad = [
-            item for item in (raw_esp if isinstance(raw_esp, list) else [])
-            if isinstance(item, dict) and not is_generic_especialidad_card(item)
-        ]
+        especialidad = []
+        for item in (raw_esp if isinstance(raw_esp, list) else []):
+            if not isinstance(item, dict) or is_generic_especialidad_card(item):
+                continue
+            if str(item.get("subcat", "")).strip().lower() == "escape":
+                esc_title = str(item.get("title", "")).strip()
+                if not rss_has_escape:
+                    print(f"  [Especialidad] Sin novedades de escape room en RSS hoy: omitiendo '{esc_title}'.")
+                    continue
+                if _is_repeated_escape(esc_title, seen_escape_norms, seen_escape_tokens):
+                    print(f"  [Especialidad] Escape room ya recomendado previamente omitido: '{esc_title}'.")
+                    continue
+            especialidad.append(item)
         # Si no hay novedad concreta nueva en teatro/circo/gastro, reutilizar
         # las tarjetas concretas vigentes de la misma semana (y si no hay, no poner nada).
-        # Nota: en 'escape', si no hay estreno o sala interesante esta semana, se omite.
+        # Nota: en 'escape', NUNCA se reutiliza: solo sale si hay novedad real en RSS y no se ha recomendado antes.
         for subcat in ("teatro", "circo", "gastro"):
             has_new = any(str(e.get("subcat", "")).lower() == subcat for e in especialidad)
             if not has_new:

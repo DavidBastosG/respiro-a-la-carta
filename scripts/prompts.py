@@ -222,10 +222,16 @@ def build_especialidad_prompt(
     prev_especialidad: list[dict[str, Any]] | None = None,
     season_key: str = "",
     season_name: str = "",
+    seen_escape_titles: list[str] | None = None,
 ) -> str:
     movies_json = json.dumps(kinepolis_movies, ensure_ascii=False, indent=1)
     leisure_json = json.dumps(leisure_items[:30], ensure_ascii=False, indent=1)
-    prev_json = json.dumps(prev_especialidad or [], ensure_ascii=False, indent=1)
+    prev_no_escape = [
+        it for it in (prev_especialidad or [])
+        if isinstance(it, dict) and str(it.get("subcat", "")).strip().lower() != "escape"
+    ]
+    prev_json = json.dumps(prev_no_escape, ensure_ascii=False, indent=1)
+    seen_escape_json = json.dumps(seen_escape_titles or [], ensure_ascii=False)
     season_special = f"{season_icon} Especial {season_name}" if season_name else f"{season_icon} {season_label}"
 
     return f"""{COMMON_EDITORIAL_RULES}
@@ -238,10 +244,11 @@ ESTACIÓN VIGENTE EN ESPAÑA PARA ESTA FECHA: **{season_name or season_label}** 
 REGLA DE ORO ANTI-GENÉRICOS (ESTRICTO E INNEGOCIABLE):
 - PROHIBIDO ABSOLUTAMENTE crear tarjetas genéricas o de relleno del estilo «Hay teatros en Gran Vía», «Salas de tensión e ingenio en Chamberí», «Escape rooms en Madrid», «Ruta de cafeterías» o «Planes gastronómicos».
 - TODA tarjeta de Teatro/Musicales/Circo, Escape Room o Evento Gastronómico DEBE corresponder a UNA obra, espectáculo, sala de escape o evento gastronómico CONCRETO con nombre propio real.
-- Si en la agenda RSS de abajo NO hay ninguna novedad concreta real de teatro, de escape room o de evento gastronómico:
+- Si en la agenda RSS de abajo NO hay ninguna novedad concreta real de teatro o de evento gastronómico:
   1. NO inventes ni metas ninguna tarjeta genérica.
   2. Reutiliza exactamente las tarjetas concretas vigentes de la misma semana (en `CARTELERA VIGENTE DE LA SEMANA` abajo) cuya cartelera aún siga activa.
   3. Si tampoco existe ninguna tarjeta concreta vigente para esa subcategoría, OMITE esa subcategoría por completo (es mejor 0 tarjetas que una tarjeta genérica).
+- **Excepción estricta para Escape Room (`subcat: "escape"`)**: NUNCA reutilices un escape room de días anteriores. Solo incluye una tarjeta `escape` si aparece una novedad/estreno/recomendación concreta NUEVA en la `AGENDA Y OCIO DE MADRID (RSS)` de hoy y NO está en la lista de ya recomendados. Si no hay nada nuevo, OMITE `subcat: "escape"` por completo (0 tarjetas).
 
 ESTRUCTURA POR CATEGORÍA:
 1. **Cine (`tag: "el-capricho"`, `subcat: "cine"`, `cardType: "cine"`) — Mínimo 8 películas** adultas/jóvenes-adultos (NUNCA infantiles ni dibujos animados para niños) en cartelera esta semana en España / Kinépolis Madrid Ciudad de la Imagen.
@@ -259,7 +266,8 @@ ESTRUCTURA POR CATEGORÍA:
    - `cta` y `url` (URL real de los artículos o `https://www.esmadrid.com/agenda-madrid`).
 3. **De temporada (`tag: "de-temporada"`, `cardType: "temporada"`) — Ocio concreto en Madrid SIN alcohol ni fiesta nocturna/tardeo**:
    - Subcategorías permitidas: `eventos` (`pill2: "{season_special}"`, `seasonKey: "{season_key}"`), `escape` (`pill2: "🔒 Escape Room"` — siempre candado 🔒), `gastro` (`pill2: "🍽️ Gastronómico"`), `ocio` (`pill2: "{season_icon} {season_label}"`, `seasonKey: "{season_key}"`).
-   - **Escape Room (`subcat: "escape"`)**: **SOLO** si hay un estreno real o una sala concreta en Madrid especialmente interesante por su temática (con nombre propio exacto de la sala y de la empresa). **PROHIBIDO** poner tarjetas genéricas tipo «Salas de escape en Madrid» o «Salas de tensión e ingenio» sin concretar. Afina estrictamente con los gustos personales de Rebeca: **investigación, crimen, asesinos, tensión (SIN miedo, SIN terror, SIN sustos y SIN actores en vivo), Harry Potter / magia, o ingenio con tecnología**. En `synopsis` explica la temática/trama y mecánica; en `why` por qué encaja con sus gustos; en `place` el local concreto en Madrid; en `price` el precio aproximado por persona. **Si hoy no hay ninguna novedad ni sala concreta realmente interesante con estas características, OMITE `subcat: "escape"` por completo (0 tarjetas).**
+   - **Escape Room (`subcat: "escape"`)**: **SOLO** si en la `AGENDA Y OCIO DE MADRID (RSS)` de hoy aparece un estreno real o una sala concreta **NUEVA** en Madrid (con nombre propio exacto de la sala y de la empresa) que **NO** esté en la lista de ya recomendados abajo. **PROHIBIDO** repetir salas ya recomendadas o poner tarjetas genéricas tipo «Salas de escape en Madrid» o «Salas de tensión e ingenio». Afina estrictamente con los gustos personales de Rebeca: **investigación, crimen, asesinos, tensión (SIN miedo, SIN terror, SIN sustos y SIN actores en vivo), Harry Potter / magia, o ingenio con tecnología**. En `synopsis` explica la temática/trama y mecánica; en `why` por qué encaja con sus gustos; en `place` el local concreto en Madrid; en `price` el precio aproximado por persona. **Si hoy no hay ninguna novedad ni sala nueva en el RSS, OMITE `subcat: "escape"` por completo (0 tarjetas).**
+   - Escape rooms ya recomendados (PROHIBIDO REPETIR): {seen_escape_json}
    - **Gastronómico (`subcat: "gastro"`)**: SOLO eventos, mercados, pop-ups o propuestas gastronómicas concretas con nombre propio real (NUNCA rutas genéricas). Explica qué es (`synopsis`), por qué le puede gustar a Rebeca (`why`), dónde es exactamente (`place`) y precio aproximado (`price`). Si no hay novedad concreta ni vigente, NO pongas tarjeta de `gastro`.
 
 PELÍCULAS EN CARTELERA ACTUAL (ordenadas de estreno más reciente a menos reciente — prioriza las nuevas y descarta infantiles):
