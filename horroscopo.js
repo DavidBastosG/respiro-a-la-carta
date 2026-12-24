@@ -609,6 +609,8 @@
     needId: null,
     fromCatalog: false,
     readingTimer: null,
+    readingStepTimer: null,
+    readingPhaseIdx: 0,
     activeVariation: {
       tipsIdx: 0,
       forecastIdx: 0,
@@ -616,11 +618,19 @@
     }
   };
 
-  function resetWizard() {
+  function clearReadingTimers() {
     if (state.readingTimer) {
       clearTimeout(state.readingTimer);
       state.readingTimer = null;
     }
+    if (state.readingStepTimer) {
+      clearInterval(state.readingStepTimer);
+      state.readingStepTimer = null;
+    }
+  }
+
+  function resetWizard() {
+    clearReadingTimers();
     state.phase = 'wizard';
     state.step = 1;
     state.battery = 50;
@@ -628,10 +638,12 @@
     state.sensoryId = null;
     state.needId = null;
     state.fromCatalog = false;
+    state.readingPhaseIdx = 0;
     render();
   }
 
   function openSignResult(signId, fromCatalog) {
+    clearReadingTimers();
     const sign = SIGN_MAP[signId];
     if (!sign) return;
     state.signId = signId;
@@ -646,17 +658,80 @@
     scrollToHorroscopoTop();
   }
 
+  function getReadingStages() {
+    return [
+      {
+        title: 'Leyendo los posos de tu café...',
+        sub: `Cruzando tu batería (${state.battery} %) con el nivel de cafeína cósmica.`
+      },
+      {
+        title: 'Viendo qué te depara el día...',
+        sub: 'Removiendo la taza para ver si hoy toca socializar o esconderse con manta.'
+      },
+      {
+        title: 'Consultando la carta del Zombíaco...',
+        sub: 'Las formas del fondo de la taza hablan alto y claro sobre tu signo.'
+      },
+      {
+        title: 'Ultimando tu veredicto astral...',
+        sub: 'Preparando tu receta exacta de paz mental y excusas educadas.'
+      }
+    ];
+  }
+
   function startReadingTransition() {
-    if (state.readingTimer) clearTimeout(state.readingTimer);
+    clearReadingTimers();
     state.phase = 'reading';
+    state.readingPhaseIdx = 0;
     render();
     scrollToHorroscopoTop();
     const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const delay = prefersReduced ? 180 : 1050;
+    const totalDelay = prefersReduced ? 350 : 5200;
+
+    if (!prefersReduced && state.container) {
+      const stages = getReadingStages();
+      const stageMs = Math.floor(totalDelay / stages.length);
+      const fillEl = state.container.querySelector('#horroscopo-reading-fill');
+      if (fillEl) {
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            fillEl.style.transitionDuration = `${totalDelay}ms`;
+            fillEl.style.width = '100%';
+          });
+        });
+      }
+
+      state.readingStepTimer = setInterval(() => {
+        if (!state.container || state.phase !== 'reading') {
+          clearReadingTimers();
+          return;
+        }
+        state.readingPhaseIdx = Math.min(stages.length - 1, state.readingPhaseIdx + 1);
+        const stage = stages[state.readingPhaseIdx];
+        const titleEl = state.container.querySelector('#horroscopo-reading-title');
+        const subEl = state.container.querySelector('#horroscopo-reading-sub');
+        if (titleEl && subEl && stage) {
+          titleEl.classList.add('horroscopo-reading-fade');
+          subEl.classList.add('horroscopo-reading-fade');
+          setTimeout(() => {
+            if (!state.container || state.phase !== 'reading') return;
+            titleEl.textContent = stage.title;
+            subEl.textContent = stage.sub;
+            titleEl.classList.remove('horroscopo-reading-fade');
+            subEl.classList.remove('horroscopo-reading-fade');
+          }, 160);
+        }
+        if (state.readingPhaseIdx >= stages.length - 1 && state.readingStepTimer) {
+          clearInterval(state.readingStepTimer);
+          state.readingStepTimer = null;
+        }
+      }, stageMs);
+    }
+
     state.readingTimer = setTimeout(() => {
-      state.readingTimer = null;
+      clearReadingTimers();
       openSignResult(state.signId, false);
-    }, delay);
+    }, totalDelay);
   }
 
   function scrollToHorroscopoTop() {
@@ -870,20 +945,28 @@
   }
 
   function renderReadingHtml() {
+    const stages = getReadingStages();
+    const current = stages[state.readingPhaseIdx] || stages[0];
+    const moons = ['🌑', '🌒', '🌓', '🌔', '🌕'];
     return `
       <div class="horroscopo-shell rounded-3xl border p-8 sm:p-14 shadow-sm text-center fade-in">
         <div class="max-w-md mx-auto space-y-5 py-8">
-          <div class="w-16 h-16 mx-auto rounded-full horroscopo-pill-soft flex items-center justify-center text-2xl horroscopo-accent-text">
+          <div class="horroscopo-reading-orb w-20 h-20 mx-auto rounded-full horroscopo-pill-soft flex items-center justify-center text-3xl horroscopo-accent-text shadow-inner">
             ☾☕
           </div>
-          <p class="font-display italic text-2xl sm:text-3xl font-bold horroscopo-title">
-            Leyendo los posos de tu café...
+          <p id="horroscopo-reading-title" class="horroscopo-reading-text font-display italic text-2xl sm:text-3xl font-bold horroscopo-title min-h-[2.4rem]">
+            ${escapeHtml(current.title)}
           </p>
-          <p class="text-xs sm:text-sm horroscopo-muted">
-            Cruzando tu batería (${state.battery} %) con la carta astral del Zombíaco.
+          <p id="horroscopo-reading-sub" class="horroscopo-reading-text text-xs sm:text-sm horroscopo-muted min-h-[2.6rem]">
+            ${escapeHtml(current.sub)}
           </p>
-          <div class="tracking-[0.45em] text-sm horroscopo-muted" aria-hidden="true">
-            🌑 🌒 🌓 🌔 🌕
+          <div class="flex items-center justify-center gap-3 text-xl pt-1" aria-hidden="true">
+            ${moons.map((m, idx) => `<span class="horroscopo-moon-step" style="animation-delay: ${idx * 0.28}s;">${m}</span>`).join('')}
+          </div>
+          <div class="max-w-xs mx-auto pt-2">
+            <div class="w-full h-1.5 rounded-full overflow-hidden horroscopo-progress-track">
+              <div id="horroscopo-reading-fill" class="h-full rounded-full horroscopo-progress-fill" style="width: 4%; transition: width 5200ms linear;"></div>
+            </div>
           </div>
         </div>
       </div>
