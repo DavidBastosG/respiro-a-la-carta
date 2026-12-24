@@ -367,7 +367,7 @@
             <span>✨</span>
           </div>
           <h2 class="font-display text-3xl sm:text-4xl font-black tracking-tight" style="color: var(--fact-ink);">
-            ¿<em class="facts-te" style="color: var(--fact-accent);">Té</em> sabías esta?
+            ¿Té sabías esta?
           </h2>
           <p class="mt-2 text-xs sm:text-sm max-w-xl mx-auto" style="color: var(--fact-muted);">
             Una cifra o curiosidad real cada día para hacer «clic» con el primer café.
