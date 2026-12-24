@@ -1,13 +1,13 @@
 /* =====================================================================
  * RESPIRO A LA CARTA — Configuración de votos reales de Café bombón
  * ---------------------------------------------------------------------
- * Rellena estos 4 campos con el Google Form creado en la cuenta de
- * Google de Rebeca (ver pasos en el chat). Mientras estén vacíos, los
- * votos 👍/👎 se guardan solo en el móvil de forma transparente.
+ * Conectado al Google Form de la cuenta de Rebeca. Cada voto 👍/👎 se
+ * envía directamente a su hoja de cálculo (publicada como CSV de solo
+ * lectura) y el generador diario lo lee en GitHub Actions.
  * ===================================================================== */
 window.RESPIRO_BOMBON_CONFIG = {
-  formActionUrl: '', // ej. 'https://docs.google.com/forms/d/e/XXXXXXXX/formResponse'
-  entryVote: '',     // ej. 'entry.111111111'  ("mas" | "menos")
-  entryTitle: '',    // ej. 'entry.222222222'  (titular de la noticia)
-  entryTopic: ''     // ej. 'entry.333333333'  (temática / bombonTopic)
+  formActionUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSe7abl2YElRquTnBDrL1Cf4amdDPOxrhRc8-KC6lYPnevFJYg/formResponse',
+  entryVote: 'entry.1929298839',
+  entryTitle: 'entry.794166247',
+  entryTopic: 'entry.604681371'
 };
