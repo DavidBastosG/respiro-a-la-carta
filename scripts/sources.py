@@ -74,6 +74,7 @@ RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
         ("Xataka", "https://www.xataka.com/feedburner.xml"),
         ("El País Economía", "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada"),
         ("Espinof", "https://www.espinof.com/feedburner.xml"),
+        ("Google News — Creadores de contenido España", 'https://news.google.com/rss/search?q=(youtuber+OR+tiktoker+OR+streamer+OR+"creador+de+contenido"+OR+"creadora+de+contenido")+Espana+when:3d&hl=es&gl=ES&ceid=ES:es'),
         ("20minutos Gente", "https://www.20minutos.es/rss/gente/"),
     ],
     "especialidad": [
@@ -614,6 +615,50 @@ def _is_youtube_short(video_id: str, href: str, title: str, desc: str) -> bool:
     except Exception as exc:
         print(f"  [YouTea Shorts check warn] {video_id}: {exc}")
     return False
+
+
+def fetch_bombon_feedback(csv_url: str, max_items: int = 40) -> dict[str, list[str]]:
+    """Read liked/disliked Café bombón votes from a published read-only Google Sheet CSV."""
+    import csv
+    import io
+
+    result: dict[str, list[str]] = {"liked": [], "disliked": []}
+    url = (csv_url or "").strip()
+    if not url or not url.startswith("http"):
+        return result
+    try:
+        resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=HTTP_TIMEOUT)
+        resp.raise_for_status()
+        text = resp.content.decode("utf-8", errors="replace")
+        reader = csv.DictReader(io.StringIO(text))
+        liked_seen: set[str] = set()
+        disliked_seen: set[str] = set()
+        rows = list(reader)
+        # Iterate from newest to oldest so recent preferences dominate
+        for row in reversed(rows):
+            if not isinstance(row, dict):
+                continue
+            norm_row = {str(k or "").strip().lower(): str(v or "").strip() for k, v in row.items()}
+            vote_raw = next((v for k, v in norm_row.items() if "voto" in k or "vote" in k), "")
+            title_raw = next((v for k, v in norm_row.items() if "titular" in k or "title" in k or "noticia" in k), "")
+            topic_raw = next((v for k, v in norm_row.items() if "tema" in k or "topic" in k), "")
+            if not vote_raw:
+                continue
+            label = f"{topic_raw} — {title_raw}".strip(" —") if topic_raw else title_raw
+            if not label:
+                continue
+            v_low = vote_raw.lower()
+            if v_low in ("mas", "más", "like", "up", "si", "sí") or "más" in v_low or "👍" in vote_raw:
+                if label.lower() not in liked_seen and len(result["liked"]) < max_items:
+                    liked_seen.add(label.lower())
+                    result["liked"].append(label[:140])
+            elif v_low in ("menos", "dislike", "down", "no") or "menos" in v_low or "👎" in vote_raw:
+                if label.lower() not in disliked_seen and len(result["disliked"]) < max_items:
+                    disliked_seen.add(label.lower())
+                    result["disliked"].append(label[:140])
+    except Exception as exc:
+        print(f"  [Café bombón feedback warn] No se pudo leer el CSV de votos: {exc}")
+    return result
 
 
 def fetch_youtea_videos(

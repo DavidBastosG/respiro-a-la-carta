@@ -29,6 +29,7 @@ from qa_validator import (
     sanitize_and_validate,
 )
 from sources import (
+    fetch_bombon_feedback,
     fetch_kinepolis_movies,
     fetch_madrid_weather,
     fetch_og_image,
@@ -465,6 +466,11 @@ def main() -> int:
         else DEFAULT_OPENROUTER_FREE_MODELS
     )
 
+    bombon_csv_url = os.environ.get("BOMBON_SHEET_CSV_URL", "").strip()
+    bombon_feedback = fetch_bombon_feedback(bombon_csv_url) if bombon_csv_url else {"liked": [], "disliked": []}
+    if bombon_csv_url:
+        print(f"  - café bombón feedback: {len(bombon_feedback['liked'])} 👍 / {len(bombon_feedback['disliked'])} 👎 votos cargados")
+
     # 2. Generate each origin in a focused, small call (avoids truncation & respects free tier)
     print("[2/4] Redactando bloques editoriales por origen...")
     all_news: list[dict[str, Any]] = []
@@ -476,6 +482,7 @@ def main() -> int:
             rss_items=rss_by_origin[origin],
             madrid_weather=madrid_weather if origin == "km0" else None,
             recent_headlines=history["seen_news_titles"],
+            bombon_feedback=bombon_feedback if origin == "importacion" else None,
         )
         res = call_llm_json(client, models, openrouter_key, openrouter_models, prompt, label=f"origin:{origin}")
         raw_block_news = res.get("news", [])

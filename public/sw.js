@@ -1,9 +1,10 @@
-const CACHE_NAME = 'respiro-a-la-carta-v10';
+const CACHE_NAME = 'respiro-a-la-carta-v11';
 const STATIC_ASSETS = [
   './',
   './index.html',
   './horroscopo.js?v=2',
   './datos-curiosos.js?v=2',
+  './bombon-config.js?v=1',
   './manifest.json?v=2',
   './icons/apple-touch-icon.png?v=2',
   './icons/icon-192.png?v=2',

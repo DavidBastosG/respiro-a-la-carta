@@ -111,6 +111,7 @@ def build_origin_prompt(
     rss_items: list[dict[str, str]],
     madrid_weather: dict[str, Any] | None = None,
     recent_headlines: list[str] | None = None,
+    bombon_feedback: dict[str, list[str]] | None = None,
 ) -> str:
     if origin == "origen" and rss_items:
         # Priorizar siempre cualquier noticia específica de Boiro dentro del lote enviado al redactor
@@ -159,6 +160,16 @@ IDs: `"nac-1"`, `"nac-2"`, ...
 """
     elif origin == "importacion":
         curiosite_topic = CURIOSITE_BY_WEEKDAY.get(weekday, CURIOSITE_BY_WEEKDAY[0])
+        fb = bombon_feedback or {}
+        liked_list = fb.get("liked") or []
+        disliked_list = fb.get("disliked") or []
+        fb_block = ""
+        if liked_list or disliked_list:
+            fb_block = f"""
+VOTOS REALES DE REBECA EN CAFÉ BOMBÓN (OBLIGATORIO RESPETARLOS):
+- 👍 QUIERE MÁS noticias como estas: {json.dumps(liked_list[:20], ensure_ascii=False)}
+- 👎 QUIERE MENOS / NO LE INTERESAN noticias como estas (EVITAR artistas, temas o formatos parecidos): {json.dumps(disliked_list[:20], ensure_ascii=False)}
+"""
         spec = f"""
 ORIGEN: `importacion` (De importación — Mundo + Secciones Especiales). Fecha: {date_full}.
 CUOTA OBLIGATORIA: Genera entre 9 y 12 tarjetas en total, ordenadas por relevancia y cubriendo OBLIGATORIAMENTE:
@@ -166,8 +177,8 @@ CUOTA OBLIGATORIA: Genera entre 9 y 12 tarjetas en total, ordenadas por relevanc
 - 1 tarjeta de `curiosite` (divulgación fascinante estilo Muy Interesante). TEMA DE HOY (rotación semanal): **{curiosite_topic}**. `moreContext: null`.
 - 0 o 1 tarjeta de `k-afe` (con `"origin": "cibercafe"`): SOLO si existe realmente algún estreno reciente o alguna serie/reality/programa coreano real en Netflix/HBO/Prime de temática afín (estrategia, juegos mentales, thriller psicológico o drama judicial) que le haya podido pasar por alto a Rebeca. **PROHIBIDO RECOMENDAR (YA VISTAS — NUNCA LAS PONGAS)**: *El juego del calamar* (*Squid Game*), *El plan del diablo* (*The Devil's Plan*), *The 8 Show*, *Así aprenderás* y *Tribunal de menores* (*Juvenile Justice*). Si hoy no hay ningún estreno real ni una recomendación distinta de verdad que merezca la pena, OMITE `k-afe` por completo (`sources: []`, `moreContext: null`).
 - 1 tarjeta de `te-rojo` (con `"origin": "cibercafe"`): recomendación concreta de documental o serie real de true crime / investigación criminal en Netflix/HBO/Prime (`sources: []`, `moreContext: null`).
-- 1 tarjeta de `cafe-bombon`: prensa rosa / creadores / actores / cantantes (CERO moda, belleza o maquillaje). Poner `hasBombonPoll: true` y `moreContext: null`.
-IDs: `"imp-1"`, `"imp-2"`, ...
+- 1 tarjeta de `cafe-bombon`: **PRIORIZA SIEMPRE creadores de contenido** (YouTube, TikTok, Twitch, streamers, podcasts, Instagram) conocidos en España sobre cantantes o actores poco conocidos. **CERO moda, modelos, belleza o maquillaje.** Incluye `hasBombonPoll: true`, `bombonTopic` (etiqueta corta, ej. `"Creadores de contenido"`, `"Streamers / Twitch"`, `"YouTube España"`) y `moreContext: null`.
+{fb_block}IDs: `"imp-1"`, `"imp-2"`, ...
 """
     else:
         raise ValueError(f"Unsupported origin: {origin}")

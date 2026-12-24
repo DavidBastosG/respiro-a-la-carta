@@ -80,6 +80,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          BOMBON_SHEET_CSV_URL: ${{ vars.BOMBON_SHEET_CSV_URL }}
         run: |
           ARGS="--out-dir public/data"
           if [ "${{ github.event.inputs.force_especialidad }}" = "true" ]; then

@@ -2186,6 +2186,7 @@
   <!-- ===================================================================== -->
   <script src="horroscopo.js?v=2"></script>
   <script src="datos-curiosos.js?v=2"></script>
+  <script src="bombon-config.js?v=1"></script>
   <script>
     window.__bootRespiroApp = function (DAILY_EDITION) {
       const SPAIN_SEASONS = {
@@ -2392,9 +2393,37 @@
       let cibercafeSubFilter = 'all';
       let shieldAmargo = false;
       let focusedArticleId = null;
-      let bombonVote = null;
-
-      try { bombonVote = localStorage.getItem('respiro_bombon_vote'); } catch (e) { bombonVote = null; }
+      let bombonVotes = {};
+      try {
+        const rawVotes = localStorage.getItem('respiro_bombon_votes_v2');
+        bombonVotes = rawVotes ? JSON.parse(rawVotes) : {};
+        if (!bombonVotes || typeof bombonVotes !== 'object') bombonVotes = {};
+      } catch (e) { bombonVotes = {}; }
+      function isBombonCloudConfigured() {
+        const cfg = window.RESPIRO_BOMBON_CONFIG;
+        return Boolean(cfg && cfg.formActionUrl && cfg.entryVote && cfg.entryTitle);
+      }
+      async function sendBombonVoteToCloud(voteVal, item) {
+        const cfg = window.RESPIRO_BOMBON_CONFIG;
+        if (!isBombonCloudConfigured()) return false;
+        try {
+          const fd = new URLSearchParams();
+          fd.append(cfg.entryVote, voteVal);
+          fd.append(cfg.entryTitle, String(item.shortTitle || item.longTitle || ''));
+          if (cfg.entryTopic) {
+            fd.append(cfg.entryTopic, String(item.bombonTopic || 'Café bombón'));
+          }
+          await fetch(cfg.formActionUrl, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+            body: fd.toString()
+          });
+          return true;
+        } catch (e) {
+          return false;
+        }
+      }
 
       const expandedOverrides = {};
       const revealedAmargo = {};
@@ -3231,19 +3260,26 @@
           </details>
         ` : '';
 
-        const bombonOptions = ['Creadores (YouTube/TikTok)', 'Música y giras', 'Actores y rodajes', 'Todo mezclado'];
-        const bombonPollHtml = item.hasBombonPoll ? `
+        const curBombonVote = bombonVotes[item.id] || null;
+        const bombonTopicLabel = item.bombonTopic ? ` · ${item.bombonTopic}` : '';
+        const bombonStatusHtml = curBombonVote
+          ? (isBombonCloudConfigured()
+              ? `<span class="text-xs font-semibold">✅ Enviado a tu lista de gustos (${curBombonVote === 'mas' ? '👍 más' : '👎 menos'})</span>`
+              : `<span class="text-xs font-semibold">📌 Guardado en este móvil (${curBombonVote === 'mas' ? '👍 más' : '👎 menos'}) · falta conectar tu Google Form</span>`)
+          : `<span class="text-xs theme-muted">¿Quieres más o menos noticias como esta?</span>`;
+        const bombonPollHtml = item.tag === 'cafe-bombon' ? `
           <div class="p-4 rounded-xl border theme-subtle space-y-2.5" style="border-color: var(--border-soft);">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <span class="text-xs font-bold uppercase tracking-wider" style="color: var(--accent);">🍬 Afina tu Café bombón</span>
-              ${bombonVote ? `<span class="text-xs font-semibold">✅ Preferencia guardada: <strong>${bombonVote}</strong></span>` : `<span class="text-xs theme-muted">¿Qué te apetece leer más aquí?</span>`}
+              <span class="text-xs font-bold uppercase tracking-wider" style="color: var(--accent);">🍬 Afina tu Café bombón${escapeAttr(bombonTopicLabel)}</span>
+              ${bombonStatusHtml}
             </div>
             <div class="flex flex-wrap gap-2">
-              ${bombonOptions.map((opt) => `
-                <button type="button" data-bombon-opt="${opt}" class="bombon-poll-btn px-3 py-1.5 rounded-lg text-xs font-semibold border transition-all cursor-pointer ${bombonVote === opt ? 'theme-accent-bg shadow-sm' : 'theme-card hover:opacity-90'}">
-                  ${opt}
-                </button>
-              `).join('')}
+              <button type="button" data-bombon-article="${safeId}" data-bombon-opt="mas" class="bombon-poll-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-all cursor-pointer ${curBombonVote === 'mas' ? 'theme-accent-bg shadow-sm' : 'theme-card hover:opacity-90'}">
+                👍 Más noticias como esta
+              </button>
+              <button type="button" data-bombon-article="${safeId}" data-bombon-opt="menos" class="bombon-poll-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-all cursor-pointer ${curBombonVote === 'menos' ? 'theme-accent-bg shadow-sm' : 'theme-card hover:opacity-90'}">
+                👎 Menos noticias como esta
+              </button>
             </div>
           </div>
         ` : '';
@@ -4281,10 +4317,16 @@
         });
 
         articlesContainer.querySelectorAll('.bombon-poll-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
+          btn.addEventListener('click', async () => {
+            const artId = btn.dataset.bombonArticle;
             const val = btn.dataset.bombonOpt;
-            bombonVote = val;
-            try { localStorage.setItem('respiro_bombon_vote', val); } catch (e) {}
+            if (!artId || !val) return;
+            bombonVotes[artId] = val;
+            try { localStorage.setItem('respiro_bombon_votes_v2', JSON.stringify(bombonVotes)); } catch (e) {}
+            const item = NEWS_DATA.find((n) => n && n.id === artId);
+            if (item && isBombonCloudConfigured()) {
+              await sendBombonVoteToCloud(val, item);
+            }
             renderCurrentSection();
           });
         });
