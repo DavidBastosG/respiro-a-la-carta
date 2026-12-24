@@ -1,9 +1,9 @@
 // RESPIRO A LA CARTA — Widget Periódico "Desayuno completo" para iPhone / iPad (Scriptable)
 // Compatible automáticamente con tamaño 2×2 (Pequeño) y 4×2 (Mediano).
-// Lee automáticamente cada día: https://davidbastosg.github.io/respiro-a-la-carta/data/latest.json
+// Lee automáticamente cada día: https://respiro-a-la-carta.vercel.app/data/latest.json
 // Rota automáticamente cada ~30 min entre las noticias más relevantes del día.
 
-const SITE_URL = "https://davidbastosg.github.io/respiro-a-la-carta/";
+const SITE_URL = "https://respiro-a-la-carta.vercel.app/";
 const DATA_URL = SITE_URL + "data/latest.json";
 
 // Paleta exacta del menú "Desayuno completo"

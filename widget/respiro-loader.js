@@ -1,5 +1,5 @@
 // RESPIRO A LA CARTA — Cargador automático (pegar 1 sola vez en Scriptable)
-const URL_WIDGET = "https://davidbastosg.github.io/respiro-a-la-carta/widget/respiro-widget.js";
+const URL_WIDGET = "https://respiro-a-la-carta.vercel.app/widget/respiro-widget.js";
 const fm = FileManager.local();
 const cache = fm.joinPath(fm.documentsDirectory(), "respiro-widget-cache.js");
 let code = null;
