@@ -1667,20 +1667,6 @@
       "price": "Entrada libre (consumición según puesto)",
       "cta": "🍽️ Ver horarios del mercado ↗",
       "url": "https://www.elcorteingles.es/"
-    },
-    {
-      "id": "esp-t6",
-      "tag": "de-temporada",
-      "subcat": "escape",
-      "cardType": "temporada",
-      "pill2": "🔒 Escape Room",
-      "title": "«Tras el espejo» — The Rombo Code",
-      "synopsis": "Misión de espionaje tecnológico e intriga donde los jugadores deben colarse en las oficinas de The White Cube para burlar sistemas de seguridad y desentrañar enigmas lógicos antes de 60 minutos.",
-      "why": "Misterio puro, puzzles mecánicos y cero sustos: sin actores ni temática de terror, pensada para exprimir la deducción y el trabajo en equipo en Chamberí.",
-      "place": "The Rombo Code (C/ de Meléndez Valdés, 18, Chamberí)",
-      "price": "Desde ~21,50 € por persona",
-      "cta": "🔒 Consultar disponibilidad ↗",
-      "url": "https://www.therombocode.es/"
     }
   ]
 }
