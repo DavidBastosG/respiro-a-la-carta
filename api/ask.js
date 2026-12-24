@@ -3,9 +3,10 @@ const DEFAULT_GEMINI_MODELS = [
 ];
 
 const DEFAULT_OPENROUTER_MODELS = [
+  'z-ai/glm-5.3:free',
+  'google/gemma-4-31b-it:free',
+  'prime-intellect/intellect-4:free',
   'openrouter/free',
-  'meta-llama/llama-3.3-70b-instruct:free',
-  'google/gemma-3-27b-it:free',
 ];
 
 const SYSTEM_INSTRUCTION = [
@@ -159,7 +160,7 @@ async function callOpenRouter(apiKey, models, userPrompt) {
             { role: 'user', content: userPrompt },
           ],
           temperature: 0.35,
-          max_tokens: 700,
+          max_tokens: 2048,
         }),
         signal: AbortSignal.timeout(25000),
       });
