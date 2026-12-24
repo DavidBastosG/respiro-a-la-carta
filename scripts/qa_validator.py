@@ -132,6 +132,52 @@ def is_generic_especialidad_card(item: dict[str, Any]) -> bool:
         return True
     return False
 
+BUREAUCRATIC_OPENER_RE = re.compile(
+    r"^\s*("
+    r"el\s+gobierno\s+en\s+funciones|"
+    r"el\s+consejo\s+de\s+ministros|"
+    r"la\s+audiencia\s+provincial|"
+    r"la\s+audiencia\s+nacional|"
+    r"el\s+tribunal\s+supremo\s+aclara|"
+    r"la\s+comisi[oó]n\s+europea\s+archiva|"
+    r"un\s+juzgado\s+de\s+lo\s+penal"
+    r")\b",
+    re.IGNORECASE,
+)
+
+COMPLEX_CASE_CONTEXT_RE = re.compile(
+    r"\b("
+    r"corrupci[oó]n|imputad[oa]|procesad[oa]|sumario|indulto|"
+    r"inhabilitaci[oó]n|audiencia\s+provincial|audiencia\s+nacional|"
+    r"juzgado\s+instructor|blanqueo|malversaci[oó]n|"
+    r"cohecho|prevaricaci[oó]n|causa\s+judicial|causa\s+contra|"
+    r"caso\s+['«\"][A-ZÁÉÍÓÚ]"
+    r")\b",
+    re.IGNORECASE,
+)
+
+DETENTION_OR_POLICE_RE = re.compile(
+    r"\b("
+    r"detenid[oa]s?|detener|detenci[oó]n|detenciones|detuvo|detuvieron|detienen|"
+    r"arrestad[oa]s?|arresto|arrestos|arrest[oó]|arrestaron|arrestan|"
+    r"desarticulan|desarticulad[oa]|desarticul[oó]|desarticulan|"
+    r"desmantelan|desmantelad[oa]|desmantel[oó]|"
+    r"incautan|incautaci[oó]n|incaut[oó]|redada|macrooperaci[oó]n|operaci[oó]n\s+antidroga"
+    r")\b",
+    re.IGNORECASE,
+)
+
+AMARGO_STRICT_EVENT_RE = re.compile(
+    r"\b("
+    r"asesinat[oa]s?|asesinad[oa]s?|matan|mataron|homicidi[oa]s?|"
+    r"mueren|muert[oa]s?|fallecen|cad[aá]ver|cuerpo\s+sin\s+vida|"
+    r"suicidi[oa]s?|desaparici[oó]n|desaparecid[oa]s?|tirote[oa]s?|"
+    r"guerra|bombardeo|artiller[ií]a|misil(?:es)?|ataque\s+a[eé]reo|"
+    r"explosi[oó]n\s+mortal|atentado|oriente\s+medio|gaza|israel|ucrania"
+    r")\b",
+    re.IGNORECASE,
+)
+
 VALID_NEWS_TAGS = {
     "cafe-amargo", "cafe-cortado", "bubble-tea", "cafe-americano",
     "cafe-espresso", "k-afe", "te-verde", "curiosite", "cafe-tiempo",
@@ -173,10 +219,28 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             warnings.append(f"Tag '{tag}' only allowed in km0 (found in {origin}) -> cafe-espresso")
             item["tag"] = "cafe-espresso"
 
+        # Enforce strict cafe-cortado vs cafe-amargo boundary:
+        # All detentions/arrests/police takedowns MUST be cafe-cortado, never cafe-amargo.
+        if tag == "cafe-amargo":
+            amargo_title = f"{item.get('shortTitle', '')} {item.get('longTitle', '')}"
+            amargo_summary = str(item.get("shortSummary") or "")
+            if DETENTION_OR_POLICE_RE.search(f"{amargo_title} {amargo_summary}") and not AMARGO_STRICT_EVENT_RE.search(amargo_title):
+                warnings.append(f"Re-tagged detention/police news from cafe-amargo to cafe-cortado: {item.get('shortTitle', '?')[:70]}")
+                item["tag"] = "cafe-cortado"
+                tag = "cafe-cortado"
+
         # Always route K-afé, Té rojo, and YouTea into Cibercafé
         if tag in ("k-afe", "te-rojo", "youtea"):
             item["origin"] = "cibercafe"
             origin = "cibercafe"
+
+        # Always route specific Boiro news into De origen (Galicia)
+        if tag not in ("cafe-tiempo", "cafe-urbano", "k-afe", "te-rojo", "youtea") and origin != "origen":
+            boiro_haystack = f"{item.get('shortTitle', '')} {item.get('longTitle', '')} {item.get('shortSummary', '')}"
+            if re.search(r"\bboiro\b", boiro_haystack, re.IGNORECASE):
+                warnings.append(f"Routed Boiro news from '{origin}' to 'origen': {item.get('shortTitle', '?')[:70]}")
+                item["origin"] = "origen"
+                origin = "origen"
 
         # Drop YouTube Shorts from YouTea
         if tag == "youtea":
@@ -187,8 +251,8 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
                 if isinstance(src, dict)
             ]
             yt_text = f"{yt.get('title', '')} {item.get('shortTitle', '')}"
-            if any("/shorts/" in u.lower() for u in yt_urls) or re.search(r"(?:^|\s)#shorts?\b", yt_text, re.IGNORECASE):
-                warnings.append(f"Dropped YouTube Short from YouTea: {item.get('shortTitle', '?')}")
+            if any(p in u.lower() for u in yt_urls for p in ("/shorts/", "/reel/", "/reels/")) or re.search(r"(?:^|\s)#(?:shorts?|reels?)\b", yt_text, re.IGNORECASE):
+                warnings.append(f"Dropped YouTube Short/Reel from YouTea: {item.get('shortTitle', '?')}")
                 continue
 
         # Drop K-afé recommendations for example series Rebeca has already seen
@@ -264,6 +328,18 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
         item.setdefault("longLead", item["shortSummary"])
         if not isinstance(item.get("longParagraphs"), list) or not item["longParagraphs"]:
             item["longParagraphs"] = [item["shortSummary"]]
+
+        # Soft readability & context QA warnings (non-destructive)
+        if tag not in ("cafe-tiempo", "youtea", "k-afe", "te-rojo", "cafe-bombon"):
+            st = str(item.get("shortTitle") or "")
+            if BUREAUCRATIC_OPENER_RE.search(st):
+                warnings.append(f"Editorial style: bureaucratic opener in shortTitle ({item.get('id', idx)}): {st[:80]}")
+            joined_body = " ".join(str(p) for p in item.get("longParagraphs", []))
+            if COMPLEX_CASE_CONTEXT_RE.search(f"{st} {item.get('longTitle', '')} {joined_body}"):
+                if not item.get("beginnerBox"):
+                    warnings.append(f"Editorial context: judicial/corruption item missing beginnerBox ({item.get('id', idx)})")
+                if not re.search(r"de\s+qu[eé]\s+va|desde\s+el\s+principio|desde\s+cero|c[oó]mo\s+empez[oó]|el\s+origen\s+del\s+caso", joined_body, re.IGNORECASE):
+                    warnings.append(f"Editorial context: judicial/corruption item missing inline background subhead ({item.get('id', idx)})")
 
         cleaned_news.append(item)
 

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 from typing import Any
 
 EXCLUDED_POLITICIANS = [
@@ -27,18 +28,51 @@ CURIOSITE_BY_WEEKDAY = {
 
 COMMON_EDITORIAL_RULES = """
 Eres el redactor jefe de «RESPIRO A LA CARTA», diario digital matinal exclusivo para Rebeca.
-TONO: Periodístico, riguroso, profundo, claro, ameno y pausado. Cero sensacionalismo y cero clickbait.
+TU MISIÓN EDITORIAL: Escribir un periódico real que **dé gusto leer y en el que de verdad se entere de todo**, partiendo de un **nivel básico** para que cada día vaya ganando cultura general sin aburrirse jamás ni sentirse perdida.
+
+ESTILO, GANCHO Y LENGUAJE FACTIBLE (OBLIGATORIO):
+1. **Estilo de periódico vivo y cercano (CERO tono de boletín oficial o abogado):**
+   - Imagina una mezcla entre una buena crónica de domingo, *BBC Mundo* y *El Orden Mundial*: riguroso y bien escrito como un periódico de verdad, pero en español claro, ágil, humano y con ritmo.
+   - Usa voz activa, frases directas y verbos con fuerza. PROHIBIDO redactar como un teletipo administrativo o una nota de prensa del BOE.
+   - ❌ EVITA abrir titulares o primeros párrafos con sujetos burocráticos secos: «El Consejo de Ministros en funciones aprueba...», «La Audiencia Provincial de Madrid dicta una resolución...», «La Comisión Europea archiva el procedimiento de infracción...», «Un juzgado de lo Penal impone...».
+   - ✅ EN SU LUGAR, abre por lo que le importa a una persona normal: el conflicto, la consecuencia humana, el giro sorprendente o la pregunta que despierta curiosidad.
+
+2. **Titulares con gancho real (NO clickbait vacío, NO aburrimiento):**
+   - Prohibido el clickbait engañoso («No creerás lo que pasó...»), pero igual de prohibido el titular sopífero y lleno de jerga.
+   - Un buen titular resume el hecho con chispa, deja claro **quién/qué y por qué importa**, y se entiende SIN haber leído las noticias ayer.
+   - Si mencionas un caso judicial, una polémica o una ley, **nunca sueltes solo su nombre en clave** (ej. «caso Bar España», «causa de Begoña Gómez», «Ley LÍDER», «caso AP-9»): añade siempre en 2–5 palabras qué es o qué está en juego.
+   - Ejemplos reales de transformación:
+     * ❌ ABURRIDO/OPACO: «La Audiencia Provincial de Madrid detecta “deficiencias” en la causa de Begoña Gómez y ordena filtrar pruebas antes del jurado»
+     * ✅ CON GANCHO Y CLARO: «Freno al posible juicio a Begoña Gómez: por qué un tribunal obliga a limpiar el sumario antes de sentar al jurado»
+     * ❌ ABURRIDO/OPACO: «El Gobierno en funciones aprueba un indulto parcial al exfiscal general Álvaro García Ortiz; oposición y acusación anuncian recursos»
+     * ✅ CON GANCHO Y CLARO: «El Gobierno perdona casi toda la sanción al exfiscal general condenado por filtrar datos fiscales: qué hizo y por qué arde el debate»
+     * ❌ ABURRIDO/OPACO: «Condenas de hasta 14 años y cuatro meses de prisión por difundir el bulo del “caso Bar España”»
+     * ✅ CON GANCHO Y CLARO: «Hasta 14 años de cárcel por inventarse una trama criminal durante décadas: cae la mayor mentira de internet en España»
+     * ❌ ABURRIDO/OPACO: «El Gobierno en funciones prorroga el escudo social y la moratoria contable para unas 80.000 empresas»
+     * ✅ CON GANCHO Y CLARO: «Prórroga de última hora para evitar cierres y desahucios: cómo te afecta que se amplíen las ayudas y el respiro contable a 80.000 empresas»
+     * ❌ ABURRIDO/OPACO: «La Comisión Europea archiva el expediente de contaminación y evita una multa a España gracias a la mejora del aire en Madrid y Barcelona»
+     * ✅ CON GANCHO Y CLARO: «Madrid y Barcelona esquivan una multa europea por el aire sucio… pero en 2030 vuelve el examen más duro»
+
+3. **Regla de Oro: CERO conocimientos previos (generar cultura general paso a paso):**
+   - Asume siempre que Rebeca es lista y curiosa, pero **NO sigue la actualidad política ni judicial a diario**. NUNCA hables como si «todo el mundo ya supiera de qué va».
+   - **CONTEXTO OBLIGATORIO DENTRO DEL ARTÍCULO** (no solo escondido en el desplegable): siempre que una noticia trate de un **caso de corrupción, juicio, imputación, indulto, escándalo, conflicto largo, polémica política que viene de atrás o normativa compleja**, incluye obligatoriamente en `longParagraphs` un ladillo específico (por ejemplo: `<h4 class="article-subhead">De qué va esto (si te perdiste el principio)</h4>` o `<h4 class="article-subhead">El caso explicado desde cero</h4>`) que responda en 3–5 frases claras y sin rodeos:
+     1) **Quiénes son** los protagonistas (en palabras normales, qué cargo tenían o por qué salen en las noticias).
+     2) **Cuándo y cómo empezó** todo.
+     3) **De qué se les acusa / qué se discute** exactamente (y qué responde la otra parte, con neutralidad).
+     4) **Qué significa lo de hoy** (en qué punto deja el caso o qué pasa ahora).
+   - Y cierra siempre que tenga sentido con una mini-sección práctica (`<h4 class="article-subhead">Por qué importa (y qué puede pasar ahora)</h4>`) para que se lleve una idea clara y útil.
+
+4. **Traducción inmediata de la jerga (en la propia frase):**
+   - NUNCA sueltes palabras de juzgado, hacienda o economía sin traducirlas ahí mismo con naturalidad: *indulto*, *inhabilitación*, *expurgar pruebas*, *sumario*, *secreto de sumario*, *delito de revelación de secretos*, *moratoria contable*, *escudo antiopas*, *facilidad de depósito*, *puntos básicos*, *PGOU*, *valor límite*, *control de tensión*, *diligencias*, *concesión administrativa*, *prima de riesgo*, etc.
+   - Mantén el término exacto para que Rebeca aprenda el vocabulario real del periódico, pero **explícalo al vuelo en español normal** (ej. «expurgar el sumario —es decir, sacar del expediente los papeles que la ley no deja enseñar al jurado—»).
+   - No omitas ni infantilices conceptos complejos reales (economía, ciencia, IA, criptografía, espacio, derecho): hazlos comprensibles con ejemplos cotidianos, como un buen profesor que nunca subestima a su alumna.
 
 NEUTRALIDAD POLÍTICA ESTRICTA (CONTRASTE MULTIFUENTE OBLIGATORIO):
 - Analiza el sesgo o línea editorial ideológica de cada medio incluido en el lote RSS antes de redactar.
 - Cuando varios medios cubran el mismo acontecimiento desde ángulos distintos, contrasta las perspectivas contrapuestas y sintetiza los hechos comprobables comunes.
-- Elimina adjetivos valorativos, etiquetas partidistas y marcos propagandísticos tanto de izquierda como de derecha.
-- Separa siempre con claridad los hechos verificados de las opiniones, acusaciones o declaraciones políticas (atribuyendo siempre quién dice qué).
+- Hacer las noticias más interesantes y claras NO significa tomar partido: elimina adjetivos valorativos, etiquetas partidistas y marcos propagandísticos tanto de izquierda como de derecha.
+- Separa siempre con claridad los hechos verificados de las opiniones, acusaciones o declaraciones políticas (atribuyendo siempre quién dice qué: «la acusación sostiene…», «la defensa responde…»).
 - Mantén un tono estrictamente neutral, realista, ponderado y sin ideología política propia.
-
-RIGOR Y CLARIDAD NIVEL A1 EN CONCEPTOS COMPLEJOS:
-- NUNCA omitas, escondas ni infantilices conceptos complejos reales (economía, ciencia, tecnología, IA, criptografía, espacio, física cuántica, matemáticas complejas o derecho, p. ej. *ecuaciones postcuánticas*, *facilidad de depósito*, *ARN mensajero*).
-- Mantén siempre el término exacto y real dentro del relato periodístico e integra una aclaración breve y natural de nivel principiante (A1) en la propia frase cuando fluya bien, o utiliza `moreContext` para matices propios de la noticia (las definiciones profundas independientes se enlazarán además automáticamente desde el Glosario A1).
 
 PROHIBICIONES ABSOLUTAS:
 1. CERO fútbol y CERO deportes en ninguna sección.
@@ -50,15 +84,19 @@ PROHIBICIONES ABSOLUTAS:
 7. Prohibido inventar URLs: en `sources` usa ÚNICAMENTE las URLs exactas de los artículos que te paso en el contexto. Si no hay URL verificada para un ítem (p. ej. K-afé o Té rojo), deja `sources: []`. Nunca enlaces a Netflix, HBO/Max o Prime Video.
 8. En `whoIsWho`, NUNCA incluyas a estos 7 políticos: Isabel Díaz Ayuso, Santiago Abascal, Alberto Núñez Feijóo, Pedro Sánchez, Ada Colau, Irene Montero, Pablo Iglesias.
 
+FRONTERA ESTRICTA `cafe-cortado` vs `cafe-amargo` (PROHIBIDO CONFUNDIRLAS):
+- `cafe-cortado`: TODAS las **detenciones, arrestos, órdenes de detención, redadas, desarticulaciones de bandas o tramas, incautaciones, operaciones antidroga e intervenciones de Policía / Guardia Civil / Vigilancia Aduanera**. NUNCA pongas una detención ni una operación policial en `cafe-amargo`.
+- `cafe-amargo`: ÚNICAMENTE **guerras, conflictos armados, atentados, bombardeos, asesinatos, homicidios, muertes violentas, tiroteos, desapariciones, suicidios, armamento y Oriente Medio**. NUNCA usar `cafe-amargo` para detenciones, huelgas, borrascas, política ni problemas sociales.
+
 ESTÁNDAR DE REDACCIÓN DUAL (OBLIGATORIO en cada noticia):
-- shortTitle: Titular completo y autosuficiente.
-- shortSummary: 1 párrafo concreto y directo (40–60 palabras) con el dato clave.
-- longTitle: Titular largo periodístico.
-- longLead: Entradilla periodística de 1–2 frases potentes.
-- longParagraphs: Array de 3 a 5 párrafos extensos de periódico con ladillos internos usando `<h4 class="article-subhead">Subtítulo</h4>` al inicio de 1–2 párrafos. (EXCEPCIÓN: en `cafe-tiempo`, solo 1–2 párrafos breves y prácticos sin ladillos).
-- beginnerBox: `{ "title": "...", "text": "..." }` obligatorio en geopolítica, conflictos, instituciones complejas o ciencia avanzada; si no aplica, `null`.
-- whoIsWho: Array opcional `[{ "name", "role", "desc", "wiki" }]` (solo figuras relevantes que aporten contexto; si no aplica, `[]`).
-- moreContext: HTML con `<p><strong>...</strong> ...</p>` SOLO si aporta datos ocultos o conceptos técnicos/jurídicos/médicos explicados a nivel sencillo; en noticias sencillas o cerradas poner `null`.
+- shortTitle: Titular con gancho inteligente y 100 % comprensible desde cero (sin siglas ni casos sin explicar).
+- shortSummary: 1 párrafo ágil y concreto (45–75 palabras) que responda **qué ha pasado hoy + de qué iba este caso/tema + por qué importa**, en español llano.
+- longTitle: Titular de periódico atractivo, con ritmo y gancho editorial (siempre veraz y neutral).
+- longLead: Entradilla de 1–2 frases potentes que enganchen y te sitúen al instante sin jerga.
+- longParagraphs: Array de 4 a 6 párrafos amenos, claros y con ritmo de periódico, divididos con ladillos `<h4 class="article-subhead">Subtítulo con gancho</h4>`. Si el tema viene de atrás (corrupción, juicio, caso judicial, conflicto, política, reforma), UNO de esos ladillos DEBE ser la explicación desde cero («De qué va esto...» / «Cómo empezó todo»). (EXCEPCIÓN: en `cafe-tiempo`, solo 1–2 párrafos breves y prácticos sin ladillos).
+- beginnerBox: `{ "title": "...", "text": "..." }` OBLIGATORIO en: **corrupción, juicios, casos judiciales, indultos, polémicas políticas complejas, impuestos/pensiones/economía, geopolítica, conflictos, instituciones (CGPJ, Supremo, BCE, ONU, UE, etc.) o ciencia avanzada**. Redáctalo como una mini-lección de cultura general (2–4 frases cristalinas, ejemplo cotidiano si ayuda). Si de verdad es un suceso simple o cultura ligera, `null`.
+- whoIsWho: Array `[{ "name", "role", "desc", "wiki" }]` (muy útil para situar a jueces, fiscales, políticos menos conocidos, empresarios o expertos; explica en `desc` por qué sale hoy y de qué caso viene; excluye siempre a los 7 políticos prohibidos).
+- moreContext: HTML con `<p><strong>...</strong> ...</p>` SOLO si aporta datos extra, cronología breve o conceptos técnicos/jurídicos/médicos explicados en lenguaje cotidiano; en noticias sencillas o cerradas poner `null`.
 - hasBombonPoll: `false` (solo `true` en la tarjeta principal de `cafe-bombon`).
 - sources: `[{ "name": "Medio — Titular breve", "url": "https://..." }]`.
 
@@ -72,8 +110,22 @@ def build_origin_prompt(
     weekday: int,
     rss_items: list[dict[str, str]],
     madrid_weather: dict[str, Any] | None = None,
+    recent_headlines: list[str] | None = None,
 ) -> str:
+    if origin == "origen" and rss_items:
+        # Priorizar siempre cualquier noticia específica de Boiro dentro del lote enviado al redactor
+        boiro_first = [it for it in rss_items if re.search(r"\bboiro\b", f"{it.get('title', '')} {it.get('summary', '')}", re.IGNORECASE)]
+        rest_items = [it for it in rss_items if it not in boiro_first]
+        rss_items = boiro_first + rest_items
     items_json = json.dumps(rss_items[:40], ensure_ascii=False, indent=1)
+    recent_block = ""
+    if recent_headlines:
+        recent_json = json.dumps(recent_headlines[:60], ensure_ascii=False, indent=1)
+        recent_block = f"""
+ANTI-REPETICIÓN ESTRICTA (NOTICIAS YA PUBLICADAS EN LOS DÍAS ANTERIORES — PROHIBIDO REPETIRLAS):
+NO vuelvas a incluir ninguna de estas noticias (ni aunque hoy salga en otro medio distinto), salvo `cafe-tiempo` que siempre es del día. Elige siempre historias frescas y distintas de la lista RSS de hoy:
+{recent_json}
+"""
 
     if origin == "km0":
         weather_json = json.dumps(madrid_weather or {}, ensure_ascii=False)
@@ -92,13 +144,16 @@ IDs: `"km0-1"`, `"km0-2"`, ... y `"km0-tiempo"` para la del tiempo.
         spec = f"""
 ORIGEN: `origen` (De origen — Galicia). Fecha: {date_full}.
 CUOTA OBLIGATORIA: Genera entre 5 y 6 noticias reales de Galicia (combinando fuentes de toda la prensa gallega: La Voz de Galicia, Faro de Vigo, El Correo Gallego, La Opinión A Coruña, El Progreso, Diario de Pontevedra, La Región, Atlántico Diario y Europa Press Galicia; cubriendo operaciones policiales/antidroga con `cafe-cortado`, política gallega, sanidad/ciencia, economía/infraestructuras y actualidad de las cuatro provincias), ordenadas de mayor a menor relevancia.
+FOCO ESPECIAL EN BOIRO (O BARBANZA): Si en el lote RSS aparece alguna noticia específica relevante de **Boiro** (NO deportes/fútbol), inclúyela OBLIGATORIAMENTE dentro de `origen` (con su propia tarjeta individual, aunque sea más local). Si hay más de una noticia distinta de Boiro relevante, puedes incluir hasta 1–2 tarjetas extra superando la cuota base.
+RECORDATORIO DE GANCHO Y CONTEXTO: Si mencionas un caso histórico o local (ej. accidente de Angrois, autopista AP-9, narcos gallegos, plagas, infraestructuras), explica brevemente en la propia noticia qué ocurrió y por qué sigue importando, sin dar por hecho que la lectora se acuerda.
 Etiquetas permitidas: `cafe-mezcla`, `cafe-cortado`, `cafe-amargo`, `cafe-espresso`, `te-verde`, `te-economico`, `cafe-maquina`. (NO usar `cafe-urbano` ni `cafe-tiempo`).
 IDs: `"ori-1"`, `"ori-2"`, ...
 """
     elif origin == "nacional":
         spec = f"""
 ORIGEN: `nacional` (Tueste nacional — España). Fecha: {date_full}.
-CUOTA OBLIGATORIA: Genera entre 6 y 8 noticias reales de portada nacional española (gobierno/tribunales, operaciones de Guardia Civil/Policía con `cafe-cortado`, vivienda/impuestos/luz/huelgas con `cafe-espresso`, economía nacional con `te-economico`, ciencia/sanidad con `te-verde`, sucesos graves con `cafe-amargo`), ordenadas de mayor a menor relevancia.
+CUOTA OBLIGATORIA: Genera entre 6 y 8 noticias reales de portada nacional española (gobierno/tribunales/corrupción, operaciones de Guardia Civil/Policía con `cafe-cortado`, vivienda/impuestos/luz/huelgas con `cafe-espresso`, economía nacional con `te-economico`, ciencia/sanidad con `te-verde`, sucesos graves con `cafe-amargo`), ordenadas de mayor a menor relevancia.
+RECORDATORIO CRÍTICO EN `nacional`: Aquí suelen aparecer casos de corrupción, juicios, imputaciones, indultos, reformas legales y siglas (CGPJ, Supremo, Audiencia Nacional, TEAC, IRPF...). **PROHIBIDO dar nada por sabido**: en CADA noticia de tribunales, corrupción o política continuada incluye dentro de `longParagraphs` un bloque «De qué va esto (desde el principio)» (quién es quién, cómo empezó, qué se acusa/discute, en qué punto está hoy) + `beginnerBox` explicando el concepto legal/institucional clave en lenguaje cotidiano + titular con gancho real que deje clara la historia.
 Etiquetas permitidas: `cafe-mezcla`, `cafe-cortado`, `cafe-amargo`, `cafe-espresso`, `te-verde`, `te-economico`, `cafe-maquina`.
 IDs: `"nac-1"`, `"nac-2"`, ...
 """
@@ -107,7 +162,7 @@ IDs: `"nac-1"`, `"nac-2"`, ...
         spec = f"""
 ORIGEN: `importacion` (De importación — Mundo + Secciones Especiales). Fecha: {date_full}.
 CUOTA OBLIGATORIA: Genera entre 9 y 12 tarjetas en total, ordenadas por relevancia y cubriendo OBLIGATORIAMENTE:
-- 5 a 6 noticias internacionales/ciencia/tech/economía global (`cafe-amargo` solo conflictos/guerras, `cafe-americano` EE. UU./América, `bubble-tea` cumbres/ONU/tendencias globales, `te-economico`, `te-verde`, `cafe-maquina`).
+- 5 a 6 noticias internacionales/ciencia/tech/economía global (`cafe-amargo` SOLO guerras/conflictos armados/atentados/muertes violentas/Oriente Medio — nunca detenciones ni arrestos, que van en `cafe-cortado` —; `cafe-americano` EE. UU./América; `bubble-tea` cumbres/ONU/tendencias globales; `te-economico`, `te-verde`, `cafe-maquina`).
 - 1 tarjeta de `curiosite` (divulgación fascinante estilo Muy Interesante). TEMA DE HOY (rotación semanal): **{curiosite_topic}**. `moreContext: null`.
 - 0 o 1 tarjeta de `k-afe` (con `"origin": "cibercafe"`): SOLO si existe realmente algún estreno reciente o alguna serie/reality/programa coreano real en Netflix/HBO/Prime de temática afín (estrategia, juegos mentales, thriller psicológico o drama judicial) que le haya podido pasar por alto a Rebeca. **PROHIBIDO RECOMENDAR (YA VISTAS — NUNCA LAS PONGAS)**: *El juego del calamar* (*Squid Game*), *El plan del diablo* (*The Devil's Plan*), *The 8 Show*, *Así aprenderás* y *Tribunal de menores* (*Juvenile Justice*). Si hoy no hay ningún estreno real ni una recomendación distinta de verdad que merezca la pena, OMITE `k-afe` por completo (`sources: []`, `moreContext: null`).
 - 1 tarjeta de `te-rojo` (con `"origin": "cibercafe"`): recomendación concreta de documental o serie real de true crime / investigación criminal en Netflix/HBO/Prime (`sources: []`, `moreContext: null`).
@@ -120,7 +175,7 @@ IDs: `"imp-1"`, `"imp-2"`, ...
     return f"""{COMMON_EDITORIAL_RULES}
 
 {spec}
-
+{recent_block}
 ARTÍCULOS REALES DE HOY (usa sus datos y URLs exactas en `sources`):
 {items_json}
 
@@ -178,11 +233,12 @@ REGLA DE ORO ANTI-GENÉRICOS (ESTRICTO E INNEGOCIABLE):
   3. Si tampoco existe ninguna tarjeta concreta vigente para esa subcategoría, OMITE esa subcategoría por completo (es mejor 0 tarjetas que una tarjeta genérica).
 
 ESTRUCTURA POR CATEGORÍA:
-1. **Cine (`tag: "el-capricho"`, `subcat: "cine"`, `cardType: "cine"`) — Mínimo 8 películas** adultas/jóvenes-adultos (NUNCA infantiles) en Kinépolis Madrid Ciudad de la Imagen.
-   - Prioriza las películas extraídas de Kinépolis abajo; si la lista viene vacía o corta, usa estrenos actuales reales en cartelera de España (con `url: "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"`).
-   - Incluye `formatLabel` (ej. `"VOSE · VIP"` o `"4DX · IMAX"`), `formatStyle` (ej. `"background-color:#4a232b;color:#ffb4bc;"`), `title`, `synopsis`, `why`, `cta: "🍿 Ver pases en Kinépolis ↗"`, `url`.
+1. **Cine (`tag: "el-capricho"`, `subcat: "cine"`, `cardType: "cine"`) — Mínimo 8 películas** adultas/jóvenes-adultos (NUNCA infantiles ni dibujos animados para niños) en cartelera esta semana en España / Kinépolis Madrid Ciudad de la Imagen.
+   - **PRIORIZA SIEMPRE LOS ESTRENOS MÁS RECIENTES** de la lista de películas detectadas abajo (ordenada por fecha de estreno más nueva). NO mantengas semanas enteras las mismas películas antiguas si hay estrenos nuevos en la lista.
+   - Incluye `formatLabel` (ej. `"ESTRENO · VOSE"` o `"4DX · IMAX"`), `formatStyle` (ej. `"background-color:#4a232b;color:#ffb4bc;"`), `title`, `synopsis`, `why`, `cta: "🍿 Ver pases en Kinépolis ↗"`, `url: "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"` (o el enlace exacto de `kinepolis.es` si viene en la lista).
    - **NUNCA incluyas `place` ni `price` en tarjetas de cine.**
 2. **Teatro, Musicales y Circo (`tag: "el-capricho"`, `subcat: "teatro"` o `"circo"`, `cardType: "stage"`) — Hasta 6 espectáculos concretos adultos** en Madrid (NUNCA infantiles, NUNCA tarjetas genéricas).
+   - **Revisa cada día la AGENDA Y OCIO DE MADRID (RSS) abajo:** si aparece un estreno o espectáculo nuevo real, inclúyelo en lugar de repetir siempre los mismos. Solo repite espectáculos de `CARTELERA VIGENTE` si siguen activos y no hay suficientes novedades concretas esa semana.
    - `pill2`: `"🎭 Musical"`, `"🎭 Teatro"` o `"🎪 Circo"`.
    - `title`: Nombre EXACTO de la obra o musical (ej. `"La Familia Addams, el musical"`, `"SIX, el Musical"`).
    - `synopsis`: Explica claramente el **género** (comedia, musical, thriller teatral, drama, circo...) y **de qué trata la obra/trama** con detalle (2–3 frases).
@@ -195,13 +251,13 @@ ESTRUCTURA POR CATEGORÍA:
    - **Escape Room (`subcat: "escape"`)**: **SOLO** si hay un estreno real o una sala concreta en Madrid especialmente interesante por su temática (con nombre propio exacto de la sala y de la empresa). **PROHIBIDO** poner tarjetas genéricas tipo «Salas de escape en Madrid» o «Salas de tensión e ingenio» sin concretar. Afina estrictamente con los gustos personales de Rebeca: **investigación, crimen, asesinos, tensión (SIN miedo, SIN terror, SIN sustos y SIN actores en vivo), Harry Potter / magia, o ingenio con tecnología**. En `synopsis` explica la temática/trama y mecánica; en `why` por qué encaja con sus gustos; en `place` el local concreto en Madrid; en `price` el precio aproximado por persona. **Si hoy no hay ninguna novedad ni sala concreta realmente interesante con estas características, OMITE `subcat: "escape"` por completo (0 tarjetas).**
    - **Gastronómico (`subcat: "gastro"`)**: SOLO eventos, mercados, pop-ups o propuestas gastronómicas concretas con nombre propio real (NUNCA rutas genéricas). Explica qué es (`synopsis`), por qué le puede gustar a Rebeca (`why`), dónde es exactamente (`place`) y precio aproximado (`price`). Si no hay novedad concreta ni vigente, NO pongas tarjeta de `gastro`.
 
-PELÍCULAS DETECTADAS EN KINÉPOLIS CIUDAD DE LA IMAGEN:
+PELÍCULAS EN CARTELERA ACTUAL (ordenadas de estreno más reciente a menos reciente — prioriza las nuevas y descarta infantiles):
 {movies_json}
 
-AGENDA Y OCIO DE MADRID (RSS):
+AGENDA Y OCIO DE MADRID (RSS — revisa siempre si hay estrenos nuevos de teatro, musicales, circo o planes de temporada):
 {leisure_json}
 
-CARTELERA VIGENTE DE LA SEMANA (reutilizable si no hay novedades concretas en esa subcategoría; descarta cualquier tarjeta genérica):
+CARTELERA VIGENTE ANTERIOR (SOLO reutilizable si NO hay estrenos ni espectáculos nuevos suficientes en esa subcategoría; descarta cualquier tarjeta genérica):
 {prev_json}
 
 ESQUEMA DE RESPUESTA JSON:
@@ -240,11 +296,12 @@ def build_keys_and_charts_prompt(date_full: str, all_news: list[dict[str, Any]])
 
     return f"""Eres el editor de portada de «RESPIRO A LA CARTA» ({date_full}).
 A partir de las noticias ya redactadas hoy, genera:
-1. `threeKeys`: Exactamente 3 claves ejecutivas de 1 frase (lectura en 30 segundos):
+1. `threeKeys`: Exactamente 3 claves ejecutivas de 1 frase con gancho y en español llano (lectura en 30 segundos, cero jerga burocrática y cero casos o siglas sin explicar):
    - `"1. Madrid (Km 0)"`
    - `"2. España (Tueste nacional)"`
    - `"3. Mundo (De importación)"`
 2. `charts`: Entre 2 y 3 gráficos reales basados ÚNICAMENTE en cifras mencionadas en las noticias de hoy (no inventes estadísticas; si una noticia tiene cifras comparables, úsalas). Cada gráfico debe indicar el `newsId` de la noticia a la que se asocia.
+3. `funFact`: 1 dato curioso REAL, verificado y sorprendente del estilo «¡hala, qué chulo!» que despierte la curiosidad con el primer café (cifras asombrosas sobre el mundo, el cuerpo humano, animales, espacio, naturaleza o historia insólita — p. ej. nacimientos por segundo, sentido del olfato de los perros, ecolocalización de los murciélagos, velocidad de la luz). PROHIBIDO inventar cifras; si dudas de una cifra exacta, usa otra completamente segura y comprobada. Incluye siempre una analogía cotidiana en `analogy`.
 
 NOTICIAS DE HOY:
 {compact_json}
@@ -256,6 +313,14 @@ DEVUELVE ÚNICAMENTE JSON VÁLIDO:
     {{"originLabel": "2. España (Tueste nacional)", "text": "..."}},
     {{"originLabel": "3. Mundo (De importación)", "text": "..."}}
   ],
+  "funFact": {{
+    "category": "Animales asombrosos",
+    "emoji": "🦇",
+    "stat": "120 dB",
+    "headline": "Titular curioso de 1 frase con gancho",
+    "text": "Explicación clara de 2–3 frases que haga clic en la cabeza.",
+    "analogy": "Es como..."
+  }},
   "charts": {{
     "chartEjemplo1": {{
       "newsId": "km0-1",

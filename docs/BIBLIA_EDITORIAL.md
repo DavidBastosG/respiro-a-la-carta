@@ -7,7 +7,8 @@
 ## 1\. Identidad, Tono y Prohibiciones Absolutas
 
 * **Cabecera:** *RESPIRO A LA CARTA — Actualidad recién hecha, exclusiva para Rebeca. Lo que hay que saber hoy, a sorbos y sin prisas.*  
-* **Tono periodístico:** Riguroso, profundo, claro, ameno y pausado. Evitar el sensacionalismo, el ruido y los titulares clickbait vacíos.  
+* **Tono periodístico (con gancho, cercano y de nivel básico):** Estilo de periódico real de calidad, pero **vivo, interesante y fácil de entender** (en la línea de *BBC Mundo*, *El Orden Mundial* o una buena crónica dominical). **Cero tono de boletín oficial, teletipo o abogado** y cero titulares sopíferos. Se busca **gancho periodístico inteligente** (despertar curiosidad real y contar qué está en juego), sin caer nunca en el *clickbait* engañoso ni en el sensacionalismo.  
+* **Regla de oro «Cero conocimientos previos» (construir cultura general paso a paso):** Asumir siempre un nivel básico en política, derecho, economía y actualidad continuada. Nunca hablar como si «todo el mundo ya supiera de qué va» un caso de corrupción, juicio, indulto, polémica o ley antigua. Cada vez que una noticia arrastre historia previa, incluir **dentro del propio cuerpo del artículo** una explicación breve y clara desde cero (*quiénes son, cómo empezó, qué se discute y qué significa lo de hoy*) y traducir al vuelo cualquier término técnico o jurídico en español normal.  
 * **Neutralidad política estricta (contraste multifuente):** Antes de redactar, analizar el sesgo ideológico de cada diario presente en el lote RSS, contrastar perspectivas contrapuestas cuando varios medios cubren el mismo hecho, eliminar adjetivos y marcos partidistas tanto de izquierda como de derecha, separar siempre los hechos verificados de las opiniones o declaraciones atribuidas, y mantener un enfoque realista, equilibrado y con cero ideología política.  
 * **Rigor técnico y Glosario Vivo Nivel A1:** Nunca suprimir ni infantilizar conceptos complejos reales (economía, ciencia, tecnología, IA, criptografía, espacio, física cuántica, matemáticas o derecho, p. ej. *ecuaciones postcuánticas*, *facilidad de depósito*). Conservar siempre el término exacto en el texto con una aclaración breve y natural de nivel principiante (A1) cuando fluya bien, apoyándose en el **Glosario Vivo** (`public/data/glossary.json`), cuyas fichas están escritas en nivel A1 (sin jerga sin explicar, con analogía cotidiana y ejemplo real) y se enriquecen automáticamente cada día con hasta 3 conceptos complejos nuevos relevantes.  
 * **Prohibiciones inviolables (QA obligatorio antes de publicar):**  
@@ -44,7 +45,7 @@ Dentro de cada Origen, las noticias se ordenan siempre de **mayor a menor releva
 | `origin` (clave JSON) | Nombre visible | Cobertura y fuentes prioritarias | Cuota diaria objetivo |
 | :---- | :---- | :---- | :---- |
 | `km0` | **Km 0** (Madrid) | Comunidad y Ayuntamiento de Madrid, movilidad/Metro/DGT, sanidad, Guardia Civil/Policía en Madrid, urbanismo (**único origen con `cafe-urbano`**) y el tiempo de Madrid en **`eltiempo.es`** \+ alertas AEMET. | **Mínimo 5 noticias \- Sin límite de noticias** (siempre 1 `cafe-tiempo` con `madridWeather`) |
-| `origen` | **De origen** (Galicia) | Foco prioritario en **La Voz de Galicia**, operaciones antidroga/Guardia Civil/Policía, política gallega, innovación sanitaria. | **Mínimo 4 noticias \- Sin límite de noticias** |
+| `origen` | **De origen** (Galicia) | Foco prioritario en **La Voz de Galicia** (incluyendo **Barbanza / Boiro**), **Google News Boiro**, operaciones antidroga/Guardia Civil/Policía, política gallega e innovación sanitaria. **Toda noticia específica de Boiro (no deportiva) va siempre en `origen`.** | **Mínimo 4 noticias \- Sin límite de noticias** |
 | `nacional` | **Tueste nacional** (España) | Portadas de prensa nacional (*El País, El Mundo, ABC, El Confidencial, RTVE, Cadena SER, Europa Press, EFE*), tribunales, operaciones de Guardia Civil/Policía, precio diario de la luz PVPC, impuestos/vivienda/huelgas y economía/BCE. | **Mínimo 6 noticias \- Sin límite de noticias** |
 | `importacion` | **De importación** (Mundo) | Conflictos internacionales, EE. UU./América, ciencia/medicina, IA/hardware, economía global, ONU/UE, divulgación *Curiosité*, *K-afé*, *Té rojo* y *Café bombón*. | **Mínimo 9 noticias \- Sin límite de noticias** |
 | `especialidad` | **Especialidad de la casa** | Cartelera real de **Kinépolis Madrid Ciudad de la Imagen** \+ circo, teatro, musicales adultos \+ eventos de temporada, escape rooms, gastronomía y ocio sin alcohol en Madrid. | **Mínimo 8 películas. Mínimo 2 tarjetas de temporada. Mínimo 6 eventos de teatro, musicales y circo en total.** |
@@ -55,8 +56,8 @@ Dentro de cada Origen, las noticias se ordenan siempre de **mayor a menor releva
 
 No añadir subcategorías visibles extra en las noticias normales. La plantilla gestiona automáticamente qué se muestra en Corto, Largo u Oculto en los 4 menús (*Té matcha*, *Café con leche*, *Té negro*, *Desayuno completo*).
 
-1. **`cafe-amargo`**: SOLO asesinatos, desapariciones, suicidios, armamento, guerras, Oriente Medio y conflictos internacionales graves. *(Nunca usar para detenciones positivas).*  
-2. **`cafe-cortado`**: Intervenciones de Guardia Civil, Policía Nacional, Vigilancia Aduanera o fuerzas internacionales, operaciones antidroga, detenciones e incautaciones.  
+1. **`cafe-amargo`**: SOLO asesinatos, homicidios, muertes violentas, desapariciones, suicidios, tiroteos, atentados, armamento, guerras, Oriente Medio y conflictos armados graves. **PROHIBIDO usar para detenciones, arrestos, órdenes de detención, redadas ni desarticulaciones policiales** (todas esas van SIEMPRE en `cafe-cortado`), y prohibido para huelgas, borrascas o política.  
+2. **`cafe-cortado`**: **TODAS** las detenciones, arrestos, órdenes de detención, intervenciones de Guardia Civil, Policía Nacional, Vigilancia Aduanera o fuerzas internacionales, desarticulaciones de bandas/tramas, operaciones antidroga e incautaciones.  
 3. **`bubble-tea`**: Acontecimientos globales de relevancia internacional (ONU, cumbres mundiales, tendencias sociales globales) que no encajen en otra etiqueta más específica.  
 4. **`cafe-americano`**: Actualidad de Estados Unidos, Donald Trump y noticias vinculadas directamente con el continente americano.  
 5. **`cafe-espresso`**: Noticias prácticas de lectura rápida (transporte/Metro/DGT, precio de la luz PVPC, impuestos, vivienda, huelgas).  
@@ -91,19 +92,21 @@ No añadir subcategorías visibles extra en las noticias normales. La plantilla 
 Toda noticia del array `news` debe traer **siempre** versión corta y versión larga redactadas de forma independiente:
 
 1. **Versión Corta (`shortTitle` \+ `shortSummary`):**  
-   * `shortTitle`: Titular completo y autosuficiente que resuma exactamente qué ha pasado.  
-   * `shortSummary`: 1 párrafo concreto y directo (40–60 palabras) con el dato clave.  
+   * `shortTitle`: Titular **con gancho real y autosuficiente** que despierte curiosidad y deje claro de qué va sin usar nombres de casos en clave ni siglas sin explicar (prohibido abrir con fórmulas burocráticas tipo «El Gobierno en funciones aprueba…» o «La Audiencia Provincial dicta…»).  
+   * `shortSummary`: 1 párrafo ágil y en lenguaje llano (45–75 palabras) que responda **qué ha pasado hoy + de qué iba este caso o tema + por qué importa**.  
 2. **Versión Larga (`longTitle` \+ `longLead` \+ `longParagraphs`):**  
-   * Formato de **artículo de periódico extenso de verdad**.  
-   * `longLead`: Entradilla periodística de 1–2 frases potentes.  
-   * `longParagraphs`: Entre **3 y 5 párrafos extensos** con **ladillos internos** (`<h4 class="article-subhead">Subtítulo</h4>`), datos verificados, contexto y consecuencias prácticas.  
+   * Formato de **artículo de periódico ameno, cercano y fácil de leer** (voz activa, ejemplos concretos y traducción inmediata de cada tecnicismo dentro de la propia frase).  
+   * `longLead`: Entradilla periodística de 1–2 frases potentes con gancho que te sitúen al instante.  
+   * `longParagraphs`: Entre **4 y 6 párrafos claros y con ritmo** divididos con **ladillos internos con gancho** (`<h4 class="article-subhead">Subtítulo</h4>`). Cuando la noticia trate un **caso de corrupción, juicio, imputación, indulto, escándalo, polémica política continuada o reforma compleja**, incluir obligatoriamente un ladillo integrado de contexto desde cero (p. ej. `De qué va esto (si te perdiste el principio)`) con quiénes son, cómo empezó, qué se discute con neutralidad y qué significa lo de hoy.  
 3. **Desplegable `beginnerBox` («👶 Nivel principiante»):**  
-   * Obligatorio en guerras, geopolítica, instituciones complejas (ONU, BCE, Consejo de Seguridad) y ciencia/criptografía avanzada.  
+   * Obligatorio en **corrupción, casos judiciales, juicios, indultos, polémicas políticas complejas, impuestos/pensiones/economía**, guerras, geopolítica, instituciones complejas (CGPJ, Supremo, ONU, BCE, Consejo de Seguridad) y ciencia/criptografía avanzada. Redactarlo como una mini-lección de cultura general (2–4 frases cristalinas).  
 4. **Desplegable `moreContext` («🔎 Ampliar información»):**  
    * **REGLA ESTRICTA DE CALIDAD:** Incluir `moreContext` **ÚNICAMENTE** cuando existan datos ocultos o conceptos técnicos, jurídicos, médicos o económicos que pasan desapercibidos en la noticia y merezca la pena explicarlos **a nivel niño/principiante** (2–3 puntos sustanciosos en `<p>`).  
    * Si la noticia es sencilla o ya está cerrada (tiempo, *Curiosité*, *K-afé*, *Té rojo*, *Café bombón*, sucesos simples), poner **`moreContext: null`**. Nunca añadir frases de relleno.  
 5. **Gráficos (`charts`):**  
    * Incluir **2 a 3 gráficos reales por edición** asociados a noticias con cifras comparables (presupuestos, datos económicos, encuestas, ciencia, gasto de defensa, etc.) usando el motor genérico de la plantilla.
+6. **Píldora diaria «¡Hala, qué dato!» (`funFact`):**  
+   * Incluir **1 dato curioso real, verificado y sorprendente por edición** (cifras de impacto sobre el mundo en directo, cuerpo humano, animales, espacio, naturaleza o historia insólita) con su analogía cotidiana en `analogy`. Si algún día no viene en el JSON, la web usa automáticamente el banco curado de `public/datos-curiosos.js`.
 
 ---
 
@@ -111,8 +114,12 @@ Toda noticia del array `news` debe traer **siempre** versión corta y versión l
 
 ### A) Estrategia de *Especialidad de la casa* (Cine Kinépolis y Ocio)
 
-* **Jueves (Día de Refresco Completo de Cartelera):** En España los estrenos llegan los viernes y Kinépolis Ciudad de la Imagen publica la nueva programación semanal entre miércoles tarde y jueves. Cada **jueves**, realizar una búsqueda exhaustiva en `kinepolis.es` (Ciudad de la Imagen) para renovar las películas con los **estrenos de la semana** y revisar nuevas obras de teatro, circo y planes de temporada.  
-* **Resto de días (Viernes a Miércoles):** Mantener la cartelera activa verificando brevemente que las películas siguen en pase en Kinépolis Ciudad de la Imagen y refrescar solo si hay un estreno especial o cambio relevante de temporada.
+* **Búsqueda diaria constante:** Cada día se revisa la cartelera real de estrenos en España / **Kinépolis Ciudad de la Imagen** (con respaldo automático en FilmAffinity cuando Kinépolis bloquea acceso automatizado) y los feeds diarios de teatro, musicales, circo y ocio de Madrid (`Madrid Secreto`, `Teatro Madrid`, `Espinof`, `Fotogramas`, `Google News`). Cada vez que haya estrenos o espectáculos nuevos, deben entrar en lugar de repetir siempre los mismos. **Solo se pueden reutilizar tarjetas de `especialidad` vigentes** cuando no haya novedades reales en esa subcategoría durante la semana.
+
+### B) Anti-Repetición Estricta de Noticias y YouTea
+
+* **Noticias (`news`):** Prohibido repetir noticias ya publicadas en las ediciones de los **últimos 3 días** (se filtran automáticamente por URL y por similitud de titular antes y después de redactar).
+* **YouTea (`youtea`):** Prohibido repetir ningún vídeo (`videoId`) ya incluido en ediciones anteriores (filtro automático contra los **últimos 7 días**). Además, solo entran **vídeos completos** (sin Shorts, Reels ni clips cortos).
 
 ### B) Rotación Anti-Repetición Automática (Cero mantenimiento manual)
 

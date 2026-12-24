@@ -179,6 +179,134 @@ def load_previous_especialidad(out_dir: Path) -> list[dict[str, Any]] | None:
     return None
 
 
+_STOPWORDS_ES = {
+    "para", "como", "sobre", "tras", "esta", "este", "estos", "estas", "pero", "solo",
+    "entre", "hacia", "desde", "hasta", "todo", "toda", "todos", "todas", "contra",
+    "puede", "tiene", "hace", "lunes", "martes", "miercoles", "jueves", "viernes",
+    "sabado", "domingo", "madrid", "espana", "galicia", "nueva", "nuevo", "nuevos",
+    "nuevas", "anos", "meses", "dias", "mas", "menos", "sobre", "bajo", "tras", "ante",
+    "segun", "donde", "cuando", "quien", "cual", "esto", "esos", "esas", "algo", "nada",
+    "muy", "sido", "esta", "sera", "sido", "pide", "dice", "anuncia", "avisa",
+}
+
+
+def _normalize_url_key(url: str) -> str:
+    raw = (url or "").strip().lower()
+    raw = re.sub(r"^https?://(?:www\.)?", "", raw)
+    return raw.split("#")[0].split("?")[0].rstrip("/")
+
+
+def _extract_youtube_id_from_url(url: str) -> str:
+    raw = (url or "").strip()
+    m = re.search(r"(?:[?&]v=|/shorts/|youtu\.be/)([a-zA-Z0-9_-]{11})", raw)
+    return m.group(1) if m else ""
+
+
+def _title_tokens(text: str) -> set[str]:
+    norm = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii").lower()
+    words = re.findall(r"[a-z0-9]+", norm)
+    return {w for w in words if len(w) >= 4 and w not in _STOPWORDS_ES}
+
+
+def _is_similar_headline(title: str, seen_token_sets: list[set[str]]) -> bool:
+    tokens = _title_tokens(title)
+    if len(tokens) < 3:
+        return False
+    for prev_tokens in seen_token_sets:
+        if len(prev_tokens) < 3:
+            continue
+        inter = len(tokens & prev_tokens)
+        if inter < 3:
+            continue
+        union = len(tokens | prev_tokens)
+        jaccard = inter / union if union else 0.0
+        containment = inter / min(len(tokens), len(prev_tokens))
+        if jaccard >= 0.62 or (min(len(tokens), len(prev_tokens)) >= 4 and containment >= 0.80):
+            return True
+    return False
+
+
+def load_recent_history(
+    out_dir: Path,
+    date_iso: str,
+    news_days: int = 3,
+    youtea_days: int = 7,
+) -> dict[str, Any]:
+    """Load URLs, headlines, and YouTea video IDs already published in previous editions."""
+    archive_dir = out_dir / "archive"
+    target_date = dt.date.fromisoformat(date_iso)
+    news_cutoff = target_date - dt.timedelta(days=news_days)
+    youtea_cutoff = target_date - dt.timedelta(days=youtea_days)
+
+    seen_urls: set[str] = set()
+    seen_titles: list[str] = []
+    seen_token_sets: list[set[str]] = []
+    seen_youtea_ids: set[str] = set()
+
+    candidate_files: list[tuple[dt.date, Path]] = []
+    if archive_dir.exists():
+        for fpath in archive_dir.glob("*.json"):
+            if not re.match(r"^\d{4}-\d{2}-\d{2}$", fpath.stem):
+                continue
+            fdate = dt.date.fromisoformat(fpath.stem)
+            if fdate < target_date and fdate >= min(news_cutoff, youtea_cutoff):
+                candidate_files.append((fdate, fpath))
+
+    candidate_files.sort(key=lambda pair: pair[0], reverse=True)
+    for fdate, fpath in candidate_files:
+        try:
+            edition = json.loads(fpath.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for item in edition.get("news") or []:
+            if not isinstance(item, dict):
+                continue
+            tag = str(item.get("tag") or "")
+            if tag == "cafe-tiempo":
+                continue
+            if tag == "youtea":
+                if fdate >= youtea_cutoff:
+                    yt = item.get("youtubeVideo") if isinstance(item.get("youtubeVideo"), dict) else {}
+                    vid = str(yt.get("videoId") or "").strip()
+                    if vid:
+                        seen_youtea_ids.add(vid)
+                    for src in item.get("sources") or []:
+                        if isinstance(src, dict):
+                            u_vid = _extract_youtube_id_from_url(str(src.get("url") or ""))
+                            if u_vid:
+                                seen_youtea_ids.add(u_vid)
+                continue
+            if fdate >= news_cutoff:
+                for src in item.get("sources") or []:
+                    if isinstance(src, dict):
+                        key = _normalize_url_key(str(src.get("url") or ""))
+                        if key:
+                            seen_urls.add(key)
+                for field in ("shortTitle", "longTitle"):
+                    t_val = str(item.get(field) or "").strip()
+                    if t_val:
+                        seen_titles.append(t_val)
+                        t_set = _title_tokens(t_val)
+                        if len(t_set) >= 3:
+                            seen_token_sets.append(t_set)
+
+    # Deduplicate display list preserving recency
+    unique_titles: list[str] = []
+    seen_low: set[str] = set()
+    for t in seen_titles:
+        low = t.lower()
+        if low not in seen_low:
+            seen_low.add(low)
+            unique_titles.append(t)
+
+    return {
+        "seen_article_urls": seen_urls,
+        "seen_news_titles": unique_titles,
+        "seen_token_sets": seen_token_sets,
+        "seen_youtea_ids": seen_youtea_ids,
+    }
+
+
 def _slugify_ascii(text: str) -> str:
     norm = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
     slug = re.sub(r"[^a-z0-9]+", "-", norm.lower()).strip("-")
@@ -273,29 +401,44 @@ def main() -> int:
 
     print(f"=== RESPIRO A LA CARTA · Generador diario ({date_full}) ===")
 
-    # 1. Gather free sources (Open-Meteo + RSS + Kinépolis)
+    # 1. Gather free sources (Open-Meteo + RSS + Cartelera + anti-repetition history)
+    history = load_recent_history(args.out_dir, date_iso, news_days=3, youtea_days=7)
+    print(
+        f"[0/4] Historial previo cargado: {len(history['seen_article_urls'])} URLs, "
+        f"{len(history['seen_news_titles'])} titulares (últimos 3 días) y "
+        f"{len(history['seen_youtea_ids'])} vídeos YouTea (últimos 7 días) bloqueados contra repetición."
+    )
+
     print("[1/4] Recopilando el tiempo de Madrid (Open-Meteo) y feeds RSS...")
     madrid_weather = fetch_madrid_weather()
-    rss_by_origin = {
-        origin: fetch_rss_for_origin(origin)
-        for origin in ("km0", "origen", "nacional", "importacion")
-    }
-    for origin, items in rss_by_origin.items():
-        print(f"  - {origin}: {len(items)} artículos RSS válidos")
+    rss_by_origin: dict[str, list[dict[str, str]]] = {}
+    for origin in ("km0", "origen", "nacional", "importacion"):
+        raw_items = fetch_rss_for_origin(origin)
+        fresh_items: list[dict[str, str]] = []
+        skipped = 0
+        for r_item in raw_items:
+            r_url_key = _normalize_url_key(str(r_item.get("url") or ""))
+            r_title = str(r_item.get("title") or "")
+            if r_url_key in history["seen_article_urls"] or _is_similar_headline(r_title, history["seen_token_sets"]):
+                skipped += 1
+                continue
+            fresh_items.append(r_item)
+        rss_by_origin[origin] = fresh_items
+        print(f"  - {origin}: {len(fresh_items)} artículos RSS nuevos ({skipped} repetidos omitidos)")
 
-    youtea_videos = fetch_youtea_videos(hours_window=36)
-    print(f"  - youtea (Cibercafé): {len(youtea_videos)} vídeos nuevos en las últimas 36h")
+    youtea_videos = fetch_youtea_videos(
+        hours_window=36,
+        exclude_video_ids=history["seen_youtea_ids"],
+    )
+    print(f"  - youtea (Cibercafé): {len(youtea_videos)} vídeos completos NUEVOS (sin repetir ediciones previas)")
 
     prev_esp = load_previous_especialidad(args.out_dir)
-    need_especialidad = args.force_especialidad or is_thursday or prev_esp is None
-    kinepolis_movies: list[dict[str, str]] = []
-    leisure_items: list[dict[str, str]] = []
-    if need_especialidad:
-        kinepolis_movies = fetch_kinepolis_movies()
-        leisure_items = fetch_rss_for_origin("especialidad", max_per_feed=10, max_total=30)
-        print(f"  - especialidad: {len(kinepolis_movies)} pelis Kinépolis, {len(leisure_items)} planes RSS")
-    else:
-        print(f"  - especialidad: reutilizando cartelera vigente ({len(prev_esp or [])} tarjetas; refresco completo los jueves)")
+    # Búsqueda diaria constante de cartelera y espectáculos nuevos;
+    # solo se reutiliza lo anterior cuando no haya novedades en esa subcategoría.
+    need_especialidad = True
+    kinepolis_movies = fetch_kinepolis_movies()
+    leisure_items = fetch_rss_for_origin("especialidad", max_per_feed=10, max_total=35)
+    print(f"  - especialidad (chequeo diario): {len(kinepolis_movies)} pelis en cartelera, {len(leisure_items)} planes/estrenos RSS")
 
     if args.dry_run_sources:
         print("[DRY RUN] Fuentes recopiladas correctamente. Tiempo Madrid:", madrid_weather["nowTemp"], madrid_weather["nowCondition"])
@@ -332,9 +475,27 @@ def main() -> int:
             weekday=today.weekday(),
             rss_items=rss_by_origin[origin],
             madrid_weather=madrid_weather if origin == "km0" else None,
+            recent_headlines=history["seen_news_titles"],
         )
         res = call_llm_json(client, models, openrouter_key, openrouter_models, prompt, label=f"origin:{origin}")
-        block_news = res.get("news", [])
+        raw_block_news = res.get("news", [])
+        block_news: list[dict[str, Any]] = []
+        for candidate in raw_block_news:
+            if not isinstance(candidate, dict):
+                continue
+            c_tag = str(candidate.get("tag") or "")
+            if c_tag != "cafe-tiempo":
+                src_urls = [
+                    _normalize_url_key(str(s.get("url") or ""))
+                    for s in (candidate.get("sources") or [])
+                    if isinstance(s, dict)
+                ]
+                dup_url = any(u and u in history["seen_article_urls"] for u in src_urls)
+                dup_title = _is_similar_headline(str(candidate.get("shortTitle") or ""), history["seen_token_sets"])
+                if dup_url or dup_title:
+                    print(f"  [Dedupe] Omitida noticia repetida de días anteriores: {candidate.get('shortTitle', '?')[:80]}")
+                    continue
+            block_news.append(candidate)
         if origin == "km0":
             # Inject exact Open-Meteo madridWeather object into cafe-tiempo card
             weather_attached = False
@@ -363,7 +524,7 @@ def main() -> int:
         all_news.extend(block_news)
         time.sleep(5)  # Polite spacing for Free Tier RPM
 
-    # 2b. Tarjetas deterministas de YouTea (Cibercafé) para vídeos nuevos de los 8 canales de Rebeca
+    # 2b. Tarjetas deterministas de YouTea (Cibercafé) para vídeos completos nuevos de los canales de Rebeca
     for v in youtea_videos:
         desc_text = v.get("description") or ""
         summary = f"Nuevo vídeo subido el {v['publishedMadrid']} por {v['channelName']} ({v['handle']})."
@@ -473,6 +634,8 @@ def main() -> int:
     kc_prompt = build_keys_and_charts_prompt(date_full, all_news)
     kc_res = call_llm_json(client, models, openrouter_key, openrouter_models, kc_prompt, label="keys_and_charts")
     three_keys = kc_res.get("threeKeys", [])
+    raw_fun_fact = kc_res.get("funFact")
+    fun_fact = raw_fun_fact if isinstance(raw_fun_fact, dict) and raw_fun_fact.get("headline") and raw_fun_fact.get("text") else None
     raw_charts = kc_res.get("charts", {})
 
     charts: dict[str, Any] = {}
@@ -576,6 +739,7 @@ def main() -> int:
             "seasonLabel": season_label,
         },
         "threeKeys": three_keys,
+        "funFact": fun_fact,
         "charts": charts,
         "news": all_news,
         "especialidad": especialidad,

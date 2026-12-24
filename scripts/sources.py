@@ -31,6 +31,8 @@ RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
     ],
     "origen": [
         ("La Voz de Galicia — Galicia", "https://www.lavozdegalicia.es/galicia/index.xml"),
+        ("Google News — Boiro", "https://news.google.com/rss/search?q=Boiro+when:3d&hl=es&gl=ES&ceid=ES:es"),
+        ("La Voz de Galicia — Barbanza", "https://www.lavozdegalicia.es/barbanza/index.xml"),
         ("Faro de Vigo", "https://www.farodevigo.es/rss/"),
         ("El Correo Gallego", "https://www.elcorreogallego.es/rss/"),
         ("La Opinión A Coruña", "https://www.laopinioncoruna.es/rss/"),
@@ -77,7 +79,10 @@ RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
     "especialidad": [
         ("Madrid Secreto", "https://madridsecreto.co/feed/"),
         ("Espinof Cine", "https://www.espinof.com/categoria/estrenos/rss2.xml"),
+        ("Fotogramas Cine", "https://www.fotogramas.es/rss/all.xml/"),
         ("Teatro Madrid", "https://teatromadrid.com/feed/"),
+        ("Google News — Estrenos cine España", "https://news.google.com/rss/search?q=estrenos+cine+cartelera+Espana+when:7d&hl=es&gl=ES&ceid=ES:es"),
+        ("Google News — Teatro/Musical/Circo Madrid", "https://news.google.com/rss/search?q=teatro+musical+circo+estreno+Madrid+when:7d&hl=es&gl=ES&ceid=ES:es"),
     ],
 }
 
@@ -87,7 +92,7 @@ SPORTS_BLOCKLIST = (
     "atletico de madrid", "champions league", "laliga", "la liga", "liga ea sports",
     "copa del rey", "baloncesto", "nba", "euroliga", "tenis", "roland garros", "wimbledon",
     "alcaraz", "nadal", "fórmula 1", "formula 1", "motogp", "ciclismo", "vuelta a españa",
-    "tour de francia", "celta de vigo", "deportivo de la coruña", "goleada", "fichaje",
+    "tour de francia", "celta de vigo", "deportivo de la coruña", "cd boiro", "boiro cf", "goleada", "fichaje",
     "delantero", "entrenador", "estadio santiago bernabéu", "metropolitano", "penalti",
 )
 
@@ -413,8 +418,60 @@ def fetch_madrid_weather() -> dict[str, Any]:
         }
 
 
-def fetch_kinepolis_movies(max_movies: int = 16) -> list[dict[str, str]]:
-    """Best-effort scrape of current movies at Kinépolis Madrid Ciudad de la Imagen."""
+def _fetch_filmaffinity_releases(max_movies: int = 24) -> list[dict[str, str]]:
+    """Fetch current theatrical releases in Spain from FilmAffinity (fallback when Kinépolis returns 403)."""
+    url = "https://www.filmaffinity.com/es/rdcat.php?id=new_th_es"
+    kinepolis_cinema_url = "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+    movies: list[dict[str, str]] = []
+    seen: set[str] = set()
+    try:
+        resp = requests.get(
+            url,
+            headers={
+                "User-Agent": USER_AGENT,
+                "Accept-Language": "es-ES,es;q=0.9",
+            },
+            timeout=HTTP_TIMEOUT,
+        )
+        if resp.status_code != 200:
+            print(f"  [FilmAffinity warn] HTTP {resp.status_code}")
+            return movies
+
+        tokens = re.findall(
+            r'<div[^>]+class="[^"]*rdate[^"]*"[^>]*>(.*?)</div>|'
+            r'<a[^>]+href="(https://www\.filmaffinity\.com/es/film\d+\.html)"[^>]*>([^<]{2,90})</a>',
+            resp.text,
+            re.S,
+        )
+        current_date = ""
+        for date_raw, href, title_raw in tokens:
+            if date_raw:
+                clean_date = _clean_text(date_raw, max_len=60)
+                if clean_date:
+                    current_date = clean_date
+                continue
+            if not href or href in seen:
+                continue
+            title = _clean_text(title_raw, max_len=120)
+            if not title or len(title) < 2:
+                continue
+            seen.add(href)
+            movies.append({
+                "title": title,
+                "releaseDate": current_date,
+                "source": "FilmAffinity España (estrenos en cartelera)",
+                "infoUrl": href,
+                "url": kinepolis_cinema_url,
+            })
+            if len(movies) >= max_movies:
+                break
+    except Exception as exc:
+        print(f"  [FilmAffinity warn] {exc}")
+    return movies
+
+
+def fetch_kinepolis_movies(max_movies: int = 24) -> list[dict[str, str]]:
+    """Fetch current movies for Kinépolis Ciudad de la Imagen, falling back to FilmAffinity Spain releases."""
     url = "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
     movies: list[dict[str, str]] = []
     seen: set[str] = set()
@@ -422,8 +479,7 @@ def fetch_kinepolis_movies(max_movies: int = 16) -> list[dict[str, str]]:
         resp = requests.get(
             url,
             headers={
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+                "User-Agent": USER_AGENT,
                 "Accept-Language": "es-ES,es;q=0.9",
             },
             timeout=HTTP_TIMEOUT,
@@ -444,16 +500,23 @@ def fetch_kinepolis_movies(max_movies: int = 16) -> list[dict[str, str]]:
                 if key in seen:
                     continue
                 seen.add(key)
-                movies.append({"title": title, "url": key})
+                movies.append({"title": title, "source": "Kinépolis Ciudad de la Imagen", "url": key})
                 if len(movies) >= max_movies:
                     break
+        else:
+            print(f"  [Kinépolis warn] HTTP {resp.status_code} -> usando FilmAffinity estrenos en cartelera España")
     except Exception as exc:
         print(f"  [Kinépolis warn] {exc}")
+
+    if not movies:
+        movies = _fetch_filmaffinity_releases(max_movies=max_movies)
+        if movies:
+            print(f"  [Cartelera] {len(movies)} estrenos reales obtenidos vía FilmAffinity España")
     return movies
 
 
 # Canales oficiales de YouTea (Cibercafé) — monitorizados diariamente vía YouTube Atom RSS
-YOUTEA_CHANNELS: list[dict[str, str]] = [
+YOUTEA_CHANNELS: list[dict[str, Any]] = [
     {"handle": "@MarthaCaballero", "name": "Martha Caballero", "channel_id": "UCXepLmTcO1wQHR0FVt_SL1A"},
     {"handle": "@AnitaMateu", "name": "Anita Mateu", "channel_id": "UCFf0_VXN-6sH_hZkcaBRWZw"},
     {"handle": "@amordelbueno8_", "name": "danielagartija", "channel_id": "UCrh12WE0yuXyM0fIp4yu_HA"},
@@ -462,7 +525,31 @@ YOUTEA_CHANNELS: list[dict[str, str]] = [
     {"handle": "@Martarodrigzg", "name": "Marta Rodriguez Gomez", "channel_id": "UCeb3afRePKnUnlLpiSRgYkA"},
     {"handle": "@Joelus", "name": "Joelus", "channel_id": "UCPVgGq6gXb9rZN-3DomNEew"},
     {"handle": "@Joelus2.0", "name": "Joelus2.0", "channel_id": "UCoEmV39pZ11KylB17ZwIxuA"},
+    # Solo episodios completos (descarta Shorts, Reels y clips/extractos cortos del podcast)
+    {"handle": "@rocaproject", "name": "ROCA PROJECT", "channel_id": "UCYQgLLpqeFe3FGzv18ZabdA", "min_duration_seconds": 1800, "full_only": True},
 ]
+
+DEFAULT_YOUTEA_MIN_DURATION_SECONDS = 180
+
+
+def _fetch_youtube_duration_seconds(video_id: str) -> int | None:
+    """Return video duration in seconds from the YouTube watch page, or None if unavailable."""
+    if not video_id:
+        return None
+    try:
+        resp = requests.get(
+            f"https://www.youtube.com/watch?v={video_id}",
+            headers={"User-Agent": USER_AGENT, "Accept-Language": "es-ES,es;q=0.9"},
+            timeout=10,
+        )
+        if resp.status_code != 200:
+            return None
+        match = re.search(r'"lengthSeconds"\s*:\s*"(\d+)"', resp.text)
+        if match:
+            return int(match.group(1))
+    except Exception as exc:
+        print(f"  [YouTea duration check warn] {video_id}: {exc}")
+    return None
 
 
 def _check_short_redirect(resp: Any) -> bool | None:
@@ -480,9 +567,10 @@ def _check_short_redirect(resp: Any) -> bool | None:
 
 def _is_youtube_short(video_id: str, href: str, title: str, desc: str) -> bool:
     """Return True if a YouTube entry is a Short/Reel rather than a full video."""
-    if "/shorts/" in (href or "").lower():
+    low_href = (href or "").lower()
+    if "/shorts/" in low_href or "/reel/" in low_href or "/reels/" in low_href:
         return True
-    if re.search(r"(?:^|\s)#shorts?\b", f"{title} {desc}", re.IGNORECASE):
+    if re.search(r"(?:^|\s)#(?:shorts?|reels?)\b", f"{title} {desc}", re.IGNORECASE):
         return True
     if not video_id:
         return False
@@ -528,8 +616,11 @@ def _is_youtube_short(video_id: str, href: str, title: str, desc: str) -> bool:
     return False
 
 
-def fetch_youtea_videos(hours_window: int = 36) -> list[dict[str, str]]:
-    """Fetch new videos uploaded in the last `hours_window` hours across Rebeca's YouTea channels."""
+def fetch_youtea_videos(
+    hours_window: int = 36,
+    exclude_video_ids: set[str] | None = None,
+) -> list[dict[str, str]]:
+    """Fetch new full-length videos uploaded in the last `hours_window` hours, skipping previously published IDs."""
     madrid_tz = ZoneInfo("Europe/Madrid")
     now_utc = dt.datetime.now(dt.timezone.utc)
     cutoff = now_utc - dt.timedelta(hours=hours_window)
@@ -539,7 +630,7 @@ def fetch_youtea_videos(hours_window: int = 36) -> list[dict[str, str]]:
         "media": "http://search.yahoo.com/mrss/",
     }
     videos: list[dict[str, str]] = []
-    seen_ids: set[str] = set()
+    seen_ids: set[str] = set(exclude_video_ids or ())
 
     for ch in YOUTEA_CHANNELS:
         rss_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={ch['channel_id']}"
@@ -570,7 +661,13 @@ def fetch_youtea_videos(hours_window: int = 36) -> list[dict[str, str]]:
                 desc = _clean_text(desc_raw, max_len=240)
                 link_el = entry.find("atom:link[@rel='alternate']", namespaces=ns)
                 href = (link_el.get("href") if link_el is not None else "") or f"https://www.youtube.com/watch?v={vid}"
-                if _is_youtube_short(vid, href, title, desc):
+                if _is_youtube_short(vid, href, title, desc_raw):
+                    continue
+                if ch.get("full_only") and re.search(r"entrevista\s+completa\s+aqu[ií]|clip\s+extra\b", desc_raw, re.IGNORECASE):
+                    continue
+                min_duration = int(ch.get("min_duration_seconds") or DEFAULT_YOUTEA_MIN_DURATION_SECONDS)
+                duration_s = _fetch_youtube_duration_seconds(vid)
+                if duration_s is not None and duration_s < min_duration:
                     continue
                 pub_madrid = pub_dt.astimezone(madrid_tz).strftime("%d/%m a las %H:%M")
 
