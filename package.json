@@ -1,0 +1,11 @@
+{
+  "name": "respiro-a-la-carta",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@vercel/schedules": "^0.1.0"
+  }
+}
