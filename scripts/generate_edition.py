@@ -839,13 +839,42 @@ def main() -> int:
     else:
         especialidad = prev_esp_clean
 
-    # 4. Three keys + real charts
-    print("[3/4] Generando Las 3 claves del día y gráficos...")
-    kc_prompt = build_keys_and_charts_prompt(date_full, all_news)
+    # Load ALL previously published funFact headlines across the full archive (never repeat!)
+    seen_fun_fact_headlines: list[str] = []
+    seen_fun_fact_tokens: list[set[str]] = []
+    archive_dir = args.out_dir / "archive"
+    if archive_dir.exists():
+        for fpath in sorted(archive_dir.glob("*.json")):
+            if fpath.stem == date_iso:
+                continue
+            try:
+                old_ed = json.loads(fpath.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            old_ff = old_ed.get("funFact")
+            if isinstance(old_ff, dict) and old_ff.get("headline"):
+                hl = str(old_ff["headline"]).strip()
+                if hl and hl not in seen_fun_fact_headlines:
+                    seen_fun_fact_headlines.append(hl)
+                    t_set = _title_tokens(hl)
+                    if len(t_set) >= 3:
+                        seen_fun_fact_tokens.append(t_set)
+
+    # 4. Three keys + real charts + strictly unique daily funFact
+    print(f"[3/4] Generando Las 3 claves del día, gráficos y dato curioso único ({len(seen_fun_fact_headlines)} previos bloqueados)...")
+    kc_prompt = build_keys_and_charts_prompt(date_full, all_news, forbidden_fun_facts=seen_fun_fact_headlines)
     kc_res = call_llm_json(client, models, openrouter_key, openrouter_models, kc_prompt, label="keys_and_charts")
     three_keys = kc_res.get("threeKeys", [])
     raw_fun_fact = kc_res.get("funFact")
     fun_fact = raw_fun_fact if isinstance(raw_fun_fact, dict) and raw_fun_fact.get("headline") and raw_fun_fact.get("text") else None
+    if fun_fact and _is_similar_headline(str(fun_fact.get("headline") or ""), seen_fun_fact_tokens):
+        print(f"  [FunFact] Dato repetido detectado ('{fun_fact.get('headline', '')[:60]}'), solicitando uno completamente nuevo...")
+        extra_forbidden = seen_fun_fact_headlines + [str(fun_fact.get("headline") or "")]
+        retry_prompt = build_keys_and_charts_prompt(date_full, all_news, forbidden_fun_facts=extra_forbidden)
+        retry_res = call_llm_json(client, models, openrouter_key, openrouter_models, retry_prompt, label="keys_and_charts_funfact_retry")
+        retry_ff = retry_res.get("funFact")
+        if isinstance(retry_ff, dict) and retry_ff.get("headline") and retry_ff.get("text"):
+            fun_fact = retry_ff
     raw_charts = kc_res.get("charts", {})
 
     charts: dict[str, Any] = {}

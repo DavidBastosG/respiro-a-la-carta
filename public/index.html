@@ -2383,7 +2383,7 @@
   <!-- MOTOR CONGELADO DE LA WEB (NO MODIFICAR EN EJECUCIONES DIARIAS)       -->
   <!-- ===================================================================== -->
   <script src="horroscopo.js?v=2"></script>
-  <script src="datos-curiosos.js?v=3"></script>
+  <script src="datos-curiosos.js?v=4"></script>
   <script src="bombon-config.js?v=2"></script>
   <script>
     window.__bootRespiroApp = function (DAILY_EDITION) {
@@ -5691,7 +5691,7 @@
         let ignoreSwipe = false;
 
         newspaperMain.addEventListener('touchstart', (e) => {
-          if (isHorroscopoActive || Boolean(focusedArticleId) || e.touches.length !== 1) {
+          if (isHorroscopoActive || isFactsActive || Boolean(focusedArticleId) || e.touches.length !== 1) {
             ignoreSwipe = true;
             return;
           }
@@ -5739,8 +5739,9 @@
       document.querySelectorAll('.origin-tab').forEach((t) => {
         t.addEventListener('click', () => {
           const clicked = t.dataset.origin;
-          if (isHorroscopoActive) {
-            closeHorroscopoView();
+          if (isHorroscopoActive || isFactsActive) {
+            if (isHorroscopoActive) closeHorroscopoView();
+            if (isFactsActive) closeFactsView();
             if (focusedArticleId) {
               exitFocusedArticle(clicked);
               return;
@@ -5765,6 +5766,7 @@
           clearFocusedArticleUrl();
         }
         if (isHorroscopoActive) closeHorroscopoView();
+        if (isFactsActive) closeFactsView();
         activeTagFilters.clear();
         activeTagFilters.add('curiosite');
         const matchingOrigins = ORIGIN_META.filter((o) => getVisibleItemsForOrigin(o.id).length > 0);
@@ -5781,14 +5783,16 @@
           focusedArticleId = null;
           clearFocusedArticleUrl();
           if (isHorroscopoActive) closeHorroscopoView();
+          if (isFactsActive) closeFactsView();
           currentOrigin = 'especialidad';
           updateOriginTabsVisual();
           renderCurrentSection();
           scrollToMagazineNav();
           return;
         }
-        if (isHorroscopoActive) {
-          closeHorroscopoView();
+        if (isHorroscopoActive || isFactsActive) {
+          if (isHorroscopoActive) closeHorroscopoView();
+          if (isFactsActive) closeFactsView();
           currentOrigin = 'especialidad';
           updateOriginTabsVisual();
           renderCurrentSection();

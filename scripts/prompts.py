@@ -333,7 +333,11 @@ ESQUEMA DE RESPUESTA JSON:
 """
 
 
-def build_keys_and_charts_prompt(date_full: str, all_news: list[dict[str, Any]]) -> str:
+def build_keys_and_charts_prompt(
+    date_full: str,
+    all_news: list[dict[str, Any]],
+    forbidden_fun_facts: list[str] | None = None,
+) -> str:
     compact = [
         {
             "id": n.get("id"),
@@ -345,6 +349,13 @@ def build_keys_and_charts_prompt(date_full: str, all_news: list[dict[str, Any]])
         for n in all_news
     ]
     compact_json = json.dumps(compact, ensure_ascii=False, indent=1)
+    forbidden_block = ""
+    if forbidden_fun_facts:
+        ff_json = json.dumps(forbidden_fun_facts[:200], ensure_ascii=False, indent=1)
+        forbidden_block = f"""
+DATOS CURIOSOS YA PUBLICADOS EN EDICIONES ANTERIORES (PROHIBIDO REPETIR NINGUNO NI UN TEMA EQUIVALENTE):
+{ff_json}
+"""
 
     return f"""Eres el editor de portada de «RESPIRO A LA CARTA» ({date_full}).
 A partir de las noticias ya redactadas hoy, genera:
@@ -353,8 +364,11 @@ A partir de las noticias ya redactadas hoy, genera:
    - `"2. España (Tueste nacional)"`
    - `"3. Mundo (De importación)"`
 2. `charts`: Entre 2 y 3 gráficos reales basados ÚNICAMENTE en cifras mencionadas en las noticias de hoy (no inventes estadísticas; si una noticia tiene cifras comparables, úsalas). Cada gráfico debe indicar el `newsId` de la noticia a la que se asocia.
-3. `funFact`: 1 dato curioso REAL, verificado y sorprendente del estilo «¡hala, qué chulo!» que despierte la curiosidad con el primer café (cifras asombrosas sobre el mundo, el cuerpo humano, animales, espacio, naturaleza o historia insólita — p. ej. nacimientos por segundo, sentido del olfato de los perros, ecolocalización de los murciélagos, velocidad de la luz). PROHIBIDO inventar cifras; si dudas de una cifra exacta, usa otra completamente segura y comprobada. Incluye siempre una analogía cotidiana en `analogy`.
-
+3. `funFact`: 1 dato curioso **COMPLETAMENTE NUEVO, REAL, verificado y sorprendente** que **NO se haya publicado jamás** en ninguna edición anterior.
+   - **PROHIBIDO repetir temas típicos o ya vistos** (p. ej. 2.000 millones de tazas de café, miel egipcia que no caduca, pulpos con 3 corazones, Cleopatra y las pirámides, Fosa de las Marianas vs Everest, plátanos radiactivos, jirafa con 7 vértebras, más árboles que estrellas, Venus gira más lento que su año, colibríes, murciélagos a 120 dB, 4 bebés por segundo, olfato de los perros).
+   - Elige un dato **menos trillado y genuinamente sorprendente** de historia, arte, psicología, lenguaje, tecnología, naturaleza, astronomía, química cotidiana o cuerpo humano.
+   - PROHIBIDO inventar cifras; si dudas de un dato exacto, elige otro completamente seguro y comprobado. Incluye siempre una analogía cotidiana en `analogy`.
+{forbidden_block}
 NOTICIAS DE HOY:
 {compact_json}
 
