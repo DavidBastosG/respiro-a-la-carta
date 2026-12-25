@@ -166,7 +166,7 @@ html.light {
   }
 }
 
-/* iOS standalone PWA: push the solid purple topbar cleanly below the frosted status-bar safe area */
+/* Keep the solid topbar cleanly below the iOS status bar without double padding */
 .screen {
   background: var(--bg);
 }
@@ -176,20 +176,6 @@ html.light {
   z-index: 20;
   padding-top: 0.55rem;
   min-height: 3.75rem;
-}
-
-@supports (-webkit-touch-callout: none) {
-  @media (display-mode: standalone) {
-    .screen {
-      padding-top: env(safe-area-inset-top, 0px);
-      background: var(--bg);
-    }
-    .topbar {
-      padding-top: 0.55rem;
-      min-height: 3.75rem;
-      margin-top: 0;
-    }
-  }
 }
 
 /* Topbar refinement */
@@ -358,7 +344,8 @@ html[data-menu="te-negro"] .enterate-te-bar {
 }
 
 .menu-intro {
-  margin: 0 0 1rem;
+  max-width: 680px;
+  margin: 0 auto 1rem;
   padding: 0.75rem 0.95rem;
   border-radius: 0.9rem;
   background: var(--surface);
@@ -367,7 +354,7 @@ html[data-menu="te-negro"] .enterate-te-bar {
   font-size: 0.88rem;
   line-height: 1.45;
   text-align: justify;
-  text-align-last: center;
+  text-align-last: justify;
 }
 
 .menu-section {
