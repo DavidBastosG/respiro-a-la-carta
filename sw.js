@@ -1,4 +1,4 @@
-const CACHE_NAME = 'respiro-a-la-carta-v22';
+const CACHE_NAME = 'respiro-a-la-carta-v23';
 const STATIC_ASSETS = [
   './',
   './index.html',
