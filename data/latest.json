@@ -1456,7 +1456,8 @@
       "place": "Matadero Madrid (Plaza de Legazpi, 8, Arganzuela)",
       "price": "Pase de patinaje: 6,50 € (acceso a la plaza libre)",
       "cta": "❄️ Leer reportaje en Madrid Secreto ↗",
-      "url": "https://madridsecreto.co/nieva-matadero-plan-navideno-madrid-pista-hielo-automatas-ludoteca-reciclaje/"
+      "url": "https://madridsecreto.co/nieva-matadero-plan-navideno-madrid-pista-hielo-automatas-ludoteca-reciclaje/",
+      "activityLabel": "🎄 Navidad · Pista de hielo"
     },
     {
       "id": "esp-t2",
@@ -1471,7 +1472,8 @@
       "place": "Puerta del Sol (Centro de Madrid)",
       "price": "Entrada libre hasta completar el aforo de la plaza",
       "cta": "❄️ Horarios y accesos en Madrid Secreto ↗",
-      "url": "https://madridsecreto.co/ana-torroja-cantara-gratis-puerta-sol-nochevieja-hora-empieza-mecano/"
+      "url": "https://madridsecreto.co/ana-torroja-cantara-gratis-puerta-sol-nochevieja-hora-empieza-mecano/",
+      "activityLabel": "🎄 Navidad · Nochevieja"
     },
     {
       "id": "esp-t3",
@@ -1486,7 +1488,8 @@
       "place": "Alcázar de los Reyes Cristianos (Córdoba; AVE desde Madrid-Puerta de Atocha)",
       "price": "Consultar tarifas de la entrada en el reportaje (billete de AVE aparte)",
       "cta": "❄️ Leer la escapada completa en Madrid Secreto ↗",
-      "url": "https://madridsecreto.co/naturaleza-encendida-navidad-alcazar-reyes-cristianos-cordoba/"
+      "url": "https://madridsecreto.co/naturaleza-encendida-navidad-alcazar-reyes-cristianos-cordoba/",
+      "activityLabel": "🚄 Escapada de Navidad"
     },
     {
       "id": "esp-t4",
@@ -1501,7 +1504,8 @@
       "place": "Cielo de Madrid (punto de vuelo y horarios: consultar el reportaje)",
       "price": "Acceso y pases: consultar en el reportaje de Madrid Secreto",
       "cta": "❄️ Detalles del espectáculo en Madrid Secreto ↗",
-      "url": "https://madridsecreto.co/espectaculo-de-drones-skymas-en-madrid-por-navidad/"
+      "url": "https://madridsecreto.co/espectaculo-de-drones-skymas-en-madrid-por-navidad/",
+      "activityLabel": "🎄 Navidad · Drones"
     },
     {
       "id": "esp-t5",
@@ -1516,7 +1520,8 @@
       "place": "Paseo de Recoletos (entre Colón y Cibeles)",
       "price": "Acceso libre y gratuito",
       "cta": "❄️ Consultar agenda de Madrid ↗",
-      "url": "https://www.esmadrid.com/agenda-madrid"
+      "url": "https://www.esmadrid.com/agenda-madrid",
+      "activityLabel": "🎄 Navidad · Artesanía"
     },
     {
       "id": "esp-t6",
@@ -1531,7 +1536,8 @@
       "place": "Museo Nacional Thyssen-Bornemisza (Paseo del Prado, 8)",
       "price": "General 14 € (gratis sábados 21:00 a 23:00 h)",
       "cta": "❄️ Ver detalles en Museo Thyssen ↗",
-      "url": "https://www.museothyssen.org/"
+      "url": "https://www.museothyssen.org/",
+      "activityLabel": "🖼️ Exposición · Museo"
     },
     {
       "id": "esp-o-lumbre",
@@ -1546,7 +1552,8 @@
       "place": "Lumbre y Barro (C/ de Gaztambide, 24, Chamberí, Madrid)",
       "price": "Consultar tarifa de intensivo / bono mensual",
       "cta": "🏺 Ver cursos en Lumbre y Barro ↗",
-      "url": "https://www.lumbreybarro.com/"
+      "url": "https://www.lumbreybarro.com/",
+      "activityLabel": "🏺 Alfarería y cerámica"
     },
     {
       "id": "esp-o-tufting",
@@ -1561,7 +1568,8 @@
       "place": "Apachucharte Espacio Artesano (Arganzuela / Retiro, Madrid)",
       "price": "Desde ~75 € (bastidor 50×50 / 60×70 cm)",
       "cta": "🧶 Ver plazas en Apachucharte ↗",
-      "url": "https://www.apachucharte.com/"
+      "url": "https://www.apachucharte.com/",
+      "activityLabel": "🧶 Manualidades · Tufting"
     },
     {
       "id": "esp-o-velas",
@@ -1576,7 +1584,8 @@
       "place": "Soap & Candles (Gran Vía, Centro, Madrid)",
       "price": "Desde ~38,99 € por persona (materiales incluidos)",
       "cta": "🕯️ Ver talleres en Soap & Candles ↗",
-      "url": "https://soapandcandles.es/"
+      "url": "https://soapandcandles.es/",
+      "activityLabel": "🕯️ Velas y jabones"
     },
     {
       "id": "esp-o-teatro-curso",
@@ -1591,7 +1600,8 @@
       "place": "Estudio Teatro Madrid (Madrid — consultar sede exacta del grupo)",
       "price": "Consultar clase de prueba y cuota mensual en web",
       "cta": "🎭 Ver cursos en Estudio Teatro Madrid ↗",
-      "url": "https://estudioteatromadrid.com/"
+      "url": "https://estudioteatromadrid.com/",
+      "activityLabel": "🎭 Curso de teatro"
     },
     {
       "id": "esp-t7",
