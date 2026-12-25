@@ -723,9 +723,16 @@ def main() -> int:
                     if thumb and thumb.startswith("https://"):
                         person["image"] = thumb
 
-    # 3. Especialidad de la casa
+    # 3. Especialidad de la casa (cine diario real + teatro/circo/talleres + escape rooms semanales)
     seen_escape_titles, seen_escape_norms, seen_escape_tokens = load_seen_escape_rooms(args.out_dir)
     rss_has_escape = _rss_mentions_escape(leisure_items)
+    prev_escape_clean = [
+        item for item in (prev_esp or [])
+        if isinstance(item, dict)
+        and not is_generic_especialidad_card(item)
+        and str(item.get("subcat", "")).strip().lower() == "escape"
+    ]
+    refresh_escape_weekly = is_thursday or args.force_especialidad or not prev_escape_clean
     prev_esp_clean = [
         item for item in (prev_esp or [])
         if isinstance(item, dict)
@@ -752,11 +759,11 @@ def main() -> int:
                 continue
             if str(item.get("subcat", "")).strip().lower() == "escape":
                 esc_title = str(item.get("title", "")).strip()
-                if not rss_has_escape:
-                    print(f"  [Especialidad] Sin novedades de escape room en RSS hoy: omitiendo '{esc_title}'.")
+                if not refresh_escape_weekly and not rss_has_escape:
+                    # En días normales (viernes–miércoles) sin estreno nuevo en RSS, mantenemos la selección semanal vigente
                     continue
                 if _is_repeated_escape(esc_title, seen_escape_norms, seen_escape_tokens):
-                    print(f"  [Especialidad] Escape room ya recomendado previamente omitido: '{esc_title}'.")
+                    print(f"  [Especialidad] Escape room ya recomendado en semanas previas omitido: '{esc_title}'.")
                     continue
             especialidad.append(item)
         # Blindaje determinista de cine: SOLO películas reales de Kinépolis Ciudad de la Imagen
@@ -825,9 +832,8 @@ def main() -> int:
             print(f"  [Cine guard] Sin listado real de Kinépolis hoy: reutilizando {len(prev_cine)} tarjeta(s) previa(s) verificada(s).")
             especialidad = prev_cine + non_cine
 
-        # Si no hay novedad concreta nueva en teatro/circo/gastro, reutilizar
-        # las tarjetas concretas vigentes de la misma semana (y si no hay, no poner nada).
-        # Nota: en 'escape', NUNCA se reutiliza: solo sale si hay novedad real en RSS y no se ha recomendado antes.
+        # Mantener vigentes las tarjetas concretas de teatro/circo/gastro/escape de la misma semana
+        # si hoy no hay renovación semanal o novedad nueva (así nunca se queda vacía la sección de escape rooms).
         for subcat in ("teatro", "circo", "gastro"):
             has_new = any(str(e.get("subcat", "")).lower() == subcat for e in especialidad)
             if not has_new:
@@ -835,6 +841,9 @@ def main() -> int:
                 if carried:
                     print(f"  [Especialidad] Sin novedades concretas en '{subcat}': reutilizando {len(carried)} tarjeta(s) vigente(s).")
                     especialidad.extend(carried)
+        if not any(str(e.get("subcat", "")).lower() == "escape" for e in especialidad) and prev_escape_clean:
+            print(f"  [Especialidad] Manteniendo {len(prev_escape_clean)} escape room(s) de la selección semanal vigente.")
+            especialidad.extend(prev_escape_clean)
         time.sleep(5)
     else:
         especialidad = prev_esp_clean
