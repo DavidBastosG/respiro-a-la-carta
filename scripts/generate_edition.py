@@ -759,6 +759,72 @@ def main() -> int:
                     print(f"  [Especialidad] Escape room ya recomendado previamente omitido: '{esc_title}'.")
                     continue
             especialidad.append(item)
+        # Blindaje determinista de cine: SOLO películas reales de Kinépolis Ciudad de la Imagen
+        # (descarta cualquiera inventada o de otro cine y añade automáticamente cualquiera que el LLM haya omitido)
+        if kinepolis_movies:
+            def _norm_movie(t: str) -> str:
+                return _normalize_plain(re.sub(r"\([^)]*\)", "", t or ""))
+
+            allowed_by_norm: dict[str, dict[str, Any]] = {}
+            for km in kinepolis_movies:
+                if isinstance(km, dict) and km.get("title"):
+                    allowed_by_norm[_norm_movie(str(km["title"]))] = km
+
+            verified_cine: list[dict[str, Any]] = []
+            included_norms: set[str] = set()
+            non_cine: list[dict[str, Any]] = []
+            for item in especialidad:
+                if str(item.get("subcat", "")).strip().lower() != "cine":
+                    non_cine.append(item)
+                    continue
+                n_title = _norm_movie(str(item.get("title", "")))
+                matched_key = n_title if n_title in allowed_by_norm else next(
+                    (k for k in allowed_by_norm if k and (k in n_title or n_title in k) and min(len(k), len(n_title)) >= 4),
+                    None,
+                )
+                if not matched_key:
+                    print(f"  [Cine guard] Descartada película NO presente en Kinépolis Ciudad de la Imagen: {item.get('title', '?')}")
+                    continue
+                if matched_key in included_norms:
+                    continue
+                km_real = allowed_by_norm[matched_key]
+                item["title"] = km_real["title"]
+                if km_real.get("formats"):
+                    item["formatLabel"] = str(km_real["formats"])
+                item["url"] = "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+                included_norms.add(matched_key)
+                verified_cine.append(item)
+
+            missing_idx = 1
+            for k_norm, km_real in allowed_by_norm.items():
+                if k_norm in included_norms:
+                    continue
+                syn = str(km_real.get("synopsis") or "").strip() or f"Proyección hoy en Kinépolis Madrid Ciudad de la Imagen ({km_real.get('duration') or 'consultar duración'})."
+                times_txt = f" Pases hoy: {km_real['todayTimes']}." if km_real.get("todayTimes") else ""
+                dir_txt = f" Dirigida por {km_real['director']}." if km_real.get("director") else ""
+                verified_cine.append({
+                    "id": f"esp-k-auto-{missing_idx}",
+                    "tag": "el-capricho",
+                    "subcat": "cine",
+                    "cardType": "cine",
+                    "formatLabel": str(km_real.get("formats") or "Digital"),
+                    "formatStyle": "background-color:#2b3a4a;color:#bae6fd;",
+                    "title": str(km_real["title"]),
+                    "synopsis": f"{syn}{dir_txt}{times_txt}",
+                    "why": "En cartelera hoy en Kinépolis Madrid Ciudad de la Imagen.",
+                    "cta": "🍿 Ver pases en Kinépolis ↗",
+                    "url": "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/",
+                })
+                print(f"  [Cine guard] Añadida película omitida por el LLM (real hoy en Kinépolis): {km_real['title']}")
+                missing_idx += 1
+
+            especialidad = verified_cine + non_cine
+        else:
+            prev_cine = [e for e in prev_esp_clean if str(e.get("subcat", "")).lower() == "cine"]
+            non_cine = [e for e in especialidad if str(e.get("subcat", "")).lower() != "cine"]
+            print(f"  [Cine guard] Sin listado real de Kinépolis hoy: reutilizando {len(prev_cine)} tarjeta(s) previa(s) verificada(s).")
+            especialidad = prev_cine + non_cine
+
         # Si no hay novedad concreta nueva en teatro/circo/gastro, reutilizar
         # las tarjetas concretas vigentes de la misma semana (y si no hay, no poner nada).
         # Nota: en 'escape', NUNCA se reutiliza: solo sale si hay novedad real en RSS y no se ha recomendado antes.

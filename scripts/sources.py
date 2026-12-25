@@ -419,100 +419,181 @@ def fetch_madrid_weather() -> dict[str, Any]:
         }
 
 
-def _fetch_filmaffinity_releases(max_movies: int = 24) -> list[dict[str, str]]:
-    """Fetch current theatrical releases in Spain from FilmAffinity (fallback when Kinépolis returns 403)."""
-    url = "https://www.filmaffinity.com/es/rdcat.php?id=new_th_es"
-    kinepolis_cinema_url = "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
-    movies: list[dict[str, str]] = []
-    seen: set[str] = set()
+KINEPOLIS_CINEMA_URL = "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
+FILMAFFINITY_KINEPOLIS_URL = "https://www.filmaffinity.com/es/theater-showtimes.php?id=274"
+CINERAMA_KINEPOLIS_URL = "https://cinerama.es/cartelera/cine/kinepolis-ciudad-de-la-imagen/"
+
+
+def _fetch_filmaffinity_movie_details(film_url: str) -> dict[str, str]:
+    """Fetch verified synopsis & director from a FilmAffinity movie page."""
+    details: dict[str, str] = {"synopsis": "", "director": ""}
+    if not film_url:
+        return details
     try:
         resp = requests.get(
-            url,
-            headers={
-                "User-Agent": USER_AGENT,
-                "Accept-Language": "es-ES,es;q=0.9",
-            },
-            timeout=HTTP_TIMEOUT,
+            film_url,
+            headers={"User-Agent": USER_AGENT, "Accept-Language": "es-ES,es;q=0.9"},
+            timeout=10,
         )
         if resp.status_code != 200:
-            print(f"  [FilmAffinity warn] HTTP {resp.status_code}")
-            return movies
-
-        tokens = re.findall(
-            r'<div[^>]+class="[^"]*rdate[^"]*"[^>]*>(.*?)</div>|'
-            r'<a[^>]+href="(https://www\.filmaffinity\.com/es/film\d+\.html)"[^>]*>([^<]{2,90})</a>',
+            return details
+        syn = re.search(r'<dd[^>]+itemprop="description"[^>]*>(.*?)</dd>', resp.text, re.S)
+        if syn:
+            txt = re.sub(r"<[^>]+>", "", html.unescape(syn.group(1))).strip()
+            txt = re.sub(r"\s*\(FILMAFFINITY\)\s*$", "", txt)
+            txt = re.sub(r"\s+", " ", txt)
+            details["synopsis"] = txt[:500]
+        dirs = re.findall(
+            r'itemprop="director"[^>]*>.*?<span[^>]+itemprop="name"[^>]*>([^<]+)</span>',
             resp.text,
             re.S,
         )
-        current_date = ""
-        for date_raw, href, title_raw in tokens:
-            if date_raw:
-                clean_date = _clean_text(date_raw, max_len=60)
-                if clean_date:
-                    current_date = clean_date
+        if dirs:
+            details["director"] = ", ".join(html.unescape(d).strip() for d in dirs[:2])
+    except Exception:
+        pass
+    return details
+
+
+def _fetch_kinepolis_from_filmaffinity(max_movies: int = 50) -> list[dict[str, Any]]:
+    """Fetch the EXACT billboard of Kinépolis Madrid Ciudad de la Imagen via FilmAffinity theater #274."""
+    movies: list[dict[str, Any]] = []
+    try:
+        resp = requests.get(
+            FILMAFFINITY_KINEPOLIS_URL,
+            headers={"User-Agent": USER_AGENT, "Accept-Language": "es-ES,es;q=0.9"},
+            timeout=HTTP_TIMEOUT,
+        )
+        if resp.status_code != 200:
+            print(f"  [FilmAffinity Kinépolis #274 warn] HTTP {resp.status_code}")
+            return movies
+
+        blocks = re.split(r'(?=<div[^>]+id="m-\d+")', resp.text)
+        today_movies: list[dict[str, Any]] = []
+        all_theater_movies: list[dict[str, Any]] = []
+
+        for block in blocks[1:]:
+            t_match = re.search(
+                r'class="fs-6 mc-title"[^>]*>.*?<a[^>]+href="(https://www\.filmaffinity\.com/es/film\d+\.html)"[^>]*>([^<]+)</a>',
+                block,
+                re.S,
+            )
+            if not t_match:
                 continue
-            if not href or href in seen:
+            info_url = t_match.group(1).strip()
+            title = html.unescape(t_match.group(2)).strip()
+            if not title:
                 continue
-            title = _clean_text(title_raw, max_len=120)
-            if not title or len(title) < 2:
+
+            plain = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", block)))
+            dur_match = re.search(r"(\d+\s*minutos)", plain, re.I)
+            duration = dur_match.group(1) if dur_match else ""
+
+            raw_badges = re.findall(
+                r"\b(VOS\s*espa[ñn]ol|VOSE|IMAX|4DX|ScreenX|3D|Laser\s*Ultra|Dolby|Atmos|VIP)\b",
+                plain,
+                re.I,
+            )
+            formats: list[str] = []
+            for b in raw_badges:
+                norm = "VOSE" if "vos" in b.lower() else ("Laser Ultra" if "laser" in b.lower() else b)
+                if norm not in formats:
+                    formats.append(norm)
+            if not formats:
+                formats = ["Digital"]
+
+            # Collect sessions strictly under "Hoy ... <next day>" across all format versions of this film
+            today_times: list[str] = []
+            for seg in re.split(r"\bHoy\b", plain)[1:]:
+                day_chunk = re.split(r"\b(?:Mañana|Pasado|ver más días)\b", seg, maxsplit=1)[0]
+                # Restrict to the first day header snippet (times HH:MM)
+                for tm in re.findall(r"\b([012]?\d:\d{2})\b", day_chunk):
+                    if tm not in today_times:
+                        today_times.append(tm)
+            today_times.sort()
+
+            details = _fetch_filmaffinity_movie_details(info_url)
+            entry: dict[str, Any] = {
+                "title": title,
+                "duration": duration,
+                "director": details["director"],
+                "synopsis": details["synopsis"],
+                "formats": " · ".join(formats),
+                "todayTimes": ", ".join(today_times),
+                "hasSessionToday": bool(today_times),
+                "source": "Kinépolis Madrid Ciudad de la Imagen (vía FilmAffinity #274)",
+                "infoUrl": info_url,
+                "url": KINEPOLIS_CINEMA_URL,
+            }
+            all_theater_movies.append(entry)
+            if entry["hasSessionToday"]:
+                today_movies.append(entry)
+
+        # Strict daily rule: ONLY movies with sessions TODAY at Kinépolis Ciudad de la Imagen!
+        # (If the day-header parser ever matches 0 sessions, fall back to the theater's full current list.)
+        chosen = today_movies if today_movies else all_theater_movies
+        movies = chosen[:max_movies]
+        if movies:
+            print(
+                f"  [Cartelera Kinépolis Ciudad de la Imagen] {len(today_movies)} pelis HOY "
+                f"(de {len(all_theater_movies)} en programación semanal vía FilmAffinity #274)"
+            )
+    except Exception as exc:
+        print(f"  [FilmAffinity Kinépolis #274 warn] {exc}")
+    return movies
+
+
+def _fetch_kinepolis_from_cinerama(max_movies: int = 50) -> list[dict[str, Any]]:
+    """Secondary cinema-specific source: Cinerama page strictly for Kinépolis Ciudad de la Imagen."""
+    movies: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    try:
+        resp = requests.get(
+            CINERAMA_KINEPOLIS_URL,
+            headers={"User-Agent": USER_AGENT, "Accept-Language": "es-ES,es;q=0.9"},
+            timeout=HTTP_TIMEOUT,
+        )
+        if resp.status_code != 200:
+            print(f"  [Cinerama Kinépolis warn] HTTP {resp.status_code}")
+            return movies
+        for m in re.finditer(
+            r'<a[^>]+href="(https://cinerama\.es/peliculas/[^"]+)"[^>]*>\s*([^<]{2,120}?)\s*</a>',
+            resp.text,
+            re.I | re.S,
+        ):
+            href = m.group(1).strip()
+            title = html.unescape(re.sub(r"\s+", " ", m.group(2))).strip()
+            if not title or href in seen or title.lower().startswith("ver "):
                 continue
             seen.add(href)
             movies.append({
                 "title": title,
-                "releaseDate": current_date,
-                "source": "FilmAffinity España (estrenos en cartelera)",
+                "formats": "Digital",
+                "todayTimes": "",
+                "hasSessionToday": True,
+                "source": "Kinépolis Madrid Ciudad de la Imagen (vía Cinerama)",
                 "infoUrl": href,
-                "url": kinepolis_cinema_url,
+                "url": KINEPOLIS_CINEMA_URL,
             })
             if len(movies) >= max_movies:
                 break
+        if movies:
+            print(f"  [Cartelera Kinépolis Ciudad de la Imagen] {len(movies)} pelis vía Cinerama (respaldo del mismo cine)")
     except Exception as exc:
-        print(f"  [FilmAffinity warn] {exc}")
+        print(f"  [Cinerama Kinépolis warn] {exc}")
     return movies
 
 
-def fetch_kinepolis_movies(max_movies: int = 24) -> list[dict[str, str]]:
-    """Fetch current movies for Kinépolis Ciudad de la Imagen, falling back to FilmAffinity Spain releases."""
-    url = "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"
-    movies: list[dict[str, str]] = []
-    seen: set[str] = set()
-    try:
-        resp = requests.get(
-            url,
-            headers={
-                "User-Agent": USER_AGENT,
-                "Accept-Language": "es-ES,es;q=0.9",
-            },
-            timeout=HTTP_TIMEOUT,
-        )
-        if resp.status_code == 200:
-            soup = BeautifulSoup(resp.text, "html.parser")
-            for a in soup.select('a[href*="/peliculas/"]'):
-                href = (a.get("href") or "").strip()
-                title = _clean_text(a.get_text(" ", strip=True), max_len=120)
-                if not title or len(title) < 2:
-                    continue
-                if href.startswith("/"):
-                    href = "https://kinepolis.es" + href
-                parsed = urlparse(href)
-                if not parsed.path.startswith("/peliculas/") or parsed.path.rstrip("/") == "/peliculas":
-                    continue
-                key = href.split("?")[0].rstrip("/")
-                if key in seen:
-                    continue
-                seen.add(key)
-                movies.append({"title": title, "source": "Kinépolis Ciudad de la Imagen", "url": key})
-                if len(movies) >= max_movies:
-                    break
-        else:
-            print(f"  [Kinépolis warn] HTTP {resp.status_code} -> usando FilmAffinity estrenos en cartelera España")
-    except Exception as exc:
-        print(f"  [Kinépolis warn] {exc}")
+def fetch_kinepolis_movies(max_movies: int = 50) -> list[dict[str, Any]]:
+    """Fetch ALL movies playing TODAY at Kinépolis Madrid Ciudad de la Imagen (Pozuelo de Alarcón).
 
+    NEVER falls back to generic Spain-wide releases from other cinemas.
+    """
+    movies = _fetch_kinepolis_from_filmaffinity(max_movies=max_movies)
     if not movies:
-        movies = _fetch_filmaffinity_releases(max_movies=max_movies)
-        if movies:
-            print(f"  [Cartelera] {len(movies)} estrenos reales obtenidos vía FilmAffinity España")
+        movies = _fetch_kinepolis_from_cinerama(max_movies=max_movies)
+    if not movies:
+        print("  [Kinépolis ERROR] No se pudo obtener la cartelera específica de Kinépolis Ciudad de la Imagen.")
     return movies
 
 

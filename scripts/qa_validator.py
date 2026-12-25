@@ -534,7 +534,7 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             warnings.append(f"Origin '{origin}' below quota: {by_origin.get(origin, 0)} < {minimum}")
 
     cine_count = sum(1 for e in cleaned_esp if e.get("subcat") == "cine")
-    if cine_count < 8:
-        warnings.append(f"Especialidad cine below quota: {cine_count} < 8")
+    if cine_count < 1:
+        warnings.append("Especialidad cine missing (no Kinépolis Ciudad de la Imagen movies)")
 
     return edition, warnings

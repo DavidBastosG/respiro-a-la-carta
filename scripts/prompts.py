@@ -275,9 +275,12 @@ REGLA DE ORO ANTI-GENÉRICOS (ESTRICTO E INNEGOCIABLE):
 - **Excepción estricta para Escape Room (`subcat: "escape"`)**: NUNCA reutilices un escape room de días anteriores. Solo incluye una tarjeta `escape` si aparece una novedad/estreno/recomendación concreta NUEVA en la `AGENDA Y OCIO DE MADRID (RSS)` de hoy y NO está en la lista de ya recomendados. Si no hay nada nuevo, OMITE `subcat: "escape"` por completo (0 tarjetas).
 
 ESTRUCTURA POR CATEGORÍA:
-1. **Cine (`tag: "el-capricho"`, `subcat: "cine"`, `cardType: "cine"`) — Mínimo 8 películas** adultas/jóvenes-adultos (NUNCA infantiles ni dibujos animados para niños) en cartelera esta semana en España / Kinépolis Madrid Ciudad de la Imagen.
-   - **PRIORIZA SIEMPRE LOS ESTRENOS MÁS RECIENTES** de la lista de películas detectadas abajo (ordenada por fecha de estreno más nueva). NO mantengas semanas enteras las mismas películas antiguas si hay estrenos nuevos en la lista.
-   - Incluye `formatLabel` (ej. `"ESTRENO · VOSE"` o `"4DX · IMAX"`), `formatStyle` (ej. `"background-color:#4a232b;color:#ffb4bc;"`), `title`, `synopsis`, `why`, `cta: "🍿 Ver pases en Kinépolis ↗"`, `url: "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"` (o el enlace exacto de `kinepolis.es` si viene en la lista).
+1. **Cine (`tag: "el-capricho"`, `subcat: "cine"`, `cardType: "cine"`) — TODAS las películas reales en cartelera HOY en Kinépolis Madrid Ciudad de la Imagen (sin inventar ninguna y sin dejar ninguna atrás):**
+   - La lista `PELÍCULAS EN CARTELERA ACTUAL` de abajo procede EXCLUSIVAMENTE de **Kinépolis Madrid Ciudad de la Imagen** (Pozuelo de Alarcón).
+   - **REGLA INVIOLABLE #1:** Incluye **TODAS y cada una** de las películas de esa lista que tienen sesión hoy, **con su título EXACTO**, **sin añadir ni una película de otros cines** y **sin omitir ninguna** (ni siquiera para llegar a un mínimo fijo).
+   - **REGLA INVIOLABLE #2:** Usa **SOLO la sinopsis real (`synopsis`) y director (`director`)** proporcionados para cada película (puedes redactarla de forma ágil y cercana, pero **PROHIBIDO inventar tramas** a partir del título). Si una película es de animación o familiar, indícalo con honestidad en la ficha.
+   - En `formatLabel` pon los **formatos reales (`formats`)** de la lista (ej. `"VOSE · IMAX · Laser Ultra"`, `"4DX · VOSE · 3D"`, `"Digital · 17:00"`), y en `synopsis` o `why` menciona los horarios reales de hoy (`todayTimes`) si vienen incluidos.
+   - `cta: "🍿 Ver pases en Kinépolis ↗"`, `url: "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"`.
    - **NUNCA incluyas `place` ni `price` en tarjetas de cine.**
 2. **Teatro, Musicales y Circo (`tag: "el-capricho"`, `subcat: "teatro"` o `"circo"`, `cardType: "stage"`) — Hasta 6 espectáculos concretos adultos** en Madrid (NUNCA infantiles, NUNCA tarjetas genéricas).
    - **Revisa cada día la AGENDA Y OCIO DE MADRID (RSS) abajo:** si aparece un estreno o espectáculo nuevo real, inclúyelo en lugar de repetir siempre los mismos. Solo repite espectáculos de `CARTELERA VIGENTE` si siguen activos y no hay suficientes novedades concretas esa semana.
