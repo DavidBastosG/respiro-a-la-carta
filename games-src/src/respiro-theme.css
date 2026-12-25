@@ -898,3 +898,74 @@ html[data-menu="te-negro"] .daily-title .enterate-te {
   color: var(--accent);
   font-weight: 700;
 }
+
+/* Manual Sudoku size picker (menu card + in-game bar) */
+.card-div {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.85rem;
+}
+
+.card-size-picks {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+  margin: 0.05rem 0;
+}
+
+.card-size-btn {
+  min-height: 24px;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  background: var(--highlight);
+  color: var(--accent);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.card-size-btn:hover {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: var(--accent);
+}
+
+.size-switcher-bar {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.25rem;
+  margin: 0.25rem auto 0.35rem;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.size-switcher-btn {
+  min-height: 32px;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.size-switcher-btn:hover {
+  color: var(--fg);
+}
+
+.size-switcher-btn.is-active {
+  background: var(--accent);
+  color: var(--accent-fg);
+}

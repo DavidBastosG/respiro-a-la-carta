@@ -71,12 +71,34 @@ export function loadSession(game: GameModule, key = sessionKey(game.id)): Saved 
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
 
+const SUDOKU_SIZE_KEY = 'sudoku:preferred-size';
+const MANUAL_SIZE_GAMES = new Set(['sudoku']);
+
+export function preferredSizeOf(game: GameModule): string | undefined {
+  if (!MANUAL_SIZE_GAMES.has(game.id) || !game.variantAxes?.length) return undefined;
+  const saved = load<string>(SUDOKU_SIZE_KEY);
+  const valid = game.variantAxes[0].options.some((o) => o.id === saved);
+  return valid && saved ? saved : '9';
+}
+
+function sizeIdOfVariant(game: GameModule, variant: string): string | undefined {
+  if (!MANUAL_SIZE_GAMES.has(game.id) || !game.variantAxes?.length) return undefined;
+  return axisPicks(game.variantAxes, variant)[0];
+}
+
+function progressOptsFor(game: GameModule, variant?: string): { sizeId?: string } | undefined {
+  if (!MANUAL_SIZE_GAMES.has(game.id)) return undefined;
+  const sizeId = variant ? sizeIdOfVariant(game, variant) : preferredSizeOf(game);
+  return sizeId ? { sizeId } : undefined;
+}
+
 /** Drives the game screen for one game at a time. */
 export class GameScreen {
   private readonly screen = $('#game-screen');
   private readonly titleEl = $('#game-title');
   private readonly metaEl = $('#game-meta');
   private readonly timerEl = $('#timer');
+  private readonly playEl = $<HTMLElement>('.play');
   private readonly wrap = $('#board-wrap');
   private readonly loadingEl = $('#loading');
   private readonly statusEl = $('#status');
@@ -85,6 +107,7 @@ export class GameScreen {
   private readonly checkBtn = $<HTMLButtonElement>('#check');
   private readonly restartBtn = $<HTMLButtonElement>('#restart');
   private readonly sheet = $<HTMLDialogElement>('#sheet');
+  private sizeBar: HTMLElement | null = null;
 
   private game: GameModule | null = null;
   private session: Saved<any, any> | null = null;
@@ -119,7 +142,7 @@ export class GameScreen {
     window.addEventListener('pagehide', () => this.persist());
   }
 
-  open(game: GameModule, daily = false) {
+  open(game: GameModule, daily = false, requestedSize?: string) {
     this.close();
     this.game = game;
     this.daily = daily;
@@ -134,18 +157,94 @@ export class GameScreen {
     this.checkBtn.hidden = !!game.noCheck;
     this.settings = Object.fromEntries((game.settings ?? []).map((s) => [s.id, s.default]));
     Object.assign(this.settings, load<Record<string, boolean>>(settingsKey(game.id)) ?? {});
+
     const saved = loadSession(game, this.key(game));
-    const hasOngoing = Boolean(saved && !saved.solved && !saved.lost && game.hasProgress(saved.puzzle, saved.state));
-    if (saved && (!daily || saved.day === dailyNumber())) this.start(saved);
-    else {
-      const report = getProgressReport(game);
-      const pick = daily ? game.defaultVariant : report.autoMode ? suggestedVariant(game) : hasWon(game.id) ? game.defaultVariant : firstVariant(game);
+    const wantsDifferentSize =
+      !daily &&
+      Boolean(requestedSize) &&
+      MANUAL_SIZE_GAMES.has(game.id) &&
+      (!saved || sizeIdOfVariant(game, saved.variant) !== requestedSize);
+
+    if (requestedSize && MANUAL_SIZE_GAMES.has(game.id)) {
+      save(SUDOKU_SIZE_KEY, requestedSize);
+    }
+
+    const hasOngoing = Boolean(
+      !wantsDifferentSize &&
+        saved &&
+        !saved.solved &&
+        !saved.lost &&
+        game.hasProgress(saved.puzzle, saved.state),
+    );
+
+    if (!wantsDifferentSize && saved && (!daily || saved.day === dailyNumber())) {
+      this.start(saved);
+    } else {
+      const sizeId = requestedSize ?? preferredSizeOf(game);
+      const opts = sizeId && MANUAL_SIZE_GAMES.has(game.id) ? { sizeId } : undefined;
+      const report = getProgressReport(game, Date.now(), opts);
+      const pick = daily
+        ? game.defaultVariant
+        : opts?.sizeId
+          ? report.autoMode
+            ? suggestedVariant(game, opts)
+            : `${opts.sizeId}e`
+          : report.autoMode
+            ? suggestedVariant(game)
+            : hasWon(game.id)
+              ? game.defaultVariant
+              : firstVariant(game);
       void this.newPuzzle(pick);
     }
+    this.renderSizeBar();
     if (!hasOngoing && shouldAutoShowGuide(game.id)) {
       openGuide(game.id, { intro: true });
       this.syncTimer();
     }
+  }
+
+  private renderSizeBar() {
+    this.sizeBar?.remove();
+    this.sizeBar = null;
+    const game = this.game;
+    if (!game || this.daily || !MANUAL_SIZE_GAMES.has(game.id) || !game.variantAxes?.length) return;
+    const sizeAxis = game.variantAxes[0];
+    const bar = el('div', 'size-switcher-bar');
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', 'Tipo de Sudoku');
+    const activeSize = this.session ? sizeIdOfVariant(game, this.session.variant) : preferredSizeOf(game);
+    for (const opt of sizeAxis.options) {
+      const btn = el('button', `size-switcher-btn${opt.id === activeSize ? ' is-active' : ''}`, opt.label);
+      btn.type = 'button';
+      btn.dataset.size = opt.id;
+      btn.setAttribute('aria-pressed', String(opt.id === activeSize));
+      btn.addEventListener('click', () => {
+        const s = this.session;
+        const currentSize = s ? sizeIdOfVariant(game, s.variant) : activeSize;
+        if (opt.id === currentSize) return;
+        if (s && !this.finished && game.hasProgress(s.puzzle, s.state)) {
+          if (!confirm(`¿Cambiar a Sudoku ${opt.label} y empezar una partida nueva?`)) return;
+        }
+        save(SUDOKU_SIZE_KEY, opt.id);
+        const opts = { sizeId: opt.id };
+        const rep = getProgressReport(game, Date.now(), opts);
+        const nextVar = rep.autoMode ? suggestedVariant(game, opts) : `${opt.id}e`;
+        void this.newPuzzle(nextVar);
+      });
+      bar.append(btn);
+    }
+    this.playEl.prepend(bar);
+    this.sizeBar = bar;
+  }
+
+  private updateSizeBar() {
+    if (!this.sizeBar || !this.game || !this.session) return;
+    const activeSize = sizeIdOfVariant(this.game, this.session.variant);
+    this.sizeBar.querySelectorAll<HTMLButtonElement>('.size-switcher-btn').forEach((btn) => {
+      const active = btn.dataset.size === activeSize;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
   }
 
   close() {
@@ -158,6 +257,8 @@ export class GameScreen {
     this.loadToken++;
     this.setLoading(false);
     cancelGeneration();
+    this.sizeBar?.remove();
+    this.sizeBar = null;
     this.screen.hidden = true;
     this.sheet.close();
     this.syncTimer();
@@ -355,6 +456,7 @@ export class GameScreen {
       !session || !game.hasProgress(session.puzzle, session.state) || session.lost;
     this.board?.classList.toggle('solved', !!session?.solved);
     this.board?.classList.toggle('lost', !!session?.lost);
+    this.updateSizeBar();
     this.renderTime();
   }
 
@@ -405,14 +507,19 @@ export class GameScreen {
     const { game, session } = this;
     if (!game || !session) return;
     this.syncTimer();
-    this.lastProgression = recordProgressWin(game, {
-      variant: session.variant,
-      elapsed: session.elapsed,
-      checks: session.checks ?? 0,
-      restarts: session.restarts ?? 0,
-      steppedBack: Boolean(session.steppedBack),
-      daily: this.daily,
-    });
+    this.lastProgression = recordProgressWin(
+      game,
+      {
+        variant: session.variant,
+        elapsed: session.elapsed,
+        checks: session.checks ?? 0,
+        restarts: session.restarts ?? 0,
+        steppedBack: Boolean(session.steppedBack),
+        daily: this.daily,
+      },
+      Date.now(),
+      progressOptsFor(game, session.variant),
+    );
     if (session.steppedBack) return keepStorage();
     const best = bestTimes();
     const key = `${game.id}:${session.variant}`;
@@ -469,13 +576,18 @@ export class GameScreen {
     if (!game || !session) return;
     if (this.lossRecordedForSeed !== session.puzzle.seed) {
       this.lossRecordedForSeed = session.puzzle.seed;
-      this.lastProgression = recordProgressLoss(game, {
-        variant: session.variant,
-        elapsed: session.elapsed,
-        checks: session.checks ?? 0,
-        restarts: session.restarts ?? 0,
-        daily: this.daily,
-      });
+      this.lastProgression = recordProgressLoss(
+        game,
+        {
+          variant: session.variant,
+          elapsed: session.elapsed,
+          checks: session.checks ?? 0,
+          restarts: session.restarts ?? 0,
+          daily: this.daily,
+        },
+        Date.now(),
+        progressOptsFor(game, session.variant),
+      );
     }
     const nextVariant = this.lastProgression?.report.autoMode
       ? this.lastProgression.report.currentVariant
@@ -602,14 +714,17 @@ export class GameScreen {
 
     body.append(el('h2', '', t(game.title)));
 
-    // Adaptive difficulty progress card (per game, gradual pacing).
-    const prog = getProgressReport(game);
+    // Adaptive difficulty progress card (per game, or per selected size for Sudoku).
+    const pOpts = progressOptsFor(game, variant);
+    const prog = getProgressReport(game, Date.now(), pOpts);
     const progBox = el('div', 'progress-box');
     const progHead = el('div', 'progress-head');
+    const scopeText = pOpts?.sizeId ? ` · ${variantLabel(game, prog.currentVariant)}` : '';
     progHead.append(
       el('strong', '', `Nivel ${prog.level + 1} de ${prog.maxLevel + 1}`),
-      el('span', 'progress-level-name', variantLabel(game, prog.currentVariant)),
+      el('span', 'progress-level-name', pOpts?.sizeId ? variantLabel(game, prog.currentVariant) : variantLabel(game, prog.currentVariant)),
     );
+    void scopeText;
     const progTrack = el('div', 'progress-track');
     const progFill = el('div', 'progress-fill');
     const pct = prog.level >= prog.maxLevel ? 100 : Math.min(100, Math.round((prog.xp / prog.needed) * 100));
@@ -627,7 +742,7 @@ export class GameScreen {
     autoInput.type = 'checkbox';
     autoInput.checked = prog.autoMode;
     autoInput.addEventListener('change', () => {
-      setAutoMode(game, autoInput.checked);
+      setAutoMode(game, autoInput.checked, pOpts);
     });
     autoLabel.append(autoInput, el('span', '', 'Adaptar dificultad automáticamente (máx. 1 nivel/día)'));
     progBox.append(progHead, progTrack, progNote, autoLabel);

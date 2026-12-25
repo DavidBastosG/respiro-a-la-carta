@@ -71,16 +71,34 @@ function writeStore(store: ProgressStore): void {
   save(STORAGE_KEY, store);
 }
 
+export interface ProgressOptions {
+  /** Lock adaptive progression strictly inside one size option (e.g. '4', '6', '9' for Sudoku). */
+  sizeId?: string;
+}
+
+function storeKeyFor(game: Pick<GameModule, 'id'>, opts?: ProgressOptions): string {
+  return opts?.sizeId ? `${game.id}:size:${opts.sizeId}` : game.id;
+}
+
 /**
  * Builds an ordered easiest → hardest variant ladder for any game using its `variantAxes`
- * (size × difficulty). Sorts gently so players step up smoothly instead of jumping straight to Hard.
+ * (size × difficulty). If `opts.sizeId` is set, only difficulties of that exact size are included.
  */
-export function ladderFor(game: Pick<GameModule, 'variants' | 'variantAxes' | 'defaultVariant'>): string[] {
+export function ladderFor(
+  game: Pick<GameModule, 'variants' | 'variantAxes' | 'defaultVariant'>,
+  opts?: ProgressOptions,
+): string[] {
   const axes = game.variantAxes;
   if (!axes || axes.length < 2) {
     return game.variants.map((v) => v.id);
   }
   const [sizeAxis, diffAxis] = axes;
+  if (opts?.sizeId && sizeAxis.options.some((o) => o.id === opts.sizeId)) {
+    const fixed = diffAxis.options
+      .map((d) => opts.sizeId! + d.id)
+      .filter((id) => game.variants.some((v) => v.id === id));
+    if (fixed.length) return fixed;
+  }
   const items: { id: string; score: number; order: number }[] = [];
   let order = 0;
   for (let si = 0; si < sizeAxis.options.length; si++) {
@@ -115,18 +133,26 @@ function defaultProgress(): GameProgress {
   };
 }
 
-function getOrCreate(store: ProgressStore, game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>): GameProgress {
-  const ladder = ladderFor(game);
-  const existing = store[game.id];
+function getOrCreate(
+  store: ProgressStore,
+  game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>,
+  opts?: ProgressOptions,
+): GameProgress {
+  const ladder = ladderFor(game, opts);
+  const existing = store[storeKeyFor(game, opts)];
   const base = existing ? { ...defaultProgress(), ...existing, recent: [...(existing.recent ?? [])] } : defaultProgress();
   base.level = Math.max(0, Math.min(ladder.length - 1, base.level));
   return base;
 }
 
-export function getProgressReport(game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>, now = Date.now()): ProgressReport {
+export function getProgressReport(
+  game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>,
+  now = Date.now(),
+  opts?: ProgressOptions,
+): ProgressReport {
   const store = readStore();
-  const p = getOrCreate(store, game);
-  const ladder = ladderFor(game);
+  const p = getOrCreate(store, game, opts);
+  const ladder = ladderFor(game, opts);
   const maxLevel = ladder.length - 1;
   const needed = xpNeededForLevel(p.level);
   const cooldownActive = p.lastLevelUpAt !== undefined && now - p.lastLevelUpAt < LEVEL_UP_COOLDOWN_MS;
@@ -147,18 +173,25 @@ export function getProgressReport(game: Pick<GameModule, 'id' | 'variants' | 'va
 }
 
 /** Variant recommended by the player's adaptive level for this game. */
-export function suggestedVariant(game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>): string {
-  return getProgressReport(game).currentVariant;
+export function suggestedVariant(
+  game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>,
+  opts?: ProgressOptions,
+): string {
+  return getProgressReport(game, Date.now(), opts).currentVariant;
 }
 
-/** Enable or disable automatic difficulty adaptation for a specific game. */
-export function setAutoMode(game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>, enabled: boolean): ProgressReport {
+/** Enable or disable automatic difficulty adaptation for a specific game (or game size). */
+export function setAutoMode(
+  game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>,
+  enabled: boolean,
+  opts?: ProgressOptions,
+): ProgressReport {
   const store = readStore();
-  const p = getOrCreate(store, game);
+  const p = getOrCreate(store, game, opts);
   p.autoMode = enabled;
-  store[game.id] = p;
+  store[storeKeyFor(game, opts)] = p;
   writeStore(store);
-  return getProgressReport(game);
+  return getProgressReport(game, Date.now(), opts);
 }
 
 /**
@@ -198,10 +231,11 @@ export function recordWin(
   game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>,
   input: { variant: string; elapsed: number; checks: number; restarts: number; steppedBack: boolean; daily: boolean },
   now = Date.now(),
+  opts?: ProgressOptions,
 ): ProgressionUpdate {
   const store = readStore();
-  const p = getOrCreate(store, game);
-  const ladder = ladderFor(game);
+  const p = getOrCreate(store, game, opts);
+  const ladder = ladderFor(game, opts);
   const outcome: GameOutcome = { ...input, won: true, at: now };
   const xpDelta = outcomePoints(outcome, ladder, p.level);
 
@@ -254,9 +288,9 @@ export function recordWin(
     p.xp = Number(Math.min(needed, p.xp + xpDelta).toFixed(2));
   }
 
-  store[game.id] = p;
+  store[storeKeyFor(game, opts)] = p;
   writeStore(store);
-  const report = getProgressReport(game, now);
+  const report = getProgressReport(game, now, opts);
 
   let summary = '';
   if (leveledUp) {
@@ -280,9 +314,10 @@ export function recordLoss(
   game: Pick<GameModule, 'id' | 'variants' | 'variantAxes' | 'defaultVariant'>,
   input: { variant: string; elapsed: number; checks: number; restarts: number; daily: boolean },
   now = Date.now(),
+  opts?: ProgressOptions,
 ): ProgressionUpdate {
   const store = readStore();
-  const p = getOrCreate(store, game);
+  const p = getOrCreate(store, game, opts);
   p.recent.push({ ...input, steppedBack: false, won: false, at: now });
   if (p.recent.length > MAX_RECENT) p.recent.shift();
   p.cleanStreak = 0;
@@ -298,9 +333,9 @@ export function recordLoss(
     leveledDown = true;
   }
 
-  store[game.id] = p;
+  store[storeKeyFor(game, opts)] = p;
   writeStore(store);
-  const report = getProgressReport(game, now);
+  const report = getProgressReport(game, now, opts);
   const summary = leveledDown
     ? `Te bajamos un punto a ${variantLabel(game, report.currentVariant)} para que sea más ameno.`
     : '';

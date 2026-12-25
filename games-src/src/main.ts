@@ -232,16 +232,43 @@ function gameIcon(game: GameModule, className: string) {
 
 function buildCardItem(game: GameModule, ongoing: Map<string, Saved>, favourites: Set<string>): HTMLElement {
   const item = el('div', 'card-item');
-  const card = el('button', 'card');
-  card.type = 'button';
+  const hasSizePicker = game.id === 'sudoku' && Boolean(game.variantAxes?.length);
+  const card = hasSizePicker ? el('div', 'card card-div') : el('button', 'card');
+  if (card instanceof HTMLButtonElement) {
+    card.type = 'button';
+  } else {
+    card.setAttribute('role', 'button');
+    card.tabIndex = 0;
+    card.addEventListener('keydown', (e) => {
+      if (e.target === card && (e.key === 'Enter' || e.key === ' ')) {
+        e.preventDefault();
+        openGame(game.id);
+      }
+    });
+  }
   const titleEl = el('span', 'card-title', t(game.title));
   const badgeText = GAME_BADGES[game.id];
   const blurbEl = el('span', 'card-blurb', t(game.blurb));
   card.append(gameIcon(game, 'card-icon'), titleEl);
-  if (badgeText) card.append(el('span', 'card-badge', badgeText));
-  const prog = getProgressReport(game);
-  if (prog.wins > 0 || prog.level > 0) {
-    card.append(el('span', 'card-level-pill', `Nv. ${prog.level + 1} · ${variantLabel(game, prog.currentVariant)}`));
+  if (hasSizePicker && game.variantAxes) {
+    const picks = el('div', 'card-size-picks');
+    for (const opt of game.variantAxes[0].options) {
+      const sBtn = el('button', 'card-size-btn', opt.label);
+      sBtn.type = 'button';
+      sBtn.setAttribute('aria-label', `Jugar Sudoku ${opt.label}`);
+      sBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openGame(`sudoku/size/${opt.id}`);
+      });
+      picks.append(sBtn);
+    }
+    card.append(picks);
+  } else {
+    if (badgeText) card.append(el('span', 'card-badge', badgeText));
+    const prog = getProgressReport(game);
+    if (prog.wins > 0 || prog.level > 0) {
+      card.append(el('span', 'card-level-pill', `Nv. ${prog.level + 1} · ${variantLabel(game, prog.currentVariant)}`));
+    }
   }
   card.append(blurbEl);
   if (ongoing.has(game.id)) {
@@ -434,19 +461,20 @@ const screen = new GameScreen(() => {
 let current: string | null = null;
 
 function route() {
-  const [id, mode] = location.hash.replace(/^#\/?/, '').split('/');
+  const [id, mode, arg] = location.hash.replace(/^#\/?/, '').split('/');
   if (id === 'daily' || (mode === 'daily' && id !== dailyGame())) {
     history.replaceState(history.state, '', `#/${dailyGame()}/daily`);
     return route();
   }
   const game = GAMES.find((g) => g.id === id);
   const daily = mode === 'daily';
-  const page = game ? `${game.id}${daily ? '/daily' : ''}` : '';
+  const requestedSize = mode === 'size' && arg ? arg : undefined;
+  const page = game ? `${game.id}${daily ? '/daily' : requestedSize ? `/size/${requestedSize}` : ''}` : '';
   if (page === current) return;
   current = page;
   if (game) {
     menuScreen.hidden = true;
-    screen.open(game, daily);
+    screen.open(game, daily, requestedSize);
   } else {
     screen.close();
     document.title = 'Pasatémpo · Respiro a la carta';

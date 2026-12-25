@@ -94,4 +94,17 @@ describe('adaptive progression', () => {
     expect(getProgressReport(mockSudoku).level).toBe(0);
     expect(getProgressReport(mockSudoku).autoMode).toBe(false);
   });
+
+  it('scopes adaptive difficulty strictly inside the chosen Sudoku size', () => {
+    const opts6 = { sizeId: '6' };
+    expect(ladderFor(mockSudoku, opts6)).toEqual(['6e', '6', '6h']);
+    const day1 = Date.UTC(2026, 11, 25, 10, 0);
+    for (let i = 0; i < 4; i++) {
+      recordWin(mockSudoku, { variant: '6e', elapsed: 40_000, checks: 0, restarts: 0, steppedBack: false, daily: false }, day1 + i * 1000, opts6);
+    }
+    // Moves 6e -> 6 (still 6×6!), and 9×9 progress stays independent at 9e.
+    expect(getProgressReport(mockSudoku, day1 + 5000, opts6).currentVariant).toBe('6');
+    expect(getProgressReport(mockSudoku, day1 + 5000, { sizeId: '9' }).currentVariant).toBe('9e');
+    expect(getProgressReport(mockSudoku, day1 + 5000, { sizeId: '4' }).currentVariant).toBe('4e');
+  });
 });
