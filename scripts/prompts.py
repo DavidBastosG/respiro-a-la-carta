@@ -282,17 +282,23 @@ ESTRUCTURA POR CATEGORÍA:
    - En `formatLabel` pon los **formatos reales (`formats`)** de la lista (ej. `"VOSE · IMAX · Laser Ultra"`, `"4DX · VOSE · 3D"`, `"Digital · 17:00"`), y en `synopsis` o `why` menciona los horarios reales de hoy (`todayTimes`) si vienen incluidos.
    - `cta: "🍿 Ver pases en Kinépolis ↗"`, `url: "https://kinepolis.es/cines/kinepolis-madrid-ciudad-de-la-imagen/"`.
    - **NUNCA incluyas `place` ni `price` en tarjetas de cine.**
-2. **Teatro, Musicales y Circo (`tag: "el-capricho"`, `subcat: "teatro"` o `"circo"`, `cardType: "stage"`) — Hasta 6 espectáculos concretos adultos** en Madrid (NUNCA infantiles, NUNCA tarjetas genéricas).
-   - **Revisa cada día la AGENDA Y OCIO DE MADRID (RSS) abajo:** si aparece un estreno o espectáculo nuevo real, inclúyelo en lugar de repetir siempre los mismos. Solo repite espectáculos de `CARTELERA VIGENTE` si siguen activos y no hay suficientes novedades concretas esa semana.
+2. **Teatro, Musicales y Circo (`tag: "el-capricho"`, `subcat: "teatro"` o `"circo"`, `cardType: "stage"`) — Hasta 6–8 espectáculos concretos adultos** en Madrid (NUNCA infantiles, NUNCA tarjetas genéricas).
+   - **ORDEN ESTRICTO OBLIGATORIO EN EL ARRAY `especialidad`:** agrupa SIEMPRE por subcategoría sin intercalar jamás: **`cine` → `teatro` → `circo` → `eventos` → `ocio` → `escape` → `gastro`**. (PROHIBIDO alternar teatro, circo, teatro).
+   - **Revisa SIEMPRE la cartelera de circo en Casa de Campo (Escenario Puerta del Ángel), Teatro Circo Price e IFEMA**, además de estrenos de teatro y musicales en Gran Vía y salas madrileñas.
    - `pill2`: `"🎭 Musical"`, `"🎭 Teatro"` o `"🎪 Circo"`.
-   - `title`: Nombre EXACTO de la obra o musical (ej. `"La Familia Addams, el musical"`, `"SIX, el Musical"`).
-   - `synopsis`: Explica claramente el **género** (comedia, musical, thriller teatral, drama, circo...) y **de qué trata la obra/trama** con detalle (2–3 frases).
-   - `why`: Explica **por qué le puede interesar a Rebeca** basándote en sus gustos (teatro y musicales adultos, comedia inteligente, buenas historias, misterio, desconexión cultural sin prisas).
-   - `place`: Nombre exacto del teatro o recinto en Madrid (y calle/zona).
+   - `title`: Nombre EXACTO de la obra, musical o circo (ej. `"KURIOS – Gabinete de Curiosidades"`, `"SIX, el Musical"`).
+   - `synopsis`: Explica claramente el **género** (comedia, musical, thriller teatral, drama, circo...) y **de qué trata** con detalle (2–3 frases).
+   - `why`: Explica **por qué le puede interesar a Rebeca** basándote en sus gustos (teatro y musicales adultos, circo contemporáneo de gran nivel, buenas historias, misterio, desconexión cultural sin prisas).
+   - `place`: Nombre exacto del teatro, carpa o recinto en Madrid (y calle/zona).
    - `price`: Precio aproximado real (ej. `"Desde ~26 € – 68 €"`).
-   - `cta` y `url` (URL real de los artículos o `https://www.esmadrid.com/agenda-madrid`).
-3. **De temporada (`tag: "de-temporada"`, `cardType: "temporada"`) — Ocio concreto en Madrid SIN alcohol ni fiesta nocturna/tardeo**:
-   - Subcategorías permitidas: `eventos` (`pill2: "{season_special}"`, `seasonKey: "{season_key}"`), `escape` (`pill2: "🔒 Escape Room"` — siempre candado 🔒), `gastro` (`pill2: "🍽️ Gastronómico"`), `ocio` (`pill2: "{season_icon} {season_label}"`, `seasonKey: "{season_key}"`).
+   - `cta` y `url` (URL real de los artículos o web oficial verificada).
+3. **De temporada (`tag: "de-temporada"`, `cardType: "temporada"`) — Ocio concreto, talleres creativos y cursos en Madrid SIN alcohol ni fiesta nocturna/tardeo**:
+   - Subcategorías permitidas: `eventos` (`pill2: "{season_special}"`, `seasonKey: "{season_key}"`), `ocio` (`pill2: "{season_icon} {season_label}"`, `seasonKey: "{season_key}"`), `escape` (`pill2: "🔒 Escape Room"` — siempre candado 🔒), `gastro` (`pill2: "🍽️ Gastronómico"`).
+   - **PRIORIDAD ALTA EN `ocio` (INTERESES PERSONALES DE REBECA):** incluye **talleres y cursos concretos reales en Madrid** con nombre de estudio/escuela, dirección, precio orientativo y URL verificada:
+     * **Iniciación a la alfarería y cerámica** (torno o modelado manual).
+     * **Manualidades y talleres creativos** (tufting/alfombras, velas artesanales, acuarela, bordado, etc.).
+     * **Cursos de iniciación al teatro, interpretación o improvisación para adultos.**
+     * Exposiciones inmersivas o planes culturales tranquilos sin alcohol.
    - **Escape Room (`subcat: "escape"`)**: **SOLO** si en la `AGENDA Y OCIO DE MADRID (RSS)` de hoy aparece un estreno real o una sala concreta **NUEVA** en Madrid (con nombre propio exacto de la sala y de la empresa) que **NO** esté en la lista de ya recomendados abajo. **PROHIBIDO** repetir salas ya recomendadas o poner tarjetas genéricas tipo «Salas de escape en Madrid» o «Salas de tensión e ingenio». Afina estrictamente con los gustos personales de Rebeca: **investigación, crimen, asesinos, tensión (SIN miedo, SIN terror, SIN sustos y SIN actores en vivo), Harry Potter / magia, o ingenio con tecnología**. En `synopsis` explica la temática/trama y mecánica; en `why` por qué encaja con sus gustos; en `place` el local concreto en Madrid; en `price` el precio aproximado por persona. **Si hoy no hay ninguna novedad ni sala nueva en el RSS, OMITE `subcat: "escape"` por completo (0 tarjetas).**
    - Escape rooms ya recomendados (PROHIBIDO REPETIR): {seen_escape_json}
    - **Gastronómico (`subcat: "gastro"`)**: SOLO eventos, mercados, pop-ups o propuestas gastronómicas concretas con nombre propio real (NUNCA rutas genéricas). Explica qué es (`synopsis`), por qué le puede gustar a Rebeca (`why`), dónde es exactamente (`place`) y precio aproximado (`price`). Si no hay novedad concreta ni vigente, NO pongas tarjeta de `gastro`.

@@ -2469,6 +2469,7 @@
           }
           return item;
         });
+      const ESP_SUBCAT_ORDER = { cine: 0, teatro: 1, circo: 2, eventos: 3, ocio: 4, escape: 5, gastro: 6 };
       const ESPECIALIDAD_DATA = (Array.isArray(EDITION.especialidad) ? EDITION.especialidad : []).filter((item) => {
         if (!item) return false;
         const sub = String(item.subcat || '').toLowerCase();
@@ -2482,6 +2483,10 @@
           detectExplicitSeasonFromText(item.pill2) ||
           detectExplicitSeasonFromText(item.id);
         return !explicit || explicit === ACTIVE_SEASON_KEY;
+      }).slice().sort((a, b) => {
+        const oa = ESP_SUBCAT_ORDER[String(a?.subcat || '').toLowerCase()] ?? 99;
+        const ob = ESP_SUBCAT_ORDER[String(b?.subcat || '').toLowerCase()] ?? 99;
+        return oa - ob;
       });
 
       // Aplicar metadatos dinámicos de cabecera, título y pie
@@ -4483,16 +4488,16 @@
         const filters = [
           { id: 'all', label: 'Todos' },
           { id: 'cine', label: '🎬 Cine' },
-          { id: 'circo', label: '🎪 Circo' },
-          { id: 'teatro', label: '🎭 Teatro y musicales' }
+          { id: 'teatro', label: '🎭 Teatro y musicales' },
+          { id: 'circo', label: '🎪 Circo' }
         ];
         if (showTemporada) {
-          filters.push({ id: 'eventos', label: '✨ Eventos especiales' });
-          if (hasEscape) filters.push({ id: 'escape', label: '🔒 Escape rooms' });
           filters.push(
-            { id: 'gastro', label: '🍽️ Gastronómico' },
+            { id: 'eventos', label: '✨ Eventos especiales' },
             { id: 'ocio', label: `${META.seasonIcon} ${META.seasonLabel}` }
           );
+          if (hasEscape) filters.push({ id: 'escape', label: '🔒 Escape rooms' });
+          filters.push({ id: 'gastro', label: '🍽️ Gastronómico' });
         }
         if (!filters.some((f) => f.id === especialidadSubFilter)) especialidadSubFilter = 'all';
 

@@ -84,6 +84,9 @@ RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
         ("Teatro Madrid", "https://teatromadrid.com/feed/"),
         ("Google News — Estrenos cine España", "https://news.google.com/rss/search?q=estrenos+cine+cartelera+Espana+when:7d&hl=es&gl=ES&ceid=ES:es"),
         ("Google News — Teatro/Musical/Circo Madrid", "https://news.google.com/rss/search?q=teatro+musical+circo+estreno+Madrid+when:7d&hl=es&gl=ES&ceid=ES:es"),
+        ("Google News — Circo Casa de Campo/Price Madrid", 'https://news.google.com/rss/search?q=circo+("Casa+de+Campo"+OR+"Puerta+del+Angel"+OR+"Circo+Price"+OR+Circlassica)+Madrid+when:30d&hl=es&gl=ES&ceid=ES:es'),
+        ("Google News — Talleres cerámica/alfarería/manualidades Madrid", 'https://news.google.com/rss/search?q=(taller+OR+curso)+(ceramica+OR+alfareria+OR+manualidades+OR+tufting+OR+velas+OR+acuarela)+Madrid+when:30d&hl=es&gl=ES&ceid=ES:es'),
+        ("Google News — Cursos teatro/interpretación Madrid", 'https://news.google.com/rss/search?q=(curso+OR+taller)+(teatro+OR+interpretacion+OR+improvisacion)+adultos+Madrid+when:30d&hl=es&gl=ES&ceid=ES:es'),
     ],
 }
 

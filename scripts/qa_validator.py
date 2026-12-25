@@ -523,6 +523,18 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
 
         cleaned_esp.append(item)
 
+    # Enforce strict grouped ordering: cine -> teatro -> circo -> eventos -> ocio -> escape -> gastro
+    subcat_order = {
+        "cine": 0,
+        "teatro": 1,
+        "circo": 2,
+        "eventos": 3,
+        "ocio": 4,
+        "escape": 5,
+        "gastro": 6,
+    }
+    cleaned_esp.sort(key=lambda it: subcat_order.get(str(it.get("subcat", "")).strip().lower(), 99))
+
     edition["especialidad"] = cleaned_esp
 
     # Quota diagnostics
