@@ -1976,7 +1976,7 @@
                   <rect id="battery-shell" x="2" y="7" width="17" height="10" rx="2.5"></rect>
                   <line id="battery-tip" x1="22" y1="10.5" x2="22" y2="13.5"></line>
                   <rect id="battery-low-bar" x="4.2" y="9.1" width="3.2" height="5.8" rx="0.9" fill="#ef4444" stroke="none"></rect>
-                  <rect id="battery-full-bar" x="4.1" y="9.0" width="12.8" height="6.0" rx="1.2" fill="#22c55e" stroke="none" class="hidden"></rect>
+                  <rect id="battery-full-bar" x="4.1" y="9.0" width="12.8" height="6.0" rx="1.2" fill="#22c55e" stroke="none" class="hidden" style="display:none" visibility="hidden"></rect>
                   <polygon id="battery-bolt" points="13.2 8.7 10.1 12.6 12.2 12.6 11.2 15.3 14.5 11.4 12.4 11.4 13.2 8.7" fill="currentColor" stroke="none"></polygon>
                 </svg>
               </span>
@@ -5312,10 +5312,17 @@
         });
       }
 
-      const BATTERY_CHARGED_STORAGE_KEY = 'respiro_battery_recharged_date';
+      const BATTERY_CHARGED_STORAGE_KEY = 'respiro_battery_recharged_v2';
+      try { localStorage.removeItem('respiro_battery_recharged_date'); } catch (e) {}
       function getLocalDateKey() {
         const now = new Date();
         return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+      }
+      function getBatteryEditionKey() {
+        const edId = (typeof EDITION_DATE_ISO === 'string' && EDITION_DATE_ISO)
+          ? EDITION_DATE_ISO
+          : String((typeof META === 'object' && META && META.dateFull) || '');
+        return `${getLocalDateKey()}::${edId}`;
       }
       function updateHorroscopoBatteryIcon() {
         const shellEl = document.getElementById('battery-shell');
@@ -5325,27 +5332,35 @@
         const boltEl = document.getElementById('battery-bolt');
         if (!shellEl || !tipEl || !lowBarEl || !fullBarEl || !boltEl) return;
 
-        let isChargedToday = false;
+        let isChargedForThisEdition = false;
         try {
-          isChargedToday = localStorage.getItem(BATTERY_CHARGED_STORAGE_KEY) === getLocalDateKey();
+          isChargedForThisEdition = localStorage.getItem(BATTERY_CHARGED_STORAGE_KEY) === getBatteryEditionKey();
         } catch (e) {
-          isChargedToday = false;
+          isChargedForThisEdition = false;
         }
 
-        if (isChargedToday) {
+        if (isChargedForThisEdition) {
           const greenStroke = isHorroscopoActive ? '#86efac' : '#16a34a';
           shellEl.setAttribute('stroke', greenStroke);
           tipEl.setAttribute('stroke', greenStroke);
           lowBarEl.classList.add('hidden');
+          lowBarEl.style.display = 'none';
+          lowBarEl.setAttribute('visibility', 'hidden');
           fullBarEl.classList.remove('hidden');
+          fullBarEl.style.display = '';
+          fullBarEl.setAttribute('visibility', 'visible');
           boltEl.setAttribute('points', '11.4 8.7 8.3 12.6 10.4 12.6 9.4 15.3 12.7 11.4 10.6 11.4 11.4 8.7');
           boltEl.setAttribute('fill', '#ffffff');
-          if (horroscopoNavBtn) horroscopoNavBtn.setAttribute('title', 'Batería recargada hoy');
+          if (horroscopoNavBtn) horroscopoNavBtn.setAttribute('title', 'Batería recargada en esta edición');
         } else {
           shellEl.setAttribute('stroke', 'currentColor');
           tipEl.setAttribute('stroke', 'currentColor');
           lowBarEl.classList.remove('hidden');
+          lowBarEl.style.display = '';
+          lowBarEl.setAttribute('visibility', 'visible');
           fullBarEl.classList.add('hidden');
+          fullBarEl.style.display = 'none';
+          fullBarEl.setAttribute('visibility', 'hidden');
           boltEl.setAttribute('points', '13.2 8.7 10.1 12.6 12.2 12.6 11.2 15.3 14.5 11.4 12.4 11.4 13.2 8.7');
           boltEl.setAttribute('fill', 'currentColor');
           if (horroscopoNavBtn) horroscopoNavBtn.setAttribute('title', 'Batería baja: pulsa para recargar hoy');
@@ -5353,13 +5368,16 @@
       }
       function markHorroscopoBatteryChargedToday() {
         try {
-          localStorage.setItem(BATTERY_CHARGED_STORAGE_KEY, getLocalDateKey());
+          localStorage.setItem(BATTERY_CHARGED_STORAGE_KEY, getBatteryEditionKey());
         } catch (e) {}
         updateHorroscopoBatteryIcon();
       }
       updateHorroscopoBatteryIcon();
       document.addEventListener('visibilitychange', () => {
         if (document.visibilityState === 'visible') updateHorroscopoBatteryIcon();
+      });
+      window.addEventListener('pageshow', () => {
+        updateHorroscopoBatteryIcon();
       });
 
       function openHorroscopoView() {
