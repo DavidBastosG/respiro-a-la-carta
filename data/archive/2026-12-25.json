@@ -1604,6 +1604,48 @@
       "activityLabel": "🎭 Curso de teatro"
     },
     {
+      "id": "esp-esc-1",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«Mastermind» — Fox in a Box Madrid",
+      "synopsis": "Thriller de investigación criminal centrado en la deducción y la estrategia: deberéis anticiparos a los movimientos de una mente criminal muy peligrosa siguiendo pistas y atando cabos a contrarreloj, completamente sin miedo, sin sustos y sin actores.",
+      "why": "Encaja al 100 % con lo que más te gusta: trama de crimen e investigación estilo serie policiaca, ritmo tenso pero puramente mental y cero terror.",
+      "place": "Fox in a Box Madrid (zona Atocha / Palos de la Frontera, Madrid)",
+      "price": "Desde ~20 € – 30 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver disponibilidad en Fox in a Box ↗",
+      "url": "https://foxinaboxmadrid.com/"
+    },
+    {
+      "id": "esp-esc-2",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«El Callejón Diggón» — Freak Room",
+      "synopsis": "Aventura mágica inspirada en el universo de Harry Potter y las tiendas secretas ocultas al mundo muggle. Destaca por una ambientación muy cuidada y mecanismos con tecnología integrados para que los hechizos y enigmas cobren vida sin un solo susto.",
+      "why": "Plan redondo de fantasía, magia e ingenio tecnológico en pleno centro de Madrid, con ambiente inmersivo y 0 % terror.",
+      "place": "Freak Room (C/ del Olmo, Centro, Madrid)",
+      "price": "Desde ~20 € – 28 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver reservas en Freak Room ↗",
+      "url": "https://freakroom.es/"
+    },
+    {
+      "id": "esp-esc-3",
+      "tag": "de-temporada",
+      "subcat": "escape",
+      "cardType": "temporada",
+      "pill2": "🔒 Escape Room",
+      "title": "«El Misterio del Quijote» — EXIT Game Madrid",
+      "synopsis": "Juego clásico de misterio e investigación literaria en una de las salas más veteranas y queridas de Madrid: pruebas lógicas impecables, pistas ocultas y una ambientación cuidada al detalle (incluso tiene modo competición en dos salas gemelas).",
+      "why": "Perfecto para disfrutar de pura deducción, calma y buen diseño de enigmas en Chamberí, sin terror ni sobresaltos.",
+      "place": "EXIT Game Madrid (Chamberí, Madrid)",
+      "price": "Desde ~20 € – 30 € por persona (según tamaño del grupo)",
+      "cta": "🔒 Ver sesiones en EXIT Game ↗",
+      "url": "https://exit-game.es/"
+    },
+    {
       "id": "esp-t7",
       "tag": "de-temporada",
       "subcat": "gastro",
