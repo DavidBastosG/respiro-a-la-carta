@@ -2113,7 +2113,15 @@
         </div>
         <button id="archive-close-btn" type="button" aria-label="Cerrar Hemerotéca" class="px-2.5 py-1 rounded-full text-xs font-bold theme-card border hover:opacity-80 cursor-pointer">✕</button>
       </div>
-      <div id="archive-list" class="mt-4 space-y-2 max-h-[60vh] overflow-y-auto pr-1">
+      <div id="archive-bulk-actions" class="mt-3 hidden flex flex-wrap gap-2">
+        <button id="archive-mark-past-btn" type="button" class="px-3 py-1.5 rounded-full text-[11px] font-bold border theme-card hover:opacity-85 cursor-pointer transition-all hidden">
+          ✓ Marcar anteriores como leídas
+        </button>
+        <button id="archive-mark-all-btn" type="button" class="px-3 py-1.5 rounded-full text-[11px] font-bold theme-accent-bg hover:opacity-90 cursor-pointer transition-all hidden">
+          ✓ Marcar todas como leídas
+        </button>
+      </div>
+      <div id="archive-list" class="mt-3 space-y-2 max-h-[58vh] overflow-y-auto pr-1">
         <p class="text-xs theme-muted py-4 text-center">Cargando ediciones disponibles…</p>
       </div>
     </div>
@@ -2141,21 +2149,45 @@
   <script>
     /* === DYNAMIC_EDITION_LOADER === */
     const READ_STORAGE_KEY = 'respiro_read_editions_v1';
+    const READ_COOKIE_NAME = 'respiro_read_editions';
 
-    function getReadSet() {
+    function readCookieList() {
       try {
-        const raw = localStorage.getItem(READ_STORAGE_KEY);
-        const arr = raw ? JSON.parse(raw) : [];
-        return new Set(Array.isArray(arr) ? arr : []);
+        const m = document.cookie.match(new RegExp(`(?:^|;\\s*)${READ_COOKIE_NAME}=([^;]+)`));
+        if (!m) return [];
+        const decoded = decodeURIComponent(m[1]);
+        const arr = JSON.parse(decoded);
+        return Array.isArray(arr) ? arr : [];
       } catch {
-        return new Set();
+        return [];
       }
     }
 
-    function saveReadSet(set) {
+    function writeCookieList(arr) {
       try {
-        localStorage.setItem(READ_STORAGE_KEY, JSON.stringify(Array.from(set)));
+        // Keep cookie within safe browser size (<4KB) by storing newest 180 read dates
+        const trimmed = arr.slice().sort().slice(-180);
+        document.cookie = `${READ_COOKIE_NAME}=${encodeURIComponent(JSON.stringify(trimmed))}; max-age=315360000; path=/; SameSite=Lax`;
       } catch {}
+    }
+
+    function getReadSet() {
+      const merged = new Set();
+      try {
+        const raw = localStorage.getItem(READ_STORAGE_KEY);
+        const arr = raw ? JSON.parse(raw) : [];
+        if (Array.isArray(arr)) arr.forEach((d) => { if (typeof d === 'string' && d) merged.add(d); });
+      } catch {}
+      readCookieList().forEach((d) => { if (typeof d === 'string' && d) merged.add(d); });
+      return merged;
+    }
+
+    function saveReadSet(set) {
+      const arr = Array.from(set).filter((d) => typeof d === 'string' && d).sort();
+      try {
+        localStorage.setItem(READ_STORAGE_KEY, JSON.stringify(arr));
+      } catch {}
+      writeCookieList(arr);
     }
 
     async function loadRespiroEdition() {
@@ -2170,6 +2202,9 @@
       const listEl = document.getElementById('archive-list');
       const badgeEl = document.getElementById('archive-count-badge');
       const summaryEl = document.getElementById('archive-summary-text');
+      const bulkWrapEl = document.getElementById('archive-bulk-actions');
+      const markAllBtn = document.getElementById('archive-mark-all-btn');
+      const markPastBtn = document.getElementById('archive-mark-past-btn');
       const markWrap = document.getElementById('mark-read-wrapper');
       const markBtn = document.getElementById('mark-read-btn');
       const markIcon = document.getElementById('mark-read-icon');
@@ -2265,6 +2300,13 @@
                 : `${unreadCount} sin leer · ${readCount} leída(s) · Pulsa ✓ para marcar o desmarcar.`;
             }
 
+            const pastUnreadCount = idx.editions.slice(1).filter((ed) => !readSet.has(ed.date)).length;
+            if (bulkWrapEl && markAllBtn && markPastBtn) {
+              bulkWrapEl.classList.toggle('hidden', unreadCount === 0);
+              markAllBtn.classList.toggle('hidden', unreadCount === 0);
+              markPastBtn.classList.toggle('hidden', pastUnreadCount === 0 || pastUnreadCount === unreadCount);
+            }
+
             if (markWrap && markBtn && markIcon && markLabel) {
               markWrap.dataset.ready = '1';
               if (!document.documentElement.hasAttribute('data-focused-article')) {
@@ -2336,6 +2378,24 @@
               const set = getReadSet();
               if (set.has(activeDate)) set.delete(activeDate);
               else set.add(activeDate);
+              saveReadSet(set);
+              renderArchiveUI();
+            });
+          }
+
+          if (markAllBtn) {
+            markAllBtn.addEventListener('click', () => {
+              const set = getReadSet();
+              idx.editions.forEach((ed) => { if (ed && ed.date) set.add(ed.date); });
+              saveReadSet(set);
+              renderArchiveUI();
+            });
+          }
+
+          if (markPastBtn) {
+            markPastBtn.addEventListener('click', () => {
+              const set = getReadSet();
+              idx.editions.slice(1).forEach((ed) => { if (ed && ed.date) set.add(ed.date); });
               saveReadSet(set);
               renderArchiveUI();
             });
