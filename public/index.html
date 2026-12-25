@@ -365,6 +365,40 @@
       position: relative;
       z-index: 2;
     }
+    .activity-corner-emblem {
+      position: absolute !important;
+      top: 22px;
+      right: 16px;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      line-height: 1;
+      z-index: 3 !important;
+      pointer-events: none;
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.14);
+      border: 1.5px solid rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(4px);
+    }
+    html.dark .activity-corner-emblem {
+      border-color: rgba(255, 255, 255, 0.25);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    }
+    .activity-type-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+    }
     /* Corona 3D superior que sobresale del borde de la tarjeta (como la claqueta de cine) */
     .card-3d-crown {
       position: absolute;
@@ -4467,6 +4501,7 @@
           const isGastro = item.subcat === 'gastro' || /gastron|🍽️/i.test(item.pill2 || '');
           let themeClass, motifSvg, decor;
           let displayPill2 = item.pill2 || '';
+          let activityBadge = null;
 
           if (isEscape) {
             themeClass = 'temporada-escape';
@@ -4483,18 +4518,43 @@
             motifSvg = SEASON_MOTIFS[seasonKey] || SEASON_MOTIFS.otono;
             decor = CARD_3D_DECOR[seasonKey] || CARD_3D_DECOR.otono;
             displayPill2 = item.subcat === 'ocio' ? `${sInfo.icon} ${sInfo.label}` : sInfo.special;
+
+            // Distintivo visual claro por tipo de actividad (conservando el fondo de estación)
+            const actText = `${item.activityLabel || ''} ${item.title || ''} ${item.synopsis || ''}`.toLowerCase();
+            if (/alfarer|cer[aá]mica|torno\b|barro\b/.test(actText)) {
+              activityBadge = { emoji: '🏺', label: item.activityLabel || '🏺 Alfarería y cerámica', bg: '#c2410c', fg: '#ffffff', emblemBg: 'rgba(255, 237, 213, 0.94)' };
+            } else if (/velas?\b|jab[oó]n/.test(actText)) {
+              activityBadge = { emoji: '🕯️', label: item.activityLabel || '🕯️ Velas y jabones', bg: '#b45309', fg: '#ffffff', emblemBg: 'rgba(254, 243, 199, 0.95)' };
+            } else if (/tufting|alfombra|tapiz|bordad|macram|manualidad/.test(actText)) {
+              activityBadge = { emoji: '🧶', label: item.activityLabel || '🧶 Manualidades', bg: '#be185d', fg: '#ffffff', emblemBg: 'rgba(252, 231, 243, 0.95)' };
+            } else if (/acuarela|pintura|ilustraci[oó]n/.test(actText)) {
+              activityBadge = { emoji: '🎨', label: item.activityLabel || '🎨 Taller creativo', bg: '#0f766e', fg: '#ffffff', emblemBg: 'rgba(204, 251, 241, 0.95)' };
+            } else if (/(curso|taller|clases?).*(teatro|interpretaci|improvisa)|(teatro|interpretaci|improvisa).*(curso|taller|clases?)/.test(actText)) {
+              activityBadge = { emoji: '🎭', label: item.activityLabel || '🎭 Curso de teatro', bg: '#6d28d9', fg: '#ffffff', emblemBg: 'rgba(237, 233, 254, 0.95)' };
+            } else if (/exposici[oó]n|museo\b|thyssen|prado|reina sof/.test(actText)) {
+              activityBadge = { emoji: '🖼️', label: item.activityLabel || '🖼️ Exposición', bg: '#334155', fg: '#ffffff', emblemBg: 'rgba(226, 232, 240, 0.95)' };
+            } else if (/escapada|\bave\b/.test(actText)) {
+              activityBadge = { emoji: '🚄', label: item.activityLabel || '🚄 Escapada', bg: '#0369a1', fg: '#ffffff', emblemBg: 'rgba(224, 242, 254, 0.95)' };
+            } else if (/navidad|navideñ|nochevieja|pista de hielo|nevada|drones|artesan[ií]a|reyes/.test(actText)) {
+              activityBadge = { emoji: '🎄', label: item.activityLabel || '🎄 Navidad', bg: '#15803d', fg: '#ffffff', emblemBg: 'rgba(220, 252, 231, 0.95)' };
+            } else if (item.activityLabel) {
+              const firstEmoji = (item.activityLabel.trim().split(/\s+/)[0]) || '✨';
+              activityBadge = { emoji: firstEmoji, label: item.activityLabel, bg: '#4338ca', fg: '#ffffff', emblemBg: 'rgba(224, 231, 255, 0.95)' };
+            }
           }
 
           return `
             <article class="season-card ${themeClass} p-6 pt-7 flex flex-col justify-between gap-4 fade-in">
               <div class="card-3d-crown" aria-hidden="true">${decor.crown}</div>
               <div class="card-3d-fx" aria-hidden="true">${motifSvg.replace('<svg ', '<svg class="fx-bg-svg" ')}${decor.particles}</div>
+              ${activityBadge ? `<div class="activity-corner-emblem" style="background:${activityBadge.emblemBg};" aria-hidden="true">${activityBadge.emoji}</div>` : ''}
               <div class="space-y-3">
-                <div class="flex flex-wrap gap-2">
+                <div class="flex flex-wrap gap-2 ${activityBadge ? 'pr-12' : ''}">
                   <span class="px-2.5 py-1 rounded-full text-[11px] font-bold season-pill-main">✨ De temporada</span>
+                  ${activityBadge ? `<span class="activity-type-pill" style="background-color:${activityBadge.bg};color:${activityBadge.fg};">${activityBadge.label}</span>` : ''}
                   ${displayPill2 ? `<span class="px-2.5 py-1 rounded-full text-[11px] font-semibold season-pill-sub">${displayPill2}</span>` : ''}
                 </div>
-                <h3 class="font-display text-xl font-bold leading-snug">${item.title}</h3>
+                <h3 class="font-display text-xl font-bold leading-snug ${activityBadge ? 'pr-10' : ''}">${item.title}</h3>
                 <p class="text-sm leading-relaxed opacity-90">${item.synopsis}</p>
                 ${item.why ? `<p class="text-xs italic opacity-80"><strong>Por qué merece la pena:</strong> ${item.why}</p>` : ''}
                 ${item.place || item.price ? `

@@ -294,6 +294,7 @@ ESTRUCTURA POR CATEGORÍA:
    - `cta` y `url` (URL real de los artículos o web oficial verificada).
 3. **De temporada (`tag: "de-temporada"`, `cardType: "temporada"`) — Ocio concreto, talleres creativos y cursos en Madrid SIN alcohol ni fiesta nocturna/tardeo**:
    - Subcategorías permitidas: `eventos` (`pill2: "{season_special}"`, `seasonKey: "{season_key}"`), `ocio` (`pill2: "{season_icon} {season_label}"`, `seasonKey: "{season_key}"`), `escape` (`pill2: "🔒 Escape Room"` — siempre candado 🔒), `gastro` (`pill2: "🍽️ Gastronómico"`).
+   - **DISTINTIVO `activityLabel` OBLIGATORIO EN `eventos` y `ocio`:** para que se distinga de un vistazo si es Navidad, una escapada, una exposición o un taller concreto (sin perder la ambientación invernal), incluye siempre `"activityLabel"` en cada tarjeta de `eventos` u `ocio`, p. ej.: `"🎄 Navidad"`, `"🚄 Escapada"`, `"🖼️ Exposición"`, `"🏺 Alfarería y cerámica"`, `"🧶 Manualidades · Tufting"`, `"🕯️ Velas y jabones"`, `"🎨 Taller creativo"`, `"🎭 Curso de teatro"`.
    - **PRIORIDAD ALTA EN `ocio` (INTERESES PERSONALES DE REBECA):** incluye **talleres y cursos concretos reales en Madrid** con nombre de estudio/escuela, dirección, precio orientativo y URL verificada:
      * **Iniciación a la alfarería y cerámica** (torno o modelado manual).
      * **Manualidades y talleres creativos** (tufting/alfombras, velas artesanales, acuarela, bordado, etc.).
