@@ -1,0 +1,134 @@
+/* Dominosa */
+.board-dominosa .num {
+  font-size: calc(var(--cell) * 0.55);
+  font-weight: 700;
+  pointer-events: none;
+}
+/* Each domino is a rounded piece with an outline and a gap round it; its two halves are drawn by their squares. */
+.board-dominosa .num {
+  position: relative;
+  z-index: 1;
+}
+.board-dominosa .cell.placed::before {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  border: 2px solid var(--edge);
+  border-radius: calc(var(--cell) * 0.2);
+  background: color-mix(in srgb, hsl(var(--h) 80% 55%) 28%, var(--surface));
+  --edge: hsl(var(--h) 70% 32%);
+}
+@media (prefers-color-scheme: dark) {
+  .board-dominosa .cell.placed::before {
+    --edge: hsl(var(--h) 75% 72%);
+  }
+}
+.board-dominosa .cell.jr {
+  border-right-color: transparent;
+}
+.board-dominosa .cell.jb {
+  border-bottom-color: transparent;
+}
+.board-dominosa .cell.jr::before {
+  right: -1px;
+  border-right: 0;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.board-dominosa .cell.jl::before {
+  left: 0;
+  border-left: 0;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+.board-dominosa .cell.jb::before {
+  bottom: -1px;
+  border-bottom: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+.board-dominosa .cell.jt::before {
+  top: 0;
+  border-top: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+/* A pair used twice: a red outline as well as the colour. */
+.board-dominosa:not(.checked) .cell.clash::before,
+.board-dominosa .cell.placed.wrong::before {
+  --edge: var(--bad);
+  border-width: 3px;
+  background: color-mix(in srgb, var(--bad) 35%, var(--surface));
+}
+/* A free square picked by a tap, and the places of the pair picked in the list. */
+.board-dominosa .cell.picked {
+  background: var(--highlight);
+  box-shadow: inset 0 0 0 3px var(--accent);
+}
+.board-dominosa .cell.here {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+/* The player's note that no domino goes across this line. */
+.board-dominosa .cell.split-r::before,
+.board-dominosa .cell.split-b::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  border-radius: 2px;
+  background: var(--fg);
+}
+.board-dominosa .cell.split-r::before {
+  top: 8%;
+  bottom: 8%;
+  right: -3px;
+  width: 5px;
+}
+.board-dominosa .cell.split-b::after {
+  left: 8%;
+  right: 8%;
+  bottom: -3px;
+  height: 5px;
+}
+.domino-chart {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem;
+  margin-bottom: 0.4rem;
+}
+.domino-chart .tile {
+  display: flex;
+  align-items: stretch;
+  min-height: 1.75rem;
+  padding: 0;
+  border-radius: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  background: color-mix(in srgb, hsl(var(--h) 80% 55%) 28%, var(--surface));
+  border: 1px solid color-mix(in srgb, hsl(var(--h) 80% 45%) 55%, var(--surface));
+}
+/* Two halves with a line between them, as on a domino. */
+.domino-chart .tile span {
+  display: flex;
+  align-items: center;
+  padding: 0 0.4rem;
+}
+.domino-chart .tile span + span {
+  border-left: 1px solid currentColor;
+}
+.domino-chart .tile[aria-pressed='true'] {
+  opacity: 1;
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.domino-chart .tile.used {
+  opacity: 0.3;
+  text-decoration: line-through;
+}
+.domino-chart .tile.dup {
+  opacity: 1;
+  background: color-mix(in srgb, var(--bad) 35%, var(--surface));
+  border-color: var(--bad);
+  box-shadow: 0 0 0 1px var(--bad);
+  text-decoration: none;
+}

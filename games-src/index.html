@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es" data-menu="desayuno">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="description" content="Pasatémpo: minijuegos rápidos de lógica pura, estilo LinkedIn, Sudoku y Unir puntos para Respiro a la carta." />
+    <meta name="theme-color" content="#664891" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Pasatémpo" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="icon" href="../icons/icon-192.png?v=2" type="image/png" />
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png?v=2" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,600&display=swap" rel="stylesheet" />
+    <title>Pasatémpo · Respiro a la carta</title>
+  </head>
+  <body>
+    <section id="menu-screen" class="screen" hidden>
+      <header class="topbar menu-topbar">
+        <a id="back-to-magazine" href="../" class="topbar-link" title="Volver a Respiro a la carta">
+          <span aria-hidden="true">‹</span>
+          <span>Revista</span>
+        </a>
+        <div class="menu-brand">
+          <span class="menu-brand-kicker">Respiro a la carta</span>
+          <h1>Pasa<em class="enterate-te enterate-te-bar">té</em>mpo</h1>
+        </div>
+        <div class="topbar-tools">
+          <button type="button" class="tool-btn" data-theme-btn aria-label="Cambiar modo oscuro o claro" title="Cambiar modo oscuro o claro">
+            <span data-theme-icon aria-hidden="true">🌙</span>
+          </button>
+          <button type="button" class="tool-btn fullscreen-btn" data-fullscreen-btn aria-pressed="false" aria-label="Pantalla completa" title="Pantalla completa">
+            <span data-fs-icon aria-hidden="true">⛶</span>
+            <span data-fs-label class="tool-label">Pantalla completa</span>
+          </button>
+          <button id="rules-btn" type="button" class="icon-circle" data-i18n-label="Rules" aria-label="Reglas">?</button>
+        </div>
+      </header>
+      <main class="menu">
+        <div class="menu-inner">
+          <p class="menu-intro">
+            27 minijuegos de lógica pura, estilo LinkedIn, Sudoku (4×4, 6×6 y 9×9) y Unir puntos. Sin palabras, sin memoria y sin cuentas matemáticas. Pulsa <strong>?</strong> en cualquier tarjeta para ver cómo se juega antes de empezar.
+          </p>
+          <div id="game-list"></div>
+          <footer class="about">
+            <p class="menu-note">
+              Progreso y récords guardados automáticamente en este dispositivo.
+            </p>
+            <p class="menu-note">
+              Motor de puzles de código abierto basado en
+              <a href="https://github.com/acroca/pwagames" target="_blank" rel="noopener">pwagames (MIT)</a>.
+            </p>
+          </footer>
+        </div>
+      </main>
+    </section>
+
+    <section id="game-screen" class="screen" hidden>
+      <header class="topbar game-topbar">
+        <button id="back" type="button" class="icon-btn" data-i18n-label="All games" aria-label="Todos los juegos" title="Todos los juegos">‹</button>
+        <div class="title">
+          <h1 id="game-title"></h1>
+          <span class="meta"><span id="game-meta"></span> <span id="timer" class="timer" role="timer"></span></span>
+        </div>
+        <div class="topbar-tools">
+          <button id="switcher-btn" type="button" class="tool-btn switcher-btn" aria-label="Cambiar de juego" title="Cambiar de juego">
+            <span aria-hidden="true">⊞</span>
+            <span class="tool-label">Juegos</span>
+          </button>
+          <button type="button" class="tool-btn fullscreen-btn" data-fullscreen-btn aria-pressed="false" aria-label="Pantalla completa" title="Pantalla completa">
+            <span data-fs-icon aria-hidden="true">⛶</span>
+            <span data-fs-label class="tool-label">Pantalla completa</span>
+          </button>
+          <button id="game-rules" type="button" class="icon-circle" data-i18n-label="Rules" aria-label="Reglas">?</button>
+        </div>
+        <nav class="actions">
+          <button id="undo" type="button" data-i18n="Undo">Deshacer</button>
+          <button id="check" type="button" data-i18n="Check">Comprobar</button>
+          <button id="restart" type="button">Reiniciar</button>
+          <button id="more" type="button" class="primary" data-i18n="New">Nuevo</button>
+        </nav>
+      </header>
+      <main class="play">
+        <div id="board-wrap" class="board-wrap">
+          <div id="loading" class="loading" hidden><span class="spinner" aria-hidden="true"></span><span data-i18n="Creating puzzle…">Creando puzzle…</span></div>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </main>
+      <footer id="toolbar" class="toolbar"></footer>
+    </section>
+
+    <dialog id="sheet" class="sheet"></dialog>
+    <dialog id="share-sheet" class="sheet"></dialog>
+    <dialog id="guide" class="sheet"></dialog>
+    <dialog id="game-switcher" class="sheet switcher-sheet"></dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

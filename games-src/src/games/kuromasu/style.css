@@ -1,0 +1,24 @@
+/* Kuromasu */
+.board-kuromasu .cell.clue {
+  font-size: calc(var(--cell) * 0.55);
+  font-weight: 700;
+}
+.board-kuromasu .cell.clue.done {
+  color: var(--done);
+}
+.board-kuromasu .cell.clue.bad {
+  color: var(--bad);
+}
+.board-kuromasu .cell.shaded {
+  background: var(--fill);
+}
+.board-kuromasu .cell.shaded.clash {
+  background: var(--bad);
+}
+.board-kuromasu .cell.dot::after {
+  content: '';
+  width: 18%;
+  height: 18%;
+  border-radius: 50%;
+  background: var(--muted);
+}

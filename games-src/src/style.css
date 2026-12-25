@@ -1,0 +1,1819 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f1f5f9;
+  --fg: #0f172a;
+  --muted: #64748b;
+  --surface: #ffffff;
+  --line: #cbd5e1;
+  --line-strong: #334155;
+  --fill: #1e293b;
+  --cross: #dc2626;
+  --accent: #2563eb;
+  --accent-fg: #ffffff;
+  --highlight: #dbeafe;
+  --sel-mix: 38%;
+  --done: #6f7e94;
+  --bad: #dc2626;
+  --good: #16a34a;
+  --given: #e2e8f0;
+  --pearl-black: #0b1120;
+  --pearl-white: #f8fafc;
+  --fav: #e11d48;
+  /* App bar sits under the iOS status bar, whose text is always white. */
+  --bar: #0f172a;
+  --bar-fg: #f8fafc;
+  --bar-btn: #1e293b;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  font-family: -apple-system, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-text-size-adjust: 100%;
+  touch-action: manipulation;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --fg: #e2e8f0;
+    --muted: #94a3b8;
+    --surface: #1e293b;
+    --line: #334155;
+    --line-strong: #94a3b8;
+    --fill: #e2e8f0;
+    --cross: #f87171;
+    --accent: #3b82f6;
+    --highlight: #1e3a8a;
+    --sel-mix: 62%;
+    --done: #8191a7;
+    --bar: #020617;
+    --bar-btn: #1e293b;
+    --bad: #f87171;
+    --good: #4ade80;
+    --given: #334155;
+    --fav: #fb7185;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Lock the page in place: no rubber-band scrolling, zooming or text callouts. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+body {
+  position: fixed;
+  inset: 0;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/*
+ * Installed on an iPhone, the page can be laid out shorter than the screen by the height of the status bar, which
+ * leaves an empty strip under the toolbar. An installed app has no browser bars, so 100vh is the whole screen.
+ * Only iOS gets this (-webkit-touch-callout is Safari's alone): installed on Android, 100vh can be taller than the
+ * window until a reload, and the bottom row of buttons ends up behind the navigation bar.
+ */
+@supports (-webkit-touch-callout: none) {
+  @media (display-mode: standalone) {
+    html,
+    body {
+      height: 100vh;
+    }
+    body {
+      bottom: auto;
+    }
+  }
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  min-height: 44px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 0 0.9rem;
+  transition: transform 0.08s;
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+button:disabled {
+  opacity: 0.4;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--safe-right) 0 var(--safe-left);
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 calc(-1 * var(--safe-right)) 0 calc(-1 * var(--safe-left));
+  padding: calc(var(--safe-top) + 0.5rem) calc(var(--safe-right) + 0.75rem) 0.5rem
+    calc(var(--safe-left) + 0.75rem);
+  background: var(--bar);
+  color: var(--bar-fg);
+}
+
+.topbar {
+  /* The bar keeps its height; whatever is below it shares the rest. */
+  flex: none;
+  min-height: calc(var(--safe-top) + 3.75rem);
+  row-gap: 0.4rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.1;
+}
+
+.topbar button {
+  background: var(--bar-btn);
+  border-color: transparent;
+}
+
+.topbar button.primary {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+.icon-btn {
+  min-width: 44px;
+  padding: 0 0 0.2rem;
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.topbar .icon-btn {
+  background: transparent;
+  margin-left: -0.5rem;
+}
+
+.title {
+  flex: 1;
+  min-width: 0;
+}
+
+.title h1 {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.7;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer:not(:empty)::before {
+  content: '· ';
+}
+
+.topbar {
+  flex-wrap: wrap;
+}
+
+.icon-circle {
+  flex: none;
+  min-width: 36px;
+  width: 36px;
+  min-height: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex: 1 0 100%;
+  gap: 0.4rem;
+}
+
+.actions button {
+  flex: 1;
+  min-width: 0;
+  padding: 0 0.5rem;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+/* Menu */
+.menu {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.75rem 0.75rem calc(var(--safe-bottom) + 1rem);
+}
+
+.menu-heading {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Today's daily challenge, above everything else on the menu. */
+.daily {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.1rem;
+  padding: 0.7rem 0.9rem;
+  text-align: left;
+  border-radius: 0.85rem;
+  border: none;
+  color: var(--accent-fg);
+  background: var(--accent);
+}
+
+.daily.done {
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+}
+
+.daily-icon {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0.3rem;
+  border-radius: 0.6rem;
+  color: var(--accent);
+  background: var(--surface);
+}
+
+.daily.done .daily-icon {
+  background: var(--bg);
+}
+
+.daily-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.daily-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.daily-title {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.daily-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.daily-state {
+  flex: none;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.resume-list + .menu-heading {
+  margin-top: 1.1rem;
+}
+
+/* Games in progress: wider tiles that have room for the size and the time. */
+.resume-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 0.5rem;
+}
+
+.resume {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  border-radius: 0.85rem;
+  border-color: var(--accent);
+}
+
+.resume-icon {
+  flex: none;
+  width: 1.9rem;
+  height: 1.9rem;
+  color: var(--accent);
+}
+
+.resume-icon svg,
+.card-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.resume-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.resume-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+/* The size and the time each stay whole; the time drops to a line of its own when both don't fit. */
+.resume-meta {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.resume-meta span {
+  white-space: nowrap;
+}
+
+.resume-time {
+  color: var(--accent);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(5.75rem, 1fr));
+  gap: 0.5rem;
+}
+
+.card-item {
+  position: relative;
+  display: flex;
+}
+
+.card {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.9rem 0.25rem 0.65rem;
+  text-align: center;
+  border-radius: 0.85rem;
+  position: relative;
+}
+
+/* A game in progress. */
+.card.ongoing::before {
+  content: '';
+  position: absolute;
+  top: 0.55rem;
+  left: 0.55rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* Sits on top of the card rather than inside it: buttons can't nest. */
+.card-fav {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0.4rem 0.4rem 0 0;
+  display: grid;
+  place-items: start end;
+  background: none;
+  border: 0;
+  color: var(--line);
+}
+
+.card-fav svg {
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.card-fav[aria-pressed='true'] {
+  color: var(--fav);
+}
+
+.card-fav[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+
+.card-icon {
+  display: block;
+  width: 2.25rem;
+  height: 2.25rem;
+  color: var(--accent);
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.menu-note {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin: 1.25rem 0 0;
+}
+
+/* Game screen */
+.play {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.board-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.spinner {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 4px solid var(--line);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.board {
+  --cell: 32px;
+  touch-action: none;
+}
+
+.clue {
+  display: flex;
+  gap: calc(var(--cell) * 0.2);
+  font-size: calc(var(--cell) * 0.5);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  border-radius: 0.3rem;
+  transition: background-color 0.1s;
+}
+
+.clue.active {
+  background: var(--highlight);
+}
+
+.clue.done {
+  color: var(--done);
+}
+
+.cell {
+  position: relative;
+  background: var(--surface);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Thick lines every 5 cells and around the board. */
+.cell.edge-top {
+  border-top: 2px solid var(--line-strong);
+}
+.cell.edge-left {
+  border-left: 2px solid var(--line-strong);
+}
+.cell.sep-right {
+  border-right: 2px solid var(--line-strong);
+}
+.cell.sep-bottom {
+  border-bottom: 2px solid var(--line-strong);
+}
+
+.cell.filled::after {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  background: var(--fill);
+  border-radius: 2px;
+}
+
+.cell.crossed::before,
+.cell.crossed::after {
+  content: '';
+  position: absolute;
+  left: 20%;
+  right: 20%;
+  top: 50%;
+  height: 2px;
+  margin-top: -1px;
+  background: var(--cross);
+  border-radius: 1px;
+}
+.cell.crossed::before {
+  transform: rotate(45deg);
+}
+.cell.crossed::after {
+  transform: rotate(-45deg);
+}
+
+.board.solved .cell.crossed::before,
+.board.solved .cell.crossed::after {
+  display: none;
+}
+.board.solved .cell.filled::after {
+  inset: 0;
+  border-radius: 0;
+  animation: pop 0.4s ease-out;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.6);
+  }
+}
+
+/*
+ * What Check marks as wrong, over any board: its id outweighs whatever a game colours its squares with. The ring
+ * inside the red one is for squares that are red already.
+ */
+#board-wrap .cell.wrong {
+  box-shadow: inset 0 0 0 3px var(--bad), inset 0 0 0 5px var(--surface);
+}
+
+/* Plain square grids: --n columns of --cell. */
+.grid-board {
+  display: grid;
+  grid-template-columns: repeat(var(--n), var(--cell));
+  grid-auto-rows: var(--cell);
+  border: 2px solid var(--line-strong);
+  /* The last row/column cells draw the other 1px of the outer edge. */
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  box-sizing: content-box;
+}
+
+.grid-board > .cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.grid-board > .cell.wall-r {
+  border-right: 2px solid var(--line-strong);
+}
+.grid-board > .cell.wall-b {
+  border-bottom: 2px solid var(--line-strong);
+}
+
+/* Region walls: one stroked path over the cells, so corners join cleanly. */
+.grid-board:has(> .walls) {
+  position: relative;
+}
+.walls {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.walls path {
+  fill: none;
+  stroke: var(--line-strong);
+  stroke-width: var(--wall, 2px);
+  stroke-linecap: square;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Number games (shared number pad, digits and notes) */
+.num-board .cell {
+  transition: background-color 0.08s;
+}
+.num-board .val {
+  font-size: calc(var(--cell) * 0.6);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--accent);
+}
+.num-board .given .val {
+  color: var(--fg);
+  font-weight: 700;
+}
+.num-board .notes {
+  position: absolute;
+  inset: 1px;
+  display: grid;
+  grid-template-columns: repeat(var(--note-cols), 1fr);
+  grid-template-rows: repeat(var(--note-rows), 1fr);
+  align-items: center;
+  justify-items: center;
+  font-size: calc(var(--cell) * 0.24);
+  line-height: 1;
+  color: var(--muted);
+  pointer-events: none;
+}
+.num-board .notes .hit {
+  color: var(--accent-fg);
+  background: var(--accent);
+  border-radius: 3px;
+  padding: 0 1px;
+}
+.num-board .cell.rel {
+  background: color-mix(in srgb, var(--highlight) 60%, var(--surface));
+}
+.num-board .cell.same {
+  background: color-mix(in srgb, var(--accent) 22%, var(--surface));
+}
+.num-board .cell.sel {
+  background: color-mix(in srgb, var(--accent) var(--sel-mix), var(--surface));
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.num-board .cell.sel :is(.val, .notes) {
+  color: var(--fg);
+}
+.num-board .cell.clash .val {
+  color: var(--bad);
+}
+#board-wrap .num-board .cell.wrong {
+  background: color-mix(in srgb, var(--bad) 30%, var(--surface));
+}
+.board.solved.num-board .val {
+  animation: pop 0.4s ease-out;
+}
+
+.pad-modes {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.pad-modes .tool {
+  min-height: 44px;
+}
+.key-hint {
+  margin-left: 0.5em;
+  padding: 0 0.4em;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font: inherit;
+  font-size: 0.8em;
+  opacity: 0.6;
+}
+.key-hint[hidden] {
+  display: none;
+}
+.pencil {
+  font-size: 1.2rem;
+}
+.numpad {
+  display: grid;
+  grid-template-columns: repeat(var(--pad-cols), minmax(0, 1fr));
+  gap: 0.4rem;
+}
+.pad-btn {
+  min-width: 0;
+  min-height: 50px;
+  padding: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.pad-btn.done {
+  opacity: 0.5;
+}
+.pad-btn.over {
+  opacity: 0.35;
+}
+.numpad.notes-on .pad-btn:not(.pad-erase) {
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  /* When the message and its button wrap onto two lines, the board gives up the height, not this line. */
+  flex: none;
+  min-height: 2.75rem;
+  margin: 0.25rem 0.75rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.status.bad {
+  color: var(--bad);
+}
+
+.status.good {
+  color: var(--good);
+}
+
+.status.aim {
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.status button {
+  font-size: 1rem;
+}
+
+.status-note {
+  flex-basis: 100%;
+  margin-top: -0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.toolbar {
+  padding: 0.5rem 0.75rem calc(var(--safe-bottom) + 0.75rem);
+}
+
+.toolbar:empty {
+  padding-top: 0;
+}
+
+/* Segmented tool switch within thumb reach. */
+.tools {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tool {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 56px;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.tool[aria-pressed='true'],
+.chip[aria-checked='true'] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 2px var(--accent);
+  background: var(--highlight);
+}
+
+.tool-icon {
+  position: relative;
+  display: inline-block;
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.fill-icon {
+  background: var(--fill);
+  border-radius: 3px;
+}
+
+.cross-icon::before,
+.cross-icon::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 2.5px;
+  margin-top: -1.25px;
+  background: var(--cross);
+  border-radius: 1px;
+}
+.cross-icon::before {
+  transform: rotate(45deg);
+}
+.cross-icon::after {
+  transform: rotate(-45deg);
+}
+
+/* New / restart / settings sheet */
+.sheet {
+  width: min(28rem, 100vw);
+  max-width: 100vw;
+  margin: auto auto 0;
+  padding: 0;
+  border: none;
+  border-radius: 1.25rem 1.25rem 0 0;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.sheet::backdrop {
+  background: rgb(2 6 23 / 0.55);
+}
+
+.sheet[open] {
+  animation: slide-up 0.18s ease-out;
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(40%);
+    opacity: 0;
+  }
+}
+
+.sheet-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.1rem 1rem calc(var(--safe-bottom) + 1rem);
+  max-height: 85dvh;
+  overflow-y: auto;
+}
+
+.sheet h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+/* A sheet with a title bar that stays put while its body scrolls. */
+.sheet:has(> .sheet-head)[open] {
+  display: flex;
+  flex-direction: column;
+  max-height: 85dvh;
+  overflow: hidden;
+}
+
+.sheet-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.75rem 0.6rem 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.sheet-head h2 {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sheet-head + .sheet-body {
+  flex: 1;
+  min-height: 0;
+  max-height: none;
+  padding-top: 1rem;
+}
+
+.sheet-nav {
+  flex: none;
+  width: 40px;
+  min-height: 40px;
+  padding: 0 0 0.2rem;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: var(--accent);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.sheet-nav:first-child {
+  margin-left: -0.6rem;
+  margin-right: -0.4rem;
+}
+
+.sheet-close {
+  padding: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--fg);
+  font-size: 1rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  flex: 1 0 auto;
+  font-weight: 600;
+}
+
+.wide {
+  width: 100%;
+  font-weight: 600;
+}
+
+.settings {
+  margin: 0;
+  padding: 0;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.settings legend {
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.switch input {
+  width: 1.4rem;
+  height: 1.4rem;
+  accent-color: var(--accent);
+}
+
+.rules summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+}
+
+.rules ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.rules li + li {
+  margin-top: 0.35rem;
+}
+
+/* Cage clues in the corner of a cell (Killer Sudoku, Calcudoku) */
+.cage-sum {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  z-index: 2;
+  /* Opaque, with room round the digits, so the cage's dashed line stops short of them.
+     It starts 2px in, clear of the selected cell's ring. */
+  padding: 0 3px 1px 0;
+  border-bottom-right-radius: 3px;
+  background: inherit;
+  font-size: calc(var(--cell) * 0.24);
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+/* The cage breaks its sum or target. */
+.cell.bad-sum .cage-sum {
+  color: var(--bad);
+}
+
+/* The digit sets of the selected sums, under the board (Kakuro, Killer Sudoku) */
+.combos {
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+  /* The panel keeps its height with nothing selected, so the board doesn't change size at the first tap. */
+  min-height: calc(var(--combo-rows, 1) * 1.8rem);
+}
+.combo-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  white-space: nowrap;
+  line-height: 1.8rem;
+}
+.combo-head {
+  flex: none;
+  font-weight: 700;
+}
+.combo-list {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  font-variant-numeric: tabular-nums;
+  --fade-left: 0px;
+  --fade-right: 0px;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--fade-left), #000 calc(100% - var(--fade-right)), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 var(--fade-left), #000 calc(100% - var(--fade-right)), transparent);
+}
+.combo-list.more-left {
+  --fade-left: 2.5rem;
+}
+.combo-list.more-right {
+  --fade-right: 2.5rem;
+}
+.combo.out {
+  color: var(--muted);
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+@media (max-height: 640px) {
+  .combos {
+    margin-bottom: 0.25rem;
+    font-size: 0.9rem;
+    min-height: calc(var(--combo-rows, 1) * 1.45rem);
+  }
+  .combo-row {
+    line-height: 1.45rem;
+  }
+}
+
+/* A group of squares that the shaded ones have cut off (Hitori, Kuromasu). */
+.grid-board > .cell.cut {
+  background: color-mix(in srgb, var(--bad) 18%, var(--surface));
+}
+
+/* Language selector */
+.lang-select {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 0.6rem;
+  background: var(--bar-btn);
+}
+
+.lang-select button {
+  min-height: 32px;
+  min-width: 40px;
+  padding: 0 0.55rem;
+  border: none;
+  border-radius: 0.45rem;
+  background: transparent;
+  color: var(--bar-fg);
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.lang-select button[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+/* Rules / how to play */
+.guide-intro {
+  margin: 0;
+  color: var(--muted);
+}
+
+.guide-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.guide-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 56px;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.guide-item-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.guide-item-text small {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.guide-item .chev {
+  font-size: 1.4rem;
+  color: var(--muted);
+}
+
+.guide-icon {
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  color: var(--accent);
+}
+
+.guide-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.guide-section h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.guide-section p,
+.guide-section ul {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.guide-section ul {
+  padding-left: 1.2rem;
+}
+
+.guide-section li + li {
+  margin-top: 0.4rem;
+}
+
+.example {
+  margin: 0 0 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.example figcaption {
+  align-self: stretch;
+  line-height: 1.4;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.example.bad {
+  border-color: color-mix(in srgb, var(--bad) 55%, var(--line));
+}
+
+.example.ok {
+  border-color: color-mix(in srgb, var(--good) 55%, var(--line));
+}
+
+.ex-verdict {
+  font-weight: 700;
+}
+
+.example.bad .ex-verdict {
+  color: var(--bad);
+}
+
+.example.ok .ex-verdict {
+  color: var(--good);
+}
+
+/* Example drawings: an SVG with one unit per square, see core/example.ts. */
+.ex-svg {
+  --lit: #fde68a;
+  --mercury: #ef4444;
+  --glass: #94a3b8;
+  --bore: #f1f5f9;
+  width: calc(var(--cols) * 2.3rem);
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+@media (prefers-color-scheme: dark) {
+  .ex-svg {
+    --lit: #a47c14;
+    --bore: #0f172a;
+  }
+}
+
+.ex-back {
+  fill: var(--surface);
+}
+
+.ex-back.ex-tint {
+  fill: color-mix(in srgb, hsl(var(--h) 75% 55%) 24%, var(--surface));
+}
+
+.ex-back.ex-soft {
+  fill: var(--given);
+}
+
+.ex-back.ex-lit {
+  fill: var(--lit);
+}
+
+.ex-back.ex-hl {
+  fill: var(--highlight);
+}
+
+.ex-back.ex-sea {
+  fill: #bfdbfe;
+}
+
+/* On a region's own colour the plain highlight hardly shows. */
+.ex-back.ex-tint.ex-hl {
+  fill: color-mix(in srgb, var(--accent) 34%, var(--surface));
+}
+@media (prefers-color-scheme: dark) {
+  .ex-back.ex-sea {
+    fill: #1e3a8a;
+  }
+
+  .ex-back.ex-tint.ex-hl {
+    fill: var(--highlight);
+  }
+}
+
+.ex-back.ex-dark {
+  fill: var(--fill);
+}
+
+/* A wall: darker than the squares around it by night too, unlike a shaded square. */
+.ex-back.ex-block {
+  fill: #1e293b;
+}
+@media (prefers-color-scheme: dark) {
+  .ex-back.ex-block {
+    fill: #020617;
+  }
+  .ex-walled .ex-back:not(.ex-block, .ex-lit, .ex-bad) {
+    fill: #475569;
+  }
+}
+.ex-on-block .ex-text {
+  fill: #f8fafc;
+}
+
+.ex-back.ex-bad {
+  fill: color-mix(in srgb, var(--bad) 22%, var(--surface));
+}
+
+.ex-back.ex-dark.ex-bad {
+  fill: var(--bad);
+}
+
+.ex-thin,
+.ex-wall,
+.ex-cage,
+.ex-diagonal,
+.ex-line,
+.ex-cross,
+.ex-ring,
+.ex-domino,
+.ex-island,
+.ex-pearl-white {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ex-thin {
+  stroke: var(--line);
+  stroke-width: 0.03;
+}
+
+.ex-wall {
+  stroke: var(--line-strong);
+  stroke-width: 0.07;
+  stroke-linecap: square;
+}
+
+.ex-cage {
+  stroke: var(--muted);
+  stroke-width: 0.03;
+  stroke-dasharray: 0.07 0.06;
+  stroke-linecap: butt;
+}
+
+.ex-diagonal {
+  stroke: var(--bg);
+  stroke-width: 0.03;
+}
+
+.ex-text {
+  fill: var(--fg);
+  font-size: 0.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-anchor: middle;
+}
+
+.ex-text.ex-emoji {
+  font-size: 0.56px;
+}
+
+.ex-text.ex-small {
+  font-size: 0.4px;
+}
+
+.ex-text.ex-clue {
+  font-size: 0.44px;
+}
+
+.ex-text.ex-sign {
+  fill: var(--accent);
+}
+
+.ex-text.ex-label {
+  font-size: 0.22px;
+  text-anchor: start;
+}
+
+.ex-caged .ex-text {
+  font-size: 0.42px;
+}
+
+.ex-stone {
+  fill: var(--fill);
+}
+
+.ex-stone.ex-bad {
+  fill: var(--bad);
+}
+
+.ex-text.ex-kakuro {
+  fill: var(--bg);
+  font-size: 0.3px;
+}
+
+.ex-text.ex-on-disc {
+  fill: #fff;
+  font-size: 0.4px;
+}
+
+.ex-on-dark .ex-text {
+  fill: var(--bg);
+}
+
+.ex-on-hl .ex-text {
+  fill: var(--accent);
+}
+
+.ex-on-bad .ex-text {
+  fill: var(--bad);
+}
+
+.ex-on-dark.ex-on-bad .ex-text {
+  fill: var(--bg);
+}
+
+.ex-cross {
+  stroke: var(--cross);
+  stroke-width: 0.07;
+}
+
+.ex-cross.ex-cross-own {
+  stroke: var(--muted);
+}
+
+.ex-cross.ex-cross-small {
+  stroke-width: 0.05;
+}
+
+.ex-dot,
+.ex-centre {
+  fill: var(--muted);
+}
+
+.ex-node,
+.ex-ship {
+  fill: var(--fill);
+}
+
+.ex-on-bad .ex-ship {
+  fill: var(--bad);
+}
+
+.ex-ring {
+  stroke: var(--accent);
+  stroke-width: 0.06;
+}
+
+/* Masyu's pearls are black and white in both themes, as the rules call them. */
+.ex-pearl-black {
+  fill: var(--pearl-black);
+}
+
+.ex-pearl-white {
+  fill: var(--pearl-white);
+}
+
+.ex-pearl-black,
+.ex-pearl-white {
+  stroke: var(--fg);
+  stroke-width: 0.07;
+}
+
+.ex-on-bad .ex-pearl-white,
+.ex-on-bad .ex-pearl-black {
+  stroke: var(--bad);
+  stroke-width: 0.09;
+}
+
+.ex-drop-of-sea {
+  fill: color-mix(in srgb, var(--accent) 60%, var(--surface));
+}
+
+.ex-island {
+  fill: var(--surface);
+  stroke: var(--fill);
+  stroke-width: 0.06;
+}
+
+.ex-line.ex-loop {
+  stroke: var(--fill);
+  stroke-width: 0.12;
+}
+
+.ex-line.ex-bridge {
+  stroke: var(--fill);
+  stroke-width: 0.07;
+}
+
+.ex-line.ex-glass {
+  stroke: var(--glass);
+  stroke-width: 0.4;
+}
+
+.ex-glass-bulb {
+  fill: var(--glass);
+}
+
+.ex-line.ex-bore {
+  stroke: var(--bore);
+  stroke-width: 0.28;
+}
+
+.ex-bore-bulb {
+  fill: var(--bore);
+}
+
+.ex-line.ex-mercury {
+  stroke: var(--mercury);
+  stroke-width: 0.28;
+}
+
+.ex-drop {
+  fill: var(--mercury);
+}
+
+.ex-path-a {
+  --h: 280;
+}
+
+.ex-path-b {
+  --h: 150;
+}
+
+.ex-path-c {
+  --h: 25;
+}
+
+.ex-line[class*='ex-path-'] {
+  stroke: color-mix(in srgb, hsl(var(--h) 75% 55%) 45%, var(--surface));
+  stroke-width: 0.56;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+
+.ex-disc {
+  fill: hsl(var(--h) 65% 42%);
+}
+
+.ex-line.ex-trail {
+  stroke: var(--accent);
+  stroke-width: 0.22;
+}
+
+.ex-waypoint {
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 0.06;
+}
+
+.ex-shape-circle {
+  fill: var(--circle);
+}
+
+.ex-shape-diamond {
+  fill: var(--diamond);
+}
+
+.ex-sign-disc {
+  fill: var(--surface);
+  stroke: var(--line-strong);
+  stroke-width: 0.025;
+}
+
+.ex-text.ex-sign-mark {
+  font-size: 0.24px;
+  font-weight: 800;
+}
+
+.ex-domino {
+  fill: color-mix(in srgb, var(--accent) 16%, transparent);
+  stroke: var(--accent);
+  stroke-width: 0.06;
+}
+
+#menu-screen .topbar h1 {
+  flex: 1;
+}
+
+/* Install + about footer */
+.install-steps {
+  margin: 0;
+  padding-left: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  line-height: 1.4;
+}
+
+.install-steps li::marker {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.install-note {
+  margin: 0;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.install-btn {
+  margin-bottom: 1rem;
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: var(--accent);
+}
+
+.about {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-bottom: var(--safe-bottom);
+}
+
+.share-btn {
+  align-self: center;
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+}
+
+.qr {
+  align-self: center;
+  flex: none;
+  width: min(100%, 16rem, 45dvh);
+  border-radius: 0.75rem;
+}
+
+/* A quiet link to the list of changes, with a dot while there is something unread. */
+.news-btn {
+  align-self: center;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 36px;
+  border: none;
+  background: none;
+  color: var(--accent);
+  font-size: 0.8rem;
+}
+
+.news-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--fav);
+}
+
+.news-version {
+  margin: 0.5rem 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.75rem;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.about .menu-note {
+  margin: 0;
+}
+
+.about a {
+  color: var(--accent);
+}
+
+/* Boards with clue cells around the field (Tents, Battleships, Thermometers, Skyscrapers) */
+.edge-board {
+  display: grid;
+  justify-content: center;
+}
+.edge-field {
+  display: grid;
+  box-shadow: 0 0 0 2px var(--line-strong);
+  box-sizing: content-box;
+}
+.edge-field > .cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.eclue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(var(--cell) * 0.5);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.eclue.done {
+  color: var(--done);
+}
+.eclue.bad {
+  color: var(--bad);
+}
+
+/* The circle and diamond colours of Balance, for its example drawings. */
+.ex-svg {
+  --circle: #0d9488;
+  --diamond: #db2777;
+}
+@media (prefers-color-scheme: dark) {
+  .ex-svg {
+    --circle: #2dd4bf;
+    --diamond: #f472b6;
+  }
+}
+
+/*
+ * Short screens (small phones, a phone held sideways): the controls give height back to the board. The notes
+ * button stands beside the pad as an icon instead of taking a row of its own, and the lines around them close up.
+ */
+@media (max-height: 640px) {
+  .status {
+    min-height: 2.25rem;
+    margin-top: 0.125rem;
+    font-size: 0.95rem;
+    line-height: 1.15;
+  }
+  .toolbar {
+    padding: 0.25rem 0.75rem calc(var(--safe-bottom) + 0.5rem);
+  }
+  .pad {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.4rem;
+  }
+  .pad-modes {
+    margin-bottom: 0;
+  }
+  .pad-modes .tool {
+    flex-direction: column;
+    gap: 0.1rem;
+    min-width: 44px;
+    padding: 0 0.5rem;
+  }
+  /* The word stays for screen readers. */
+  .notes-toggle span:not(.pencil) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .numpad {
+    gap: 0.3rem;
+  }
+  .pad-btn {
+    min-height: 46px;
+  }
+  .tool {
+    min-height: 46px;
+  }
+}
+
+/*
+ * For people who have asked their device for less motion: changes show at once instead of popping, sliding or
+ * shaking. The spinner keeps turning, being the only sign that a puzzle is on its way.
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .spinner {
+    animation-duration: 1.6s !important;
+    animation-iteration-count: infinite !important;
+  }
+}

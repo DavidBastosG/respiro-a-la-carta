@@ -1,0 +1,66 @@
+/* Numberlink */
+.board-numberlink {
+  position: relative;
+  /* One colour per pair, apart in lightness as well as in hue, and none of them the red of a mistake. */
+  --p1: #2563eb;
+  --p2: #ea580c;
+  --p3: #15803d;
+  --p4: #9333ea;
+  --p5: #0891b2;
+  --p6: #eab308;
+  --p7: #ec4899;
+  --p8: #7c4a21;
+  --p9: #64748b;
+  --p10: #84cc16;
+  --p11: #1e293b;
+  --on6: #0f172a;
+  --on10: #0f172a;
+}
+@media (prefers-color-scheme: dark) {
+  .board-numberlink {
+    --p1: #3b82f6;
+    --p3: #16a34a;
+    --p4: #a855f7;
+    --p8: #a16a3a;
+    --p9: #7d8ca3;
+    --p11: #f1f5f9;
+    --on11: #0f172a;
+  }
+}
+.board-numberlink .cell.painted {
+  background: color-mix(in srgb, var(--c) 38%, var(--surface));
+}
+.board-numberlink .cell.end .tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 78%;
+  height: 78%;
+  border-radius: 50%;
+  background: var(--c);
+  color: var(--on);
+  font-size: calc(var(--cell) * 0.45);
+  font-weight: 700;
+  pointer-events: none;
+}
+.board-numberlink .cell.end.linked .tag {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 40%, transparent);
+}
+/* The line of each path, over the squares and under the numbers. */
+.board-numberlink .paths {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.board-numberlink .paths line {
+  stroke: var(--c);
+  stroke-width: 0.2;
+  stroke-linecap: round;
+}
+.board-numberlink .cell.end .tag {
+  position: relative;
+  z-index: 2;
+}

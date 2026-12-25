@@ -1,0 +1,46 @@
+{
+  "name": "pwagames",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A Progressive Web App with a collection of logic puzzle games.",
+  "license": "MIT",
+  "author": "Albert Callarisa",
+  "keywords": [
+    "pwa",
+    "puzzle",
+    "logic-puzzles",
+    "sudoku",
+    "nonogram",
+    "typescript"
+  ],
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/acroca/pwagames.git"
+  },
+  "bugs": {
+    "url": "https://github.com/acroca/pwagames/issues"
+  },
+  "homepage": "https://acroca.com/pwagames/",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.11",
+    "happy-dom": "^21.0.4",
+    "typescript": "^7.0.2",
+    "uqr": "^0.1.3",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "workbox-build": {
+      "glob": "^14.0.2"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+/* Balance */
+.board-balance {
+  position: relative;
+}
+.board-balance .signs {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.board-balance {
+  --circle: #0d9488;
+  --diamond: #db2777;
+}
+@media (prefers-color-scheme: dark) {
+  .board-balance {
+    --circle: #2dd4bf;
+    --diamond: #f472b6;
+  }
+}
+.board-balance .cell.given {
+  background: var(--given);
+}
+.board-balance .v0 .shape {
+  width: 54%;
+  height: 54%;
+  border-radius: 50%;
+  background: var(--circle);
+}
+.board-balance .v1 .shape {
+  width: 42%;
+  height: 42%;
+  border-radius: 12%;
+  background: var(--diamond);
+  transform: rotate(45deg);
+}
+.board-balance .cell.clash .shape {
+  outline: 3px solid var(--bad);
+  outline-offset: 2px;
+}
+.board-balance .sign circle {
+  fill: var(--surface);
+  stroke: var(--line-strong);
+  stroke-width: 0.025;
+}
+.board-balance .sign text {
+  fill: var(--fg);
+  font-size: 0.24px;
+  font-weight: 800;
+  text-anchor: middle;
+}
+.board-balance .sign.bad circle {
+  fill: var(--bad);
+  stroke: var(--bad);
+}
+.board-balance .sign.bad text {
+  fill: #fff;
+}
+.board-balance.solved .shape {
+  animation: pop 0.4s ease-out;
+}

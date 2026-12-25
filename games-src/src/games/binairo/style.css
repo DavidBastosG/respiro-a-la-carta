@@ -1,0 +1,48 @@
+/* Binairo */
+.board-binairo {
+  --zero: #f59e0b;
+  --one: #2563eb;
+}
+@media (prefers-color-scheme: dark) {
+  .board-binairo {
+    --one: #3b82f6;
+  }
+}
+
+.board-binairo .cell.given {
+  background: var(--given);
+}
+
+.board-binairo .bit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 78%;
+  height: 78%;
+  border-radius: 50%;
+  color: #fff;
+  font-size: calc(var(--cell) * 0.42);
+  font-weight: 600;
+}
+
+.board-binairo .cell.given .bit {
+  border-radius: 18%;
+  font-weight: 800;
+}
+
+.board-binairo .v0 .bit {
+  background: var(--zero);
+  color: #1f2937;
+}
+.board-binairo .v1 .bit {
+  background: var(--one);
+}
+
+.board-binairo .cell.clash .bit {
+  outline: 3px dashed var(--bad);
+  outline-offset: 1px;
+}
+
+.board.solved .bit {
+  animation: pop 0.4s ease-out;
+}

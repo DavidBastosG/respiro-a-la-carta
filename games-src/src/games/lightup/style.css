@@ -1,0 +1,54 @@
+/* Light Up */
+.board-lightup {
+  --lit: #fde68a;
+  --bulb: #f59e0b;
+  --wall: var(--fill);
+  --floor: var(--surface);
+}
+/* Walls stay darker than the squares by night too, and the light has to stand out from both. */
+@media (prefers-color-scheme: dark) {
+  .board-lightup {
+    --lit: #a47c14;
+    --bulb: #fcd34d;
+    --wall: #020617;
+    --floor: #475569;
+  }
+}
+.board-lightup .cell {
+  background: var(--floor);
+}
+.board-lightup .cell.wall {
+  background: var(--wall);
+  color: #f8fafc;
+  font-size: calc(var(--cell) * 0.55);
+  font-weight: 700;
+}
+.board-lightup .cell.wall.done {
+  color: color-mix(in srgb, #f8fafc 55%, var(--wall));
+}
+.board-lightup .cell.wall.bad {
+  background: #dc2626;
+  color: #fff;
+}
+.board-lightup .cell.lit {
+  background: var(--lit);
+}
+.board-lightup .cell.is-bulb::after {
+  content: '';
+  width: 56%;
+  height: 56%;
+  border-radius: 50%;
+  background: var(--bulb);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--bulb) 40%, #fff) inset, 0 0 calc(var(--cell) * 0.3) var(--bulb);
+}
+.board-lightup .cell.is-bulb.clash::after {
+  background: var(--bad);
+  box-shadow: none;
+}
+.board-lightup .cell.is-dot::after {
+  content: '';
+  width: 16%;
+  height: 16%;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--fg) 60%, var(--floor));
+}

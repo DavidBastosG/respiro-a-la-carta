@@ -1,0 +1,19 @@
+/* Fillomino */
+.board-fillomino .walls {
+  --wall: 2px;
+}
+.board-fillomino .walls path {
+  stroke: var(--fg);
+}
+.board-fillomino .cell.jr {
+  border-right-color: transparent;
+}
+.board-fillomino .cell.jb {
+  border-bottom-color: transparent;
+}
+.board-fillomino .cell.done {
+  background: color-mix(in srgb, var(--good) 16%, var(--surface));
+}
+.board-fillomino .cell.clash {
+  background: color-mix(in srgb, var(--bad) 22%, var(--surface));
+}

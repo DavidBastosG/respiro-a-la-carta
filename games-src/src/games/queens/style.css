@@ -1,0 +1,103 @@
+/* Queens */
+.board-queens {
+  --r0: #f28b8b;
+  --r1: #f7a644;
+  --r2: #fbe96a;
+  --r3: #b9e27a;
+  --r4: #74c6f5;
+  --r5: #8f93ee;
+  --r6: #f2a5e2;
+  --r7: #b08a68;
+  --r8: #d9d9d6;
+  --r9: #4fbfaa;
+  --pat: rgba(15, 23, 42, 0.22);
+  border-width: 3px;
+  border-right-width: 2px;
+  border-bottom-width: 2px;
+  color: #0f172a;
+}
+@media (prefers-color-scheme: dark) {
+  .board-queens {
+    --r0: #e06c6c;
+    --r1: #e8943a;
+    --r2: #e6d84f;
+    --r3: #9bd45f;
+    --r4: #55b4ee;
+    --r5: #7377dc;
+    --r6: #e58bd0;
+    --r7: #94704f;
+    --r8: #c2c2be;
+    --r9: #2f9e8f;
+  }
+}
+
+.board-queens .cell {
+  border-color: rgba(15, 23, 42, 0.25);
+}
+.board-queens .walls {
+  --wall: 3px;
+  /* Half a pixel up and left keeps the odd-width stroke on whole pixels, over the thin grid line. */
+  transform: translate(-0.5px, -0.5px);
+}
+.board-queens .rg-0 { background-color: var(--r0); }
+.board-queens .rg-1 { background-color: var(--r1); }
+.board-queens .rg-2 { background-color: var(--r2); }
+.board-queens .rg-3 { background-color: var(--r3); }
+.board-queens .rg-4 { background-color: var(--r4); }
+.board-queens .rg-5 { background-color: var(--r5); }
+.board-queens .rg-6 { background-color: var(--r6); }
+.board-queens .rg-7 { background-color: var(--r7); }
+.board-queens .rg-8 { background-color: var(--r8); }
+.board-queens .rg-9 { background-color: var(--r9); }
+
+/* Optional per-region textures so regions differ by more than color. */
+.board-queens.patterns .rg-1 { background-image: repeating-linear-gradient(45deg, var(--pat) 0 2px, transparent 2px 8px); }
+.board-queens.patterns .rg-2 { background-image: radial-gradient(var(--pat) 1.6px, transparent 2px); background-size: 8px 8px; }
+.board-queens.patterns .rg-3 { background-image: repeating-linear-gradient(-45deg, var(--pat) 0 2px, transparent 2px 8px); }
+.board-queens.patterns .rg-4 { background-image: repeating-linear-gradient(0deg, var(--pat) 0 2px, transparent 2px 8px); }
+.board-queens.patterns .rg-5 { background-image: repeating-linear-gradient(90deg, var(--pat) 0 2px, transparent 2px 8px); }
+.board-queens.patterns .rg-6 { background-image: repeating-linear-gradient(45deg, var(--pat) 0 1.5px, transparent 1.5px 7px), repeating-linear-gradient(-45deg, var(--pat) 0 1.5px, transparent 1.5px 7px); }
+.board-queens.patterns .rg-7 { background-image: linear-gradient(var(--pat) 2px, transparent 2px), linear-gradient(90deg, var(--pat) 2px, transparent 2px); background-size: 9px 9px; }
+.board-queens.patterns .rg-8 { background-image: radial-gradient(circle, transparent 2.5px, var(--pat) 3px, var(--pat) 4px, transparent 4.5px); background-size: 12px 12px; }
+.board-queens.patterns .rg-9 { background-image: conic-gradient(var(--pat) 25%, transparent 0 50%, var(--pat) 0 75%, transparent 0); background-size: 12px 12px; }
+
+.board-queens .cell svg {
+  width: 70%;
+  height: 70%;
+}
+.board-queens .cell[data-v='queen'] svg {
+  animation: pop 0.2s ease-out;
+}
+.board-queens .cell[data-v='mark']::before,
+.board-queens .cell[data-v='mark']::after {
+  content: '';
+  position: absolute;
+  width: 64%;
+  height: 3.5px;
+  background: currentColor;
+  border-radius: 2px;
+  transform: rotate(45deg);
+}
+.board-queens .cell[data-v='mark']::after {
+  transform: rotate(-45deg);
+}
+.board-queens .cell.auto::before,
+.board-queens .cell.auto::after {
+  opacity: 0.7;
+}
+.board-queens .cell.clash {
+  color: var(--bad);
+}
+@media (prefers-color-scheme: dark) {
+  .board-queens .cell.clash {
+    color: #b91c1c;
+  }
+}
+/* Red is hard to see on the darker regions, so the crown gets a white outline. */
+.board-queens .cell.clash svg {
+  overflow: visible;
+  stroke: #fff;
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+}

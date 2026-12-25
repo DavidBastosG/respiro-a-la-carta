@@ -1,4 +1,4 @@
-const CACHE_NAME = 'respiro-a-la-carta-v26';
+const CACHE_NAME = 'respiro-a-la-carta-v31';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -8,7 +8,8 @@ const STATIC_ASSETS = [
   './manifest.json?v=2',
   './icons/apple-touch-icon.png?v=2',
   './icons/icon-192.png?v=2',
-  './icons/icon-512.png?v=2'
+  './icons/icon-512.png?v=2',
+  './juegos/'
 ];
 
 self.addEventListener('install', (event) => {
@@ -33,8 +34,8 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
   if (url.pathname.startsWith('/api/')) return;
 
-  // Network-first for HTML, JS, and daily JSON data so Rebeca always gets today's fresh edition
-  if (url.pathname.endsWith('.json') || url.pathname.endsWith('.html') || url.pathname.endsWith('.js') || url.pathname.endsWith('/')) {
+  // Network-first for HTML, JS, CSS, and daily JSON data so Rebeca always gets today's fresh edition
+  if (url.pathname.endsWith('.json') || url.pathname.endsWith('.html') || url.pathname.endsWith('.js') || url.pathname.endsWith('.css') || url.pathname.endsWith('/')) {
     event.respondWith(
       fetch(event.request)
         .then((response) => {

@@ -1,0 +1,71 @@
+/* Thermometers */
+.board-thermometers {
+  --mercury: #ef4444;
+  --glass: #94a3b8;
+  --bore: #f1f5f9;
+}
+@media (prefers-color-scheme: dark) {
+  .board-thermometers {
+    --glass: #94a3b8;
+    --bore: #0f172a;
+  }
+}
+/* The thermometers are one drawing under the (see-through) cells, so the grid lines and marks stay on top of it. */
+.board-thermometers .edge-field {
+  position: relative;
+  background: var(--surface);
+}
+.board-thermometers .cell {
+  background: none;
+}
+.board-thermometers .thermo-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.board-thermometers .thermo-art path {
+  fill: none;
+  stroke-linejoin: round;
+}
+.board-thermometers .glass {
+  stroke: var(--glass);
+  stroke-width: 0.4;
+  stroke-linecap: round;
+}
+.board-thermometers .glass-bulb {
+  fill: var(--glass);
+}
+.board-thermometers .bore {
+  stroke: var(--bore);
+  stroke-width: 0.28;
+  stroke-linecap: round;
+}
+.board-thermometers .bore-bulb {
+  fill: var(--bore);
+}
+.board-thermometers .mercury {
+  display: none;
+}
+.board-thermometers .mercury.on {
+  display: inline;
+}
+.board-thermometers .level {
+  stroke: var(--mercury);
+  stroke-width: 0.28;
+}
+.board-thermometers .drop {
+  fill: var(--mercury);
+}
+.board-thermometers .cell.mark::after {
+  content: '✕';
+  position: absolute;
+  color: var(--fg);
+  font-size: calc(var(--cell) * 0.36);
+  font-weight: 700;
+  line-height: 1;
+}
+.board-thermometers .cell.clash {
+  background: color-mix(in srgb, var(--bad) 25%, transparent);
+}

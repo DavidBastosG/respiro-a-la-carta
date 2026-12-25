@@ -1,0 +1,13 @@
+/* Tinted regions under the number pad's highlights */
+.board-suguru .cell {
+  background: var(--tint);
+}
+.board-suguru .cell.rel {
+  background: color-mix(in srgb, var(--fg) 14%, var(--tint));
+}
+.board-suguru .cell.same {
+  background: color-mix(in srgb, var(--accent) 24%, var(--tint));
+}
+.board-suguru .cell.sel {
+  background: color-mix(in srgb, var(--accent) calc(var(--sel-mix) + 2%), var(--tint));
+}

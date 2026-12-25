@@ -1,0 +1,53 @@
+/* Shikaku */
+.board-shikaku .num {
+  font-size: calc(var(--cell) * 0.5);
+  font-weight: 700;
+  pointer-events: none;
+}
+.board-shikaku .cell.ok {
+  background: color-mix(in srgb, hsl(var(--h) 75% 55%) 30%, var(--surface));
+}
+.board-shikaku .cell.bad {
+  background: color-mix(in srgb, var(--bad) 20%, var(--surface));
+}
+.board-shikaku .cell.bad .num {
+  color: var(--bad);
+}
+.board-shikaku .cell.preview {
+  box-shadow: inset 0 0 0 var(--cell) color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.board-shikaku .size-badge {
+  position: absolute;
+  left: calc(var(--cell) * var(--x));
+  top: calc(var(--cell) * var(--y));
+  transform: translate(-50%, -50%);
+  min-width: 1.7rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 0.95rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  pointer-events: none;
+}
+.board-shikaku .size-badge.ok {
+  background: var(--good);
+}
+.board-shikaku.solved .num {
+  animation: pop 0.4s ease-out;
+}
+
+.board-shikaku .walls {
+  --wall: 3px;
+  /* Half a pixel up and left keeps the odd-width stroke on whole pixels, over the thin grid line. */
+  transform: translate(-0.5px, -0.5px);
+}
+/* A rectangle that Check found wrong, outlined as a whole. */
+.board-shikaku .wrong-rect {
+  position: absolute;
+  border: 4px solid var(--bad);
+  box-shadow: inset 0 0 0 2px var(--surface);
+  pointer-events: none;
+}
