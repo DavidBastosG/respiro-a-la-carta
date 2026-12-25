@@ -35,12 +35,12 @@ export interface GameGroup {
   ids: string[];
 }
 
-/** Curated menu categories (no word games, no memory games, no arithmetic sums). */
+/** Curated menu categories. */
 export const GAME_GROUPS: GameGroup[] = [
   {
-    id: 'linkedin',
-    title: 'Estilo LinkedIn y Unir puntos',
-    subtitle: 'Partidas rápidas tipo Zip, Queens, Tango, Sudoku, Patches y Flow',
+    id: 'destacados',
+    title: 'Destacados',
+    subtitle: 'Partidas rápidas de caminos, regiones, números y casillas',
     emoji: '⭐',
     ids: ['trail', 'queens', 'balance', 'sudoku', 'numberlink', 'shikaku'],
   },
@@ -106,12 +106,7 @@ export const GAMES: GameModule[] = [
   kuromasu,
 ];
 
-/** Friendly Spanish subtitles highlighting LinkedIn equivalents & dot-connecting games. */
+/** Compact badges for variants worth highlighting on a card. */
 export const GAME_BADGES: Record<string, string> = {
-  trail: 'Estilo Zip',
-  queens: 'Estilo Queens',
-  balance: 'Estilo Tango',
   sudoku: '4×4 · 6×6 · 9×9',
-  numberlink: 'Unir puntos',
-  shikaku: 'Estilo Patches',
 };

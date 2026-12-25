@@ -166,6 +166,32 @@ html.light {
   }
 }
 
+/* iOS standalone PWA: push the solid purple topbar cleanly below the frosted status-bar safe area */
+.screen {
+  background: var(--bg);
+}
+
+.topbar {
+  position: relative;
+  z-index: 20;
+  padding-top: 0.55rem;
+  min-height: 3.75rem;
+}
+
+@supports (-webkit-touch-callout: none) {
+  @media (display-mode: standalone) {
+    .screen {
+      padding-top: env(safe-area-inset-top, 0px);
+      background: var(--bg);
+    }
+    .topbar {
+      padding-top: 0.55rem;
+      min-height: 3.75rem;
+      margin-top: 0;
+    }
+  }
+}
+
 /* Topbar refinement */
 .menu-topbar {
   flex-wrap: nowrap;

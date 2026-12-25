@@ -23,10 +23,10 @@ const THEME_MODE_KEY = 'respiro_theme_mode';
 const MENU_THEME_KEY = 'respiro_active_menu';
 const VALID_MENUS = new Set(['desayuno', 'matcha', 'cafe-con-leche', 'te-negro']);
 const MENU_THEME_COLORS: Record<string, { light: string; dark: string }> = {
-  desayuno: { light: '#664891', dark: '#14101c' },
-  matcha: { light: '#3a6b4c', dark: '#0f1712' },
-  'cafe-con-leche': { light: '#8f5c38', dark: '#171310' },
-  'te-negro': { light: '#475569', dark: '#0f172a' },
+  desayuno: { light: '#f8f5fc', dark: '#14101c' },
+  matcha: { light: '#f5f8f2', dark: '#0f1712' },
+  'cafe-con-leche': { light: '#faf7f2', dark: '#171310' },
+  'te-negro': { light: '#f4f6f8', dark: '#0f172a' },
 };
 
 function readParentStorage(key: string): string | null {
@@ -343,7 +343,7 @@ function openSwitcher() {
   const search = document.createElement('input');
   search.type = 'search';
   search.className = 'switcher-search';
-  search.placeholder = 'Buscar juego (ej. sudoku, unir puntos, queens…)';
+  search.placeholder = 'Buscar juego (ej. sudoku, reinas, sendero…)';
   search.setAttribute('aria-label', 'Buscar juego');
 
   const body = el('div', 'switcher-body');
