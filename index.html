@@ -1420,6 +1420,26 @@
       border-color: #c88a2b;
       color: #ffffff;
     }
+    /* ===================================================================== */
+    /* PASATÉMPO — ACCESO A LA PÁGINA DE MINIJUEGOS                          */
+    /* ===================================================================== */
+    .games-nav-btn {
+      background-color: #eef5f4;
+      border: 1px solid #b8d8d3;
+      color: #164e4a;
+      text-decoration: none;
+    }
+    .games-nav-btn:hover {
+      background-color: #dff0ed;
+    }
+    html.dark .games-nav-btn {
+      background-color: #142625;
+      border-color: #29524f;
+      color: #a9e4de;
+    }
+    html.dark .games-nav-btn:hover {
+      background-color: #1b3432;
+    }
     .facts-shell {
       --fact-bg: #fffaf0;
       --fact-card: #ffffff;
@@ -2001,10 +2021,10 @@
           </div>
         </details>
 
-        <!-- COMANDAS ESPECIALES DESTACADAS: HORRÓSCOPO SOCIAL + ¿TÉ SABÍAS ESTA? -->
-        <div class="mt-3.5 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-          <button id="horroscopo-nav-btn" type="button" aria-pressed="false" class="horroscopo-nav-btn w-full min-w-0 px-4 py-3 rounded-2xl transition-all cursor-pointer flex items-center justify-between gap-3 text-left shadow-sm">
-            <span class="flex items-center gap-2.5 min-w-0">
+        <!-- COMANDAS ESPECIALES DESTACADAS: HORRÓSCOPO SOCIAL + ¿TÉ SABÍAS ESTA? + PASATÉMPO -->
+        <div class="mt-3.5 grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <button id="horroscopo-nav-btn" type="button" aria-pressed="false" class="horroscopo-nav-btn w-full min-w-0 px-3.5 py-3 rounded-2xl transition-all cursor-pointer flex items-center justify-between gap-2 text-left shadow-sm">
+            <span class="flex items-center gap-2 min-w-0">
               <span id="horroscopo-battery-icon" class="shrink-0 inline-flex items-center justify-center" aria-hidden="true">
                 <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <rect id="battery-shell" x="2" y="7" width="17" height="10" rx="2.5"></rect>
@@ -2018,19 +2038,30 @@
                 <span class="block text-xs sm:text-sm font-bold leading-snug">Añadir una taza extra de café</span>
               </span>
             </span>
-            <span class="horroscopo-nav-cta text-[11px] font-bold shrink-0 px-2.5 py-1 rounded-full bg-white/65 dark:bg-black/25">Abrir ☾</span>
+            <span class="horroscopo-nav-cta text-[11px] font-bold shrink-0 px-2.5 py-1 rounded-full bg-white/65 dark:bg-black/25 whitespace-nowrap leading-none">Abrir ☾</span>
           </button>
 
-          <button id="facts-nav-btn" type="button" aria-pressed="false" class="facts-nav-btn w-full min-w-0 px-4 py-3 rounded-2xl transition-all cursor-pointer flex items-center justify-between gap-3 text-left shadow-sm">
-            <span class="flex items-center gap-2.5 min-w-0">
+          <button id="facts-nav-btn" type="button" aria-pressed="false" class="facts-nav-btn w-full min-w-0 px-3.5 py-3 rounded-2xl transition-all cursor-pointer flex items-center justify-between gap-2 text-left shadow-sm">
+            <span class="flex items-center gap-2 min-w-0">
               <span class="text-lg shrink-0" aria-hidden="true">💡</span>
               <span class="min-w-0">
                 <span class="block text-xs sm:text-sm font-bold leading-snug">¿Té sabías esta?</span>
                 <span class="block text-[11px] opacity-80 leading-tight">Curiosidad diaria en 10 segundos</span>
               </span>
             </span>
-            <span class="facts-nav-cta text-[11px] font-bold shrink-0 px-2.5 py-1 rounded-full bg-white/65 dark:bg-black/25">Ver ✨</span>
+            <span class="facts-nav-cta text-[11px] font-bold shrink-0 px-2.5 py-1 rounded-full bg-white/65 dark:bg-black/25 whitespace-nowrap leading-none">Ver ✨</span>
           </button>
+
+          <a id="games-nav-link" href="./juegos/" class="games-nav-btn w-full min-w-0 px-3.5 py-3 rounded-2xl transition-all cursor-pointer flex items-center justify-between gap-2 text-left shadow-sm">
+            <span class="flex items-center gap-2 min-w-0">
+              <span class="text-lg shrink-0" aria-hidden="true">🧩</span>
+              <span class="min-w-0">
+                <span class="block text-xs sm:text-sm font-bold leading-snug">Pasa<em class="enterate-te">té</em>mpo</span>
+                <span class="block text-[11px] opacity-80 leading-tight">Sudoku, Unir puntos y lógica</span>
+              </span>
+            </span>
+            <span class="text-[11px] font-bold shrink-0 px-2.5 py-1 rounded-full bg-white/65 dark:bg-black/25 whitespace-nowrap leading-none">Jugar ›</span>
+          </a>
         </div>
       </div>
     </div>
@@ -5275,6 +5306,7 @@
         }
         currentMenu = menu;
         htmlEl.setAttribute('data-menu', menu);
+        try { localStorage.setItem('respiro_active_menu', menu); } catch (e) {}
         if (menu === 'cafe-con-leche') {
           menuStatusText.innerHTML = `${CAFE_CON_LECHE_STATUS_SVG}${MENU_DESCRIPTIONS[menu]}`;
         } else {
@@ -5942,6 +5974,7 @@
 
       document.getElementById('theme-toggle').addEventListener('click', () => {
         const isDark = htmlEl.classList.toggle('dark');
+        try { localStorage.setItem('respiro_theme_mode', isDark ? 'dark' : 'light'); } catch (e) {}
         document.getElementById('theme-icon').textContent = isDark ? '☀️' : '🌙';
         document.getElementById('theme-label').textContent = isDark ? 'Claro' : 'Oscuro';
         if (currentMenu !== null || activeTagFilters.size > 0 || focusedArticleId) {
