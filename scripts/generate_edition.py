@@ -20,6 +20,7 @@ from prompts import (
     build_glossary_terms_prompt,
     build_keys_and_charts_prompt,
     build_origin_prompt,
+    build_proofread_prompt,
     format_spanish_date,
     get_season_details,
 )
@@ -39,7 +40,7 @@ from sources import (
 )
 
 MADRID_TZ = ZoneInfo("Europe/Madrid")
-DEFAULT_MODELS = ["gemini-helium"]
+DEFAULT_MODELS = ["gemini-helium", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
 DEFAULT_OPENROUTER_FREE_MODELS = [
     "z-ai/glm-5.3:free",
     "google/gemma-4-31b-it:free",
@@ -123,15 +124,18 @@ def call_openrouter_json(
     raise RuntimeError(f"Failed OpenRouter fallback for '{label}': {last_err}")
 
 
-def call_llm_json(
+def call_llm_json_with_provider(
     gemini_client: Any,
     gemini_models: list[str],
     openrouter_key: str,
     openrouter_models: list[str],
     prompt: str,
     label: str,
-) -> dict[str, Any]:
-    """Call Gemini Free Tier first, falling back automatically to OpenRouter :free models."""
+) -> tuple[dict[str, Any], str]:
+    """Call Gemini models first, falling back to OpenRouter :free only if all Gemini models fail.
+
+    Returns (parsed_json, provider_name) where provider_name is 'gemini:<model>' or 'openrouter'.
+    """
     last_err: Exception | None = None
     if gemini_client is not None:
         from google.genai import types
@@ -148,13 +152,13 @@ def call_llm_json(
                             temperature=0.4,
                         ),
                     )
-                    return _extract_json(resp.text)
+                    return _extract_json(resp.text), f"gemini:{model_name}"
                 except Exception as exc:
                     last_err = exc
                     err_str = str(exc)
                     print(f"  [Gemini warn] {label} ({model_name}): {err_str[:180]}")
                     if "429" in err_str or "RESOURCE_EXHAUSTED" in err_str or "503" in err_str:
-                        time.sleep(12 * attempt)
+                        time.sleep(10 * attempt)
                     elif "404" in err_str or "NOT_FOUND" in err_str:
                         break
                     else:
@@ -162,9 +166,24 @@ def call_llm_json(
 
     if openrouter_key:
         print(f"  [Fallback] Activando OpenRouter (:free) para '{label}'...")
-        return call_openrouter_json(openrouter_key, prompt, openrouter_models, label)
+        return call_openrouter_json(openrouter_key, prompt, openrouter_models, label), "openrouter"
 
     raise RuntimeError(f"Failed Gemini call for '{label}': {last_err}")
+
+
+def call_llm_json(
+    gemini_client: Any,
+    gemini_models: list[str],
+    openrouter_key: str,
+    openrouter_models: list[str],
+    prompt: str,
+    label: str,
+) -> dict[str, Any]:
+    """Call Gemini first, falling back automatically to OpenRouter :free models."""
+    res, _ = call_llm_json_with_provider(
+        gemini_client, gemini_models, openrouter_key, openrouter_models, prompt, label
+    )
+    return res
 
 
 def load_previous_especialidad(out_dir: Path) -> list[dict[str, Any]] | None:
@@ -544,6 +563,7 @@ def main() -> int:
     # 2. Generate each origin in a focused, small call (avoids truncation & respects free tier)
     print("[2/4] Redactando bloques editoriales por origen...")
     all_news: list[dict[str, Any]] = []
+    seen_today_urls: set[str] = set()
     for origin in ("km0", "origen", "nacional", "importacion"):
         prompt = build_origin_prompt(
             origin=origin,
@@ -554,8 +574,22 @@ def main() -> int:
             recent_headlines=history["seen_news_titles"],
             bombon_feedback=bombon_feedback if origin == "importacion" else None,
         )
-        res = call_llm_json(client, models, openrouter_key, openrouter_models, prompt, label=f"origin:{origin}")
+        res, provider = call_llm_json_with_provider(
+            client, models, openrouter_key, openrouter_models, prompt, label=f"origin:{origin}"
+        )
         raw_block_news = res.get("news", [])
+        if provider == "openrouter" and client is not None and isinstance(raw_block_news, list) and raw_block_news:
+            print(f"  [Corrector] Pasando corrector de estilo Gemini al bloque '{origin}' (generado por fallback)...")
+            try:
+                pr_prompt = build_proofread_prompt(origin, date_full, raw_block_news)
+                pr_res, pr_prov = call_llm_json_with_provider(
+                    client, models, "", [], pr_prompt, label=f"proofread:{origin}"
+                )
+                if pr_prov.startswith("gemini:") and isinstance(pr_res.get("news"), list) and pr_res["news"]:
+                    raw_block_news = pr_res["news"]
+                    print(f"  [Corrector] Bloque '{origin}' corregido con {pr_prov}.")
+            except Exception as exc:
+                print(f"  [Corrector warn] No se pudo pasar corrector a '{origin}': {str(exc)[:140]}")
         block_news: list[dict[str, Any]] = []
         for candidate in raw_block_news:
             if not isinstance(candidate, dict):
@@ -567,11 +601,14 @@ def main() -> int:
                     for s in (candidate.get("sources") or [])
                     if isinstance(s, dict)
                 ]
-                dup_url = any(u and u in history["seen_article_urls"] for u in src_urls)
+                dup_url = any(u and (u in history["seen_article_urls"] or u in seen_today_urls) for u in src_urls)
                 dup_title = _is_similar_headline(str(candidate.get("shortTitle") or ""), history["seen_token_sets"])
                 if dup_url or dup_title:
-                    print(f"  [Dedupe] Omitida noticia repetida de días anteriores: {candidate.get('shortTitle', '?')[:80]}")
+                    print(f"  [Dedupe] Omitida noticia repetida: {candidate.get('shortTitle', '?')[:80]}")
                     continue
+                for u in src_urls:
+                    if u:
+                        seen_today_urls.add(u)
             block_news.append(candidate)
         if origin == "km0":
             # Inject exact Open-Meteo madridWeather object into cafe-tiempo card

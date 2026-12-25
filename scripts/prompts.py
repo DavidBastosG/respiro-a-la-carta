@@ -67,6 +67,14 @@ ESTILO, GANCHO Y LENGUAJE FACTIBLE (OBLIGATORIO):
    - Mantén el término exacto para que Rebeca aprenda el vocabulario real del periódico, pero **explícalo al vuelo en español normal** (ej. «expurgar el sumario —es decir, sacar del expediente los papeles que la ley no deja enseñar al jurado—»).
    - No omitas ni infantilices conceptos complejos reales (economía, ciencia, IA, criptografía, espacio, derecho): hazlos comprensibles con ejemplos cotidianos, como un buen profesor que nunca subestima a su alumna.
 
+5. **CALIDAD LINGÜÍSTICA IMPECABLE (ORTOGRAFÍA, GRAMÁTICA Y ESPAÑOL PURO — INNEGOCIABLE):**
+   - Una cosa es explicar las noticias de forma sencilla y cercana, y otra muy distinta cometer faltas básicas. **CERO faltas de ortografía, CERO erratas, CERO frases incoherentes o a medio escribir y CERO discordancias de género o número** (ej. jamás «El presidente… Cayetana», «la viaje», «la oposición… recurrirán» ni «que entre en prisión al exministro»).
+   - **CERO mezcla de idiomas:** redacta SIEMPRE en castellano correcto y natural. Traduce al español incluso las citas breves o titulares procedentes de prensa en gallego, catalán o inglés (jamás cueles palabras como *limitacións*, *advertindo*, *reminding* o *apelos*).
+   - Cuida las reglas básicas de la RAE: **`e`** antes de *i-/hi-* («e hipnótica», no «y hipnótica»), **`u`** antes de *o-/ho-*, tildes exactas, `revictimización` sin guion, comillas latinas (« ») coherentes, titulares con artículo cuando corresponde («El Rey…», nunca estilo teletipo seco «Rey pide…») y vocabulario preciso (*campanadas*, no *campanillas*; *Luisa Roldán*, no *Roldana*; *comicios* en plural).
+   - **RIGOR FÁCTICO ABSOLUTO:** NUNCA inventes el origen del nombre de una operación judicial (si no lo sabes con seguridad, no lo pongas), ni confundas fechas electorales, plazos constitucionales (la segunda votación de investidura es a las **48 horas**, no a los 15 días), años de una guerra o tipos de tragedia (p. ej. no cambies accidentes de tren por incendios). Ante la duda, cíñete estrictamente a lo que dicen los artículos reales de hoy.
+   - **CERO repetición entre secciones:** si una noticia de Madrid (p. ej. relojeros de la Puerta del Sol o un caso madrileño) ya encaja en `km0`, NO se repite en `nacional`.
+   - **Etiquetado fiel:** nunca uses `cafe-maquina` para horarios de transporte ni `te-economico` para investiduras o reformas lingüísticas del Congreso; `cafe-maquina` es SOLO tecnología/IA/hardware y `te-economico` es SOLO economía/finanzas.
+
 NEUTRALIDAD POLÍTICA ESTRICTA (CONTRASTE MULTIFUENTE OBLIGATORIO):
 - Analiza el sesgo o línea editorial ideológica de cada medio incluido en el lote RSS antes de redactar.
 - Cuando varios medios cubran el mismo acontecimiento desde ángulos distintos, contrasta las perspectivas contrapuestas y sintetiza los hechos comprobables comunes.
@@ -421,6 +429,28 @@ DEVUELVE ÚNICAMENTE JSON VÁLIDO (sin markdown ni texto extra):
       "example": "Ejemplo concreto de cómo se nota o aplica en la vida diaria."
     }}
   ]
+}}
+"""
+
+
+def build_proofread_prompt(origin: str, date_full: str, items: list[dict[str, Any]]) -> str:
+    items_json = json.dumps(items, ensure_ascii=False, indent=1)
+    return f"""Eres el corrector de estilo y editor jefe de «RESPIRO A LA CARTA» ({date_full}, bloque `{origin}`).
+El borrador siguiente fue generado por un modelo de respaldo y puede contener faltas de ortografía, frases incoherentes, discordancias de género o número, palabras en otros idiomas (inglés, gallego, portugués), etiquetas (`tag`) equivocadas o imprecisiones redaccionales.
+
+TAREA OBLIGATORIA (manteniendo los `id`, `origin`, `sources`, `image`, `imageCaption`, `madridWeather` y `chartId` EXACTOS):
+1. Corrige TODAS las faltas de ortografía, tildes, concordancias de género/número, uso de `e`/`u` y frases mal construidas o incompletas.
+2. Elimina cualquier palabra extranjera o gallega/portuguesa colada en la prosa castellana (tradúcela bien al español).
+3. Mejora los titulares (`shortTitle` y `longTitle`) para que suenen naturales, con gancho periodístico real y sin aperturas burocráticas secas ni estilo telegráfico sin artículo.
+4. Corrige el campo `tag` si no encaja con la noticia (`cafe-maquina` solo tecnología/IA/hardware; `te-economico` solo economía/finanzas; `cafe-cortado` solo detenciones/policía; `cafe-amargo` solo guerras/muertes violentas/desapariciones/atentados; `cafe-espresso` transporte/servicios/impuestos/vivienda/consumo; `cafe-mezcla` política/instituciones/temas transversales).
+5. Elimina afirmaciones dudosas o inventadas (p. ej. etimologías no verificadas) y reescribe en tono claro, cercano, neutral y de nivel básico (cero conocimientos previos) según las reglas editoriales.
+
+BORRADOR A CORREGIR:
+{items_json}
+
+DEVUELVE ÚNICAMENTE JSON VÁLIDO con la misma estructura:
+{{
+  "news": [ ... ]
 }}
 """
 

@@ -145,6 +145,28 @@ BUREAUCRATIC_OPENER_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Obvious orthography / foreign-leak / incoherence patterns caught by fallback models
+LANGUAGE_LEAK_OR_TYPO_RE = re.compile(
+    r"\b("
+    r"reminding|however|meanwhile|according|regarding|although|because|"
+    r"advertindo|limitaci[oó]ns|disolverse\s+el\s+llamado|"
+    r"se\s+nuevas\s+elecciones|la\s+viaje|re-victimizaci[oó]n|"
+    r"entre\s+en\s+prisi[oó]n\s+al\b|hab[ií]an\s+favorecido\s+a\b|"
+    r"el\s+presidente\s+del\s+congreso,\s+cayetana|"
+    r"luisa\s+roldana"
+    r")\b",
+    re.IGNORECASE,
+)
+
+Y_BEFORE_I_RE = re.compile(r"\by\s+h?i(?![aeouáéíóú])[a-zñáéíóú]", re.IGNORECASE)
+O_BEFORE_O_RE = re.compile(r"\bo\s+h?o[a-zñáéíóú]", re.IGNORECASE)
+
+
+def _norm_url_for_dedupe(url: str) -> str:
+    raw = (url or "").strip().lower()
+    raw = re.sub(r"^https?://(?:www\.)?", "", raw)
+    return raw.split("#")[0].split("?")[0].rstrip("/")
+
 COMPLEX_CASE_CONTEXT_RE = re.compile(
     r"\b("
     r"corrupci[oó]n|imputad[oa]|procesad[oa]|sumario|indulto|"
@@ -202,6 +224,7 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
 
     bombon_poll_assigned = False
     cleaned_news: list[dict[str, Any]] = []
+    seen_edition_urls: dict[str, str] = {}
 
     for idx, item in enumerate(news):
         if not isinstance(item, dict):
@@ -213,6 +236,24 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             warnings.append(f"Invalid tag '{tag}' on {item.get('id', idx)} -> replaced with cafe-espresso")
             tag = "cafe-espresso"
             item["tag"] = tag
+
+        # Cross-origin deduplication within the same edition (prevents e.g. km0-5 + nac-5)
+        if tag not in ("cafe-tiempo", "youtea", "k-afe", "te-rojo") and isinstance(item.get("sources"), list):
+            item_norm_urls = [
+                _norm_url_for_dedupe(str(src.get("url") or ""))
+                for src in item["sources"]
+                if isinstance(src, dict) and str(src.get("url") or "").startswith("http")
+            ]
+            # Ignore generic news.google.com redirect collisions when not identical
+            dup_of = next((seen_edition_urls[u] for u in item_norm_urls if u and u in seen_edition_urls), None)
+            if dup_of:
+                warnings.append(
+                    f"Dropped duplicate news item '{item.get('id', idx)}' (same source URL as '{dup_of}'): {item.get('shortTitle', '?')[:70]}"
+                )
+                continue
+            for u in item_norm_urls:
+                if u:
+                    seen_edition_urls[u] = str(item.get("id", idx))
 
         # Enforce km0-only tags
         if tag in ("cafe-urbano", "cafe-tiempo") and origin != "km0":
@@ -340,6 +381,37 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
                     warnings.append(f"Editorial context: judicial/corruption item missing beginnerBox ({item.get('id', idx)})")
                 if not re.search(r"de\s+qu[eé]\s+va|desde\s+el\s+principio|desde\s+cero|c[oó]mo\s+empez[oó]|el\s+origen\s+del\s+caso", joined_body, re.IGNORECASE):
                     warnings.append(f"Editorial context: judicial/corruption item missing inline background subhead ({item.get('id', idx)})")
+
+        # Auto-fix safe Spanish conjunction slips ('y hipnótica' -> 'e hipnótica') & warn on leaks/typos
+        def _fix_conj(text: str) -> str:
+            text = Y_BEFORE_I_RE.sub(lambda m: ("E" if m.group(0)[0].isupper() else "e") + m.group(0)[1:], text)
+            text = O_BEFORE_O_RE.sub(lambda m: ("U" if m.group(0)[0].isupper() else "u") + m.group(0)[1:], text)
+            return text
+
+        for field_name in ("shortTitle", "shortSummary", "longTitle", "longLead", "moreContext"):
+            if isinstance(item.get(field_name), str):
+                item[field_name] = _fix_conj(item[field_name])
+        if isinstance(item.get("longParagraphs"), list):
+            item["longParagraphs"] = [_fix_conj(str(p)) for p in item["longParagraphs"]]
+        if isinstance(item.get("beginnerBox"), dict):
+            for bk in ("title", "text"):
+                if isinstance(item["beginnerBox"].get(bk), str):
+                    item["beginnerBox"][bk] = _fix_conj(item["beginnerBox"][bk])
+        if isinstance(item.get("whoIsWho"), list):
+            for person in item["whoIsWho"]:
+                if isinstance(person, dict) and isinstance(person.get("desc"), str):
+                    person["desc"] = _fix_conj(person["desc"])
+        full_text_check = " ".join([
+            str(item.get("shortTitle") or ""),
+            str(item.get("shortSummary") or ""),
+            str(item.get("longTitle") or ""),
+            str(item.get("longLead") or ""),
+            " ".join(str(p) for p in item.get("longParagraphs", [])),
+            str(item.get("moreContext") or ""),
+            " ".join(str(p.get("desc") or "") for p in (item.get("whoIsWho") or []) if isinstance(p, dict)),
+        ])
+        for m in LANGUAGE_LEAK_OR_TYPO_RE.finditer(full_text_check):
+            warnings.append(f"Editorial orthography/language ({item.get('id', idx)}): found '{m.group(0)}'")
 
         cleaned_news.append(item)
 
