@@ -9,11 +9,11 @@
   "threeKeys": [
     {
       "originLabel": "1. Madrid (Km 0)",
-      "text": "En una Navidad de sol, frío seco y transporte reducido, la Justicia absuelve al expresidente regional Ignacio González por el campo de golf del Canal de Isabel II mientras Madrid proyecta su vivienda hasta 2050."
+      "text": "Navidad fría y despejada con transporte en horario reducido; la Audiencia Nacional absuelve al expresidente regional Ignacio González por el campo de golf del Canal de Isabel II y Madrid encarga su plan de vivienda hasta 2050."
     },
     {
       "originLabel": "2. España (Tueste nacional)",
-      "text": "El rey arranca la ronda de consultas para formar gobierno tras un discurso navideño en el que alertó del deterioro de los servicios públicos y pidió proteger a los inmigrantes, aunque varios partidos no acudirán a la reunión."
+      "text": "El Rey Felipe VI prepara la ronda de consultas de los días 28 y 29 para encarrilar la investidura tras un discurso navideño centrado en los servicios públicos y la protección de los inmigrantes, mientras varios partidos confirman que no acudirán."
     },
     {
       "originLabel": "3. Mundo (De importación)",
@@ -95,32 +95,30 @@
       "id": "km0-1",
       "origin": "km0",
       "tag": "cafe-mezcla",
-      "shortTitle": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
-      "shortSummary": "La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González, a su hermano y a su cuñado por las adjudicaciones de un campo de golf y la gestión de instalaciones deportivas en terrenos del Canal de Isabel II. El caso era una de las piezas del conocido 'caso Lezo'.",
-      "longTitle": "Absolución para Ignacio González en el caso del campo de golf del Canal de Isabel II",
-      "longLead": "La Audiencia Nacional ha cerrado una de las piezas del 'caso Lezo' sin condena para el expresidente madrileño ni para sus familiares.",
+      "shortTitle": "Absuelto el expresidente madrileño Ignacio González por las obras del campo de golf del Canal de Isabel II",
+      "shortSummary": "La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González, a su hermano y a su cuñado en una de las piezas del «caso Lezo». Los jueces concluyen que no se probó delito en la adjudicación del campo de golf ni en la gestión de las instalaciones deportivas levantadas en terrenos públicos del Canal.",
+      "longTitle": "Sin condena en el campo de golf del Canal: por qué absuelven a Ignacio González en esta pieza del «caso Lezo»",
+      "longLead": "La Audiencia Nacional cierra otra de las ramas de la macrocausa judicial madrileña al concluir que no quedó demostrado que se amañaran los contratos del complejo deportivo.",
       "longParagraphs": [
-        "El tribunal ha considerado que no se probó delito en las adjudicaciones de las obras de un campo de golf en terrenos del Canal de Isabel II ni en el contrato para la gestión y explotación de las instalaciones deportivas de este ente público.",
-        "Ignacio González presidió la Comunidad de Madrid entre 2012 y 2015. Junto a él, su hermano y su cuñado también eran acusados en este procedimiento, que investigaba posibles irregularidades en contratos públicos.",
+        "La Audiencia Nacional —el tribunal que juzga en España los casos de especial relevancia— ha absuelto al expresidente madrileño Ignacio González, a su hermano y a su cuñado en una de las investigaciones derivadas del «caso Lezo». Los magistrados consideran que no se ha acreditado ningún delito ni en la adjudicación de las obras del campo de golf en terrenos del Canal de Isabel II ni en el contrato para gestionar esas instalaciones deportivas.",
         "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
-        "El 'caso Lezo' es una gran causa de corrupción que investigó el uso de contratos públicos en la Comunidad de Madrid durante la etapa de González. La Fiscalía sostenía que se habían favorecido a empresas cercanas, mientras que la defensa negaba cualquier delito y pedía la absolución.",
-        "Con esta sentencia, el expresidente y sus familiares quedan absueltos de esta pieza específica, aunque el caso general puede seguir teniendo otras abiertas. La Audiencia Nacional es el tribunal que juzga causas de especial relevancia en toda España.",
+        "Ignacio González presidió la Comunidad de Madrid entre 2012 y 2015. El «caso Lezo» es una gran causa judicial abierta en 2017 sobre presunta corrupción y desvío de fondos públicos en torno al Canal de Isabel II —la empresa pública del agua madrileña—. En esta pieza concreta, la Fiscalía sostenía que se había favorecido a empresas cercanas al adjudicar las obras y la explotación del campo de golf, mientras que las defensas defendían que los contratos eran legales.",
         "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
-        "La sentencia puede ser recurrida ante el Tribunal Supremo. Para González, supone un respaldo judicial en este tramo del proceso, aunque su nombre sigue ligado a otras investigaciones abiertas."
+        "La absolución no cierra el resto de investigaciones vinculadas al «caso Lezo», y además la sentencia todavía puede recurrirse ante el Tribunal Supremo. Para González, supone un respiro judicial en una de las causas más mediáticas de la política madrileña de la última década."
       ],
       "beginnerBox": {
-        "title": "Cultura exprés: ¿qué es el 'caso Lezo'?",
-        "text": "Es una gran investigación judicial sobre presunta corrupción en la Comunidad de Madrid. Se llama así por una de las primeras piezas, relacionada con el club de campo Lezo, y abarca contratos públicos, adjudicaciones y posibles pagos irregulares durante años."
+        "title": "Cultura exprés: qué es el «caso Lezo» (y por qué se llama así)",
+        "text": "Es una macrocausa sobre presunta corrupción en la empresa pública Canal de Isabel II durante los gobiernos de Ignacio González. La Guardia Civil la bautizó «Lezo» en referencia al almirante Blas de Lezo, famoso por defender Cartagena de Indias (Colombia) en 1741, porque parte de los supuestos desvíos investigados tenía ramificaciones en Colombia."
       },
       "whoIsWho": [
         {
           "name": "Ignacio González",
-          "role": "Expresidente de la Comunidad de Madrid (2012-2015)",
-          "desc": "Fue el máximo responsable del Gobierno regional durante esos años. Hoy es absuelto en esta pieza del 'caso Lezo' por contratos del Canal de Isabel II.",
-          "wiki": ""
+          "role": "Expresidente de la Comunidad de Madrid (2012–2015)",
+          "desc": "Dirigió el Gobierno regional madrileño durante tres años. La Audiencia Nacional acaba de absolverlo en esta pieza del «caso Lezo» sobre el campo de golf del Canal de Isabel II.",
+          "wiki": "https://es.wikipedia.org/wiki/Ignacio_Gonz%C3%A1lez_Gonz%C3%A1lez"
         }
       ],
-      "moreContext": "<p><strong>Canal de Isabel II:</strong> es la empresa pública que gestiona el agua en la Comunidad de Madrid. También gestiona algunos terrenos e instalaciones deportivas que pueden licitarse a empresas privadas.</p>",
+      "moreContext": "<p><strong>¿Qué es el Canal de Isabel II?</strong> Es la empresa pública encargada de suministrar el agua en la Comunidad de Madrid. Además de depuradoras y depósitos, gestiona algunos terrenos donde se han levantado instalaciones deportivas cedidas a empresas privadas.</p>",
       "hasBombonPoll": false,
       "sources": [
         {
@@ -135,35 +133,33 @@
       "id": "km0-2",
       "origin": "km0",
       "tag": "cafe-mezcla",
-      "shortTitle": "El PSOE pide prisión provisional para Fernández Díaz y otros condenados en el 'caso Kitchen'",
-      "shortSummary": "El PSOE, como acusación popular, ha solicitado a la Audiencia Nacional que entre en prisión al exministro del Interior Jorge Fernández Díaz, a su exnúmero dos Francisco Martínez y a otros condenados en el 'caso Kitchen', investigado por presuntas irregularidades y presunta organización secreta dentro de la Policía Nacional.",
-      "longTitle": "El PSOE pide que entren en prisión los condenados del 'caso Kitchen', incluido el exministro Fernández Díaz",
-      "longLead": "La formación socialista pide que la condena ya dictada se cumpla de inmediato para varios ex altos cargos del Ministerio del Interior.",
+      "shortTitle": "El PSOE pide prisión provisional para el exministro Fernández Díaz y otros condenados por el «caso Kitchen»",
+      "shortSummary": "Como acusación popular, el PSOE ha solicitado a la Audiencia Nacional que ordene el ingreso en prisión provisional del exministro del Interior Jorge Fernández Díaz, su exnúmero dos Francisco Martínez y otros condenados en el «caso Kitchen». La petición llega mientras se tramitan los recursos contra la sentencia sobre la operación parapolicial.",
+      "longTitle": "Ofensiva judicial tras el «caso Kitchen»: el PSOE pide que Fernández Díaz entre ya en prisión",
+      "longLead": "Los socialistas reclaman que los condenados por el espionaje ilegal desde Interior no sigan en libertad a la espera de que el Tribunal Supremo resuelva sus recursos.",
       "longParagraphs": [
-        "El 'caso Kitchen' investiga una presunta unidad secreta dentro de la Policía Nacional que, según la acusación, habría actuado fuera de la ley para obtener información y proteger intereses del Ministerio del Interior.",
-        "Jorge Fernández Díaz fue ministro del Interior entre 2011 y 2016. Francisco Martínez fue su secretario de Estado de Seguridad, y Eugenio Pino ocupó el cargo de director adjunto operativo de la Policía. Todos ellos ya han sido condenados en este procedimiento.",
+        "El PSOE ha dado un paso más en los tribunales tras la condena del «caso Kitchen». Actuando como acusación popular —una figura que permite a un partido o asociación participar en un juicio de interés público aunque no sea la víctima directa—, ha pedido a la Audiencia Nacional que ordene el ingreso provisional en prisión del exministro del Interior Jorge Fernández Díaz, del exsecretario de Estado de Seguridad Francisco Martínez y de otros condenados en esta causa.",
         "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
-        "La Fiscalía y otras acusaciones sostienen que existió una estructura paralela en la Policía para realizar labores de inteligencia sin control judicial. La defensa de los acusados niega los delitos y argumenta que actuaron dentro de sus funciones.",
-        "Ahora el PSOE pide que el ingreso en prisión sea provisional mientras se resuelven los recursos. La Audiencia Nacional debe decidir si acepta esta solicitud o si los condenados pueden quedar en libertad pendiente de apelación.",
+        "El «caso Kitchen» investiga una operación parapolicial —es decir, realizada fuera del control judicial— desplegada desde el Ministerio del Interior entre 2013 y 2016. Según los investigadores, se pagó con fondos reservados a un confidente cercano al extesorero del PP Luis Bárcenas para sustraer documentos comprometedores sobre la financiación irregular del partido. Las defensas han negado los delitos y han recurrido la condena.",
         "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
-        "Si el tribunal acepta la petición, varios ex altos cargos entrarían en prisión próximamente. Si no, seguirán en libertad hasta que el Tribunal Supremo o la misma Audiencia resuelvan los recursos presentados."
+        "Ahora la Audiencia Nacional debe valorar si existe riesgo de fuga u otro motivo legal para encarcelar de forma provisional a los condenados mientras esperan la decisión definitiva. Si rechaza la medida, seguirán en libertad hasta que el Tribunal Supremo dicte sentencia firme."
       ],
       "beginnerBox": {
-        "title": "Cultura exprés: ¿qué es el 'caso Kitchen'?",
-        "text": "Es una causa judicial que investiga si existió una unidad secreta en la Policía Nacional durante el Gobierno de Mariano Rajoy. Se le llama 'Kitchen' por el nombre en clave de una supuesta oficina donde se habría coordinado esta actividad."
+        "title": "Cultura exprés: qué fue la «operación Kitchen»",
+        "text": "Es una pieza separada del «caso Villarejo» que investiga el uso ilegal de recursos del Ministerio del Interior para espiar al extesorero Luis Bárcenas y recuperar documentos sensibles. Su nombre en clave deriva de la palabra inglesa «cocina», vinculada al alias «el cocinero» empleado en las comunicaciones internas de la trama."
       },
       "whoIsWho": [
         {
           "name": "Jorge Fernández Díaz",
-          "role": "Exministro del Interior (2011-2016)",
-          "desc": "Ocupó la cartera de Interior durante parte del Gobierno de Mariano Rajoy. Está condenado en el 'caso Kitchen' y el PSOE pide su ingreso en prisión.",
-          "wiki": ""
+          "role": "Exministro del Interior (2011–2016)",
+          "desc": "Estuvo al frente de la Policía y la Guardia Civil durante el Gobierno de Mariano Rajoy. Está condenado en el «caso Kitchen» y el PSOE pide su ingreso en prisión provisional.",
+          "wiki": "https://es.wikipedia.org/wiki/Jorge_Fern%C3%A1ndez_D%C3%ADaz"
         },
         {
           "name": "Francisco Martínez",
           "role": "Exsecretario de Estado de Seguridad",
-          "desc": "Fue el número dos de Fernández Díaz en el Ministerio del Interior y también está condenado en esta causa.",
-          "wiki": ""
+          "desc": "Fue el número dos de Fernández Díaz en el Ministerio del Interior y también figura entre los condenados por el «caso Kitchen».",
+          "wiki": "https://es.wikipedia.org/wiki/Francisco_Mart%C3%ADnez_V%C3%A1zquez"
         }
       ],
       "moreContext": null,
@@ -181,22 +177,20 @@
       "id": "km0-3",
       "origin": "km0",
       "tag": "te-economico",
-      "shortTitle": "Metro de Madrid espera ingresar más de 500 millones por tarifas en 2027",
-      "shortSummary": "El suburbano prevé que los ingresos por tarifas cubran el 47,6% de su necesidad de financiación el año próximo. El presupuesto total rondará los 1.070,5 millones de euros, de los cuales la Comunidad de Madrid aportará más de la mitad a través del Consorcio regional.",
-      "longTitle": "Metro de Madrid mira a 2027 con más de 500 millones en ingresos por billetes y abonos",
-      "longLead": "El transporte público de la capital se prepara para un ejercicio en el que los pasajeros pagarán casi la mitad de lo que cuesta mantener el servicio.",
+      "shortTitle": "Cuánto pagas tú y cuánto pone la Comunidad: Metro de Madrid prevé ingresar más de 500 millones en billetes en 2027",
+      "shortSummary": "Las ventas de billetes y abonos cubrirán el 47,6 % de lo que necesita Metro de Madrid para funcionar en 2027 (unos 1.070,5 millones de euros en total). El resto, cerca de 561,5 millones, lo aportará la Comunidad de Madrid a través del Consorcio Regional de Transportes.",
+      "longTitle": "Las cuentas de Metro de Madrid para 2027: los viajeros pagarán casi la mitad del coste del servicio",
+      "longLead": "Detrás de cada viaje en el suburbano hay una factura anual superior a los 1.070 millones de euros, repartida casi a medias entre los usuarios y el dinero público.",
       "longParagraphs": [
-        "Según las previsiones del Consorcio Regional de Transportes, los ingresos por tarifas de Metro de Madrid superarán los 500 millones de euros en 2027. Esto representa el 47,6% de la financiación que necesita el suburbano para funcionar.",
-        "El resto, unos 561,5 millones, lo aportará la Comunidad de Madrid a través del Consorcio. El presupuesto total de necesidad de financiación se sitúa en torno a los 1.070,5 millones de euros.",
-        "<h4 class=\"article-subhead\">¿De dónde sale el dinero?</h4>",
-        "Cada vez que un viajero valida su tarjeta o compra un billete, parte de ese dinero vuelve a las arcas de Metro. El resto lo cubre la administración regional para mantener estaciones, trenes y personal.",
-        "Estas cifras son una previsión y pueden variar según el número de pasajeros y el coste de la energía o el mantenimiento.",
+        "Si te has preguntado alguna vez si el abono transporte paga todo lo que cuesta mantener abierto el Metro, los números de 2027 despejan la duda. Según las previsiones del Consorcio Regional de Transportes, Metro de Madrid ingresará más de 500 millones de euros por tarifas el próximo año, lo que cubrirá el 47,6 % de sus necesidades de financiación.",
+        "<h4 class=\"article-subhead\">De dónde sale la otra mitad</h4>",
+        "El presupuesto total previsto ronda los 1.070,5 millones de euros. Como lo que recaudan los tornos no basta para sufragar electricidad, mantenimiento, trenes y salarios, la Comunidad de Madrid pondrá el 52,4 % restante (unos 561,5 millones) mediante transferencias públicas.",
         "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
-        "Conocer el presupuesto ayuda a entender por qué se suben o bajan los precios de los abonos y cómo se financia el transporte que usan millones de madrileños cada día."
+        "Estas cifras son estimaciones y pueden moverse si cambia el número de viajeros, la factura de la luz o las subvenciones a los abonos. Pero ayudan a entender cómo se sostiene una red esencial para millones de desplazamientos diarios."
       ],
       "beginnerBox": {
-        "title": "Cultura exprés: ¿qué es el Consorcio Regional de Transportes?",
-        "text": "Es el organismo que coordina el transporte público en la Comunidad de Madrid: metro, autobuses interurbanos y cercanías. Fija tarifas, distribuye subsidios y organiza los recorridos para que funcionen como una red única."
+        "title": "Qué es el Consorcio Regional de Transportes",
+        "text": "Es el organismo público de la Comunidad de Madrid que coordina el Metro, los autobuses urbanos e interurbanos y el metro ligero. Fija el precio de los abonos y reparte los fondos para que toda la red funcione con una sola tarjeta."
       },
       "whoIsWho": [],
       "moreContext": null,
@@ -215,22 +209,20 @@
       "id": "km0-4",
       "origin": "km0",
       "tag": "cafe-urbano",
-      "shortTitle": "Madrid prepara un plan de vivienda para anticipar necesidades hasta 2050",
-      "shortSummary": "El Gobierno regional ha encargado el diseño del Plan Territorial de Vivienda, un documento estratégico que tardará cerca de dos años en elaborarse. Su objetivo es identificar los terrenos más adecuados para construir nuevas viviendas en la región durante las próximas décadas y a largo plazo.",
-      "longTitle": "Un plan territorial de vivienda para Madrid hasta 2050: dónde se podrán construir nuevos hogares",
-      "longLead": "La Comunidad de Madrid quiere saber dónde construir las casas del futuro para no llegar tarde a la demanda de los próximos veinticinco años.",
+      "shortTitle": "Madrid dibuja su mapa de vivienda hasta 2050: invertirá 694.000 euros en localizar suelo para nuevos barrios",
+      "shortSummary": "El Gobierno regional ha encargado elaborar un Plan Territorial de Vivienda para detectar en qué municipios y terrenos se podrán construir pisos durante los próximos veinticinco años. El documento tardará unos dos años en redactarse y marcará las grandes líneas urbanísticas de la región.",
+      "longTitle": "Dónde crecerá Madrid en 2050: así será el plan regional para buscar terrenos donde construir viviendas",
+      "longLead": "Con el precio del alquiler y la compra disparado, la Comunidad de Madrid quiere planificar con décadas de antelación qué zonas tienen margen para levantar nuevos barrios.",
       "longParagraphs": [
-        "El Gobierno regional ha encargado un documento estratégico llamado Plan Territorial de Vivienda (PTV). Tardará aproximadamente dos años en estar listo y servirá de hoja de ruta hasta el año 2050.",
-        "El plan buscará identificar los terrenos más adecuados de la región para construir nuevos inmuebles, teniendo en cuenta el crecimiento demográfico y las necesidades residenciales de cada zona.",
-        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
-        "Un plan territorial es un instrumento de ordenación del territorio que decide qué se puede construir y dónde. No es una ley de vivienda al uso, sino un mapa a largo plazo que guía las decisiones urbanísticas de la Comunidad.",
-        "La inversión inicial para elaborarlo es de unos 694.000 euros. Una vez aprobado, marcará las directrices para futuros desarrollos residenciales en municipios de la región.",
+        "Construir un barrio entero lleva años de permisos, obras y transporte público. Para no improvisar, el Gobierno regional ha encargado el diseño del Plan Territorial de Vivienda (PTV), una hoja de ruta con un presupuesto inicial de 694.000 euros que analizará las necesidades residenciales de toda la Comunidad de Madrid hasta 2050.",
+        "<h4 class=\"article-subhead\">Qué es exactamente un plan territorial</h4>",
+        "No es una ley que construya pisos de la noche a la mañana, sino un gran mapa de ordenación del territorio. Durante los próximos dos años, los técnicos estudiarán cómo crecerá la población en cada comarca y qué suelos reúnen mejores condiciones para acoger vivienda, servicios y comunicaciones sin colapsar las zonas verdes.",
         "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
-        "Si se identifican los terrenos adecuados, se podrán promover más viviendas en zonas donde haga falta. El proceso durará años, pero sentará las bases de la ciudad y los pueblos de Madrid en 2050."
+        "Definir ahora qué terrenos se podrán urbanizar influirá en la oferta de vivienda —y en cómo serán las ciudades y pueblos madrileños— dentro de diez o veinte años. Sus conclusiones servirán de guía para los futuros planes urbanísticos de cada ayuntamiento."
       ],
       "beginnerBox": {
-        "title": "Cultura exprés: ¿qué es un plan territorial?",
-        "text": "Es un documento de planeamiento urbanístico que establece qué usos se pueden dar al suelo en una región (vivienda, industria, zonas verdes, infraestructuras). Sirve para coordinar el crecimiento de las ciudades durante décadas."
+        "title": "Plan territorial vs. ley de vivienda",
+        "text": "Un plan territorial es un documento técnico que decide qué uso conviene dar al suelo en una región (casas, parques, carreteras o industria) a largo plazo. Una ley de vivienda, en cambio, regula aspectos legales y económicos como los alquileres, los desahucios o las ayudas."
       },
       "whoIsWho": [],
       "moreContext": null,
@@ -247,32 +239,30 @@
     {
       "id": "km0-5",
       "origin": "km0",
-      "tag": "cafe-mezcla",
-      "shortTitle": "Los guardianes del reloj de la Puerta del Sol ya preparan las uvas de 2027",
-      "shortSummary": "Tres relojeros vigilan desde hace casi tres décadas el emblemático reloj de la Puerta del Sol para que los madrileños se tomen las uvas a tiempo. Este año, como cada Nochevieja, estarán pendientes de que cada segundo transcurra perfectamente mientras la ciudad se despide de 2026.",
-      "longTitle": "Los guardianes del tiempo: los relojeros que hacen posible las uvas en la Puerta del Sol",
-      "longLead": "Mientras millones de españoles se preparan para despedir el año, tres hombres revisan engranajes y ajustan agujas en el corazón de Madrid para que nadie se quede sin uva.",
+      "tag": "cafe-espresso",
+      "shortTitle": "Los tres guardianes del reloj de la Puerta del Sol que velan desde hace casi 30 años por que nadie se pierda las uvas",
+      "shortSummary": "Jesús Emilio López-Terradas y los hermanos Pedro y Santiago Ortiz Rey llevan casi tres décadas manteniendo a punto el reloj más famoso de España. Cada Nochevieja revisan los engranajes con precisión milimétrica para que las doce campanadas suenen a tiempo en millones de hogares.",
+      "longTitle": "Casi 30 años afinando los segundos finales del año: el oficio silencioso de los relojeros de la Puerta del Sol",
+      "longLead": "Mientras toda España cuenta atrás con doce uvas en la mano, tres especialistas observan cada engranaje de la Real Casa de Correos para que no falle ni un segundo.",
       "longParagraphs": [
-        "Jesús Emilio López-Terradas y los hermanos Pedro y Santiago Ortiz Rey llevan casi treinta años cuidando el reloj de la Puerta del Sol. Su trabajo pasa desapercibido durante el resto del año, pero en Nochevieja se convierte en el latido de la ciudad.",
-        "El mecanismo debe marcar con precisión los segundos finales de 2026. Cualquier fallo significaría que miles de personas se tomarían las uvas fuera de tiempo, una tradición que mueve a toda España.",
-        "<h4 class=\"article-subhead\">Un oficio que se hereda y se cuida a pulso</h4>",
-        "Los tres relojeros explican que su labor es una mezcla de mecánica fina y responsabilidad pública. Revisan el reloj cada día, pero en estas fechas redoblan la atención para que el carrillón suene justo cuando el reloj marque las doce.",
-        "Mientras Madrid se llena de gente y de luces, ellos permanecen en silencio, pendientes de que el tiempo no falle. Porque para ellos, las campanadas no son solo un espectáculo: son su compromiso diario.",
-        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
-        "Esta tradición une a generaciones y pone a Madrid en el centro de la atención nacional cada 31 de diciembre. Si el reloj falla, el error se ve en millones de hogares, por eso su trabajo es invisible pero esencial."
+        "Jesús Emilio López-Terradas y los hermanos Pedro y Santiago Ortiz Rey llevan casi treinta años encargándose de un trabajo invisible casi todo el año, pero decisivo una sola noche: cuidar el reloj de la Puerta del Sol para que las campanadas de Nochevieja suenen con absoluta puntualidad.",
+        "<h4 class=\"article-subhead\">Mecánica de precisión frente a millones de ojos</h4>",
+        "Su tarea mezcla relojería clásica y responsabilidad pública. Aunque revisan la maquinaria de forma periódica durante todo el año, en diciembre multiplican las comprobaciones para asegurarse de que el carrillón, la bola que anuncia la medianoche y las doce campanadas funcionen sin el menor desvío.",
+        "<h4 class=\"article-subhead\">Por qué importa</h4>",
+        "Como ellos mismos resumen, la clave no está en el protagonismo, sino en que todo el mundo pueda comerse las uvas tranquilo. Su dedicación mantiene viva una de las tradiciones compartidas más queridas de España."
       ],
       "beginnerBox": null,
       "whoIsWho": [
         {
           "name": "Jesús Emilio López-Terradas",
-          "role": "Relojero del Ayuntamiento de Madrid",
-          "desc": "Uno de los tres encargados de mantener y ajustar el reloj de la Puerta del Sol, especialmente durante las campanadas de Nochevieja.",
+          "role": "Relojero de la Puerta del Sol",
+          "desc": "Uno de los tres técnicos encargados del mantenimiento del reloj de la Real Casa de Correos, especialmente durante las campanadas de Fin de Año.",
           "wiki": ""
         },
         {
           "name": "Pedro y Santiago Ortiz Rey",
-          "role": "Relojeros del Ayuntamiento de Madrid",
-          "desc": "Hermanos que comparten con López-Terradas la responsabilidad de que el reloj de la Puerta del Sol marque la hora exacta en la Nochevieja.",
+          "role": "Relojeros de la Puerta del Sol",
+          "desc": "Hermanos relojeros que comparten desde hace casi tres décadas el ajuste y cuidado del emblemático reloj madrileño.",
           "wiki": ""
         }
       ],
@@ -290,19 +280,17 @@
     {
       "id": "km0-6",
       "origin": "km0",
-      "tag": "cafe-maquina",
-      "shortTitle": "Metro y autobuses de Madrid reducen horarios en Nochebuena y Navidad",
-      "shortSummary": "El transporte público de la capital adelanta su cierre y modifica sus horarios este 24 y 25 de diciembre. El metro cierra a las 22.00 en Nochebuena y abre a las 8.00 en Navidad, mientras que la recogida de basuras también se suspende en esos días.",
-      "longTitle": "Ajuste navideño en el transporte: menos metro y autobuses en Nochebuena y Navidad",
-      "longLead": "Si planeas moverte por Madrid estas fiestas, toma nota: el suburbano y los autobuses cambian su rutina para adaptarse a los días de Navidad.",
+      "tag": "cafe-espresso",
+      "shortTitle": "Horarios de Navidad en Madrid: cuándo cierran Metro y autobuses y qué días no hay recogida de basuras",
+      "shortSummary": "El transporte público madrileño aplica horarios reducidos este 24 y 25 de diciembre: Metro cierra antes en Nochebuena (sobre las 22:00) y abre más tarde en Navidad (a las 8:00), y los autobuses de la EMT ajustan sus frecuencias. Tampoco habrá recogida de basuras en la noche del 24 ni durante el 25.",
+      "longTitle": "Guía práctica de Nochebuena y Navidad en Madrid: horarios de Metro, EMT y recogida de basuras",
+      "longLead": "Si tienes que cruzar la ciudad entre celebraciones, conviene mirar el reloj antes de bajar al andén: el servicio público reduce horarios durante las dos jornadas clave.",
       "longParagraphs": [
-        "El Metro de Madrid adelanta su cierre a las 22.00 horas en Nochebuena y abre más tarde, a las 8.00, el día de Navidad. Los autobuses de la EMT también reducen sus frecuencias y horarios en ambas jornadas.",
-        "Además, no habrá recogida de basuras la noche del 24 de diciembre ni la mañana o la tarde del 25. Los servicios municipales se paran para permitir que los trabajadores también celebren las fiestas.",
-        "<h4 class=\"article-subhead\">Cómo afecta a tus planes de estas fiestas</h4>",
-        "Si tienes previsto cenar fuera o viajar en Nochebuena, calcula bien el regreso porque el último metro será más temprano de lo habitual. En Navidad, el servicio empieza más tarde, así que madrugar para comprar o desplazarse puede requerir alternativas.",
-        "La Comunidad de Madrid recomienda consultar las aplicaciones oficiales y los paneles de las estaciones antes de salir de casa para evitar sorpresas.",
-        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
-        "Estos cambios son temporales y solo afectan a los días 24 y 25 de diciembre. A partir del 26, el transporte recupera sus horarios habituales, aunque conviene estar atento a posibles avisos de última hora."
+        "Como ocurre cada año por estas fechas, Madrid modifica sus servicios básicos para facilitar la conciliación de los trabajadores. En Nochebuena, el Metro adelanta el cierre a las 22:00 horas, y el día de Navidad retrasa su apertura hasta las 8:00. Los autobuses municipales (EMT) también ajustan sus salidas y frecuencias en ambas jornadas.",
+        "<h4 class=\"article-subhead\">También se para la recogida de basuras</h4>",
+        "Además del transporte, el Ayuntamiento suspende el servicio de recogida de residuos durante la noche del 24 de diciembre y el turno de mañana y tarde del 25, por lo que se pide a los vecinos no dejar bolsas fuera antes de hora.",
+        "<h4 class=\"article-subhead\">Cuándo vuelve todo a la normalidad</h4>",
+        "Se trata de ajustes temporales pensados únicamente para los días 24 y 25. Antes de salir, conviene confirmar el horario exacto de tu línea en la aplicación oficial de Metro o de la EMT. A partir del 26 de diciembre, los servicios recuperan su ritmo habitual."
       ],
       "beginnerBox": null,
       "whoIsWho": [],
@@ -321,26 +309,24 @@
       "id": "km0-7",
       "origin": "km0",
       "tag": "cafe-mezcla",
-      "shortTitle": "Madrid inicia trámites para proteger un belén barroco atribuido a La Roldana",
-      "shortSummary": "La Comunidad de Madrid quiere declarar Bien de Interés Cultural un conjunto de ocho figuras de barro con más de 300 años. Entre los pastores aparece un anciano arrodillado cuya identidad es un misterio, lo que añade intriga a esta pieza navideña y un valor artístico excepcional.",
-      "longTitle": "Un belén barroco de 300 años y un personaje misterioso: Madrid quiere protegerlo como BIC",
-      "longLead": "La Comunidad de Madrid ha comenzado los trámites para blindar un belén antiguo atribuido a la escultora Luisa Roldana, una de las pocas artistas mujeres destacadas del Barroco español.",
+      "shortTitle": "Madrid quiere blindar un belén barroco de hace 300 años atribuido a La Roldana y con un personaje misterioso",
+      "shortSummary": "La Comunidad de Madrid ha iniciado los trámites para declarar Bien de Interés Cultural (la máxima protección patrimonial de España) un conjunto de ocho figuras de barro del siglo XVII atribuidas a la escultora Luisa Roldán. Entre los pastores aparece un anciano arrodillado cuya identidad sigue siendo un enigma.",
+      "longTitle": "El misterio de un belén de 300 años: Madrid tramita la máxima protección para una obra atribuida a La Roldana",
+      "longLead": "Ocho pequeñas figuras de barro atribuidas a una de las artistas más importantes del Barroco español están un paso más cerca de quedar blindadas por ley.",
       "longParagraphs": [
-        "El conjunto está formado por ocho figuras de barro con más de tres siglos de antigüedad. Representa escenas tradicionales del nacimiento de Jesús, pero incluye un detalle inusual: un anciano arrodillado junto a los pastores cuyo origen no está claro.",
-        "La atribución a La Roldana, escultora de la corte en el siglo XVII, le da un valor artístico excepcional. Declararlo Bien de Interés Cultural (BIC) impediría su exportación y obligaría a su conservación adecuada.",
-        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
-        "Un BIC es la máxima figura de protección del patrimonio en España. Se aplica a bienes muebles o inmuebles de interés artístico, histórico o arqueológico. Una vez declarado, cualquier intervención necesita autorización administrativa.",
-        "La Comunidad aún no ha finalizado el expediente, pero el proceso ya está en marcha. Si se aprueba, el belén quedará protegido por ley y su valor se reconocerá oficialmente.",
-        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
-        "Esta pieza conecta la Navidad con el arte barroco madrileño. Su protección garantiza que futuras generaciones puedan verla y estudiarla, más allá de las fechas festivas."
+        "La Comunidad de Madrid ha abierto el expediente para declarar Bien de Interés Cultural (BIC) un belén barroco formado por ocho figuras de barro con más de tres siglos de historia. La pieza, atribuida a la célebre escultora sevillana Luisa Roldán —conocida como «La Roldana»—, destaca tanto por su calidad artística como por un detalle enigmático: junto a los pastores figura un anciano arrodillado cuya identidad no ha sido aclarada.",
+        "<h4 class=\"article-subhead\">Qué significa que lo declaren BIC</h4>",
+        "El sello de Bien de Interés Cultural es el máximo escudo legal que existe en España para proteger una obra de arte, un monumento o un hallazgo arqueológico. Una vez aprobado, prohíbe exportar la pieza sin permiso, garantiza medidas de conservación y exige autorización pública para cualquier restauración.",
+        "<h4 class=\"article-subhead\">Por qué importa</h4>",
+        "Más allá de la época navideña, el reconocimiento pone en valor la obra de una creadora pionera: Luisa Roldán fue nombrada escultora de cámara de los reyes Carlos II y Felipe V, un logro excepcional para una mujer en el siglo XVII."
       ],
       "beginnerBox": null,
       "whoIsWho": [
         {
-          "name": "Luisa Roldana (La Roldana)",
-          "role": "Escultora barroca española (siglo XVII)",
-          "desc": "Fue escultora de la corte y una de las pocas mujeres artistas reconocidas de su época. Se le atribuye este belén barroco de ocho figuras.",
-          "wiki": ""
+          "name": "Luisa Roldán («La Roldana»)",
+          "role": "Escultora barroca española (1652–1706)",
+          "desc": "Nacida en Sevilla, fue una de las grandes figuras del Barroco español y llegó a ser escultora de cámara en la corte. A ella se atribuye este belén de ocho figuras.",
+          "wiki": "https://es.wikipedia.org/wiki/Luisa_Rold%C3%A1n"
         }
       ],
       "moreContext": null,
@@ -358,8 +344,8 @@
       "id": "km0-tiempo",
       "origin": "km0",
       "tag": "cafe-tiempo",
-      "shortTitle": "Navidad blanca de sol en Madrid: cielos despejados y frío seco",
-      "shortSummary": "Este viernes 25 de diciembre Madrid amanece despejado con 2 grados y sensación térmica de 0. La máxima alcanzará los 14 grados y la mínima bajará a 1. No hay alertas activas y el viento es casi inexistente. El fin de semana seguirá estable, con nubes el domingo y posible lluvia ligera el miércoles.",
+      "shortTitle": "Navidad fría y soleada en Madrid: cielos despejados, 1 °C de mínima y sin lluvia",
+      "shortSummary": "Este viernes 25 de diciembre Madrid amanece despejado con 2 °C (sensación térmica de 0 °C). La máxima llegará a los 14 °C y la mínima bajará a 1 °C, con viento flojo y sin alertas activas. El fin de semana seguirá estable, con algo de nubes el domingo y opción de lluvia ligera hacia el miércoles.",
       "longTitle": "Tiempo en Madrid para Navidad: sol, frío y sin alertas activas",
       "longLead": "El día de Navidad llega con cielo despejado y temperaturas invernales, pero sin precipitaciones ni viento. Ideal para pasear, siempre que lleves abrigo.",
       "longParagraphs": [
@@ -479,7 +465,7 @@
       "longTitle": "El gallego en el Congreso vuelve al centro del debate: choque en Galicia ante un posible paso atrás",
       "longLead": "Un cambio en las reglas de uso de los idiomas dentro del Congreso de los Diputados en Madrid ha reavivado un debate histórico en Galicia sobre hasta dónde debe llegar la presencia del gallego en las instituciones comunes.",
       "longParagraphs": [
-        "La posibilidad de prohibir el uso de las lenguas cooficiales —gallego, catalán y euskera— en el Congreso de los Diputados ha provocado una reacción inmediata de las organizaciones en defensa del idioma. En Galicia, la entidad A Mesa pola Normalización Lingüística ha advertido de que dar ese paso no sería una simple reforma técnica, sino la antesala de «nuevas limitacións» para usar el gallego en otros ámbitos públicos.",
+        "La posibilidad de prohibir el uso de las lenguas cooficiales —gallego, catalán y euskera— en el Congreso de los Diputados ha provocado una reacción inmediata de las organizaciones en defensa del idioma. En Galicia, la entidad A Mesa pola Normalización Lingüística ha advertido de que dar ese paso no sería una simple reforma técnica, sino la antesala de «nuevas limitaciones» para usar el gallego en otros ámbitos públicos.",
         "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>La polémica enfrenta dos formas de entender el funcionamiento de la Cámara baja —como se llama al Congreso en la terminología parlamentaria—. Quienes defienden prohibir las lenguas distintas del castellano suelen argumentar motivos de lengua común y funcionamiento práctico. Enfrente, asociaciones como A Mesa sostienen que los diputados que hablan en su idioma propio «están ejerciendo un derecho propio y también de la ciudadanía a la que representan».",
         "La controversia tiene además un frente político directo dentro de Galicia. Tal como recoge elDiario.es Galicia, A Mesa ha criticado duramente que el presidente de la Xunta, Alfonso Rueda, respalde la prohibición del uso del gallego en el Congreso, calificando esa postura de «bochornosa». La entidad defiende que hablar gallego en sede parlamentaria es un derecho democrático reconocido por la convivencia plural del Estado.",
         "<h4 class=\"article-subhead\">El trasfondo de un debate recurrente</h4>La discusión no es nueva. En España, la Constitución establece el castellano como lengua oficial del Estado y reconoce las demás lenguas españolas como cooficiales en sus respectivas comunidades autónomas. Cada cierto tiempo, el equilibrio entre ese idioma común y la visibilidad de las lenguas autonómicas en los órganos estatales vuelve a tensar la relación entre partidos y entidades culturales.",
@@ -694,21 +680,23 @@
     {
       "id": "nac-1",
       "origin": "nacional",
-      "tag": "te-economico",
-      "shortTitle": "Rey inicia cuenta atrás para la investidura: se reúne con partidos y algunos se quedan fuera",
-      "shortSummary": "Felipe VI convoca nueve reuniones con partidos políticos antes de proponer candidato a la investidura. Algunos grupos como Adelante Andalucía, ERC, Junts, Bildu y BNG han anunciado que no asistirán, lo que complica la búsqueda de mayorías para formar gobierno en un contexto de incertidumbre política.",
-      "longTitle": "Felipe VI activa la maquinaria de la investidura: nueve citas clave antes de elegir al presidente",
-      "longLead": "El Rey abre la puerta a la formación de gobierno tras las elecciones, pero la ausencia de cinco fuerzas políticas añade incertidumbre al panorama parlamentario.",
+      "tag": "cafe-mezcla",
+      "shortTitle": "Cuenta atrás en La Zarzuela: Felipe VI abre nueve consultas para la investidura pese al plantón de cinco partidos",
+      "shortSummary": "El Rey ha citado a los partidos políticos tras las elecciones generales del 29 de noviembre para proponer un candidato a la presidencia del Gobierno. Sin embargo, Adelante Andalucía, ERC, Junts, EH Bildu y BNG han anunciado que no acudirán a la ronda de consultas, prevista en la recta final de diciembre.",
+      "longTitle": "El Rey pone en marcha la investidura: nueve reuniones clave antes de proponer candidato a La Moncloa",
+      "longLead": "Tras los comicios generales del 29 de noviembre, el Palacio de La Zarzuela activa el reloj constitucional, aunque cinco formaciones parlamentarias se quedan fuera de la ronda.",
       "longParagraphs": [
-        "Después de las elecciones del 23 de julio, España sigue sin gobierno definido. El Rey Felipe VI ha decidido acelerar los trámites constitucionales y ha convocado sendas reuniones con los principales grupos parlamentarios para explorar posibilidades de investidura.",
-        "<h4 class=\"article-subhead\">De qué va esto (desde el principio)</h4> ¿Qué es la investidura? Es el proceso mediante el que el Congreso elige al presidente del Gobierno tras unas elecciones. El Rey propone un candidato, quien debe conseguir mayoría absoluta en la primera votación o mayoría simple en la segunda. Si no logra, se repite el proceso o se nuevas elecciones. En esta ocasión, el PP y Vox suman mayoría absoluta, pero otras fuerzas se oponen.",
-        "Los partidos que no acudirán a las reuniones del Rey tienen sus razones. Adelante Andalucía y otras formaciones de izquierda consideran que el proceso actual favorece a la derecha, mientras que Junts y ERC exigen concesiones sobre amnistía y otras reivindicaciones políticas. Bildu, por su parte, mantiene su postura histórica de abstención condicionada a avances en derechos.",
-        "La ausencia de estos cinco grupos complica la tarea del candidato del PP, Alberto Núñez Feijóo, que necesita sumar apoyos para alcanzar los 176 votos necesarios en el Congreso. Sin sus votos, deberá buscar acuerdos con otros partidos moderados o arriesgarse a una segunda votación con mayoría simple.",
-        "Si ninguna fuerza logra la mayoría en las próximas semanas, el Rey podría disolverse el llamado a nuevas elecciones, algo que ningún partido quiere asumir tras el reciente comicio. La situación permanece en un limbo constitucional mientras la sociedad observa cómo evolucionan las negociaciones."
+        "Felipe VI ha puesto fecha a las nueve reuniones con los representantes de los grupos parlamentarios que le permitirán evaluar qué candidato cuenta con más apoyos para someterse a la investidura. El trámite forma parte del calendario previsto en la Constitución tras las elecciones generales celebradas el pasado 29 de noviembre.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "En España no se elige directamente al presidente del Gobierno en las urnas: los ciudadanos votan a los diputados y estos eligen al presidente en la sesión de investidura. Tras escuchar a los partidos de menor a mayor representación, el Rey propone un candidato. En la primera votación hace falta mayoría absoluta (176 votos de 350); si no la alcanza, se repite la votación 48 horas después y entonces basta mayoría simple (más síes que noes).",
+        "<h4 class=\"article-subhead\">Quién se queda fuera de las reuniones</h4>",
+        "No todos los partidos con escaño asistirán a La Zarzuela. Adelante Andalucía, ERC, Junts, EH Bildu y BNG han confirmado que no acudirán a la cita, en línea con su rechazo habitual a participar en los actos de la Corona o por discrepancias políticas con el escenario parlamentario.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Con el PP y Vox sumando mayoría en las Cortes, el candidato designado tendrá que concretar si cuenta con los apoyos firmes necesarios para salir investido a la primera. Si ningún aspirante lograra ser elegido en el plazo de dos meses desde la primera votación, las Cortes se disolverían automáticamente y habría que repetir elecciones."
       ],
       "beginnerBox": {
-        "title": "¿Qué es la investidura?",
-        "text": "La investidura es el proceso constitucional por el que el Congreso elige al presidente del Gobierno. Después de unas elecciones, el Rey propone un candidato que debe conseguir la mayoría de los votos en el Parlamento. Si en la primera votación no hay mayoría absoluta, se permite una segunda votación con mayoría simple a los 15 días. Si tampoco, se pueden repetir elecciones."
+        "title": "Cómo funciona una investidura en España",
+        "text": "Después de unas elecciones generales, el Rey se reúne con los portavoces de los partidos y propone un candidato al Congreso. Ese aspirante necesita mayoría absoluta (176 diputados) en la primera votación; si no llega, a las 48 horas hay una segunda en la que basta tener más votos a favor que en contra. Si nadie lo consigue en dos meses, se convocan nuevas elecciones."
       },
       "whoIsWho": [],
       "moreContext": null,
@@ -725,21 +713,23 @@
     {
       "id": "nac-2",
       "origin": "nacional",
-      "tag": "cafe-espresso",
-      "shortTitle": "Rey advierte sobre el estado del bienestar y servicios públicos en su mensaje de Navidad",
-      "shortSummary": "En su mensaje de Nochebuena, el Rey Felipe VI ha advertido de una «preocupante sensación de deterioro del Estado del bienestar», señalando la degradación de algunos servicios públicos y la pérdida de poder adquisitivo de los ciudadanos, en un año marcado por crisis económicas y sociales.",
-      "longTitle": "Felipe VI alerta sobre el estado del bienestar en su mensaje de Nochebuena: llamado a la concordia y realidad económica",
-      "longLead": "El Rey combina apelos a la convivencia con un diagnóstico serio sobre la situación económica y social del país.",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El Rey alerta en su mensaje de Navidad sobre el deterioro del Estado del bienestar y los servicios públicos",
+      "shortSummary": "En su discurso de Nochebuena, Felipe VI advirtió de una «preocupante sensación de deterioro del Estado del bienestar», mencionando la pérdida de poder adquisitivo y los problemas en algunos servicios públicos. También recordó las tragedias ferroviarias de Adamuz y Urda, el asalto a Ceuta y los incendios forestales de este año.",
+      "longTitle": "Un discurso de Navidad con aviso social: el Rey señala el desgaste de los servicios públicos y pide concordia",
+      "longLead": "Felipe VI aprovechó el mensaje de Nochebuena para combinar un llamamiento a la convivencia con un diagnóstico directo sobre el malestar económico y social en España.",
       "longParagraphs": [
-        "En su tradicional mensaje de Nochebuena, el Rey Felipe VI ha dedicado parte de su intervención a advertir sobre el estado actual de los servicios públicos y el bienestar social en España. Su intervención llega en un año marcado por tragedias como los incendios de Adamuz y Urda, y por una creciente preocupación ciudadana por la calidad de sanidad, educación y servicios sociales.",
-        "<h4 class=\"article-subhead\">De qué va esto (qué es el Estado de bienestar)</h4> El Estado de bienestar es un sistema en el que el gobierno garantiza unos servicios básicos a sus ciudadanos, financiados principalmente mediante impuestos. Incluye sanidad pública, educación, pensiones, desempleo y protección social, con el objetivo de reducir la desigualdad y asegurar una vida digna para todos.",
-        "El monarca ha señalado que la «degradación de algunos servicios públicos» genera una sensación de deterioro entre la población, especialmente en áreas rurales y periféricas donde el acceso a sanidad o dependencia es más limitado. También ha mencionado la pérdida de poder adquisitivo, es decir, que el dinero rinde menos ante la inflación y los costes crecientes.",
-        "Las principales formaciones políticas han reaccionado rápidamente. El Gobierno ha defendido sus políticas sociales, mientras que la oposición ha aprovechado el mensaje para criticar la gestión económica y pedir cambios estructurales en el sistema de prestaciones.",
-        "Independientemente de las siglas, el mensaje del Rey ha puesto sobre la mesa una cuestión que afecta directamente a la vida de muchas familias: la sostenibilidad de los servicios públicos y la necesidad de reformas que garanticen su futuro sin sacrificar la calidad."
+        "En su tradicional mensaje televisado de Nochebuena, el Rey Felipe VI centró buena parte de su intervención en las preocupaciones cotidianas de los ciudadanos. El monarca alertó de una «preocupante sensación de deterioro del Estado del bienestar» y mencionó tanto la degradación percibida en algunos servicios públicos como la pérdida de poder adquisitivo de las familias.",
+        "<h4 class=\"article-subhead\">Recuerdo a las tragedias del año</h4>",
+        "El jefe del Estado también quiso tener presentes los momentos más duros de 2026: citó expresamente las tragedias ferroviarias de Adamuz (Córdoba) y Urda (Toledo), la crisis en la frontera de Ceuta y los incendios forestales que castigaron distintas zonas del país.",
+        "<h4 class=\"article-subhead\">De qué va esto (qué es el Estado del bienestar)</h4>",
+        "Se llama Estado del bienestar al conjunto de servicios básicos que el sector público garantiza con el dinero de los impuestos —sanidad, educación, pensiones y prestaciones por desempleo o dependencia— para asegurar una vida digna y reducir las desigualdades.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "El discurso ha generado lecturas muy distintas entre los partidos políticos: unos lo interpretan como una llamada de atención general sobre el coste de la vida y otros lo aprovechan para criticar la gestión del Gobierno saliente. Más allá del cruce partidista, sitúa el debate sobre la calidad de los servicios públicos en el arranque de la nueva legislatura."
       ],
       "beginnerBox": {
-        "title": "¿Qué es el Estado de bienestar?",
-        "text": "Es el sistema por el que el gobierno se hace cargo de servicios esenciales como sanidad, educación y pensiones, financiados con los impuestos de todos. Su objetivo es que todos los ciudadanos tengan una vida digna y oportunidades similares, especialmente en momentos de dificultad económica."
+        "title": "Qué es el Estado del bienestar",
+        "text": "Es la red de protección pública que se financia con impuestos para garantizar derechos esenciales como la sanidad, la educación, las pensiones o las ayudas por desempleo, evitando que una enfermedad o un revés económico deje sin salida a una familia."
       },
       "whoIsWho": [],
       "moreContext": null,
@@ -757,20 +747,20 @@
       "id": "nac-3",
       "origin": "nacional",
       "tag": "cafe-cortado",
-      "shortTitle": "Detención de un policía local por casos de abusos infantiles en Cáceres",
-      "shortSummary": "Un policía local de Coria (Cáceres) ha sido detenido y enviado a prisión provisional por su presunta implicación en un caso de pornografía infantil. El juez ha decretado su ingreso en prisión mientras se investiga la red, y el agente ha sido suspendido de sus funciones policiales hasta que el proceso judicial concluya.",
-      "longTitle": "Policía local de Cáceres detenido por abusos infantiles: juez decreta prisión provisional",
-      "longLead": "Un agente de seguridad se convierte en sospechoso de una red de abusos, conmocionando a la comunidad local.",
+      "shortTitle": "Detenido y en prisión provisional un policía local de Coria (Cáceres) por presunta pornografía infantil",
+      "shortSummary": "Un juez ha decretado el ingreso en prisión provisional para un agente de la Policía Local de Coria investigado por su supuesta implicación en un delito de pornografía infantil. El policía ha sido suspendido de sus funciones mientras avanza la investigación judicial.",
+      "longTitle": "Prisión provisional para un policía local en Cáceres investigado por un presunto caso de pornografía infantil",
+      "longLead": "El juzgado ha ordenado encerrar de manera preventiva al agente mientras los investigadores analizan los indicios y dispositivos intervenidos.",
       "longParagraphs": [
-        "Un policía local de Coria (Cáceres) ha sido detenido y enviado a prisión provisional por su presunta implicación en un caso de pornografía infantil. El juez ha decretado su ingreso en prisión mientras se investiga la red, y el agente ha sido suspendido de sus funciones policiales hasta que el proceso judicial concluya.",
-        "<h4 class=\"article-subhead\">De qué va esto (cómo se investiga un caso de pornografía infantil)</h4> La investigación de este tipo de delitos suele comenzar con denuncias o hallazgos en dispositivos digitales. Las fuerzas de seguridad realizan inspecciones forenses en teléfonos y ordenadores, y colaboran con unidades especializadas para identificar y detener a los sospechosos. Se protege la identidad de las víctimas y se siguen protocolos estrictos para evitar la re-victimización.",
-        "El juez ha decretado prisión provisional sin fianza, medida que se adopta cuando hay riesgo de fuga o entorpecimiento de la investigación. El policía, cuyo nombre no se ha divulgado por protección de datos, ha sido ingresado en la prisión de Cáceres mientras el caso pasa a la fase de instrucción. Su suspensión inmediata de funciones busca garantizar que no haya interferencias en la labor policial durante el proceso.",
-        "La familia y compañeros del agente han mostrado sorpresa, aunque fuentes cercanas reconocen que la investigación llevaba tiempo monitorizando actividades en línea. La Policía Nacional y la Guardia Civil suelen coordinar estas operaciones, que pueden extenderse meses o años hasta llegar a juicio.",
-        "Este caso recuerda la importancia de la vigilancia digital y la cooperación entre distintos cuerpos de seguridad para combatir redes de abusos. La sociedad exige cada vez más medidas eficaces que protejan a los menores y responsabilicen a los culpables, independientemente de su profesión."
+        "Un agente de la Policía Local de Coria (Cáceres) ha sido detenido y enviado a prisión provisional por su presunta implicación en un caso de pornografía infantil. De forma inmediata, ha quedado apartado y suspendido de sus funciones mientras avanza el procedimiento judicial.",
+        "<h4 class=\"article-subhead\">Cómo se investigan estos delitos</h4>",
+        "Este tipo de causas suele arrancar tras alertas o rastreos digitales realizados por unidades policiales especializadas. A partir de ahí, los agentes examinan teléfonos, ordenadores y archivos bajo autorización judicial, aplicando protocolos estrictos para proteger la identidad de posibles víctimas menores y evitar su revictimización.",
+        "<h4 class=\"article-subhead\">Por qué está en la cárcel si aún no hay juicio</h4>",
+        "El juez ha dictado prisión provisional —una medida cautelar que no equivale a una condena firme— cuando aprecia riesgo de fuga, de destrucción de pruebas o de reiteración delictiva mientras dura la fase de instrucción (la investigación judicial previa al juicio)."
       ],
       "beginnerBox": {
-        "title": "¿Qué es la prisión provisional?",
-        "text": "Es una medida cautelar que ordena el ingreso en prisión de una persona mientras se desarrolla el juicio, si se considera que podría fugarse o entorpecer la investigación. No es una condena, sino una garantía para que el proceso judicial avance con normalidad."
+        "title": "Prisión provisional no es lo mismo que condena",
+        "text": "La prisión provisional es una decisión preventiva del juez para encerrar temporalmente a una persona investigada si existe riesgo de que huya, destruya pruebas o vuelva a cometer el delito. La culpabilidad o inocencia solo se decide más adelante, en la sentencia tras el juicio."
       },
       "whoIsWho": [],
       "moreContext": null,
@@ -788,21 +778,20 @@
       "id": "nac-4",
       "origin": "nacional",
       "tag": "cafe-mezcla",
-      "shortTitle": "Rey pide proteger derechos de inmigrantes ante la ofensiva derechista",
-      "shortSummary": "Felipe VI ha instado a \"proteger los derechos básicos de los inmigrantes\" en su mensaje de Navidad, haciendo referencia a las tragedias de Adamuz y Urda y al asalto a Ceuta, mientras partidos como Vox abogan por expulsar a \"millones de personas\", lo que genera un intenso debate sobre la política migratoria en España.",
-      "longTitle": "Felipe VI reivindica los derechos de los inmigrantes en Nochebuena frente a la retórica extrema",
-      "longLead": "El Rey combina su mensaje de concordia con un llamado a la protección de los más vulnerables en un contexto de polarización política.",
+      "shortTitle": "El Rey reclama en Nochebuena «proteger los derechos básicos de los inmigrantes» en pleno pulso migratorio",
+      "shortSummary": "Felipe VI aprovechó su mensaje navideño para defender los derechos básicos de las personas migrantes, en una jornada en la que también recordó el asalto a Ceuta y las tragedias ferroviarias de Adamuz y Urda. Sus palabras reabren el debate entre los partidos que piden endurecer las expulsiones y quienes reclaman vías de acogida y regularización.",
+      "longTitle": "El mensaje migratorio de Felipe VI: defensa de los derechos básicos frente a un debate político cada vez más tenso",
+      "longLead": "Las referencias del monarca a la dignidad de las personas migrantes han provocado reacciones encontradas en medio de la discusión sobre el control de fronteras.",
       "longParagraphs": [
-        "En su tradicional mensaje de Nochebuena, el Rey Felipe VI ha instado a \"proteger los derechos básicos de los inmigrantes\", haciendo referencia a las tragedias de Adamuz y Urda y al asalto masivo a Ceuta, para subrayar que la protección de los derechos humanos es esencial independientemente del origen de las personas.",
-        "<h4 class=\"article-subhead\">De qué va esto (por qué la gente emigra y qué dice la ley)</h4> La migración internacional suele motivarse por búsqueda de seguridad, mejores oportunidades económicas o huida de conflictos armados. La ley española y la europea establecen que los países deben analizar cada solicitud de protección internacional de forma individual, garantizando derechos como el acceso a la salud y la educación mientras se resuelve el expediente.",
-        "El Rey ha recordado las tragedias de Adamuz y Urda, así como el asalto a Ceuta, para enfatizar que la dignidad de la persona es inviolable y que los discursos de odio que dividan a la sociedad deben evitarse. Ha abogado por un trato digno y por respetar los tratados internacionales de refugiados.",
-        "Por su parte, Vox ha reiterado su propuesta de expulsar a \"millones de personas\" en situación irregular, argumentando que los recursos públicos están saturados. Otras formaciones, como el PSOE y Unidas Podemos, defienden una política migratoria más humana y la regularización de quienes llevan años contribuyendo a la sociedad.",
-        "La sociedad civil y organizaciones de derechos humanos han aplaudido las palabras del Rey, reminding que las políticas migratorias deben basarse en la solidaridad y el respeto a los tratados internacionales, no en la retórica electoral.",
-        "En definitiva, el mensaje del Rey busca situar la dignidad de la persona por encima de las disputas partidistas, recordando que detrás de cada estadística hay personas con historias y derechos que deben ser respetados."
+        "En su discurso de Nochebuena, el Rey Felipe VI reclamó «proteger los derechos básicos de los inmigrantes» y subrayó el valor de la solidaridad y la convivencia. El monarca pronunció estas palabras tras recordar el impacto del asalto a la frontera de Ceuta y otras tragedias del año, como los accidentes ferroviarios de Adamuz y Urda.",
+        "<h4 class=\"article-subhead\">De qué va esto (por qué choca la política migratoria)</h4>",
+        "En España y en el resto de la Unión Europea conviven dos enfoques enfrentados. Mientras partidos como Vox defienden endurecer al máximo el control fronterizo y expulsar a personas en situación irregular, otras formaciones —como el PSOE y distintos grupos de izquierda— ponen el acento en la acogida, los derechos humanos y la regularización de quienes ya trabajan y viven en el país.",
+        "<h4 class=\"article-subhead\">Qué dice la ley sobre los derechos básicos</h4>",
+        "Tanto la Constitución española como los tratados internacionales firmados por España garantizan derechos fundamentales —como la vida, la integridad física o la asistencia sanitaria de urgencia y la educación para menores— con independencia de la situación administrativa de la persona. Las organizaciones de derechos humanos han valorado positivamente las palabras del Rey recordando ese marco legal."
       ],
       "beginnerBox": {
-        "title": "¿Qué son los derechos básicos de los inmigrantes?",
-        "text": "Incluyen el derecho a la vida, a la integridad física, a la salud y a la educación, así como la protección contra la discriminación y los tratos crueles, inhumanos o degradantes, independientemente de su situación administrativa."
+        "title": "Qué significa «derechos básicos» en materia migratoria",
+        "text": "Son las garantías mínimas que la ley reconoce a cualquier ser humano por el hecho de serlo, tenga o no permiso de residencia: respeto a su dignidad, protección frente a tratos inhumanos, asistencia sanitaria básica y escolarización de los menores."
       },
       "whoIsWho": [],
       "moreContext": null,
@@ -817,53 +806,32 @@
       "imageCaption": "Imagen vía elDiario.es"
     },
     {
-      "id": "nac-5",
-      "origin": "nacional",
-      "tag": "cafe-mezcla",
-      "shortTitle": "Vigilantes del reloj de Sol aseguran que las uvas salgan perfectas",
-      "shortSummary": "Desde hace casi tres décadas, tres hombres se turnan para cuidar el icónico reloj de la Puerta del Sol en Nochevieja. Jesús Emilio López-Terradas y los hermanos Pedro y Santiago Ortiz Rey aseguran que cada segundo cuenta para que millones de españoles puedan comerse las uvas tranquilos y dar la bienvenida al nuevo año sin contratiempos.",
-      "longTitle": "Casi 30 años velando por las uvas de Nochevieja en la Puerta del Sol",
-      "longLead": "Detrás de cada campanilla hay tres hombres que aseguran que la tradición se cumpla al milímetro.",
-      "longParagraphs": [
-        "Cada 31 de diciembre, mientras millones de españoles se reúnen alrededor de la televisión o en la propia Puerta del Sol, tres hombres se preparan para una labor silenciosa pero esencial. Jesús Emilio López-Terradas y los hermanos Pedro y Santiago Ortiz Rey llevan casi 30 años asegurando que el reloj de la Puerta del Sol marque el momento exacto para las uvas.",
-        "Su trabajo comienza horas antes de las campanadas. Suben al reloj, revisan el mecanismo y verifican que cada engranaje funcione perfectamente. La presión es alta: si el reloj falla, la tradición se rompe y millones de personas podrían quedarse sin la uva de la suerte.",
-        "Los tres vigilantes coinciden en que lo más importante no es el protagonismo, sino la tranquilidad de los ciudadanos. «Estamos pendientes de que todo el mundo pueda comerse las uvas tranquilos», asegura Jesús Emilio, quien junto a sus compañeros ha visto pasar generaciones de familias esperando el nuevo año en la capital.",
-        "A pesar de la tecnología y los cambios en la celebración, el ritmo de trabajo se mantiene. Los tres hombres seguirán en sus puestos este 31 de diciembre, porque, como dicen, formar parte de esa tradición navideña valen más que cualquier premio o reconocimiento."
-      ],
-      "beginnerBox": null,
-      "whoIsWho": [],
-      "moreContext": null,
-      "hasBombonPoll": false,
-      "sources": [
-        {
-          "name": "ABC España — Casi 30 años cuidando el reloj de la Puerta del Sol: «Estamos pendientes de que todo el mundo pueda comerse las uvas tranquilos»",
-          "url": "https://www.abc.es/espana/madrid/anos-cuidando-reloj-puerta-sol-vigilamos-reloj-20261225014408-nt.html"
-        }
-      ],
-      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/relojero-R1guBkRFv7qoqPg0ACmCkPM-1200x840@diario_abc.jpg",
-      "imageCaption": "Imagen vía ABC España"
-    },
-    {
       "id": "nac-6",
       "origin": "nacional",
-      "tag": "te-economico",
-      "shortTitle": "PP y Vox proponen reforma del Congreso y recorte a lenguas cooficiales",
-      "shortSummary": "El presidente del Congreso, Cayetana Álvarez de Toledo, ha anunciado una reforma profunda de la Cámara Baja que incluye un recorte económico a los grupos parlamentarios minoritarios y plantea limitar el uso de lenguas cooficiales. La medida busca, según la derecha, modernizar el funcionamiento del Congreso, pero la oposición denuncia un retroceso en la diversidad lingüística.",
-      "longTitle": "Álvarez de Toledo impulsa una reforma del Congreso que toca a las lenguas y el dinero",
-      "longLead": "La nueva presidenta de la Cámara Baja promete cambios estructurales que podrían reconfigurar el equilibrio de fuerzas y el uso de las lenguas en la legislación.",
+      "tag": "cafe-mezcla",
+      "shortTitle": "PP y Vox impulsan una reforma del Congreso para recortar fondos a grupos pequeños y limitar las lenguas cooficiales",
+      "shortSummary": "Con Cayetana Álvarez de Toledo al frente de la Cámara baja, PP y Vox promueven cambios profundos en el funcionamiento del Congreso. El plan incluye reducir las asignaciones económicas a los grupos parlamentarios minoritarios y restringir el uso del catalán, el gallego y el euskera en los plenos.",
+      "longTitle": "Vuelco en el Reglamento del Congreso: PP y Vox proponen recortar dinero a las minorías y limitar las lenguas cooficiales",
+      "longLead": "La nueva mayoría parlamentaria plantea reescribir las reglas internas de la Cámara baja, desatando la alerta entre los partidos nacionalistas y de izquierda.",
       "longParagraphs": [
-        "Cayetana Álvarez de Toledo, recién elegida presidenta del Congreso, ha lanzado este miércoles una ambiciosa reforma de la Cámara Baja. Entre sus principales puntos figura un recorte económico a los grupos parlamentarios que no tienen representación suficiente y una propuesta para regular el uso de lenguas cooficiales como el catalán, gallego y vasco en los debates.",
-        "<h4 class=\"article-subhead\">De qué va esto (cómo funciona el Congreso y las lenguas cooficiales)</h4> El Congreso de los Diputados es la cámara baja del Parlamento español, donde se debaten y aprueban leyes. Las lenguas cooficiales son aquellas que tienen reconocimiento oficial en determinadas comunidades autónomas (catalán, gallego y vasco). Actualmente, el Reglamento del Congreso permite su uso en ciertos momentos, con traductores e intérpretes, para garantizar que los diputados puedan hablar en su lengua materna.",
-        "La propuesta de Álvarez de Toledo busca reducir la asignación económica que reciben los grupos minoritarios, argumentando que el Congreso funciona con mayor eficiencia si se limita el gasto en personal y recursos. Además, plantea restringir el uso de lenguas distintas al castellano en plenarias y comisiones, lo que ha generado rechazo entre partidos como ERC, PNV o BNG, que ven en esta medida un ataque a la diversidad lingüística y al reconocimiento cultural.",
-        "La oposición ha calificado la iniciativa de \"retroceso institucional\" y ha anunciado que recurrirán ante el Tribunal Constitucional si la reforma se aprueba tal como se ha anunciado. Defienden que la pluralidad de lenguas enriquece el debate democrático y que cualquier cambio debe consensuarse con las comunidades afectadas.",
-        "Desde la perspectiva de la derecha, la reforma responde a la necesidad de modernizar una institución que consideran burocrática y costosa. Defienden que el castellano debe ser la lengua principal de trabajo en el Congreso, y que los recursos ahorrados pueden destinarse a otros servicios públicos.",
-        "La situación permanece en un punto de tensión, con la presidenta del Congreso abogando por un \"Congreso más ágil\" y las fuerzas minoritarias advertindo que cualquier restricción a sus lenguas podría derivar en bloqueos parlamentarios o movilizaciones callejeras."
+        "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, y los partidos que respaldan la mayoría de la Mesa —PP y Vox— han puesto en marcha una reforma profunda de las normas internas de la Cámara baja. Entre los cambios más llamativos figuran el recorte económico a los grupos parlamentarios minoritarios y la revisión del uso de las lenguas cooficiales (catalán, gallego y euskera) en los debates.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "El Congreso de los Diputados es la cámara donde se debaten y aprueban la mayoría de las leyes de España. En la legislatura anterior se normalizó el uso de las lenguas cooficiales con traductores y pinganillos simultáneos. Quienes impulsan ahora el cambio defienden que el castellano debe ser la lengua de trabajo común y que recortar gastos parlamentarios hace más eficiente la institución.",
+        "<h4 class=\"article-subhead\">La respuesta de la oposición</h4>",
+        "Los grupos minoritarios y la oposición consideran la iniciativa un retroceso institucional y advierten de que restringir el uso del catalán, el gallego o el euskera vulnera el derecho de los diputados a expresarse en la lengua de sus votantes. La oposición ha anunciado que recurrirá ante el Tribunal Constitucional si la reforma sale adelante en esos términos."
       ],
       "beginnerBox": {
-        "title": "¿Qué son las lenguas cooficiales y por qué importa la reforma del Congreso?",
-        "text": "Las lenguas cooficiales son el catalán, gallego y vasco, que tienen estatus oficial en sus respectivas comunidades. La reforma del Congreso propone limitar su uso en la Cámara baja y recortar fondos a los grupos que las defienden, argumentando eficiencia, pero la oposición considera que atenta contra la diversidad cultural y el reconocimiento político de estas lenguas."
+        "title": "Qué son las lenguas cooficiales y el Reglamento del Congreso",
+        "text": "El castellano es oficial en toda España, y en varias comunidades comparte esa oficialidad con el catalán, el gallego o el euskera (son lenguas cooficiales). El Reglamento del Congreso es el libro de reglas internas que decide cómo funcionan los debates, qué dinero recibe cada grupo parlamentario y qué idiomas se pueden utilizar."
       },
-      "whoIsWho": [],
+      "whoIsWho": [
+        {
+          "name": "Cayetana Álvarez de Toledo",
+          "role": "Presidenta del Congreso de los Diputados",
+          "desc": "Encabeza la Mesa de la Cámara baja en la nueva legislatura y lidera la reforma institucional impulsada junto a PP y Vox.",
+          "wiki": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo"
+        }
+      ],
       "moreContext": null,
       "hasBombonPoll": false,
       "sources": [
@@ -879,23 +847,35 @@
       "id": "nac-7",
       "origin": "nacional",
       "tag": "cafe-mezcla",
-      "shortTitle": "Álvarez de Toledo viaja a Ucrania para mostrar apoyo a Kiev",
-      "shortSummary": "La presidenta del Congreso, Cayetana Álvarez de Toledo, se desplazará a Ucrania en los próximos días después de recibir una invitación de su homólogo parlamentario ucraniano. El objetivo es expresar personalmente el apoyo de España a Kiev en medio de la guerra con Rusia, reforzando los lazos institucionales entre ambas Cámaras.",
-      "longTitle": "Cayetana Álvarez de Toledo visita Ucrania para solidarizarse con el pueblo ucraniano",
-      "longLead": "La presidenta del Congreso viaja a Kiev en un gesto de apoyo internacional en plena contienda bélica.",
+      "shortTitle": "Cayetana Álvarez de Toledo viajará a Ucrania tras ser invitada por el presidente del Parlamento de Kiev",
+      "shortSummary": "La presidenta del Congreso de los Diputados ha aceptado la invitación del presidente de la cámara ucraniana, Ruslán Stefanchuk, para visitar Kiev en los próximos días. El objetivo del desplazamiento es reforzar los lazos entre ambos parlamentos y mostrar el apoyo institucional de España a Ucrania en plena guerra con Rusia.",
+      "longTitle": "Primer viaje exterior de calado: Álvarez de Toledo visitará Ucrania por invitación del Parlamento de Kiev",
+      "longLead": "El viaje busca trasladar un mensaje de respaldo parlamentario de España a un país que resiste desde hace casi cinco años la invasión rusa.",
       "longParagraphs": [
-        "Cayetana Álvarez de Toledo, presidenta del Congreso de los Diputados, ha confirmado este jueves que viajará a Ucrania en los próximos días. La visita responde a una invitación del presidente del Parlamento ucraniano, Ruslán Stefanchuk, con quien mantuvo una llamada telefónica la semana pasada.",
-        "<h4 class=\"article-subhead\">De qué va esto (contexto de la guerra en Ucrania y el apoyo internacional)</h4> Ucrania lleva más de dos años resistiendo la invasión rusa, que ha causado miles de muertes y desplazamientos. Diversos países y organizaciones internacionales han enviado ayuda militar, económica y diplomática para apoyar a Kiev. Las visitas de figuras políticas buscan reforzar el compromiso de solidaridad y mostrar que la comunidad internacional no abandona al país atacado.",
-        "Álvarez de Toledo ha señalado en declaraciones que su objetivo es expresar en persona el apoyo de España y de la Cámara Baja a Ucrania, así como mantener un diálogo con las autoridades locales sobre las necesidades actuales del país. La visita se enmarca en una serie de desplazamientos de representantes europeos que buscan mantener la presión sobre Rusia y apoyar la reconstrucción futura.",
-        "La oposición y algunos sectores de la sociedad han valorado positivamente la iniciativa, considerándola un gesto de unidad nacional por encima de las disputas partidistas. Sin embargo, otros críticos recuerdan las posturas anteriores de la presidenta y advierten sobre la necesidad de mantener una política exterior coherente y equilibrada.",
-        "Desde el Gobierno español, se ha mostrado apoyo a la visita, aunque se ha preferido no hacer declaraciones detalladas para no interferir en la labor diplomática habitual. La relación entre España y Ucrania se ha intensificado desde el inicio de la guerra, con envíos de ayuda y cooperación en diversos ámbitos.",
-        "En cualquier caso, la viaje de Álvarez de Toledo subraya la importancia que concede el Parlamento español al conflicto ucraniano, y se espera que su presencia en Kiev sirva para fortalecer los lazos parlamentarios y humanitarios entre ambos países."
+        "La presidenta del Congreso de los Diputados, Cayetana Álvarez de Toledo, viajará próximamente a Ucrania tras recibir la invitación oficial de su homólogo ucraniano, Ruslán Stefanchuk, presidente de la Rada Suprema (el Parlamento de Kiev).",
+        "<h4 class=\"article-subhead\">Por qué son importantes estos viajes</h4>",
+        "Ucrania lleva casi cinco años resistiendo la invasión a gran escala que Rusia inició en febrero de 2022. En un conflicto tan prolongado, las visitas oficiales de representantes europeos tienen un fuerte valor político: sirven para mantener visible la guerra en la agenda internacional y reforzar la cooperación humanitaria, económica y parlamentaria.",
+        "<h4 class=\"article-subhead\">Qué supone para la agenda exterior española</h4>",
+        "Según las fuentes parlamentarias, el objetivo del viaje es expresar en persona la solidaridad de la Cámara baja con la población ucraniana y escuchar directamente las prioridades de las autoridades de Kiev. El desplazamiento se suma a la línea de apoyo institucional que España mantiene hacia Ucrania desde el comienzo de la invasión."
       ],
       "beginnerBox": {
-        "title": "¿Quién es Cayetana Álvarez de Toledo y por qué viaja a Ucrania?",
-        "text": "Es la presidenta del Congreso de los Diputados, elegida por el partido PP. Su viaje a Ucrania busca expresar el apoyo institucional de España a Kiev en el contexto de la guerra con Rusia, reforzando los lazos entre los parlamentos de ambos países."
+        "title": "Qué papel tiene la presidencia del Congreso en política exterior",
+        "text": "Aunque el Gobierno es quien dirige la política exterior del país, la presidenta del Congreso ejerce la diplomacia parlamentaria: representa a la cámara que agrupa a todos los partidos y viaja para estrechar lazos con parlamentos de otros países."
       },
-      "whoIsWho": [],
+      "whoIsWho": [
+        {
+          "name": "Cayetana Álvarez de Toledo",
+          "role": "Presidenta del Congreso de los Diputados",
+          "desc": "Recibió la invitación del presidente del Parlamento ucraniano para viajar a Kiev en representación de la Cámara baja.",
+          "wiki": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo"
+        },
+        {
+          "name": "Ruslán Stefanchuk",
+          "role": "Presidente del Parlamento de Ucrania",
+          "desc": "Preside la Rada Suprema (la cámara legislativa ucraniana) y ha cursado la invitación oficial para la visita.",
+          "wiki": "https://es.wikipedia.org/wiki/Rusl%C3%A1n_Stefanchuk"
+        }
+      ],
       "moreContext": null,
       "hasBombonPoll": false,
       "sources": [
@@ -1219,7 +1199,7 @@
         {
           "name": "Cho Seung-woo",
           "role": "Actor protagonista (Hwang Si-mok)",
-          "desc": "Da vida al fiscal frío y analítico de «Bosque secreto» con una interpretación contenida y hipnótica.",
+          "desc": "Da vida al fiscal frío y analítico de «Bosque secreto» con una interpretación contenida e hipnótica.",
           "wiki": "https://es.wikipedia.org/wiki/Cho_Seung-woo"
         },
         {
