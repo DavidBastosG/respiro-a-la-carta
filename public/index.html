@@ -268,6 +268,8 @@
       background-color: var(--bg-card);
       color: var(--text-main);
       border-color: rgba(124, 58, 237, 0.3);
+      font-size: 16px;
+      line-height: 1.35;
     }
     .ask-ai-input:focus {
       outline: none;
@@ -2659,20 +2661,23 @@
         const msgs = Array.isArray(articleQaHistory[artId]) ? articleQaHistory[artId] : [];
         const pending = Boolean(articleQaPending[artId]);
         if (!msgs.length && !pending) {
-          return `<p class="text-xs theme-muted italic">¿Te falta algún detalle o contexto? Escríbeme tu duda sobre esta noticia y te la explico en claro.</p>`;
+          return `<p class="text-xs theme-muted italic">¿Te falta algún detalle o contexto? Pregúntame y buscaré información adicional más allá de la noticia.</p>`;
         }
         const itemsHtml = msgs.map((m) => {
           if (m.role === 'user') {
             return `<div class="flex justify-end"><div class="ask-ai-bubble-user max-w-[86%] rounded-2xl rounded-br-sm px-3.5 py-2 text-xs sm:text-sm leading-snug shadow-sm">${escapeHtml(m.content)}</div></div>`;
           }
           if (m.role === 'error') {
-            return `<div class="ask-ai-bubble-err rounded-xl px-3.5 py-2.5 text-xs sm:text-sm leading-snug">${escapeHtml(m.content)}</div>`;
+            return `<div class="ask-ai-bubble-err rounded-xl px-3.5 py-2.5 text-xs sm:text-sm leading-snug space-y-1.5"><div>${escapeHtml(m.content)}</div>${m.retryQuestion ? `<button type="button" class="ask-ai-retry-btn text-[11px] font-bold underline cursor-pointer" data-retry-art="${escapeAttr(artId)}" data-retry-q="${escapeAttr(m.retryQuestion)}">Reintentar pregunta</button>` : ''}</div>`;
           }
+          const sourcesHtml = Array.isArray(m.sources) && m.sources.length
+            ? `<div class="mt-2 pt-2 border-t flex flex-wrap gap-1.5" style="border-color: rgba(124, 58, 237, 0.16);">${m.sources.map((s) => `<a href="${escapeAttr(s.url)}" target="_blank" rel="noopener noreferrer" class="text-[10.5px] font-semibold underline opacity-85 hover:opacity-100" style="color: var(--accent);">🔗 ${escapeHtml(s.title)}</a>`).join(' · ')}</div>`
+            : '';
           const badge = m.meta ? `<div class="text-[10px] font-semibold uppercase tracking-wider opacity-60 mt-1.5">${escapeHtml(m.meta)}</div>` : '';
-          return `<div class="ask-ai-bubble-ai rounded-xl px-3.5 py-2.5 text-xs sm:text-sm space-y-2">${formatQaMarkdown(m.content)}${badge}</div>`;
+          return `<div class="ask-ai-bubble-ai rounded-xl px-3.5 py-2.5 text-xs sm:text-sm space-y-2">${formatQaMarkdown(m.content)}${sourcesHtml}${badge}</div>`;
         }).join('');
         const pendingHtml = pending
-          ? `<div class="ask-ai-bubble-ai rounded-xl px-3.5 py-2.5 text-xs flex items-center gap-2 theme-muted"><span class="inline-flex items-center gap-1"><span class="ask-ai-dot"></span><span class="ask-ai-dot" style="animation-delay:0.2s"></span><span class="ask-ai-dot" style="animation-delay:0.4s"></span></span><span>Consultando la noticia y preparando explicación…</span></div>`
+          ? `<div class="ask-ai-bubble-ai rounded-xl px-3.5 py-2.5 text-xs flex items-center gap-2 theme-muted"><span class="inline-flex items-center gap-1"><span class="ask-ai-dot"></span><span class="ask-ai-dot" style="animation-delay:0.2s"></span><span class="ask-ai-dot" style="animation-delay:0.4s"></span></span><span>Buscando información adicional fuera de la noticia…</span></div>`
           : '';
         return `${itemsHtml}${pendingHtml}`;
       }
@@ -3474,7 +3479,7 @@
                   maxlength="600"
                   autocomplete="off"
                   placeholder="Ej.: ¿Por qué importa esto? ¿Qué significa…?"
-                  class="ask-ai-input flex-1 min-w-0 px-3.5 py-2 rounded-xl border text-xs sm:text-sm"
+                  class="ask-ai-input flex-1 min-w-0 px-3.5 py-2 rounded-xl border text-base"
                   ${articleQaPending[item.id] ? 'disabled' : ''}
                 />
                 <button
@@ -3486,7 +3491,7 @@
                 </button>
               </form>
               <p class="text-[10.5px] theme-muted leading-snug">
-                Responde al momento usando Gemini (con respaldo OpenRouter) con el texto de esta noticia.
+                Amplía la noticia buscando contexto externo con Gemini (con respaldo automático).
               </p>
             </div>
           </details>
@@ -4564,6 +4569,21 @@
           });
         });
 
+        articlesContainer.querySelectorAll('.ask-ai-retry-btn').forEach((rBtn) => {
+          rBtn.addEventListener('click', () => {
+            const rArtId = rBtn.dataset.retryArt || '';
+            const retryQ = rBtn.dataset.retryQ || '';
+            if (!rArtId || !retryQ) return;
+            const rSel = (typeof CSS !== 'undefined' && CSS.escape) ? CSS.escape(rArtId) : escapeAttr(rArtId);
+            const retryForm = articlesContainer.querySelector(`[data-ask-form="${rSel}"]`);
+            const retryInput = retryForm ? retryForm.querySelector('.ask-ai-input') : null;
+            if (retryInput && retryForm) {
+              retryInput.value = retryQ;
+              retryForm.requestSubmit ? retryForm.requestSubmit() : retryForm.dispatchEvent(new Event('submit', { cancelable: true }));
+            }
+          });
+        });
+
         articlesContainer.querySelectorAll('.ask-ai-form').forEach((form) => {
           form.addEventListener('submit', async (e) => {
             e.preventDefault();
@@ -4623,16 +4643,18 @@
               if (!resp.ok || !data || !data.answer) {
                 throw new Error(data?.message || `Error HTTP ${resp.status}`);
               }
-              const provLabel = data.provider === 'openrouter' ? 'OpenRouter' : 'Gemini';
+              const provLabel = data.provider === 'openrouter' ? 'OpenRouter' : (data.grounded ? 'Gemini · Web' : 'Gemini');
               articleQaHistory[artId].push({
                 role: 'assistant',
                 content: String(data.answer),
+                sources: Array.isArray(data.sources) ? data.sources : [],
                 meta: `${provLabel}${data.model ? ` · ${data.model}` : ''}`
               });
             } catch (err) {
               articleQaHistory[artId].push({
                 role: 'error',
-                content: err?.message || 'No se pudo obtener respuesta en este momento. Inténtalo de nuevo.'
+                content: err?.message || 'No se pudo obtener respuesta en este momento. Inténtalo de nuevo.',
+                retryQuestion: question
               });
             } finally {
               articleQaPending[artId] = false;
@@ -4640,6 +4662,17 @@
               if (liveMsgBox) {
                 liveMsgBox.innerHTML = renderQaMessagesHtml(artId);
                 liveMsgBox.scrollTop = liveMsgBox.scrollHeight;
+                liveMsgBox.querySelectorAll('.ask-ai-retry-btn').forEach((rBtn) => {
+                  rBtn.addEventListener('click', () => {
+                    const retryQ = rBtn.dataset.retryQ || '';
+                    const retryForm = articlesContainer.querySelector(`[data-ask-form="${attrSel}"]`);
+                    const retryInput = retryForm ? retryForm.querySelector('.ask-ai-input') : null;
+                    if (retryInput && retryForm && retryQ) {
+                      retryInput.value = retryQ;
+                      retryForm.requestSubmit ? retryForm.requestSubmit() : retryForm.dispatchEvent(new Event('submit', { cancelable: true }));
+                    }
+                  });
+                });
               }
               const liveForm = articlesContainer.querySelector(`[data-ask-form="${attrSel}"]`);
               if (liveForm) {
@@ -4647,7 +4680,9 @@
                 const liveBtn = liveForm.querySelector('.ask-ai-send-btn');
                 if (liveInput) {
                   liveInput.disabled = false;
-                  liveInput.focus();
+                  if (window.matchMedia && window.matchMedia('(hover: hover)').matches) {
+                    liveInput.focus();
+                  }
                 }
                 if (liveBtn) liveBtn.disabled = false;
               }

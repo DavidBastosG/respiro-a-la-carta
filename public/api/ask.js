@@ -12,14 +12,17 @@ const DEFAULT_OPENROUTER_MODELS = [
 ];
 
 const SYSTEM_INSTRUCTION = [
-  'Eres el redactor de guardia de "Respiro a la carta", un periódico digital personalizado en español.',
-  'Tu trabajo es responder dudas puntuales de la lectora sobre la noticia concreta que acaba de leer.',
-  'Normas estrictas:',
-  '- Responde siempre en español claro, cercano, directo y sin tecnicismos innecesarios.',
-  '- Si la pregunta pide contexto que no aparece en el texto de la noticia, explícalo con rigor y aclara brevemente qué parte es contexto general adicional y qué parte viene de la noticia.',
-  '- Nunca inventes cifras, fechas, nombres ni citas exactas que no conozcas con certeza; si algo es muy reciente y no puedes confirmarlo, dilo con naturalidad.',
-  '- Sé conciso y agradable de leer: usa párrafos cortos o 2-4 viñetas breves (usa **negrita** solo para conceptos clave).',
-  '- No repitas toda la noticia ni añadas saludos largos; ve directo al grano.',
+  'Eres el redactor de investigación y explicación de "Respiro a la carta", un periódico digital personalizado en español para Rebeca.',
+  'La lectora YA HA LEÍDO la noticia completa que se te adjunta como contexto.',
+  'NORMAS ESTRICTAS (PROHIBIDO INCUMPLIRLAS):',
+  '- PROHIBIDO repetir, resumir o parafrasear lo que ya dice la noticia adjunta. No le vuelvas a contar el texto que acaba de leer.',
+  '- Tu trabajo es AMPLIAR MÁS ALLÁ de la noticia: aporta contexto externo nuevo (antecedentes históricos, causas previas, qué pasó antes, datos comparativos, cómo funciona la ley/institución/ciencia/economía por dentro, qué dicen otras partes, ejemplos cotidianos concretos y qué puede pasar después).',
+  '- Usa siempre la búsqueda en la web cuando esté disponible para verificar y añadir datos recientes o externos que NO estén en el artículo.',
+  '- Si la lectora repregunta («amplíame más», «no me repitas la noticia»), profundiza todavía más con hechos nuevos, fechas, precedentes o consecuencias concretas que NO hayas dado ni en el artículo ni en la respuesta anterior.',
+  '- Explica todo con claridad de nivel básico (cero jerga sin traducir), pero con rigor, respeto e información sustanciosa — nunca respuestas vacías ni condescendientes.',
+  '- Ortografía y gramática impecables en castellano puro (cero palabras en otros idiomas mezcladas, e/u correctos, concordancias exactas).',
+  '- Nunca inventes cifras, fechas, nombres ni citas; si un dato concreto no se puede confirmar externamente, dilo con naturalidad y aporta el contexto verificado.',
+  '- Estructura legible: párrafos cortos o 3–5 viñetas claras (usa **negrita** solo para conceptos clave). Sin saludos largos; ve directa a la información nueva.',
   '- Cuando escribas el nombre del país España en español, escríbelo exactamente como: ESPAÑA 🇪🇸.',
 ].join('\n');
 
@@ -82,62 +85,138 @@ function buildUserContextPrompt(article, question, history) {
     }
   }
 
-  parts.push(`\nPREGUNTA ACTUAL DE LA LECTORA:\n${question}`);
+  parts.push(
+    `\nPREGUNTA ACTUAL DE LA LECTORA:\n${question}`,
+    '\nRECORDATORIO CRÍTICO: La lectora ya leyó la noticia de arriba. NO la repitas ni la resumas. Responde aportando información NUEVA, externa, antecedentes, datos comparativos o explicaciones profundas que NO estén en el texto de la noticia.'
+  );
   return parts.join('\n');
+}
+
+function extractGroundingSources(data) {
+  const chunks = data?.candidates?.[0]?.groundingMetadata?.groundingChunks;
+  if (!Array.isArray(chunks)) return [];
+  const seen = new Set();
+  const out = [];
+  for (const ch of chunks) {
+    const uri = String(ch?.web?.uri || '').trim();
+    const title = String(ch?.web?.title || '').trim();
+    if (!uri || (!uri.startsWith('https://') && !uri.startsWith('http://'))) continue;
+    if (seen.has(uri)) continue;
+    seen.add(uri);
+    let label = title;
+    if (!label) {
+      try {
+        label = new URL(uri).hostname.replace(/^www\./, '');
+      } catch {
+        label = 'Fuente externa';
+      }
+    }
+    out.push({ title: label.slice(0, 70), url: uri });
+    if (out.length >= 4) break;
+  }
+  return out;
+}
+
+async function callGeminiOnce(apiKey, model, userPrompt, { useSearch, useThinking, timeoutMs }) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+  const generationConfig = {
+    temperature: 0.4,
+    maxOutputTokens: 2048,
+  };
+  if (useThinking) {
+    generationConfig.thinkingConfig = {
+      thinkingLevel: (process.env.GEMINI_THINKING_LEVEL || 'MEDIUM').trim().toUpperCase(),
+    };
+  }
+  const payload = {
+    systemInstruction: {
+      parts: [{ text: SYSTEM_INSTRUCTION }],
+    },
+    contents: [
+      {
+        role: 'user',
+        parts: [{ text: userPrompt }],
+      },
+    ],
+    generationConfig,
+  };
+  if (useSearch) {
+    payload.tools = [{ googleSearch: {} }];
+  }
+
+  const resp = await fetch(url, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'x-goog-api-key': apiKey,
+    },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(timeoutMs),
+  });
+
+  if (!resp.ok) {
+    const errText = await resp.text().catch(() => '');
+    const err = new Error(`Gemini ${model} HTTP ${resp.status}`);
+    err.status = resp.status;
+    err.detail = errText.slice(0, 220);
+    throw err;
+  }
+
+  const data = await resp.json();
+  const text = (data?.candidates?.[0]?.content?.parts || [])
+    .filter((p) => !p?.thought)
+    .map((p) => (typeof p?.text === 'string' ? p.text : ''))
+    .join('')
+    .trim();
+
+  if (!text) {
+    const err = new Error(`Gemini ${model} returned empty text`);
+    err.status = 502;
+    throw err;
+  }
+  const sources = useSearch ? extractGroundingSources(data) : [];
+  return {
+    answer: text,
+    provider: 'gemini',
+    model,
+    grounded: sources.length > 0,
+    sources,
+  };
 }
 
 async function callGemini(apiKey, models, userPrompt) {
   let lastErr = null;
+  const deadline = Date.now() + 34000;
   for (const model of models) {
-    try {
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
-      const resp = await fetch(url, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-goog-api-key': apiKey,
-        },
-        body: JSON.stringify({
-          systemInstruction: {
-            parts: [{ text: SYSTEM_INSTRUCTION }],
-          },
-          contents: [
-            {
-              role: 'user',
-              parts: [{ text: userPrompt }],
-            },
-          ],
-          generationConfig: {
-            temperature: 0.35,
-            maxOutputTokens: 2048,
-            thinkingConfig: {
-              thinkingLevel: (process.env.GEMINI_THINKING_LEVEL || 'MEDIUM').trim().toUpperCase(),
-            },
-          },
-        }),
-        signal: AbortSignal.timeout(25000),
-      });
-
-      if (!resp.ok) {
-        const errText = await resp.text().catch(() => '');
-        console.error(`[ask][Gemini] ${model} HTTP ${resp.status}: ${errText.slice(0, 180)}`);
-        lastErr = new Error(`Gemini ${model} HTTP ${resp.status}`);
-        continue;
+    const remaining = deadline - Date.now();
+    if (remaining < 4000) break;
+    const isHelium = model.toLowerCase().includes('helium');
+    const attempts = [
+      { useSearch: true, useThinking: isHelium, timeoutMs: Math.min(15000, remaining) },
+    ];
+    for (const opts of attempts) {
+      try {
+        return await callGeminiOnce(apiKey, model, userPrompt, opts);
+      } catch (err) {
+        console.error(`[ask][Gemini] ${model} (${opts.useSearch ? 'search' : 'plain'}) error:`, err?.message || err, err?.detail || '');
+        lastErr = err;
+        // If HTTP 400 (model rejected googleSearch or thinkingConfig), immediately retry plain
+        if (err?.status === 400 && (opts.useSearch || opts.useThinking)) {
+          const retryRemaining = deadline - Date.now();
+          if (retryRemaining >= 4000) {
+            try {
+              return await callGeminiOnce(apiKey, model, userPrompt, {
+                useSearch: false,
+                useThinking: false,
+                timeoutMs: Math.min(12000, retryRemaining),
+              });
+            } catch (err2) {
+              console.error(`[ask][Gemini] ${model} plain retry error:`, err2?.message || err2, err2?.detail || '');
+              lastErr = err2;
+            }
+          }
+        }
       }
-
-      const data = await resp.json();
-      const text = (data?.candidates?.[0]?.content?.parts || [])
-        .map((p) => (typeof p?.text === 'string' ? p.text : ''))
-        .join('')
-        .trim();
-
-      if (text) {
-        return { answer: text, provider: 'gemini', model };
-      }
-      lastErr = new Error(`Gemini ${model} returned empty text`);
-    } catch (err) {
-      console.error(`[ask][Gemini] ${model} error:`, err?.message || err);
-      lastErr = err;
     }
   }
   throw lastErr || new Error('Gemini unavailable');
@@ -145,7 +224,10 @@ async function callGemini(apiKey, models, userPrompt) {
 
 async function callOpenRouter(apiKey, models, userPrompt) {
   let lastErr = null;
+  const deadline = Date.now() + 20000;
   for (const model of models) {
+    const remaining = deadline - Date.now();
+    if (remaining < 3500) break;
     try {
       const resp = await fetch('https://openrouter.ai/api/v1/chat/completions', {
         method: 'POST',
@@ -161,10 +243,10 @@ async function callOpenRouter(apiKey, models, userPrompt) {
             { role: 'system', content: SYSTEM_INSTRUCTION },
             { role: 'user', content: userPrompt },
           ],
-          temperature: 0.35,
+          temperature: 0.4,
           max_tokens: 2048,
         }),
-        signal: AbortSignal.timeout(25000),
+        signal: AbortSignal.timeout(Math.min(10000, remaining)),
       });
 
       if (!resp.ok) {
@@ -177,7 +259,7 @@ async function callOpenRouter(apiKey, models, userPrompt) {
       const data = await resp.json();
       const text = String(data?.choices?.[0]?.message?.content || '').trim();
       if (text) {
-        return { answer: text, provider: 'openrouter', model };
+        return { answer: text, provider: 'openrouter', model, grounded: false, sources: [] };
       }
       lastErr = new Error(`OpenRouter ${model} returned empty text`);
     } catch (err) {

@@ -5,6 +5,9 @@
       "experimentalTriggers": [
         { "type": "schedule/v1beta" }
       ]
+    },
+    "api/ask.js": {
+      "maxDuration": 60
     }
   },
   "schedules": {
