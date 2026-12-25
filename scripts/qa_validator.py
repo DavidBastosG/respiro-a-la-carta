@@ -167,6 +167,37 @@ def _norm_url_for_dedupe(url: str) -> str:
     raw = re.sub(r"^https?://(?:www\.)?", "", raw)
     return raw.split("#")[0].split("?")[0].rstrip("/")
 
+
+# Event-level duplicate signatures (catches same story/speech even from different newspapers)
+SAME_EVENT_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
+    (
+        "mensaje de Navidad del Rey Felipe VI",
+        re.compile(r"\b(rey|felipe\s+vi|monarca)\b.*\b(mensaje|discurso)\b.*\b(navidad|nochebuena)\b|\b(mensaje|discurso)\b.*\b(navidad|nochebuena)\b.*\b(rey|felipe\s+vi|monarca)\b", re.IGNORECASE),
+    ),
+    (
+        "lenguas cooficiales en el Congreso",
+        re.compile(r"\b(lenguas?\s+cooficiales?|gallego)\b.*\bcongreso\b|\bcongreso\b.*\b(lenguas?\s+cooficiales?|gallego)\b", re.IGNORECASE),
+    ),
+    (
+        "reloj de la Puerta del Sol",
+        re.compile(r"\breloj\b.*\bpuerta\s+del\s+sol\b", re.IGNORECASE),
+    ),
+]
+
+
+_DEDUPE_STOPWORDS = {
+    "para", "como", "sobre", "tras", "esta", "este", "estos", "estas", "pero", "solo",
+    "entre", "hacia", "desde", "hasta", "todo", "toda", "todos", "todas", "contra",
+    "puede", "tiene", "hace", "madrid", "espana", "galicia", "nueva", "nuevo", "anos",
+    "meses", "dias", "mas", "menos", "segun", "donde", "cuando", "quien", "algo",
+}
+
+
+def _headline_tokens(text: str) -> set[str]:
+    import unicodedata
+    norm = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii").lower()
+    return {w for w in re.findall(r"[a-z0-9]+", norm) if len(w) >= 4 and w not in _DEDUPE_STOPWORDS}
+
 COMPLEX_CASE_CONTEXT_RE = re.compile(
     r"\b("
     r"corrupci[oó]n|imputad[oa]|procesad[oa]|sumario|indulto|"
@@ -225,6 +256,8 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
     bombon_poll_assigned = False
     cleaned_news: list[dict[str, Any]] = []
     seen_edition_urls: dict[str, str] = {}
+    seen_event_sigs: dict[str, str] = {}
+    seen_headline_sets: list[tuple[str, set[str]]] = []
 
     for idx, item in enumerate(news):
         if not isinstance(item, dict):
@@ -254,6 +287,28 @@ def sanitize_and_validate(edition: dict[str, Any]) -> tuple[dict[str, Any], list
             for u in item_norm_urls:
                 if u:
                     seen_edition_urls[u] = str(item.get("id", idx))
+
+        # Event-level & headline-similarity check (flags/prevents split stories across same or different tabs)
+        if tag not in ("cafe-tiempo", "youtea", "k-afe", "te-rojo", "cafe-bombon", "curiosite"):
+            title_blob = f"{item.get('shortTitle', '')} {item.get('longTitle', '')}"
+            for sig_name, sig_re in SAME_EVENT_PATTERNS:
+                if sig_re.search(title_blob):
+                    if sig_name in seen_event_sigs:
+                        warnings.append(
+                            f"Possible duplicate event '{sig_name}': '{item.get('id', idx)}' overlaps with '{seen_event_sigs[sig_name]}'"
+                        )
+                    else:
+                        seen_event_sigs[sig_name] = str(item.get("id", idx))
+            cur_tokens = _headline_tokens(str(item.get("shortTitle") or ""))
+            if len(cur_tokens) >= 4:
+                for prev_id, prev_tokens in seen_headline_sets:
+                    inter = len(cur_tokens & prev_tokens)
+                    if inter >= 4 and (inter / min(len(cur_tokens), len(prev_tokens))) >= 0.70:
+                        warnings.append(
+                            f"Possible duplicate headline: '{item.get('id', idx)}' is very similar to '{prev_id}'"
+                        )
+                        break
+                seen_headline_sets.append((str(item.get("id", idx)), cur_tokens))
 
         # Enforce km0-only tags
         if tag in ("cafe-urbano", "cafe-tiempo") and origin != "km0":

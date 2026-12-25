@@ -561,10 +561,14 @@ def main() -> int:
         print(f"  - café bombón feedback: {len(bombon_feedback['liked'])} 👍 / {len(bombon_feedback['disliked'])} 👎 votos cargados")
 
     # 2. Generate each origin in a focused, small call (avoids truncation & respects free tier)
+    # Order: km0 -> nacional -> origen -> importacion so national reforms aren't duplicated in Galicia
+    # and Madrid/national stories aren't duplicated in Mundo. Each call sees what earlier tabs chose.
     print("[2/4] Redactando bloques editoriales por origen...")
-    all_news: list[dict[str, Any]] = []
+    news_by_origin: dict[str, list[dict[str, Any]]] = {}
     seen_today_urls: set[str] = set()
-    for origin in ("km0", "origen", "nacional", "importacion"):
+    selected_today_summary: list[dict[str, str]] = []
+    seen_today_token_sets: list[set[str]] = []
+    for origin in ("km0", "nacional", "origen", "importacion"):
         prompt = build_origin_prompt(
             origin=origin,
             date_full=date_full,
@@ -573,6 +577,7 @@ def main() -> int:
             madrid_weather=madrid_weather if origin == "km0" else None,
             recent_headlines=history["seen_news_titles"],
             bombon_feedback=bombon_feedback if origin == "importacion" else None,
+            already_selected_today=selected_today_summary if selected_today_summary else None,
         )
         res, provider = call_llm_json_with_provider(
             client, models, openrouter_key, openrouter_models, prompt, label=f"origin:{origin}"
@@ -595,20 +600,26 @@ def main() -> int:
             if not isinstance(candidate, dict):
                 continue
             c_tag = str(candidate.get("tag") or "")
-            if c_tag != "cafe-tiempo":
+            c_title = str(candidate.get("shortTitle") or "")
+            if c_tag not in ("cafe-tiempo", "k-afe", "te-rojo", "cafe-bombon", "curiosite"):
                 src_urls = [
                     _normalize_url_key(str(s.get("url") or ""))
                     for s in (candidate.get("sources") or [])
                     if isinstance(s, dict)
                 ]
                 dup_url = any(u and (u in history["seen_article_urls"] or u in seen_today_urls) for u in src_urls)
-                dup_title = _is_similar_headline(str(candidate.get("shortTitle") or ""), history["seen_token_sets"])
-                if dup_url or dup_title:
-                    print(f"  [Dedupe] Omitida noticia repetida: {candidate.get('shortTitle', '?')[:80]}")
+                dup_prev_title = _is_similar_headline(c_title, history["seen_token_sets"])
+                dup_today_title = _is_similar_headline(c_title, seen_today_token_sets)
+                if dup_url or dup_prev_title or dup_today_title:
+                    print(f"  [Dedupe] Omitida noticia repetida ({origin}): {c_title[:80]}")
                     continue
                 for u in src_urls:
                     if u:
                         seen_today_urls.add(u)
+                t_set = _title_tokens(c_title)
+                if len(t_set) >= 3:
+                    seen_today_token_sets.append(t_set)
+                selected_today_summary.append({"origin": origin, "title": c_title})
             block_news.append(candidate)
         if origin == "km0":
             # Inject exact Open-Meteo madridWeather object into cafe-tiempo card
@@ -635,8 +646,13 @@ def main() -> int:
                     "moreContext": None,
                     "sources": [{"name": "eltiempo.es — Madrid por horas", "url": madrid_weather["dayUrl"]}],
                 })
-        all_news.extend(block_news)
+        news_by_origin[origin] = block_news
         time.sleep(5)  # Polite spacing for Free Tier RPM
+
+    # Preserve standard display ordering of tabs: km0 -> origen -> nacional -> importacion
+    all_news: list[dict[str, Any]] = []
+    for origin in ("km0", "origen", "nacional", "importacion"):
+        all_news.extend(news_by_origin.get(origin, []))
 
     # 2b. Tarjetas deterministas de YouTea (Cibercafé) para vídeos completos nuevos de los canales de Rebeca
     for v in youtea_videos:

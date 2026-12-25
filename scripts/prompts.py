@@ -72,7 +72,13 @@ ESTILO, GANCHO Y LENGUAJE FACTIBLE (OBLIGATORIO):
    - **CERO mezcla de idiomas:** redacta SIEMPRE en castellano correcto y natural. Traduce al español incluso las citas breves o titulares procedentes de prensa en gallego, catalán o inglés (jamás cueles palabras como *limitacións*, *advertindo*, *reminding* o *apelos*).
    - Cuida las reglas básicas de la RAE: **`e`** antes de *i-/hi-* («e hipnótica», no «y hipnótica»), **`u`** antes de *o-/ho-*, tildes exactas, `revictimización` sin guion, comillas latinas (« ») coherentes, titulares con artículo cuando corresponde («El Rey…», nunca estilo teletipo seco «Rey pide…») y vocabulario preciso (*campanadas*, no *campanillas*; *Luisa Roldán*, no *Roldana*; *comicios* en plural).
    - **RIGOR FÁCTICO ABSOLUTO:** NUNCA inventes el origen del nombre de una operación judicial (si no lo sabes con seguridad, no lo pongas), ni confundas fechas electorales, plazos constitucionales (la segunda votación de investidura es a las **48 horas**, no a los 15 días), años de una guerra o tipos de tragedia (p. ej. no cambies accidentes de tren por incendios). Ante la duda, cíñete estrictamente a lo que dicen los artículos reales de hoy.
-   - **CERO repetición entre secciones:** si una noticia de Madrid (p. ej. relojeros de la Puerta del Sol o un caso madrileño) ya encaja en `km0`, NO se repite en `nacional`.
+   - **CERO repetición entre secciones y CERO noticias partidas en dos tarjetas:**
+     - **UNA noticia = UNA tarjeta:** si un mismo acontecimiento toca varios temas (por ejemplo, el discurso de Navidad del Rey hablando de servicios públicos *y* de inmigración, o una reforma del Congreso sobre presupuesto *y* lenguas), **TODOS esos ángulos van dentro de UNA sola tarjeta**. PROHIBIDO dividir el mismo acto o discurso en dos tarjetas diferentes.
+     - **Pestaña geográfica exacta (no duplicar entre pestañas):**
+       - `km0`: SOLO temas propios de la ciudad o Comunidad de Madrid (Ayuntamiento/Comunidad, Metro, EMT, barrios, urbanismo, casos exclusivamente madrileños).
+       - `origen`: SOLO temas centrados en Galicia o en un pueblo/provincia gallega (Boiro, Barbanza, Vigo, Santiago, Lugo, Ourense, A Coruña, Xunta, Sergas, TSXG, AP-9). Si una reforma estatal del Congreso recibe críticas en Galicia, va **en `nacional`**, NO duplicada en `origen`.
+       - `nacional`: SOLO temas de alcance estatal (Gobierno, investidura, Cortes, discurso del Rey, ministerios, causas estatales, sucesos fuera de Madrid y Galicia). **NUNCA** repitas algo que ya está en `km0` o `origen`.
+       - `importacion`: SOLO temas internacionales, ciencia/tech/economía global y secciones especiales (`curiosite`, `cafe-bombon`, `k-afe`, `te-rojo`). **NUNCA** repitas algo que ya está en `nacional`, `km0` u `origen`.
    - **Etiquetado fiel:** nunca uses `cafe-maquina` para horarios de transporte ni `te-economico` para investiduras o reformas lingüísticas del Congreso; `cafe-maquina` es SOLO tecnología/IA/hardware y `te-economico` es SOLO economía/finanzas.
 
 NEUTRALIDAD POLÍTICA ESTRICTA (CONTRASTE MULTIFUENTE OBLIGATORIO):
@@ -120,6 +126,7 @@ def build_origin_prompt(
     madrid_weather: dict[str, Any] | None = None,
     recent_headlines: list[str] | None = None,
     bombon_feedback: dict[str, list[str]] | None = None,
+    already_selected_today: list[dict[str, str]] | None = None,
 ) -> str:
     if origin == "origen" and rss_items:
         # Priorizar siempre cualquier noticia específica de Boiro dentro del lote enviado al redactor
@@ -134,6 +141,14 @@ def build_origin_prompt(
 ANTI-REPETICIÓN ESTRICTA (NOTICIAS YA PUBLICADAS EN LOS DÍAS ANTERIORES — PROHIBIDO REPETIRLAS):
 NO vuelvas a incluir ninguna de estas noticias (ni aunque hoy salga en otro medio distinto), salvo `cafe-tiempo` que siempre es del día. Elige siempre historias frescas y distintas de la lista RSS de hoy:
 {recent_json}
+"""
+    same_day_block = ""
+    if already_selected_today:
+        today_json = json.dumps(already_selected_today, ensure_ascii=False, indent=1)
+        same_day_block = f"""
+NOTICIAS YA ELEGIDAS HOY EN OTRAS PESTAÑAS (PROHIBIDO REPETIR O PARTIR ESTOS TEMAS):
+Si alguno de los artículos del RSS trata del MISMO hecho, discurso, reforma o caso que cualquiera de estas noticias (aunque sea desde otro periódico o ángulo regional), **OMÍTELO** — no dupliques ni dividas noticias entre pestañas ni dentro de la misma pestaña:
+{today_json}
 """
 
     if origin == "km0":
@@ -194,6 +209,7 @@ CUOTA OBLIGATORIA: Genera entre 9 y 12 tarjetas en total, ordenadas por relevanc
     return f"""{COMMON_EDITORIAL_RULES}
 
 {spec}
+{same_day_block}
 {recent_block}
 ARTÍCULOS REALES DE HOY (usa sus datos y URLs exactas en `sources`):
 {items_json}
