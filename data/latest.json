@@ -130,50 +130,6 @@
       "imageCaption": "Imagen vía Europa Press"
     },
     {
-      "id": "km0-2",
-      "origin": "km0",
-      "tag": "cafe-mezcla",
-      "shortTitle": "El PSOE pide prisión provisional para el exministro Fernández Díaz y otros condenados por el «caso Kitchen»",
-      "shortSummary": "Como acusación popular, el PSOE ha solicitado a la Audiencia Nacional que ordene el ingreso en prisión provisional del exministro del Interior Jorge Fernández Díaz, su exnúmero dos Francisco Martínez y otros condenados en el «caso Kitchen». La petición llega mientras se tramitan los recursos contra la sentencia sobre la operación parapolicial.",
-      "longTitle": "Ofensiva judicial tras el «caso Kitchen»: el PSOE pide que Fernández Díaz entre ya en prisión",
-      "longLead": "Los socialistas reclaman que los condenados por el espionaje ilegal desde Interior no sigan en libertad a la espera de que el Tribunal Supremo resuelva sus recursos.",
-      "longParagraphs": [
-        "El PSOE ha dado un paso más en los tribunales tras la condena del «caso Kitchen». Actuando como acusación popular —una figura que permite a un partido o asociación participar en un juicio de interés público aunque no sea la víctima directa—, ha pedido a la Audiencia Nacional que ordene el ingreso provisional en prisión del exministro del Interior Jorge Fernández Díaz, del exsecretario de Estado de Seguridad Francisco Martínez y de otros condenados en esta causa.",
-        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
-        "El «caso Kitchen» investiga una operación parapolicial —es decir, realizada fuera del control judicial— desplegada desde el Ministerio del Interior entre 2013 y 2016. Según los investigadores, se pagó con fondos reservados a un confidente cercano al extesorero del PP Luis Bárcenas para sustraer documentos comprometedores sobre la financiación irregular del partido. Las defensas han negado los delitos y han recurrido la condena.",
-        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
-        "Ahora la Audiencia Nacional debe valorar si existe riesgo de fuga u otro motivo legal para encarcelar de forma provisional a los condenados mientras esperan la decisión definitiva. Si rechaza la medida, seguirán en libertad hasta que el Tribunal Supremo dicte sentencia firme."
-      ],
-      "beginnerBox": {
-        "title": "Cultura exprés: qué fue la «operación Kitchen»",
-        "text": "Es una pieza separada del «caso Villarejo» que investiga el uso ilegal de recursos del Ministerio del Interior para espiar al extesorero Luis Bárcenas y recuperar documentos sensibles. Su nombre en clave deriva de la palabra inglesa «cocina», vinculada al alias «el cocinero» empleado en las comunicaciones internas de la trama."
-      },
-      "whoIsWho": [
-        {
-          "name": "Jorge Fernández Díaz",
-          "role": "Exministro del Interior (2011–2016)",
-          "desc": "Estuvo al frente de la Policía y la Guardia Civil durante el Gobierno de Mariano Rajoy. Está condenado en el «caso Kitchen» y el PSOE pide su ingreso en prisión provisional.",
-          "wiki": "https://es.wikipedia.org/wiki/Jorge_Fern%C3%A1ndez_D%C3%ADaz"
-        },
-        {
-          "name": "Francisco Martínez",
-          "role": "Exsecretario de Estado de Seguridad",
-          "desc": "Fue el número dos de Fernández Díaz en el Ministerio del Interior y también figura entre los condenados por el «caso Kitchen».",
-          "wiki": "https://es.wikipedia.org/wiki/Francisco_Mart%C3%ADnez_V%C3%A1zquez"
-        }
-      ],
-      "moreContext": null,
-      "hasBombonPoll": false,
-      "sources": [
-        {
-          "name": "Europa Press — El PSOE pide prisión para Fernández Díaz y otros en el 'caso Kitchen'",
-          "url": "https://www.europapress.es/nacional/noticia-psoe-pide-ingreso-provisional-prision-fernandez-diaz-otros-condenados-kitchen-20261223095914.html"
-        }
-      ],
-      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261223095914_1200.jpg",
-      "imageCaption": "Imagen vía Europa Press"
-    },
-    {
       "id": "km0-3",
       "origin": "km0",
       "tag": "te-economico",
@@ -457,48 +413,6 @@
       "imageCaption": "Imagen vía El Correo Gallego"
     },
     {
-      "id": "ori-2",
-      "origin": "origen",
-      "tag": "cafe-mezcla",
-      "shortTitle": "Pulso por el gallego en el Congreso: por qué las asociaciones lingüísticas alertan de posibles nuevas restricciones",
-      "shortSummary": "El debate sobre si se podrán seguir usando las lenguas cooficiales en el Congreso ha encendido la polémica en Galicia. A Mesa pola Normalización Lingüística advierte de que prohibirlas abre la puerta a recortar otros derechos lingüísticos y critica el respaldo del presidente gallego, Alfonso Rueda, a esa restricción.",
-      "longTitle": "El gallego en el Congreso vuelve al centro del debate: choque en Galicia ante un posible paso atrás",
-      "longLead": "Un cambio en las reglas de uso de los idiomas dentro del Congreso de los Diputados en Madrid ha reavivado un debate histórico en Galicia sobre hasta dónde debe llegar la presencia del gallego en las instituciones comunes.",
-      "longParagraphs": [
-        "La posibilidad de prohibir el uso de las lenguas cooficiales —gallego, catalán y euskera— en el Congreso de los Diputados ha provocado una reacción inmediata de las organizaciones en defensa del idioma. En Galicia, la entidad A Mesa pola Normalización Lingüística ha advertido de que dar ese paso no sería una simple reforma técnica, sino la antesala de «nuevas limitaciones» para usar el gallego en otros ámbitos públicos.",
-        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>La polémica enfrenta dos formas de entender el funcionamiento de la Cámara baja —como se llama al Congreso en la terminología parlamentaria—. Quienes defienden prohibir las lenguas distintas del castellano suelen argumentar motivos de lengua común y funcionamiento práctico. Enfrente, asociaciones como A Mesa sostienen que los diputados que hablan en su idioma propio «están ejerciendo un derecho propio y también de la ciudadanía a la que representan».",
-        "La controversia tiene además un frente político directo dentro de Galicia. Tal como recoge elDiario.es Galicia, A Mesa ha criticado duramente que el presidente de la Xunta, Alfonso Rueda, respalde la prohibición del uso del gallego en el Congreso, calificando esa postura de «bochornosa». La entidad defiende que hablar gallego en sede parlamentaria es un derecho democrático reconocido por la convivencia plural del Estado.",
-        "<h4 class=\"article-subhead\">El trasfondo de un debate recurrente</h4>La discusión no es nueva. En España, la Constitución establece el castellano como lengua oficial del Estado y reconoce las demás lenguas españolas como cooficiales en sus respectivas comunidades autónomas. Cada cierto tiempo, el equilibrio entre ese idioma común y la visibilidad de las lenguas autonómicas en los órganos estatales vuelve a tensar la relación entre partidos y entidades culturales.",
-        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>Más allá de los pinganillos o las traducciones en Madrid, el fondo del debate es simbólico y legal: qué espacio tienen las lenguas cooficiales en las instituciones que representan a toda la ciudadanía. Si el reglamento del Congreso cambia para restringir su uso, es previsible que el choque político y social se intensifique en Galicia y en el resto de comunidades con lengua propia."
-      ],
-      "beginnerBox": {
-        "title": "Qué es una lengua cooficial (y qué es la Cámara baja)",
-        "text": "En Galicia, el gallego y el castellano son cooficiales: los dos tienen el mismo valor legal ante las administraciones gallegas. La «Cámara baja» es el otro nombre del Congreso de los Diputados (mientras que el Senado es la «Cámara alta»); allí se debaten y aprueban la mayoría de las leyes de España."
-      },
-      "whoIsWho": [
-        {
-          "name": "Alfonso Rueda",
-          "role": "Presidente de la Xunta de Galicia",
-          "desc": "Encabeza el Gobierno autonómico gallego; A Mesa le reprocha respaldar la restricción del uso del gallego en el Congreso de los Diputados.",
-          "wiki": "https://es.wikipedia.org/wiki/Alfonso_Rueda"
-        }
-      ],
-      "moreContext": "<p><strong>Qué es A Mesa pola Normalización Lingüística:</strong> Es la mayor asociación ciudadana de defensa del idioma gallego. No es un partido político ni una institución pública, sino una entidad civil que vigila el cumplimiento de los derechos lingüísticos y suele pronunciarse cuando detecta posibles retrocesos.</p>",
-      "hasBombonPoll": false,
-      "sources": [
-        {
-          "name": "La Voz de Galicia — Alerta de A Mesa por nuevas limitaciones",
-          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/24/mesa-advirte-prohibir-as-linguas-cooficiais-congresoadianta-novas-limitacions-usalas/00031798108400485898849.html"
-        },
-        {
-          "name": "elDiario.es Galicia — Crítica de A Mesa a Rueda por el Congreso",
-          "url": "https://www.eldiario.es/galicia/mesa-pola-normalizacion-califica-bochornoso-rueda-apoye-prohibicion-gallego-congreso_1_13758175.html"
-        }
-      ],
-      "image": "https://static.eldiario.es/clip/467071a8-c8a7-404a-8752-a45f2f3f5598_16-9-discover-aspect-ratio_default_0_x582y251.jpg",
-      "imageCaption": "Imagen vía elDiario.es Galicia"
-    },
-    {
       "id": "ori-3",
       "origin": "origen",
       "tag": "te-economico",
@@ -678,6 +592,50 @@
       ]
     },
     {
+      "id": "nac-kitchen",
+      "origin": "nacional",
+      "tag": "cafe-mezcla",
+      "shortTitle": "El PSOE pide prisión provisional para el exministro Fernández Díaz y otros condenados por el «caso Kitchen»",
+      "shortSummary": "Como acusación popular, el PSOE ha solicitado a la Audiencia Nacional que ordene el ingreso en prisión provisional del exministro del Interior Jorge Fernández Díaz, su exnúmero dos Francisco Martínez y otros condenados en el «caso Kitchen». La petición llega mientras se tramitan los recursos contra la sentencia sobre la operación parapolicial.",
+      "longTitle": "Ofensiva judicial tras el «caso Kitchen»: el PSOE pide que Fernández Díaz entre ya en prisión",
+      "longLead": "Los socialistas reclaman que los condenados por el espionaje ilegal desde Interior no sigan en libertad a la espera de que el Tribunal Supremo resuelva sus recursos.",
+      "longParagraphs": [
+        "El PSOE ha dado un paso más en los tribunales tras la condena del «caso Kitchen». Actuando como acusación popular —una figura que permite a un partido o asociación participar en un juicio de interés público aunque no sea la víctima directa—, ha pedido a la Audiencia Nacional que ordene el ingreso provisional en prisión del exministro del Interior Jorge Fernández Díaz, del exsecretario de Estado de Seguridad Francisco Martínez y de otros condenados en esta causa.",
+        "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
+        "El «caso Kitchen» investiga una operación parapolicial —es decir, realizada fuera del control judicial— desplegada desde el Ministerio del Interior entre 2013 y 2016. Según los investigadores, se pagó con fondos reservados a un confidente cercano al extesorero del PP Luis Bárcenas para sustraer documentos comprometedores sobre la financiación irregular del partido. Las defensas han negado los delitos y han recurrido la condena.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Ahora la Audiencia Nacional debe valorar si existe riesgo de fuga u otro motivo legal para encarcelar de forma provisional a los condenados mientras esperan la decisión definitiva. Si rechaza la medida, seguirán en libertad hasta que el Tribunal Supremo dicte sentencia firme."
+      ],
+      "beginnerBox": {
+        "title": "Cultura exprés: qué fue la «operación Kitchen»",
+        "text": "Es una pieza separada del «caso Villarejo» que investiga el uso ilegal de recursos del Ministerio del Interior para espiar al extesorero Luis Bárcenas y recuperar documentos sensibles. Su nombre en clave deriva de la palabra inglesa «cocina», vinculada al alias «el cocinero» empleado en las comunicaciones internas de la trama."
+      },
+      "whoIsWho": [
+        {
+          "name": "Jorge Fernández Díaz",
+          "role": "Exministro del Interior (2011–2016)",
+          "desc": "Estuvo al frente de la Policía y la Guardia Civil durante el Gobierno de Mariano Rajoy. Está condenado en el «caso Kitchen» y el PSOE pide su ingreso en prisión provisional.",
+          "wiki": "https://es.wikipedia.org/wiki/Jorge_Fern%C3%A1ndez_D%C3%ADaz"
+        },
+        {
+          "name": "Francisco Martínez",
+          "role": "Exsecretario de Estado de Seguridad",
+          "desc": "Fue el número dos de Fernández Díaz en el Ministerio del Interior y también figura entre los condenados por el «caso Kitchen».",
+          "wiki": "https://es.wikipedia.org/wiki/Francisco_Mart%C3%ADnez_V%C3%A1zquez"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": false,
+      "sources": [
+        {
+          "name": "Europa Press — El PSOE pide prisión para Fernández Díaz y otros en el 'caso Kitchen'",
+          "url": "https://www.europapress.es/nacional/noticia-psoe-pide-ingreso-provisional-prision-fernandez-diaz-otros-condenados-kitchen-20261223095914.html"
+        }
+      ],
+      "image": "https://img.europapress.es/fotoweb/fotonoticia_20261223095914_1200.jpg",
+      "imageCaption": "Imagen vía Europa Press"
+    },
+    {
       "id": "nac-1",
       "origin": "nacional",
       "tag": "cafe-mezcla",
@@ -714,22 +672,24 @@
       "id": "nac-2",
       "origin": "nacional",
       "tag": "cafe-mezcla",
-      "shortTitle": "El Rey alerta en su mensaje de Navidad sobre el deterioro del Estado del bienestar y los servicios públicos",
-      "shortSummary": "En su discurso de Nochebuena, Felipe VI advirtió de una «preocupante sensación de deterioro del Estado del bienestar», mencionando la pérdida de poder adquisitivo y los problemas en algunos servicios públicos. También recordó las tragedias ferroviarias de Adamuz y Urda, el asalto a Ceuta y los incendios forestales de este año.",
-      "longTitle": "Un discurso de Navidad con aviso social: el Rey señala el desgaste de los servicios públicos y pide concordia",
-      "longLead": "Felipe VI aprovechó el mensaje de Nochebuena para combinar un llamamiento a la convivencia con un diagnóstico directo sobre el malestar económico y social en España.",
+      "shortTitle": "El Rey alerta en Navidad sobre el deterioro de los servicios públicos y pide proteger los derechos básicos de los inmigrantes",
+      "shortSummary": "En su único mensaje de Nochebuena, Felipe VI advirtió de una «preocupante sensación de deterioro del Estado del bienestar» y de la pérdida de poder adquisitivo, recordó las tragedias ferroviarias de Adamuz y Urda, el asalto a Ceuta y los incendios forestales, y reclamó «proteger los derechos básicos de los inmigrantes» en pleno debate político sobre inmigración.",
+      "longTitle": "El discurso de Navidad de Felipe VI: alerta por los servicios públicos y defensa de los derechos de los inmigrantes",
+      "longLead": "En su tradicional mensaje de Nochebuena, el monarca combinó un llamamiento a la convivencia con avisos sobre el desgaste del Estado del bienestar y la dignidad de las personas migrantes.",
       "longParagraphs": [
-        "En su tradicional mensaje televisado de Nochebuena, el Rey Felipe VI centró buena parte de su intervención en las preocupaciones cotidianas de los ciudadanos. El monarca alertó de una «preocupante sensación de deterioro del Estado del bienestar» y mencionó tanto la degradación percibida en algunos servicios públicos como la pérdida de poder adquisitivo de las familias.",
+        "En su discurso televisado de Nochebuena, el Rey Felipe VI centró su mensaje en las principales preocupaciones cotidianas de España. El monarca alertó de una «preocupante sensación de deterioro del Estado del bienestar», señalando tanto los problemas percibidos en algunos servicios públicos como la pérdida de poder adquisitivo de las familias.",
         "<h4 class=\"article-subhead\">Recuerdo a las tragedias del año</h4>",
-        "El jefe del Estado también quiso tener presentes los momentos más duros de 2026: citó expresamente las tragedias ferroviarias de Adamuz (Córdoba) y Urda (Toledo), la crisis en la frontera de Ceuta y los incendios forestales que castigaron distintas zonas del país.",
-        "<h4 class=\"article-subhead\">De qué va esto (qué es el Estado del bienestar)</h4>",
-        "Se llama Estado del bienestar al conjunto de servicios básicos que el sector público garantiza con el dinero de los impuestos —sanidad, educación, pensiones y prestaciones por desempleo o dependencia— para asegurar una vida digna y reducir las desigualdades.",
+        "El jefe del Estado quiso tener presentes los golpes más duros de 2026: citó expresamente las tragedias ferroviarias de Adamuz (Córdoba) y Urda (Toledo), el asalto masivo a la frontera de Ceuta y los incendios forestales que castigaron distintas zonas del país.",
+        "<h4 class=\"article-subhead\">Derechos básicos de los inmigrantes y debate político</h4>",
+        "Junto a ese balance social, Felipe VI reclamó «proteger los derechos básicos de los inmigrantes» y subrayó el valor de la solidaridad y la convivencia. El mensaje llega en medio de un choque político cada vez más intenso: mientras partidos como Vox proponen endurecer al máximo el control fronterizo y expulsar a personas en situación irregular, otras formaciones —como el PSOE y distintos grupos de izquierda— ponen el acento en la acogida y la regularización.",
+        "<h4 class=\"article-subhead\">De qué va esto (qué son el Estado del bienestar y los derechos básicos)</h4>",
+        "Se llama Estado del bienestar a la red de servicios públicos pagados con impuestos —sanidad, educación, pensiones y prestaciones— que busca garantizar una vida digna. Por su parte, los derechos básicos (vida, integridad física, atención sanitaria de urgencia o educación de menores) están garantizados por la Constitución y los tratados internacionales para cualquier persona, con independencia de su situación administrativa.",
         "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
-        "El discurso ha generado lecturas muy distintas entre los partidos políticos: unos lo interpretan como una llamada de atención general sobre el coste de la vida y otros lo aprovechan para criticar la gestión del Gobierno saliente. Más allá del cruce partidista, sitúa el debate sobre la calidad de los servicios públicos en el arranque de la nueva legislatura."
+        "El discurso ha provocado lecturas distintas entre los partidos, pero coloca dos asuntos clave —la calidad de los servicios públicos y el enfoque migratorio— en el centro de la nueva legislatura que arranca tras las elecciones."
       ],
       "beginnerBox": {
-        "title": "Qué es el Estado del bienestar",
-        "text": "Es la red de protección pública que se financia con impuestos para garantizar derechos esenciales como la sanidad, la educación, las pensiones o las ayudas por desempleo, evitando que una enfermedad o un revés económico deje sin salida a una familia."
+        "title": "Estado del bienestar y derechos básicos en clave sencilla",
+        "text": "El Estado del bienestar es el sistema público financiado con impuestos que sostiene la sanidad, la educación, las pensiones y las ayudas sociales. Los derechos básicos son las garantías mínimas que la ley reconoce a toda persona —tenga o no permiso de residencia—, como el respeto a su dignidad, la atención sanitaria de urgencia y la escolarización de los menores."
       },
       "whoIsWho": [],
       "moreContext": null,
@@ -738,6 +698,10 @@
         {
           "name": "ABC España — El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
           "url": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html"
+        },
+        {
+          "name": "elDiario.es — El rey reclama \"proteger los derechos básicos de los inmigrantes\" en plena ofensiva de las derechas",
+          "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html"
         }
       ],
       "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/24/007_JST_0448-k3kF-RugG4mSkzAJjHcfxRyi4rKJ-1200x840@diario_abc.jpg",
@@ -775,50 +739,21 @@
       "imageCaption": "Imagen vía El Mundo España"
     },
     {
-      "id": "nac-4",
-      "origin": "nacional",
-      "tag": "cafe-mezcla",
-      "shortTitle": "El Rey reclama en Nochebuena «proteger los derechos básicos de los inmigrantes» en pleno pulso migratorio",
-      "shortSummary": "Felipe VI aprovechó su mensaje navideño para defender los derechos básicos de las personas migrantes, en una jornada en la que también recordó el asalto a Ceuta y las tragedias ferroviarias de Adamuz y Urda. Sus palabras reabren el debate entre los partidos que piden endurecer las expulsiones y quienes reclaman vías de acogida y regularización.",
-      "longTitle": "El mensaje migratorio de Felipe VI: defensa de los derechos básicos frente a un debate político cada vez más tenso",
-      "longLead": "Las referencias del monarca a la dignidad de las personas migrantes han provocado reacciones encontradas en medio de la discusión sobre el control de fronteras.",
-      "longParagraphs": [
-        "En su discurso de Nochebuena, el Rey Felipe VI reclamó «proteger los derechos básicos de los inmigrantes» y subrayó el valor de la solidaridad y la convivencia. El monarca pronunció estas palabras tras recordar el impacto del asalto a la frontera de Ceuta y otras tragedias del año, como los accidentes ferroviarios de Adamuz y Urda.",
-        "<h4 class=\"article-subhead\">De qué va esto (por qué choca la política migratoria)</h4>",
-        "En España y en el resto de la Unión Europea conviven dos enfoques enfrentados. Mientras partidos como Vox defienden endurecer al máximo el control fronterizo y expulsar a personas en situación irregular, otras formaciones —como el PSOE y distintos grupos de izquierda— ponen el acento en la acogida, los derechos humanos y la regularización de quienes ya trabajan y viven en el país.",
-        "<h4 class=\"article-subhead\">Qué dice la ley sobre los derechos básicos</h4>",
-        "Tanto la Constitución española como los tratados internacionales firmados por España garantizan derechos fundamentales —como la vida, la integridad física o la asistencia sanitaria de urgencia y la educación para menores— con independencia de la situación administrativa de la persona. Las organizaciones de derechos humanos han valorado positivamente las palabras del Rey recordando ese marco legal."
-      ],
-      "beginnerBox": {
-        "title": "Qué significa «derechos básicos» en materia migratoria",
-        "text": "Son las garantías mínimas que la ley reconoce a cualquier ser humano por el hecho de serlo, tenga o no permiso de residencia: respeto a su dignidad, protección frente a tratos inhumanos, asistencia sanitaria básica y escolarización de los menores."
-      },
-      "whoIsWho": [],
-      "moreContext": null,
-      "hasBombonPoll": false,
-      "sources": [
-        {
-          "name": "elDiario.es — El rey reclama \"proteger los derechos básicos de los inmigrantes\" en plena ofensiva de las derechas",
-          "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html"
-        }
-      ],
-      "image": "https://static.eldiario.es/clip/7c1ecf16-8a31-43d6-8bc4-b525743d62b7_16-9-discover-aspect-ratio_default_0_x450y18.jpg",
-      "imageCaption": "Imagen vía elDiario.es"
-    },
-    {
       "id": "nac-6",
       "origin": "nacional",
       "tag": "cafe-mezcla",
       "shortTitle": "PP y Vox impulsan una reforma del Congreso para recortar fondos a grupos pequeños y limitar las lenguas cooficiales",
-      "shortSummary": "Con Cayetana Álvarez de Toledo al frente de la Cámara baja, PP y Vox promueven cambios profundos en el funcionamiento del Congreso. El plan incluye reducir las asignaciones económicas a los grupos parlamentarios minoritarios y restringir el uso del catalán, el gallego y el euskera en los plenos.",
+      "shortSummary": "Con Cayetana Álvarez de Toledo al frente de la Cámara baja, PP y Vox impulsan cambios profundos en el Congreso para recortar fondos a los grupos pequeños y restringir el uso del catalán, el gallego y el euskera en los plenos. En Galicia, la asociación A Mesa pola Normalización Lingüística alerta de «nuevas limitaciones» y reprocha al presidente gallego, Alfonso Rueda, su respaldo a la medida.",
       "longTitle": "Vuelco en el Reglamento del Congreso: PP y Vox proponen recortar dinero a las minorías y limitar las lenguas cooficiales",
       "longLead": "La nueva mayoría parlamentaria plantea reescribir las reglas internas de la Cámara baja, desatando la alerta entre los partidos nacionalistas y de izquierda.",
       "longParagraphs": [
         "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, y los partidos que respaldan la mayoría de la Mesa —PP y Vox— han puesto en marcha una reforma profunda de las normas internas de la Cámara baja. Entre los cambios más llamativos figuran el recorte económico a los grupos parlamentarios minoritarios y la revisión del uso de las lenguas cooficiales (catalán, gallego y euskera) en los debates.",
         "<h4 class=\"article-subhead\">De qué va esto (si te perdiste el principio)</h4>",
         "El Congreso de los Diputados es la cámara donde se debaten y aprueban la mayoría de las leyes de España. En la legislatura anterior se normalizó el uso de las lenguas cooficiales con traductores y pinganillos simultáneos. Quienes impulsan ahora el cambio defienden que el castellano debe ser la lengua de trabajo común y que recortar gastos parlamentarios hace más eficiente la institución.",
-        "<h4 class=\"article-subhead\">La respuesta de la oposición</h4>",
-        "Los grupos minoritarios y la oposición consideran la iniciativa un retroceso institucional y advierten de que restringir el uso del catalán, el gallego o el euskera vulnera el derecho de los diputados a expresarse en la lengua de sus votantes. La oposición ha anunciado que recurrirá ante el Tribunal Constitucional si la reforma sale adelante en esos términos."
+        "<h4 class=\"article-subhead\">La respuesta de la oposición y el pulso en Galicia</h4>",
+        "Los grupos minoritarios y la oposición consideran la iniciativa un retroceso institucional y han anunciado que recurrirán ante el Tribunal Constitucional si sale adelante en esos términos. En Galicia, la entidad civil A Mesa pola Normalización Lingüística ha advertido de que restringir el idioma en Madrid abre la puerta a «nuevas limitaciones» y ha calificado de «bochornoso» que el presidente de la Xunta, Alfonso Rueda, respalde limitar el uso del gallego en el Congreso.",
+        "<h4 class=\"article-subhead\">Por qué importa (y qué puede pasar ahora)</h4>",
+        "Más allá de los pinganillos o el presupuesto de cada grupo, el debate toca de lleno el equilibrio entre la lengua común del Estado y la visibilidad oficial del catalán, el gallego y el euskera en las instituciones que representan a toda la ciudadanía."
       ],
       "beginnerBox": {
         "title": "Qué son las lenguas cooficiales y el Reglamento del Congreso",
@@ -830,6 +765,12 @@
           "role": "Presidenta del Congreso de los Diputados",
           "desc": "Encabeza la Mesa de la Cámara baja en la nueva legislatura y lidera la reforma institucional impulsada junto a PP y Vox.",
           "wiki": "https://es.wikipedia.org/wiki/Cayetana_%C3%81lvarez_de_Toledo"
+        },
+        {
+          "name": "Alfonso Rueda",
+          "role": "Presidente de la Xunta de Galicia",
+          "desc": "Encabeza el Gobierno autonómico gallego; A Mesa le reprocha respaldar la restricción del uso del gallego en el Congreso de los Diputados.",
+          "wiki": "https://es.wikipedia.org/wiki/Alfonso_Rueda"
         }
       ],
       "moreContext": null,
@@ -838,6 +779,14 @@
         {
           "name": "elDiario.es — PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
           "url": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html"
+        },
+        {
+          "name": "La Voz de Galicia — Alerta de A Mesa por nuevas limitaciones",
+          "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/24/mesa-advirte-prohibir-as-linguas-cooficiais-congresoadianta-novas-limitacions-usalas/00031798108400485898849.html"
+        },
+        {
+          "name": "elDiario.es Galicia — Crítica de A Mesa a Rueda por el Congreso",
+          "url": "https://www.eldiario.es/galicia/mesa-pola-normalizacion-califica-bochornoso-rueda-apoye-prohibicion-gallego-congreso_1_13758175.html"
         }
       ],
       "image": "https://static.eldiario.es/clip/a09f803d-1cb1-4a85-a18b-752798412cd0_16-9-discover-aspect-ratio_default_0_x779y351.jpg",
@@ -1180,6 +1129,35 @@
       "imageCaption": "Imagen vía Xataka"
     },
     {
+      "id": "imp-10",
+      "origin": "importacion",
+      "tag": "cafe-bombon",
+      "shortTitle": "De YouTube al documental serio: cómo Carles Tamayo ha reinventado el periodismo de investigación en España",
+      "shortSummary": "El creador español pasó de infiltrarse con cámara oculta en sectas y estafas para su canal de YouTube a estrenar su propia docuserie de investigación criminal en una gran plataforma. Su estilo demuestra que el público joven quiere rigor, historias reales y cero postureo.",
+      "longTitle": "El creador que demostró que YouTube también sirve para investigar delitos reales: el fenómeno Carles Tamayo",
+      "longLead": "Mientras muchos debates en internet se llenan de ruido y polémicas rápidas, un creador catalán ha llenado millones de reproducciones a base de paciencia, grabadoras escondidas y expedientes reales.",
+      "longParagraphs": [
+        "Si te interesa el mundo de los estafadores, las sectas y la investigación criminal, el nombre de Carles Tamayo es prácticamente obligatorio en el panorama digital español. Lejos del humor rápido o los directos interminables, este creador y periodista ha construido una comunidad enorme en YouTube y redes sociales haciendo exactamente lo contrario de lo que dictaba la prisa de los algoritmos: investigaciones largas, trabajadas durante meses y contadas con ritmo de thriller.",
+        "<h4 class=\"article-subhead\">Cámara oculta y olfato de detective</h4>",
+        "Tamayo saltó a la fama por sus infiltraciones documentadas en primera persona en grupos sospechosos, supuestas terapias milagrosas y esquemas de estafa que se aprovechaban de gente vulnerable. Su sello personal combina el lenguaje cercano y ágil de internet —pausa para explicar los detalles, ironía medida, montaje dinámico— con una ética muy clara: enseñar las pruebas y dejar que los hechos hablen por sí mismos.",
+        "<h4 class=\"article-subhead\">El salto de la habitación al «streaming» global</h4>",
+        "Su consolidación llegó con el salto al documental de gran formato en plataformas de streaming con <em>Cómo cazar a un monstruo</em>, una investigación durísima y apasionante que demostró algo importante para toda la industria: la frontera entre un «youtuber» y un periodista documentalista ya no depende del medio en el que empiezas, sino de lo bien que haces el trabajo."
+      ],
+      "beginnerBox": null,
+      "whoIsWho": [
+        {
+          "name": "Carles Tamayo",
+          "role": "Creador de contenido y documentalista",
+          "desc": "Uno de los referentes del periodismo de investigación en YouTube en España, especializado en destapar sectas, estafas y abusos.",
+          "wiki": "https://es.wikipedia.org/wiki/Carles_Tamayo"
+        }
+      ],
+      "moreContext": null,
+      "hasBombonPoll": true,
+      "bombonTopic": "YouTube / Investigación",
+      "sources": []
+    },
+    {
       "id": "imp-8",
       "origin": "cibercafe",
       "tag": "k-afe",
@@ -1245,35 +1223,6 @@
       ],
       "moreContext": null,
       "hasBombonPoll": false,
-      "sources": []
-    },
-    {
-      "id": "imp-10",
-      "origin": "importacion",
-      "tag": "cafe-bombon",
-      "shortTitle": "De YouTube al documental serio: cómo Carles Tamayo ha reinventado el periodismo de investigación en España",
-      "shortSummary": "El creador español pasó de infiltrarse con cámara oculta en sectas y estafas para su canal de YouTube a estrenar su propia docuserie de investigación criminal en una gran plataforma. Su estilo demuestra que el público joven quiere rigor, historias reales y cero postureo.",
-      "longTitle": "El creador que demostró que YouTube también sirve para investigar delitos reales: el fenómeno Carles Tamayo",
-      "longLead": "Mientras muchos debates en internet se llenan de ruido y polémicas rápidas, un creador catalán ha llenado millones de reproducciones a base de paciencia, grabadoras escondidas y expedientes reales.",
-      "longParagraphs": [
-        "Si te interesa el mundo de los estafadores, las sectas y la investigación criminal, el nombre de Carles Tamayo es prácticamente obligatorio en el panorama digital español. Lejos del humor rápido o los directos interminables, este creador y periodista ha construido una comunidad enorme en YouTube y redes sociales haciendo exactamente lo contrario de lo que dictaba la prisa de los algoritmos: investigaciones largas, trabajadas durante meses y contadas con ritmo de thriller.",
-        "<h4 class=\"article-subhead\">Cámara oculta y olfato de detective</h4>",
-        "Tamayo saltó a la fama por sus infiltraciones documentadas en primera persona en grupos sospechosos, supuestas terapias milagrosas y esquemas de estafa que se aprovechaban de gente vulnerable. Su sello personal combina el lenguaje cercano y ágil de internet —pausa para explicar los detalles, ironía medida, montaje dinámico— con una ética muy clara: enseñar las pruebas y dejar que los hechos hablen por sí mismos.",
-        "<h4 class=\"article-subhead\">El salto de la habitación al «streaming» global</h4>",
-        "Su consolidación llegó con el salto al documental de gran formato en plataformas de streaming con <em>Cómo cazar a un monstruo</em>, una investigación durísima y apasionante que demostró algo importante para toda la industria: la frontera entre un «youtuber» y un periodista documentalista ya no depende del medio en el que empiezas, sino de lo bien que haces el trabajo."
-      ],
-      "beginnerBox": null,
-      "whoIsWho": [
-        {
-          "name": "Carles Tamayo",
-          "role": "Creador de contenido y documentalista",
-          "desc": "Uno de los referentes del periodismo de investigación en YouTube en España, especializado en destapar sectas, estafas y abusos.",
-          "wiki": "https://es.wikipedia.org/wiki/Carles_Tamayo"
-        }
-      ],
-      "moreContext": null,
-      "hasBombonPoll": true,
-      "bombonTopic": "YouTube / Investigación",
       "sources": []
     }
   ],
